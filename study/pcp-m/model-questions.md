@@ -48,7 +48,7 @@ Sub-points 0.I.1–0.I.7. No real question; own questions Q0-1 to Q0-7.
 
 ### 0.I.1 — Succession planning tools
 
-**Q0-1** · `0.I.1` · own question · `pcp-m-0-1`
+**Q0-1** · `0.I.1` · own question · `pcp-m-0-1` · non-core
 
 Which of the following is NOT one of the succession planning tools listed in the Probate syllabus?
 
@@ -57,7 +57,7 @@ B. Lasting powers of attorney.
 C. Trusts.
 D. Statutory declarations of heirship.
 
-**Answer: D.** The syllabus lists five tools: wills, inter vivos gifts, LPAs, trusts and the family office (the last non-core). A, B, C are on the list. D is not a succession planning tool at all.
+**Answer: D.** The syllabus lists five tools: wills, inter vivos gifts, LPAs, trusts and the family office (all five are non-core in the syllabus). A, B, C are on the list. D is not a succession planning tool at all.
 *Cite: PR-SYL p1 item 1; `pcp-m-0-1`*
 
 ### 0.I.2 — What a will can and cannot dispose of
@@ -142,7 +142,7 @@ D. The member's LPA donee may make a CPF nomination once the member loses capaci
 
 ### 0.I.6 — Insurance nominations and payment without grant
 
-**Q0-6** · `0.I.6` · own question · `pcp-m-0-6`
+**Q0-6** · `0.I.6` · own question · `pcp-m-0-6` · non-core
 
 Which statement about insurance nominations is CORRECT?
 
@@ -188,7 +188,7 @@ D. The doctrine of republication by codicil.
 
 ### 0.II.2 — Mutual wills, mirror wills, joint wills
 
-**Q0-9** · `0.II.2` · own question · `pcp-m-0-9`
+**Q0-9** · `0.II.2` · own question · `pcp-m-0-9` · non-core
 
 A husband and wife made wills in identical reciprocal terms, each leaving everything to the other and then to their children. There was no agreement not to revoke. After the husband's death the wife makes a new will leaving everything to a charity. Which is CORRECT?
 
@@ -200,7 +200,7 @@ D. Equity imposes a trust on the wife's property for the children.
 **Answer: B.** Reciprocal terms alone make mirror wills, which each party can revoke freely. A and D describe mutual wills, which need a legally binding agreement not to revoke; only then does equity impose a trust on the survivor's property after the first death. C: a joint will is one document executed by two or more persons; these were separate wills.
 *Cite: PR-6a p27–28 para 15.2; Cyril-PR §1.1; `pcp-m-0-9`*
 
-**Q0-80** · `0.II.2` · own question · `pcp-m-0-9`
+**Q0-80** · `0.II.2` · own question · `pcp-m-0-9` · non-core
 
 In 2001 a husband and wife made mutual wills before a solicitor, each stating it was irrevocable. A GP certified both of sound mind three days before execution, and their son (a beneficiary) was at the solicitor's office. The husband died in 2004. In 2017 the wife made a new will leaving everything to two daughters. The daughters say the mutual wills are invalid. Following *VTL v VTM*, which statement is CORRECT?
 
@@ -214,7 +214,7 @@ D. The mutual wills were validly made and take precedence over the 2017 will.
 
 ### 0.II.3 — Who can make a will: age 21, s 27 exceptions, Muslims
 
-**Q0-10** · `0.II.3` · own question · `pcp-m-0-10`
+**Q0-10** · `0.II.3` · own question · `pcp-m-0-10` · non-core
 
 Which of the following persons can make a valid will in Singapore?
 
@@ -344,7 +344,7 @@ Sub-points 0.III.1–0.III.15. Real questions: PP1 Q3 (0.III.7), PP1 Q4 (0.III.8
 
 ### 0.III.1 — Principles of construction; precatory words
 
-**Q0-16** · `0.III.1` · own question · `pcp-m-0-17`
+**Q0-16** · `0.III.1` · own question · `pcp-m-0-17` · non-core
 
 A will says: "I give my house to my wife, and it is my wish and strong desire that she leave it to our son." Which is CORRECT?
 
@@ -430,7 +430,7 @@ D. It passes on the testator's partial intestacy.
 
 ### 0.III.7 — Commorientes: s 30 Civil Law Act
 
-**QPP1-3** · `0.III.7` · PR-PP1 Q3 (no official answer) · `pcp-m-0-23`
+**QPP1-3** · `0.III.7` · PR-PP1 Q3 (no official answer) · `pcp-m-0-23` · non-core
 
 Colin (28 years old) and David (26 years old) were killed in a car accident when their car hit a building and burst into flames. It was not possible to ascertain their respective times of death. In Colin's will, he gave S$200,000 to David and the rest to Colin's parents. Colin is not married and is survived by his parents. Which one or more of the following statements is correct?
 
@@ -534,7 +534,7 @@ D. A codicil can be made only by the solicitor who drew the will.
 
 ### 0.III.14 — Rectification of a will (s 28 WA)
 
-**Q0-27** · `0.III.14` · own question · `pcp-m-0-30`
+**Q0-27** · `0.III.14` · own question · `pcp-m-0-30` · non-core
 
 The draftsman typed "my son Peter" instead of "my son Paul", contrary to the testator's clear instructions. Within what time must an application to rectify be made, without the court's permission?
 
@@ -550,7 +550,7 @@ D. 12 months after the grant is first made.
 
 See also QPP1-6 under 0.VIII.6 (s 25 CLA chain of executorship).
 
-**Q0-28** · `0.III.15` · own question · `pcp-m-0-31`
+**Q0-28** · `0.III.15` · own question · `pcp-m-0-31` · non-core
 
 A will appoints Ali as executor and gives specific legacies, but has no residuary clause. Ali is not a beneficiary. Who is entitled to the undisposed residue?
 
@@ -608,7 +608,7 @@ D. William Soh and Violet Soh as the beneficiaries under Veronica Teo's Will.
 **Answer: A.** Where the named executor lacks capacity to manage his property and affairs, administration with the will annexed may be granted to the person lawfully entrusted with the care of his estate, for his use and benefit (s 22 PAA, as amended wef 15 Oct 2024): here his donee, Viola. B and D: the residuary legatee or beneficiaries come in only if the executor's claim is cleared off. C: ISA priority applies on intestacy, and there is a will. Official key: A.
 *Cite: PAA s 22; SQ p72 Q3, key p128; `pcp-m-0-34`*
 
-**Q0-31** · `0.IV.3` · own question · `pcp-m-0-34`
+**Q0-31** · `0.IV.3` · own question · `pcp-m-0-34` · non-core
 
 Which person may NOT act as executor without the court's permission?
 
@@ -717,7 +717,7 @@ D. S$75,000.
 
 ### 0.V.4 — Who counts as a "child": illegitimate, adopted, step and foster children
 
-**Q0-38** · `0.V.4` · own question · `pcp-m-0-41`
+**Q0-38** · `0.V.4` · own question · `pcp-m-0-41` · non-core
 
 Which of the following is a "child" entitled to share in the parent's estate under the ISA?
 
@@ -731,7 +731,7 @@ D. An illegitimate son claiming his father's estate.
 
 ### 0.V.5 — Whole blood and half blood; child en ventre sa mere
 
-**Q0-39** · `0.V.5` · own question · `pcp-m-0-42`
+**Q0-39** · `0.V.5` · own question · `pcp-m-0-42` · non-core
 
 An intestate leaves no spouse, issue, parents, siblings or grandparents. Her only relatives are one aunt of the whole blood and two uncles of the half blood. Who takes the estate?
 
@@ -835,7 +835,7 @@ Sub-points 0.VII.1–0.VII.7. No real question; own questions Q0-44 to Q0-50.
 
 ### 0.VII.1 — Scope of the IFPA
 
-**Q0-44** · `0.VII.1` · own question · `pcp-m-0-48`
+**Q0-44** · `0.VII.1` · own question · `pcp-m-0-48` · non-core
 
 In which case can a dependant apply under the IFPA?
 
@@ -849,7 +849,7 @@ D. The deceased, domiciled in Singapore, left a will that makes reasonable provi
 
 ### 0.VII.2 — Who is a dependant
 
-**Q0-45** · `0.VII.2` · own question · `pcp-m-0-49`
+**Q0-45** · `0.VII.2` · own question · `pcp-m-0-49` · non-core
 
 Which of the following is a "dependant" under the IFPA?
 
@@ -863,7 +863,7 @@ D. An illegitimate 10-year-old daughter.
 
 ### 0.VII.3 — What the court may order; the two-thirds exception; lump sum
 
-**Q0-46** · `0.VII.3` · own question · `pcp-m-0-50`
+**Q0-46** · `0.VII.3` · own question · `pcp-m-0-50` · non-core
 
 When may the court order a lump sum under the IFPA?
 
@@ -877,7 +877,7 @@ D. Only for a surviving spouse.
 
 ### 0.VII.4 — Time limit for an IFPA application
 
-**Q0-47** · `0.VII.4` · own question · `pcp-m-0-51`
+**Q0-47** · `0.VII.4` · own question · `pcp-m-0-51` · non-core
 
 When must an IFPA application be made?
 
@@ -891,7 +891,7 @@ D. Within 6 years of the death.
 
 ### 0.VII.5 — Matters the court considers; deceased's reasons; effect of an order
 
-**Q0-48** · `0.VII.5` · own question · `pcp-m-0-52`
+**Q0-48** · `0.VII.5` · own question · `pcp-m-0-52` · non-core
 
 A client wants to leave nothing to his unmarried adult daughter, from whom he is estranged. What is the best advice to reduce the risk of a successful IFPA claim?
 
@@ -905,7 +905,7 @@ D. Make the will in another country.
 
 ### 0.VII.6 — Court of Appeal IFPA cases: AAG and AOS
 
-**Q0-49** · `0.VII.6` · own question · `pcp-m-0-53`
+**Q0-49** · `0.VII.6` · own question · `pcp-m-0-53` · non-core
 
 In *AOS v Estate of AOT* the husband died after decree nisi but before ancillary matters, leaving everything to a grandson. Which proposition did the Court of Appeal accept?
 
@@ -1182,7 +1182,7 @@ D. Citizenship of the granting country conclusively proves domicile.
 
 ### 0.VIII.14 — Contentious probate: probate actions
 
-**Q0-61** · `0.VIII.14` · own question · `pcp-m-0-68`
+**Q0-61** · `0.VIII.14` · own question · `pcp-m-0-68` · non-core
 
 A son wants a will declared invalid for undue influence. How does he begin a probate action, and what can the court do meanwhile?
 
@@ -1196,7 +1196,7 @@ D. By summons in the Family Courts; no interim grant is possible.
 
 ### 0.VIII.15 — Caveats
 
-**Q0-62** · `0.VIII.15` · own question · `pcp-m-0-69`
+**Q0-62** · `0.VIII.15` · own question · `pcp-m-0-69` · non-core
 
 A caveator is served with a warning (Form 171). Within what time must he file a notice of intention to contest or not to contest?
 
@@ -1210,7 +1210,7 @@ D. 6 months after entry of the caveat.
 
 ### 0.VIII.16 — Citations
 
-**Q0-63** · `0.VIII.16` · own question · `pcp-m-0-70`
+**Q0-63** · `0.VIII.16` · own question · `pcp-m-0-70` · non-core
 
 An executor named in a will has been collecting rents from estate property for a year but refuses to apply for probate. What can an interested beneficiary do?
 
@@ -1224,7 +1224,7 @@ D. File a caveat, which compels the executor to apply.
 
 ### 0.VIII.17 — When personal representatives can act; acting jointly
 
-**QSQ-P8** · `0.VIII.17` · SQ Probate Q8 [Part B 2024], official key A · `pcp-m-0-71`
+**QSQ-P8** · `0.VIII.17` · SQ Probate Q8 [Part B 2024], official key A · `pcp-m-0-71` · non-core
 
 Which of the following persons has the legal capacity to commence and continue legal proceedings on behalf of the deceased's estate?
 
@@ -1236,7 +1236,7 @@ D. The deceased's donee appointed under a lasting power of attorney.
 **Answer: A.** An executor's authority comes from the will, so he may start proceedings before probate, though he needs the grant to get judgment or enforce (*Lee Han Tiong*). B: next of kin have no authority as such (*Teo Gim Tiong*). C: an administrator has no authority until the grant itself. D: an LPA donee's authority ends on the donor's death. Official key: A.
 *Cite: Lee Han Tiong [1996] 2 SLR(R) 833; Teo Gim Tiong [2014] 4 SLR 15; SQ p74 Q8, key p128; `pcp-m-0-71`*
 
-**Q0-64** · `0.VIII.17` · own question · `pcp-m-0-71`
+**Q0-64** · `0.VIII.17` · own question · `pcp-m-0-71` · non-core
 
 Two administrators hold a grant. One of them alone signs a contract to sell an estate asset. Which is CORRECT?
 
@@ -1296,7 +1296,7 @@ D. P's age and appearance.
 
 ### 0.IX.4 — Acts in connection with care or treatment (ss 7–10)
 
-**Q0-68** · `0.IX.4` · own question · `pcp-m-0-75`
+**Q0-68** · `0.IX.4` · own question · `pcp-m-0-75` · non-core
 
 A nurse bathes and dresses an elderly patient with advanced dementia who cannot consent. Is the nurse protected from liability?
 
@@ -1427,7 +1427,7 @@ D. When the donor signs the LPA.
 
 ### 0.IX.12 — Revocation, termination and the court's powers over LPAs (ss 15–18)
 
-**Q0-75** · `0.IX.12` · own question · `pcp-m-0-83`
+**Q0-75** · `0.IX.12` · own question · `pcp-m-0-83` · non-core
 
 A donor appointed her husband as sole donee for both personal welfare and property and affairs, with no replacement. The donor is later made bankrupt. What is the effect?
 
@@ -1481,7 +1481,7 @@ D. A report that says only that P "may have some memory problems".
 **Answer: B.** The report must be not more than 6 months old when filed, from an examination less than 12 months before the report, with a clear opinion on incapacity and prognosis, exhibited to the doctor's affidavit (Form 61). A is too old. C lacks the doctor's affidavit. D gives no clear opinion.
 *Cite: FJC PD 2024 para 59(7)–(8); PR6 s62–63; `pcp-m-0-85`*
 
-**Q0-83** · `0.IX.14` · own question · `pcp-m-0-85`
+**Q0-83** · `0.IX.14` · own question · `pcp-m-0-85` · non-core
 
 P was injured in a road accident and lacks capacity. P's daughter applies to be appointed P's deputy. The driver's insurer, defending P's damages claim, applies to be joined to the deputyship application to dispute P's capacity. Which statement is CORRECT?
 
@@ -2134,9 +2134,9 @@ D. Within 14 days of the option.
 **Answer: B.** The vendor's solicitor sends the completion account and mode of payment at least 7 business days before completion (if late, Condition 9.6 relieves the purchaser of late interest for the shortfall). The vendor's solicitor also serves redemption notices, gets the SSD paid within 14 days, takes the title deed on undertaking, and after completion e-files the Notice of Transfer with IRAS. A, C, D are wrong.
 *Cite: RE4 s29–41; LSCS 2020 Condition 9.6; `pcp-m-1-35`*
 
-### 1.VI.5 — Buying from a developer: progress payments and defects liability (non-examinable)
+### 1.VI.5 — Buying from a developer: progress payments and defects liability (non-core)
 
-**Q1-26** · `1.VI.5` · own question (non-examinable Sub-point; for context only) · `pcp-m-1-36`
+**Q1-26** · `1.VI.5` · own question (non-examinable Sub-point; for context only) · `pcp-m-1-36` · non-core
 
 Under the prescribed Form 5 S&P for an uncompleted property, how long is the defects liability period?
 
@@ -3756,7 +3756,7 @@ Sub-points 4.I.1–4.I.4. No real question; own questions Q4-1 to Q4-4.
 
 ### 4.I.1 — Tort: the four elements
 
-**Q4-1** · `4.I.1` · own question · `pcp-m-4-1`
+**Q4-1** · `4.I.1` · own question · `pcp-m-4-1` · non-core
 
 Which is NOT an element the claimant must prove in a negligence claim for a motor accident?
 
@@ -3770,7 +3770,7 @@ D. That the defendant intended the harm.
 
 ### 4.I.2 — Contract and insurance law in PIPD
 
-**Q4-2** · `4.I.2` · own question · `pcp-m-4-2`
+**Q4-2** · `4.I.2` · own question · `pcp-m-4-2` · non-core
 
 Which body of law governs the relationship between a motor insurer and its insured, including the duty of good faith?
 
@@ -3784,7 +3784,7 @@ D. Land law.
 
 ### 4.I.3 — PIPD reference works
 
-**Q4-3** · `4.I.3` · own question · `pcp-m-4-3`
+**Q4-3** · `4.I.3` · own question · `pcp-m-4-3` · non-core
 
 Which reference gives the multipliers for valuing future loss of earnings?
 
@@ -3876,7 +3876,7 @@ Sub-points 4.III.1–4.III.4. Real question: SQ PIPD Q2 (4.III.3). Own questions
 
 ### 4.III.1 — Advising a claimant
 
-**Q4-6** · `4.III.1` · own question · `pcp-m-4-9`
+**Q4-6** · `4.III.1` · own question · `pcp-m-4-9` · non-core
 
 A not-at-fault claimant wants the quickest, least troublesome repair and does not mind losing his no-claim bonus. Which option suits him?
 
@@ -3890,7 +3890,7 @@ D. A FIDReC adjudication.
 
 ### 4.III.2 — Advising a defendant
 
-**Q4-7** · `4.III.2` · own question · `pcp-m-4-10`
+**Q4-7** · `4.III.2` · own question · `pcp-m-4-10` · non-core
 
 An at-fault driver wants to settle privately to keep his no-claim bonus. What must he be careful about?
 
@@ -3904,7 +3904,7 @@ D. He must pay through FIDReC.
 
 ### 4.III.3 — Repudiation by the motor insurer
 
-**QSQ-I2** · `4.III.3` · SQ PIPD Q2 [Part B 2024], official key B · `pcp-m-4-11`
+**QSQ-I2** · `4.III.3` · SQ PIPD Q2 [Part B 2024], official key B · `pcp-m-4-11` · non-core
 
 Which of the following factors can give motor insurers the right to refuse insurance cover?
 
@@ -3918,7 +3918,7 @@ D. Failing to conform to a red traffic light.
 
 ### 4.III.4 — Motor Insurers' Bureau (MIB)
 
-**Q4-8** · `4.III.4` · own question · `pcp-m-4-12`
+**Q4-8** · `4.III.4` · own question · `pcp-m-4-12` · non-core
 
 A pedestrian is injured by a hit-and-run driver who is never traced. How may she be compensated?
 
@@ -4110,7 +4110,7 @@ Sub-points 4.VI.1–4.VI.3. Real question: SQ PIPD Q4 (4.VI.1). Own questions Q4
 
 ### 4.VI.1 — Multiple (chain) collisions
 
-**QSQ-I4** · `4.VI.1` · SQ PIPD Q4 [Part B 2024], official key A · `pcp-m-4-22`
+**QSQ-I4** · `4.VI.1` · SQ PIPD Q4 [Part B 2024], official key A · `pcp-m-4-22` · non-core
 
 Regarding a property damage (PD) claim or a non-injury motor accident case (NIMA) case involving 3 vehicles or more, which of the following statements is true under the market agreement between motor insurers or under Barometer of Liability Agreement (BOLA)?
 
@@ -4124,7 +4124,7 @@ D. The insurers of the last vehicle must settle or handle the claim.
 
 ### 4.VI.2 — Limitation periods (Limitation Act s 24A)
 
-**Q4-14** · `4.VI.2` · own question · `pcp-m-4-23`
+**Q4-14** · `4.VI.2` · own question · `pcp-m-4-23` · non-core
 
 What are the limitation periods for a personal injury claim and for a vehicle-damage (NIMA) claim arising from a road accident?
 
@@ -4138,7 +4138,7 @@ D. 1 year (PI) and 3 years (NIMA).
 
 ### 4.VI.3 — One accident, one action (Ng Koon Choon)
 
-**Q4-15** · `4.VI.3` · own question · `pcp-m-4-24`
+**Q4-15** · `4.VI.3` · own question · `pcp-m-4-24` · non-core
 
 After one accident, a claimant files separate suits for vehicle repairs, personal injury and his insurance excess. Which is CORRECT?
 
@@ -4274,7 +4274,7 @@ D. The solicitor may agree any fee with the client.
 
 ### 4.IX.2 — Intervention by insurers
 
-**Q4-23** · `4.IX.2` · own question · `pcp-m-4-32`
+**Q4-23** · `4.IX.2` · own question · `pcp-m-4-32` · non-core
 
 An insurer has repudiated cover because its insured drove drunk, but it may still have to satisfy a judgment for the third party. What does it commonly do?
 
@@ -4288,7 +4288,7 @@ D. Refer the matter to FIDReC.
 
 ### 4.IX.3 — Work injury: WICA or common law
 
-**Q4-24** · `4.IX.3` · own question · `pcp-m-4-33`
+**Q4-24** · `4.IX.3` · own question · `pcp-m-4-33` · non-core
 
 A workman is injured in an industrial accident in the course of his employment. What are his routes to compensation?
 

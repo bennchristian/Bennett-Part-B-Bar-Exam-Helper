@@ -19,8 +19,8 @@ known past-paper hits are written into the Sub-point instead. *Covered by* = the
 in `prewrites.md` or Template ID(s) in `templates.md`.
 
 **Status (10 Nov 2026):** 88 Sub-points (Criminal 45, Family 43); every one has a Pre-write or
-Template (86 blocks: 84 Pre-writes, 2 Templates). Non-core family items (blue font in FL-SYL) are labelled "(non-core)"; on
-18 Nov 2026 their Pre-writes (1-18, 1-20 to 1-23, 1-26, 1-28 to 1-30, 1-35, 1-36) were brought up to core depth, with case
+Template (86 blocks: 84 Pre-writes, 2 Templates). Non-core items (blue font in FL-SYL or FL-LP; "will not be tested" or "not in syllabus" on the CL slides) print in blue: a block, Sub-point, bullet, paragraph or question labelled non-core (relabelled 28 Nov 2026); anything unlabelled is core. On
+18 Nov 2026 the Pre-writes with non-core material (1-18, 1-20 to 1-23, 1-26, 1-28 to 1-30, 1-35, 1-36) were brought up to core depth, with case
 ratios and pinpoints from the judgments (alias eLit). On 18 Nov 2026 the gaps in `audits/pcp-w-audit.md` were filled and every open verification point resolved. Topics follow the Learning Plans' order.
 
 ## Source key
@@ -205,7 +205,7 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 |---|---|---|---|
 | 1.I.1 | Therapeutic justice and the lawyer's role (*VDZ v VEA*; *VDX v VDY*; *BOI v BOJ*; TJ Model) — FL-SYL [1]; FL2 | — | pcp-w-1-1 |
 | 1.I.2 | PCR r 15A duties; reconciliation (s 139F WC); mandatory mediation and counselling (s 139I) and other proceedings (s 139J); FJC mediation process, advantages, preparation — FL-SYL [96]–[97]; FL8 · PYP 2021, 2022 | — | pcp-w-1-2 |
-| 1.I.3 | Offer of amicable resolution (FJ(G)R P 4 r 1); judge-led approach and case conferences (P 8) — FL9 s5–15 | — | pcp-w-1-3 |
+| 1.I.3 | Offer of amicable resolution (FJ(G)R P 4 r 1); judge-led approach and case conferences (P 8) (non-core) — FL9 s5–15 | — | pcp-w-1-3 |
 
 ### 1.II Before filing: programmes, jurisdiction and procedure (FL3, FL9)
 
@@ -242,11 +242,11 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
 | 1.V.1 | Child of the marriage; welfare as paramount consideration; parents' and child's wishes (ss 92, 122, 125 WC; s 3 GIA; *Tan Siew Kee*) — FL-SYL [16]–[19]; FL4 s4, s16–18 · PYP 2022 | — | pcp-w-1-17 |
-| 1.V.2 | Custody: joint, sole, no order (s 126 WC; *CX v CY*; *ZO v ZP*; *APE v APF* non-core) — FL-SYL [20]–[22], [27]; FL4 s5–6 · PYP 2023, 2025 | — | pcp-w-1-18 |
+| 1.V.2 | Custody: joint, sole, no order (s 126 WC; *CX v CY*; *ZO v ZP*; *APE v APF*) — FL-SYL [20]–[22], [27]; FL4 s5–6 · PYP 2023, 2025 | — | pcp-w-1-18 |
 | 1.V.3 | Care and control: sole, shared, split; maternal bond, continuity, siblings (*Soon Peck Wah*; *Wong Phila Mae*; *AQL v AQM*; *AFK v AFM*) — FL-SYL [23]–[29]; FL4 s7–8, s19 · PYP 2021, 2023, 2025 | — | pcp-w-1-19 |
-| 1.V.4 | Access: types, supervised access, conditions (*BG v BF*; *APE v APF*; non-core *Tay Ah Hoe*, *BHL v BHM*, *BKJ v BKK*, *TIX v TIY*) — FL-SYL [30]–[34]; FL4 s9–13 · PYP 2023 | — | pcp-w-1-20 |
-| 1.V.5 | Evidence in children's cases: welfare reports (s 130 WC), judicial interviews (*ZO v ZP*; *AZB v AZC*), psychological assessment (non-core *JAC v JAD*; P 10 r 4 FJ(G)R 2024); FJC PD 2024 on children's issues (non-core) — FL-SYL [35]–[40]; FL4 s21 | — | pcp-w-1-21 |
-| 1.V.6 | Taking a child out of Singapore and relocation (s 126(3)–(5), s 131 WC; *BNS v BNT*) (non-core) — FL-SYL [81]–[83]; FL4 s14 · PYP 2021 | — | pcp-w-1-22 |
+| 1.V.4 | Access: types, supervised access, conditions (*BG v BF*; *APE v APF*; *Tay Ah Hoe*, *BHL v BHM*, *BKJ v BKK*, *TIX v TIY*) — FL-SYL [30]–[34]; FL4 s9–13 · PYP 2023 | — | pcp-w-1-20 |
+| 1.V.5 | Evidence in children's cases: welfare reports (s 130 WC), judicial interviews (*ZO v ZP*; *AZB v AZC*), psychological assessment (*JAC v JAD*; P 10 r 4 FJ(G)R 2024); FJC PD 2024 on children's issues — FL-SYL [35]–[40]; FL4 s21 | — | pcp-w-1-21 |
+| 1.V.6 | Taking a child out of Singapore and relocation (s 126(3)–(5), s 131 WC; *BNS v BNT*) — FL-SYL [81]–[83]; FL4 s14 · PYP 2021 | — | pcp-w-1-22 |
 | 1.V.7 | International child abduction (ICAA; *BDU v BDT*) (non-core) — FL-SYL [84]; FL4 s15 | — | pcp-w-1-23 |
 
 ### 1.VI Maintenance (FL5)
@@ -255,21 +255,21 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 |---|---|---|---|
 | 1.VI.1 | Child maintenance: duty (s 68), order on neglect (s 69(2)), factors (s 69(4)), beyond 21 (s 69(5)), who applies (s 69(3)), in divorce (s 127), stepchildren (s 70) (*UHA v UHB*; *WBU v WBT*; *APE v APF*; *WX v WW*) — FL-SYL [44]–[47]; FL5 s3–8 · PYP 2021, 2022 | — | pcp-w-1-24 |
 | 1.VI.2 | Maintenance during marriage (s 69 WC) distinguished from maintenance once divorce is filed (s 113) — FL-SYL [41]–[43], [48]–[49]; FL5 s10–11 | — | pcp-w-1-25 |
-| 1.VI.3 | Maintenance of wife or incapacitated husband in divorce: s 113, factors s 114, financial preservation, nominal maintenance (*Quek Lee Tiam* non-core; *Foo Ah Yan*; *ATE v ATD*) — FL-SYL [50]–[51]; FL5 s9 · PYP 2021, 2022 | — | pcp-w-1-26 |
+| 1.VI.3 | Maintenance of wife or incapacitated husband in divorce: s 113, factors s 114, financial preservation, nominal maintenance (*Quek Lee Tiam*; *Foo Ah Yan*; *ATE v ATD*) — FL-SYL [50]–[51]; FL5 s9 · PYP 2021, 2022 | — | pcp-w-1-26 |
 | 1.VI.4 | Duration (s 117 WC) and variation of maintenance orders (*Tan Bee Giok*; *APE v APF* [2015] SGCA 47) — FL-SYL [52]–[54] | — | pcp-w-1-27 |
 
 ### 1.VII Division of matrimonial assets (FL6)
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 1.VII.1 | Power to divide, just and equitable, marriage as an equal partnership (s 112(1) WC; *NK v NL*; *Lock Yeng Fun*; *Lim Choon Lai*); after a foreign divorce (Chapter 4A; *UFN v UFM* non-core) — FL-SYL [55], [85]; FL6 s3–8 · PYP 2021, 2022, 2023, 2025 | — | pcp-w-1-28 |
-| 1.VII.2 | Identifying matrimonial assets: s 112(10), pre-marital assets used by the family or substantially improved, the four categories (*USB v USA*); substantial improvement (non-core: *Chen Siew Hwee*; *Koh Kim Lan*; *BJS v BJT*); excluding an asset acquired during the marriage (non-core: *Ong Boon Huat*) — FL-SYL [57]–[58], [63]–[64]; FL6 s9, s12–15 · PYP 2021, 2022, 2025 | — | pcp-w-1-29 |
-| 1.VII.3 | Gifts, inheritance, inter-spousal gifts and windfalls (non-core) (*Chen Siew Hwee*; *CLC v CLB*; *Wan Lai Cheng*; *AYM v AYL*; *BOI v BOJ*) — FL-SYL [67]–[72]; FL6 s11, s14 · PYP 2021, 2022 | — | pcp-w-1-30 |
+| 1.VII.1 | Power to divide, just and equitable, marriage as an equal partnership (s 112(1) WC; *NK v NL*; *Lock Yeng Fun*; *Lim Choon Lai*); after a foreign divorce (Chapter 4A; *UFN v UFM*) — FL-SYL [55], [85]; FL6 s3–8 · PYP 2021, 2022, 2023, 2025 | — | pcp-w-1-28 |
+| 1.VII.2 | Identifying matrimonial assets: s 112(10), pre-marital assets used by the family or substantially improved, the four categories (*USB v USA*); substantial improvement (*Chen Siew Hwee*; *Koh Kim Lan*; *BJS v BJT*); excluding an asset acquired during the marriage (*Ong Boon Huat*) — FL-SYL [57]–[58], [63]–[64]; FL6 s9, s12–15 · PYP 2021, 2022, 2025 | — | pcp-w-1-29 |
+| 1.VII.3 | Gifts, inheritance, inter-spousal gifts and windfalls (*Chen Siew Hwee*; *CLC v CLB*; *Wan Lai Cheng*; *AYM v AYL*; *BOI v BOJ*) — FL-SYL [67]–[72]; FL6 s11, s14 · PYP 2021, 2022 | — | pcp-w-1-30 |
 | 1.VII.4 | Dates for identifying and valuing the pool (*ARY v ARX*; *BPC v BPB*) — FL-SYL [59]–[60]; FL6 s10 | — | pcp-w-1-31 |
 | 1.VII.5 | Global assessment and classification methodologies (*NK v NL*; *UTQ v UTR*) — FL-SYL [61]–[62]; FL6 s18 | — | pcp-w-1-32 |
-| 1.VII.6 | ANJ structured approach and the s 112(2) factors; applying it (*UYQ v UYP*; *UBM v UBN*; non-core *Twiss v Twiss*) — FL-SYL [56], [73], [75]–[77]; FL6 s16, s19–20 · PYP 2023, 2025 | — | pcp-w-1-33 |
+| 1.VII.6 | ANJ structured approach and the s 112(2) factors; applying it (*UYQ v UYP*; *UBM v UBN*; *Twiss v Twiss*) — FL-SYL [56], [73], [75]–[77]; FL6 s16, s19–20 · PYP 2023, 2025 | — | pcp-w-1-33 |
 | 1.VII.7 | Long single-income marriages and trends in proportions (*TNL v TNK*; *BOR v BOS*; *Yeo Chong Lin*; *UYP v UYQ*; *ATE v ATD*; *DBA v DBB*) — FL-SYL [74]–[78]; FL6 s21–26 · PYP 2022, 2025 | — | pcp-w-1-34 |
-| 1.VII.8 | Pre- and post-nuptial agreements and consent orders (*TQ v TR*) (non-core) — FL-SYL [65]–[66]; FL6 s36–38 | — | pcp-w-1-35 |
+| 1.VII.8 | Pre- and post-nuptial agreements and consent orders (*TQ v TR*) — FL-SYL [65]–[66]; FL6 s36–38 | — | pcp-w-1-35 |
 | 1.VII.9 | Third-party interests in alleged matrimonial assets (*UDA v UDB*) (non-core) — FL-SYL [79]; FL6 s32–35 · PYP 2022 | — | pcp-w-1-36 |
 | 1.VII.10 | Full and frank disclosure and adverse inferences (*UZN v UZM*; *BPC v BPB*); concealing assets — FL-SYL [80]; FL6 s27–31 · PYP 2021, 2022 | — | pcp-w-1-37 |
 

@@ -114,7 +114,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.I.5 | Absolute grounds: s 7(1)(b) devoid of distinctive character, s 7(1)(c) descriptive; acquired distinctiveness s 7(2) | — | ccp-2-0-5 |
 | 0.I.6 | Spectrum of marks (fanciful to generic); Han's, Love & Co, Marvelous | — | ccp-2-0-5 |
 | 0.I.7 | Why trade marks (origin, quality, just desserts); trade marks v patents v copyright compared | — | ccp-2-0-54 |
-| 0.I.8 | Certification and collective marks; who may file; no time limit; marks common to the trade, immoral or deceptive (TM Infopack) | — | ccp-2-0-55 |
+| 0.I.8 | Certification and collective marks; who may file; no time limit; marks common to the trade, immoral or deceptive (TM Infopack) (non-core) | — | ccp-2-0-55 |
 
 ### 0.II Trade marks: relative grounds and the Staywell test
 
@@ -172,7 +172,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.VII.3 | Pre-filing: keep invention confidential, filing strategy, searches | — | ccp-2-0-29 |
 | 0.VII.4 | Employees' inventions (ss 49, 50) | — | ccp-2-0-30 |
 | 0.VII.5 | Patent as personal property; assignments, licences and registration (ss 41, 43, 75) | — | ccp-2-0-31 |
-| 0.VII.6 | First to file; foreign-filing authorisation (s 34); application contents; "patent pending" | — | ccp-2-0-56 |
+| 0.VII.6 | First to file; foreign-filing authorisation (s 34); application contents; "patent pending" (non-core) | — | ccp-2-0-56 |
 
 ### 0.VIII Patents: infringement, defences and revocation
 
@@ -220,7 +220,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.XII.1 | Protecting confidential information: contract, access, awareness; NDA considerations | — | ccp-2-0-48 |
 | 0.XII.2 | Breach of confidence: Coco v Clark elements; I-Admin modified approach (Lim Oon Kuin) | — | ccp-2-0-49 |
 | 0.XII.3 | Damages for breach of confidence; Wrotham Park | — | ccp-2-0-50 |
-| 0.XII.4 | Trade secrets: qualities, Computer Misuse Act, confidentiality factors, employees, public interest, remedies | — | ccp-2-0-59 |
+| 0.XII.4 | Trade secrets: qualities, Computer Misuse Act, confidentiality factors, employees, public interest, remedies (non-core) | — | ccp-2-0-59 |
 
 ### 0.XIII IP in business
 
@@ -273,7 +273,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 1.IV.2 | SIC waiver of the Code | — | ccp-2-1-19 |
 | 1.IV.3 | Sanctions for breach | — | ccp-2-1-20 |
 | 1.IV.4 | Other sources: Companies Act, SFA ss 139–140, Listing Manual rr 723, 1105, 1307–1309 | — | ccp-2-1-21 |
-| 1.IV.5 | Financial assistance (ss 76, 76A CA): who is caught, exceptions, whitewash, consequences | — | ccp-2-1-44 |
+| 1.IV.5 | Financial assistance (ss 76, 76A CA): who is caught, exceptions, whitewash, consequences (non-core) | — | ccp-2-1-44 |
 | 1.IV.6 | Directors need prior approval to issue shares (s 161 CA) | — | ccp-2-1-46 |
 
 ### 1.V General offers: mandatory, voluntary and partial
@@ -295,7 +295,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 1.VI.2 | Voluntary delisting (Listing Manual rr 1307, 1309): approvals, exit offer | — | ccp-2-1-29 |
 | 1.VI.3 | Amalgamation (ss 215A–215J CA) | — | ccp-2-1-30 |
 | 1.VI.4 | Approvals table: shareholder, Court, SIC | — | ccp-2-1-31 |
-| 1.VI.5 | Compulsory acquisition and sell-out (s 215 CA); schemes ss 211–212 | — | ccp-2-1-45 |
+| 1.VI.5 | Compulsory acquisition and sell-out (s 215 CA); schemes ss 211–212 (non-core) | — | ccp-2-1-45 |
 
 ### 1.VII Concert parties
 
@@ -464,5 +464,5 @@ The Learning Plan's case list (TX-LP pp4–5) is optional reading ("may read"); 
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 3.VII.1 | Section 10L: gains from sale of foreign assets by an entity of a relevant group; exceptions | — | ccp-2-3-21 |
-| 3.VII.2 | Pillar Two: 15% minimum; EUR 750m; IIR (MTT) and QDMTT (DTT) in Singapore from 2025 | — | ccp-2-3-22 |
+| 3.VII.1 | Section 10L: gains from sale of foreign assets by an entity of a relevant group; exceptions (non-core) | — | ccp-2-3-21 |
+| 3.VII.2 | Pillar Two: 15% minimum; EUR 750m; IIR (MTT) and QDMTT (DTT) in Singapore from 2025 (non-core) | — | ccp-2-3-22 |

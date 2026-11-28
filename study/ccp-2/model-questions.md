@@ -157,7 +157,7 @@ D. Copyright in a literary work lasts 20 years from publication.
 
 ### 0.I.8 — Certification and collective marks; who may file; no time limit; marks common to the trade, immoral or deceptive (TM Infopack)
 
-**Q0-45** · `0.I.8` · own question · `ccp-2-0-55`
+**Q0-45** · `0.I.8` · own question · `ccp-2-0-55` · non-core
 
 An industry association wants a mark that only its members may use on their goods, to show membership. What kind of mark is it, and what must accompany the application?
 
@@ -636,7 +636,7 @@ D. Neither assignment is effective until the patent expires.
 
 ### 0.VII.6 — First to file; foreign-filing authorisation (s 34); application contents; "patent pending"
 
-**Q0-46** · `0.VII.6` · own question · `ccp-2-0-56`
+**Q0-46** · `0.VII.6` · own question · `ccp-2-0-56` · non-core
 
 A Singapore-resident inventor wants to file a patent application in the United States first, before filing anywhere else. Which statement is CORRECT?
 
@@ -1082,7 +1082,7 @@ D. The defendant must pay the claimant's lost profits and a licence fee cumulati
 
 ### 0.XII.4 — Trade secrets: qualities, Computer Misuse Act, confidentiality factors, employees, public interest, remedies
 
-**Q0-49** · `0.XII.4` · own question · `ccp-2-0-59`
+**Q0-49** · `0.XII.4` · own question · `ccp-2-0-59` · non-core
 
 Which statement about trade secrets is CORRECT?
 
@@ -1629,7 +1629,7 @@ D. Section 210 Companies Act: compulsory acquisition.
 
 ### 1.IV.5 — Financial assistance (ss 76, 76A CA): who is caught, exceptions, whitewash, consequences
 
-**Q23-54** · `1.IV.5` · 2023 CCP Paper 2 Q54 (no official answer) · `ccp-2-1-44`
+**Q23-54** · `1.IV.5` · 2023 CCP Paper 2 Q54 (no official answer) · `ccp-2-1-44` · non-core
 
 A private equity investor wishes to acquire the shares of a target company (the "Target") and has incorporated Bidco to acquire the Target. The Target is a public company incorporated in Singapore and is a holding company for a subsidiary incorporated in Singapore. Bidco is funding the acquisition through loans from banks. Which of the following could fall within the prohibition against the giving of financial assistance under Section 76 of the Companies Act?
 
@@ -1866,7 +1866,7 @@ See also Q23-47 under 1.VI.1 and QSQ-MA4 under 1.VI.2.
 
 ### 1.VI.5 — Compulsory acquisition and sell-out (s 215 CA); schemes ss 211–212
 
-**Q1-37** · `1.VI.5` · own question · `ccp-2-1-45`
+**Q1-37** · `1.VI.5` · own question · `ccp-2-1-45` · non-core
 
 An offeror's general offer for all the shares of a Singapore company is accepted, within 4 months, by holders of 92% of the shares it did not already own. Which statement is CORRECT under s 215 of the Companies Act?
 
@@ -3556,7 +3556,7 @@ Sub-points 3.VII.1–3.VII.2. Real questions: QSQ-TX6, QSQ-TX7. Own question: Q3
 
 ### 3.VII.1 — Section 10L: gains from sale of foreign assets by an entity of a relevant group; exceptions
 
-**QSQ-TX6** · `3.VII.1` · SQ p41 Q6 [Original], official key B · `ccp-2-3-21`
+**QSQ-TX6** · `3.VII.1` · SQ p41 Q6 [Original], official key B · `ccp-2-3-21` · non-core
 
 Singapore HoldCo Pte Ltd is part of a multinational group. It disposes of shares in a foreign subsidiary and realises a gain. The gain is received in Singapore. The company argues that because the shares disposed of are foreign assets and the disposal took place outside Singapore, the gain cannot be subject to Singapore income tax. Which of the following statements is MOST ACCURATE regarding Section 10L of the Income Tax Act?
 
@@ -3570,7 +3570,7 @@ D. Section 10L applies only where the disposal takes place in Singapore.
 
 ### 3.VII.2 — Pillar Two: 15% minimum; EUR 750m; IIR (MTT) and QDMTT (DTT) in Singapore from 2025
 
-**QSQ-TX7** · `3.VII.2` · SQ p41 Q7 [Original], official key C · `ccp-2-3-22`
+**QSQ-TX7** · `3.VII.2` · SQ p41 Q7 [Original], official key C · `ccp-2-3-22` · non-core
 
 Which of the following statements concerning the OECD Pillar Two Global Minimum Tax is MOST ACCURATE?
 
@@ -3582,7 +3582,7 @@ D. Pillar Two applies only where a multinational group has subsidiaries located 
 **Answer: C.** Pillar Two imposes a 15% global minimum effective tax rate on MNE groups with annual consolidated revenue of EUR 750 million or more in at least two of the four preceding years. A is wrong (size threshold). B is wrong: it operates through top-up taxes alongside corporate income tax. D is wrong: it is global.
 *Cite: TX4 s6–8; SQ p116 (key C); `ccp-2-3-22`*
 
-**Q3-14** · `3.VII.2` · own question · `ccp-2-3-22`
+**Q3-14** · `3.VII.2` · own question · `ccp-2-3-22` · non-core
 
 A Singapore subsidiary of an in-scope MNE group has Net GloBE Income of $3,000 and a jurisdictional effective tax rate of 5%. Which statement is CORRECT?
 

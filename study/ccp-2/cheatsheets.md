@@ -25,7 +25,7 @@ read `<subject>.<Topic>`.
 - **Examiner objects: mark not distinctive / descriptive ("LOVE" for jewellery; "Fresh & Crunchy" for apples)** → s 7(1)(b), (c); saved by acquired distinctiveness s 7(2) → [0-5](#ccp-2-0-5)
   - Invented word v arbitrary v suggestive v descriptive v generic; are s 7(1)(b) and (c) the same? → [0-5](#ccp-2-0-5)
 - **Why do trade marks exist? How do trade marks, patents and copyright differ?** → [0-54](#ccp-2-0-54)
-- **Certification v collective marks; who may file; any time limit; marks common to the trade, immoral or deceptive** → [0-55](#ccp-2-0-55)
+- (non-core) **Certification v collective marks; who may file; any time limit; marks common to the trade, immoral or deceptive** → [0-55](#ccp-2-0-55)
 
 ### ccp-2-0-1 — Definition of trade mark and sign
 *Keywords: trade mark definition, sign, s 2(1) TMA, capable of being represented graphically, capable of distinguishing, word mark, device mark, composite mark, letter, numeral, label, shape, colour, aspect of packaging, sound mark*
@@ -99,7 +99,7 @@ read `<subject>.<Topic>`.
 
 *Source note: IP1 s5–10, s47–49; IP4 s15; IP5 s8; TMA ss 2(1), 15(2), 18; PA ss 13, 36; CA ss 114, 122, 125; TM Infopack pp 7–8; Patents Infopack p 8. The comparison table is assembled from the Acts and slides (LP competency 1); no slide gives one.*
 
-### ccp-2-0-55 — Certification and collective marks; filing; other unregistrable marks (TM Infopack)
+### ccp-2-0-55 — Certification and collective marks; filing; other unregistrable marks (TM Infopack) (non-core)
 *Keywords: certification mark, collective mark, association, members, regulations governing use, 9 months, Rule 13 government agency logos, who may file, intention to use, address for service in Singapore, no nationality requirement, no time limit to file, marks already in use, common to the trade, customary, escalator, contrary to public policy or morality, deceptive mark, geographical origin, s 7(1)(d), s 7(4)*
 
 **End point:** A **certification mark** shows that goods or services are certified by its owner (origin, material, quality, method, performance); authorised users, not the owner, use it, and the owner should not itself trade in the certified goods. A **collective mark** distinguishes the goods or services of members of an association from non-members. Applications for either must be followed by regulations governing use within 9 months of filing. Government agency logos are protected under Rule 13 (TM Infopack p6, p15). **Who may file:** any individual, firm or company claiming to own the mark that uses or intends to use it in business; no nationality or residence requirement, but an address for service in Singapore is needed. **No time limit:** a mark already in use may be registered at any time, but an infringement action needs registration, and rights run from the filing date (p8). **Also unregistrable** (p9): marks common to the trade (customary terms, e.g. "escalator"); marks contrary to public policy or morality; deceptive marks (misleading as to nature, quality or geographical origin).
@@ -369,7 +369,7 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 - **Client wants to present the invention before filing; where and how to file; searches** → [0-29](#ccp-2-0-29)
 - **Employee invented something: who owns it?** s 49, s 50; contract → [0-30](#ccp-2-0-30)
 - **Assigning or licensing a patent; unregistered assignment; exclusive licensee's damages before registration** → ss 41, 43, 75 → [0-31](#ccp-2-0-31)
-- **First to file; filing abroad first; what must be in the application; "patent pending"** → [0-56](#ccp-2-0-56)
+- (non-core) **First to file; filing abroad first; what must be in the application; "patent pending"** → [0-56](#ccp-2-0-56)
 
 ### ccp-2-0-27 — Filing date, publication and its effect
 *Keywords: filing date, s 26 Patents Act, priority date, publication, 18 months, s 27, Patents Rule 29(1), early publication s 27(2), loss of confidential information, QB Net v Earnson, prior art worldwide, damages from date of publication, s 76, preliminary examination, search and examination, supplementary examination, notice of intention to refuse, examination review, notice of eligibility, certificate of grant, notice of refusal, appeal to High Court, divisional application*
@@ -420,7 +420,7 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 
 *Source note: IP-LP p5 (reading list ss 41, 43); PA ss 41, 43, 75 (course copy, SSO current at 6 Jan 2025). The slides do not cover these sections; the block states the statute.*
 
-### ccp-2-0-56 — First to file; foreign-filing authorisation (s 34); application contents; "patent pending"
+### ccp-2-0-56 — First to file; foreign-filing authorisation (s 34); application contents; "patent pending" (non-core)
 *Keywords: first-to-file system, date of filing priority, foreign filing licence, s 34 PA, Singapore resident, written authority of Registrar, file in Singapore 2 months before, criminal offence, application contents, Patents Form 1, description, claims within 12 months, abstract, drawings, declaration of priority at filing, patent pending, false claim patented offence, groundless threats*
 
 **End point:** Singapore is first to file: the earliest Date of Filing generally wins (Patents Infopack p8). A Singapore resident may not file abroad without the Registrar's written authority unless the same invention was filed in Singapore at least 2 months earlier and no secrecy direction under s 33 is in force (s 34(1) PA); breach is a criminal offence (Infopack p30). A filing date needs Form 1 and a description; claims and the abstract may follow, but claims must generally be filed within 12 months of the priority or filing date (or 2 months from filing, if later) or the application is treated as abandoned. A priority claim (within 12 months of an earlier Paris Convention or WTO filing) must be declared when the later application is filed (pp 13–15). Once a filing date is obtained, the product may be marked "patent pending"; falsely claiming that a product is patented or patent pending is an offence (pp 8, 12).
@@ -470,7 +470,7 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 
 > **Revocation v re-examination (IP4 s40)**
 > - Revocation (s 80; rr 80–84): High Court or Registrar; inter partes; both sides file evidence; longer, more expensive.
-> - Re-examination (s 38A; r 52A, non-examinable): Registrar only; ex parte; applicant has no role after filing; shorter, cheaper.
+> - (non-core) Re-examination (s 38A; r 52A, non-examinable): Registrar only; ex parte; applicant has no role after filing; shorter, cheaper.
 
 *Source note: IP4 s39–44; IP2 s15–16; PA s 80(1), (5), (7); Cyril-IP §2.6.*
 
@@ -557,7 +557,7 @@ Copyright passes as personal property by assignment, will or operation of law (s
 
 **End point:** For a published authorial work, copyright lasts for the life of the author plus 70 years, running from the end of the calendar year in which the author died (s 114; if the author is not identified, 70 years from the end of the year of first publication). Sound recordings (s 122) and films (s 125): 70 years from the end of the calendar year of the relevant event, generally first publication (or making, if not published within 50 years).
 
-> **Duration exceptions (works first published or made available by 31 Dec 2022; Copyright 101 pp 13–15)**
+> (non-core) **Duration exceptions (works first published or made available by 31 Dec 2022; Copyright 101 pp 13–15)**
 > - Posthumous work (author died before 21 Nov 2021): 70 years after first made available (s 115(1)).
 > - Government work: 70 years after first publication.
 > - Photographs, and works with no identified author: 70 years after first publication (s 115(2)).
@@ -594,7 +594,9 @@ Copyright passes as personal property by assignment, will or operation of law (s
 ### ccp-2-0-57 — Collective management organisations; © symbol; equitable remuneration
 *Keywords: collective management organisation, CMO, COMPASS, MRSS, CLASS, MPLC, class licensing scheme, IPOS, copyright symbol, © not required, equitable remuneration, public performance of sound recordings, s 121(b), restaurants hotels shops, licence for musical works and sound recordings*
 
-**End point:** Rights owners appoint CMOs to license and collect royalties at scale: **COMPASS** (copying and public performance of musical works and lyrics; karaoke), **MRSS** (copying and public performance of sound recordings and music videos), **CLASS** (copying literary works in books and journals), **MPLC** (public performance of films). A class licensing scheme for CMOs, run by IPOS, is not yet in force (Copyright 101 pp 6–7). The © symbol is not needed and does not create copyright; it signals the claimed owner and year (p12). Sound recording owners have a right to equitable remuneration for public performance of their recordings (s 121(b) CA), so a shop or restaurant playing recorded music may need a licence for the sound recordings as well as for the underlying musical works and lyrics (p10).
+**End point:** (non-core) Rights owners appoint CMOs to license and collect royalties at scale: **COMPASS** (copying and public performance of musical works and lyrics; karaoke), **MRSS** (copying and public performance of sound recordings and music videos), **CLASS** (copying literary works in books and journals), **MPLC** (public performance of films). A class licensing scheme for CMOs, run by IPOS, is not yet in force (Copyright 101 pp 6–7). The © symbol is not needed and does not create copyright; it signals the claimed owner and year (p12).
+
+Sound recording owners have a right to equitable remuneration for public performance of their recordings (s 121(b) CA), so a shop or restaurant playing recorded music may need a licence for the sound recordings as well as for the underlying musical works and lyrics (p10).
 
 *Source note: Copyright 101 Infopack pp 6–7, 10, 12 (optional guide, LP p6); CA s 121(b).*
 
@@ -659,7 +661,7 @@ Copyright passes as personal property by assignment, will or operation of law (s
   - Wrongful gain (use/disclosure for profit) → Coco v Clark three elements → [0-49](#ccp-2-0-49)
   - Wrongful loss (information taken, loss of confidentiality itself) → I-Admin: burden on defendant on third element → [0-49](#ccp-2-0-49)
 - **What damages? Licence fee, lost profits, Wrotham Park; mental distress** → [0-50](#ccp-2-0-50)
-- **What is a trade secret; Computer Misuse Act; factors for confidentiality; ex-employees; public interest; remedies (injunction, account, delivery up)** → [0-59](#ccp-2-0-59)
+- (non-core) **What is a trade secret; Computer Misuse Act; factors for confidentiality; ex-employees; public interest; remedies (injunction, account, delivery up)** → [0-59](#ccp-2-0-59)
 
 ### ccp-2-0-48 — Protecting confidential information
 *Keywords: confidential information, trade secrets, two-thirds of IP value, non-disclosure agreement, NDA, confidentiality clause, technical protection measures, encryption, data room, authorised persons, marking documents confidential, records, on-boarding, off-boarding, employees, return of documents, compelled disclosure, group companies, affiliates, litigation detrimental, arbitration*
@@ -682,7 +684,7 @@ Copyright passes as personal property by assignment, will or operation of law (s
 
 *Source note: IP7 s14–15; Cyril-IP §5.3.*
 
-### ccp-2-0-59 — Trade secrets: qualities, confidentiality factors, employees, public interest, remedies (Trade Secrets Guide)
+### ccp-2-0-59 — Trade secrets: qualities, confidentiality factors, employees, public interest, remedies (Trade Secrets Guide) (non-core)
 *Keywords: trade secret, secret, valuable because secret, reasonable steps, no registration, no expiry, reverse engineering, Computer Misuse Act s 3(1), unauthorised access to computer, factors confidential in nature, type of information, extent of disclosure, NDA, marked confidential, password, employee duties during employment, after employment, nature of employment, information isolated, public interest exception, police, Lion Laboratories v Evans, remedies for breach of confidence, injunction, damages, account of profits, delivery up or destruction, Adinop v Rovithai*
 
 **End point:** A trade secret is information that is (1) secret, (2) valuable because it is secret, and (3) protected by reasonable steps; it needs no registration and lasts as long as it stays secret and is not independently discovered or reverse engineered (Guide p2). Besides the law of confidence, contract and employment law, the Computer Misuse Act 1993 s 3(1) makes unauthorised access to computer data an offence (e.g. an ex-employee logging into the server) (p3). **Is it confidential?** Look at the type of information, how far it was disclosed (online, to whom, under an NDA), and the steps taken (marking, passwords, restricted access) (p4). **Employees:** while employed they may not use or disclose confidential information except in their duties; afterwards they must not use or disclose trade secrets. Factors: the nature of the job, the nature of the information, whether confidentiality was impressed on staff, and whether it can be isolated from other information (p5). **Public interest** can justify disclosure, e.g. reporting reasonable suspicion of crime to the police, or publishing that breath analysers gave false readings (*Lion Laboratories v Evans* [1985] QB 526) (p7). **Remedies:** injunction; damages or an account of profits; delivery up or destruction of copies (p7).
@@ -899,7 +901,7 @@ Copyright passes as personal property by assignment, will or operation of law (s
   - **Can the SIC waive the Code? (secondary/overseas listing; few Singapore holders)** → [1-19](#ccp-2-1-19)
 - **Is the Code law? What happens on breach? (reprimand, censure, cold-shoulder, payments to shareholders, referral)** → [1-20](#ccp-2-1-20)
 - **Other law: schemes (s 210), compulsory acquisition (s 215), amalgamation; SFA ss 139–140 (no reasonable grounds to perform); free float 10%; 90% suspension; delisting** → [1-21](#ccp-2-1-21)
-- **Can the target (or its subsidiary) guarantee or secure the buyer's acquisition loan? s 76 financial assistance and whitewash** → [1-44](#ccp-2-1-44)
+- (non-core) **Can the target (or its subsidiary) guarantee or secure the buyer's acquisition loan? s 76 financial assistance and whitewash** → [1-44](#ccp-2-1-44)
 - **Issuing shares to an investor without a general mandate (s 161)** → [1-46](#ccp-2-1-46)
 
 ### ccp-2-1-19 — Ambit of the Take-over Code; SIC waiver
@@ -925,7 +927,7 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 
 *Source note: MA3 s11–14; MA-LP p5 (reading list); Cyril-MA §3.1.*
 
-### ccp-2-1-44 — Financial assistance (ss 76, 76A CA)
+### ccp-2-1-44 — Financial assistance (ss 76, 76A CA) (non-core)
 *Keywords: financial assistance, s 76 Companies Act, public company, subsidiary of public company, holding company, acquisition of own shares, guarantee, security, charge over assets, loan, for the purpose of, substantial purpose, in connection with, exceptions s 76(8), dividends, capital reduction, ordinary course of business, employee share scheme, whitewash, s 76(9A) 10% board, solvency statement, s 76(9B) unanimous members, s 76(9BA) no material prejudice, s 76(10) special resolution, 21 days objection, s 76A void voidable, officers in default fine imprisonment, leveraged buyout*
 
 **End point:** A **public company**, or a company whose holding or ultimate holding company is public, must not give financial assistance, directly or indirectly, for or in connection with the acquisition (or proposed acquisition) of shares in itself or in its holding company (s 76(1)). A private company outside a public group is not caught (since 2016), but no company may buy its own shares or lend on their security except as the Act allows (s 76(1A)). Assistance includes a loan, guarantee, security, release of an obligation or debt (s 76(2)); "for the purpose of" means one substantial purpose (s 76(3)); "in connection with" means the company knew the assistance would help the acquisition (s 76(4)). Exceptions (s 76(8)–(9)) include lawful dividends, capital reductions, s 210 court orders, liabilities discharged in good faith on ordinary commercial terms, ordinary-course lending by banks, employee share schemes and buy-backs.
@@ -1006,7 +1008,7 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 - **Privatise by voluntary delisting: approvals (shareholders 75%, SGX, SIC — not Court); exit offer in cash, fair and reasonable, IFA** → [1-29](#ccp-2-1-29)
 - **Amalgamation: Singapore companies only, no Court, solvency statements** → [1-30](#ccp-2-1-30)
 - **Which transaction needs shareholder approval / Court sanction / SIC clearance?** → [1-31](#ccp-2-1-31)
-- **Squeezing out minorities after a 90% acceptance; dissenters' right to be bought out (s 215); scheme disclosures and court orders (ss 211–212)** → [1-45](#ccp-2-1-45)
+- (non-core) **Squeezing out minorities after a 90% acceptance; dissenters' right to be bought out (s 215); scheme disclosures and court orders (ss 211–212)** → [1-45](#ccp-2-1-45)
 
 ### ccp-2-1-28 — Scheme of arrangement (s 210 CA)
 *Keywords: scheme of arrangement, s 210 Companies Act, court sanctioned, target implements, implementation agreement, target board proposes, 100%, Court Meeting, leave of High Court, majority in number, 75% in value, present and voting, proxy, offeror and concert parties abstain, Court sanction, SGX-ST clearance, scheme document, delisting, effective on lodgement with ACRA, SIC exemptions*
@@ -1041,7 +1043,7 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 
 *Source note: MA3 s44–47; Cyril-MA §3.3.*
 
-### ccp-2-1-45 — Compulsory acquisition (s 215) and schemes: ss 211–212 CA
+### ccp-2-1-45 — Compulsory acquisition (s 215) and schemes: ss 211–212 CA (non-core)
 *Keywords: compulsory acquisition, s 215 Companies Act, squeeze-out, 90% acceptances, 4 months, notice within 2 months, dissenting shareholder, apply to court within 1 month, statement of other dissenters, s 215(3) right to be bought out, 3 months, shares held by transferee excluded, related corporations, nominees, close family s 215(9A), s 211 explanatory statement, directors' interests, s 212 reconstruction amalgamation, transfer of undertaking, dissolution without winding up*
 
 **End point:** **Squeeze-out:** if an offer for all the shares (or a class) is accepted within 4 months by holders of at least 90% of them (excluding treasury shares and shares already held by the offeror, its nominees and related corporations — and, for offers from 1 Jul 2023, close family and persons acting on its instructions), the offeror may within 2 months give notice to acquire the dissenters' shares on the offer terms. A dissenter may apply to court within 1 month (or 14 days after receiving the list of other dissenters) and the court may order otherwise (s 215(1)–(2), (9)–(9A)). **Sell-out:** if the offeror ends up with 90% of the shares, it must notify the remaining holders within 1 month, and any of them may within 3 months require it to buy their shares on the offer terms (s 215(3)). The consideration is held on trust for dissenters who do not claim it (s 215(5)–(7)).
@@ -1450,7 +1452,9 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 
 **End point:** A merger occurs where previously independent undertakings merge (or one absorbs another), or a person acquires direct or indirect control of another undertaking, or assets result in a joint venture (s 54(2)). Control means decisive influence through rights, contracts or other means (s 54(3)): legal control (more than 50% of voting rights; 30–50% raises a rebuttable presumption), de facto control (strategic or economic dependence, options likely to be exercised soon), including minority shareholdings that confer vetoes over strategic decisions (budget, business plan, major investments, senior management) or an effective majority at meetings. A JV is a merger if it is (a) under joint control (each parent can block strategic decisions), (b) an autonomous economic entity performing all functions of a stand-alone business with its own management and resources (not just R&D, production or a sales agency) and (c) on a lasting basis (s 54(5)).
 
-**Private equity:** transactions by venture capital and private equity investors may raise concerns, especially if they lead to coordination among portfolio firms in a market where the investor holds stakes and can influence their conduct (MG para 3.14). **Joint control examples (MG Annex C):** equal voting or appointment rights (no casting vote); a minority veto over the budget, business plan, major investments or senior management (one such veto may suffice; ordinary minority protections such as changes to capital or liquidation do not count); minority holders acting together under a pooling agreement or strong common interests. Shifting coalitions among minority holders normally mean no joint control.
+**Private equity:** transactions by venture capital and private equity investors may raise concerns, especially if they lead to coordination among portfolio firms in a market where the investor holds stakes and can influence their conduct (MG para 3.14).
+
+(non-core) **Joint control examples (MG Annex C):** equal voting or appointment rights (no casting vote); a minority veto over the budget, business plan, major investments or senior management (one such veto may suffice; ordinary minority protections such as changes to capital or liquidation do not count); minority holders acting together under a pooling agreement or strong common interests. Shifting coalitions among minority holders normally mean no joint control.
 
 *Source note: CL4 s6; Cyril-CL §4.2.1; MG paras 3.10–3.25, 3.14, Annex C paras 12.3–12.16.*
 
@@ -1862,19 +1866,19 @@ Election: by the amalgamated company in writing within 90 days of the amalgamati
 
 *Source note: IRAS e-Tax Guide 'Income Tax Treatment of Hybrid Instruments' (listed on TX-LP); the factor list follows professional summaries of the Guide's para 5, which was not read in full. Best-supported position; check the Guide's current edition if a question turns on a particular factor.*
 
-## 3.VII Section 10L and Pillar Two
+## 3.VII Section 10L and Pillar Two (non-core)
 
 - **Singapore holding company in an MNE group sells shares in a foreign subsidiary, proceeds remitted: taxable? s 10L; foreign assets; deemed received; excluded entity with economic substance; s 13W switched off** → [3-21](#ccp-2-3-21)
 - **Global minimum tax: who is in scope (EUR 750m), 15% ETR, IIR (MTT) and QDMTT (DTT) in Singapore from 2025; top-up tax calculation** → [3-22](#ccp-2-3-22)
 
-### ccp-2-3-21 — Section 10L
+### ccp-2-3-21 — Section 10L (non-core)
 *Keywords: s 10L ITA, gains from sale or disposal of foreign assets, entity of a relevant group, multinational enterprise group, not all in one jurisdiction, place of business in more than one jurisdiction, IRAS e-Tax Guide foreign entities not operating from Singapore out of scope, foreign assets movable or immovable property outside Singapore, s 10L(15) situs rules, received or deemed received s 10L(9), treated as income under s 10(1)(g), capital gains, otherwise exempt, on or after 1 January 2024, exceptions, prescribed financial institution, tax incentives, excluded entity, adequate economic substance, pure equity-holding entity, IP rights stricter s 10L(6), (7), Singapore HoldCo*
 
 **End point:** Section 10L treats gains from the sale or disposal, on or after 1 Jan 2024, by an entity of a relevant group of foreign assets, which are received or deemed received in Singapore, as income chargeable under s 10(1)(g) — but only if the gains would not otherwise be taxable as income (e.g. capital gains) or would otherwise be exempt. A "relevant group" is an MNE group (entities not all in one jurisdiction, or any entity with a place of business in more than one); IRAS guidance excludes foreign entities not operating in or from Singapore. "Foreign assets" are movable or immovable property situated outside Singapore at disposal (situs rules in s 10L(15)). Deemed receipt mirrors s 10(25): remitted, applied to a Singapore trade debt, or used to buy movable property brought in (s 10L(9)). Exceptions (for assets other than IP) include disposals by prescribed financial institutions, by incentivised entities in the course of incentivised activities, or by an "excluded entity" with adequate economic substance in Singapore (different requirements for pure equity-holding entities); IP disposals have tighter rules (s 10L(6)–(7)). SQ p41 Q6: s 10L may tax the gain notwithstanding that the assets are foreign (key B).
 
 *Source note: TX4 s3–5; TX1 s5; TX2 s5; Cyril-TX §5; SQ p41 Q6 (key B, p116).*
 
-### ccp-2-3-22 — Pillar Two global minimum tax
+### ccp-2-3-22 — Pillar Two global minimum tax (non-core)
 *Keywords: Pillar Two, global minimum tax, BEPS 2.0, OECD Two-Pillar solution, Pillar One reallocation, 15% effective tax rate, ETR, MNE groups annual revenue EUR 750 million in two of four preceding years, ultimate parent entity, UPE, Income Inclusion Rule, IIR, Qualified Domestic Minimum Top-up Tax, QDMTT, Undertaxed Payments Rule, UTPR reserved, Subject to Tax Rule, STTR, Multinational Enterprise (Minimum Tax) Act 2024, multinational enterprise top-up tax, MTT, domestic top-up tax, DTT, financial years from 1 January 2025, Net GloBE Income, top-up tax credited, worked example, Pillar Two worked example, top-up tax $1,050, QDMTT $100, jurisdictional ETR*
 
 **End point:** Pillar Two (part of the OECD's BEPS 2.0) imposes a global minimum effective tax rate of 15% on MNE groups with annual consolidated revenue of EUR 750 million or more in at least two of the four preceding financial years (Pillar One reallocates profits to market jurisdictions; its timing is still under discussion). Its rules are the IIR, QDMTT, UTPR and STTR. Singapore has implemented the IIR (the multinational enterprise top-up tax, MTT) and a QDMTT (the domestic top-up tax, DTT) for financial years starting on or after 1 Jan 2025, under the Multinational Enterprise (Minimum Tax) Act 2024 and Regulations 2024, and has reserved its position on the UTPR. IIR: top-up tax on subsidiaries' income outside the UPE's jurisdiction, collected from the parent, on Net GloBE Income to the extent the jurisdictional ETR is below 15%. QDMTT: a jurisdiction collects top-up tax on its own group entities up to 15%, credited against IIR top-up tax. Example: a sub with Net GloBE Income $3,000 at 5% ETR → $3,000 × (15% − 5%) = $300 top-up tax. SQ p41 Q7: Pillar Two aims to ensure large MNE groups pay a minimum effective tax, reducing profit shifting (key C); it does not apply to every company or replace corporate income tax.

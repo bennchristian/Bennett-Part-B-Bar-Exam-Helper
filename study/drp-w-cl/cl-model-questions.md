@@ -876,7 +876,7 @@ See Q2021-5b under 0.IX.3 (preserving the surveillance footage under O 13 r 2).
 
 ### 0.XII Further arguments and appeals
 
-Sub-points 0.XII.1–0.XII.8 (0.XII.5 is background only). Tested: 0.XII.2, 0.XII.3, 0.XII.4, 0.XII.6, 0.XII.7. Questions sit under 0.XII.2 (Q2022-6b, Q2022-6c, Q2025-4-1), 0.XII.3 (Q2022-6d, Q2023-4-1, Q2025-4-2), 0.XII.4 (Q2021-6, Q2022-6a, Q2023-4-2, Q2025-3-2), 0.XII.6 (Q2022-6e) and 0.XII.7 (Q2021-8). Drills 21 and 25 cover 0.XII.1 and 0.XII.8 (added 18 Nov 2026).
+Sub-points 0.XII.1–0.XII.8 (0.XII.5 is non-core: background only). Tested: 0.XII.2, 0.XII.3, 0.XII.4, 0.XII.6, 0.XII.7. Questions sit under 0.XII.2 (Q2022-6b, Q2022-6c, Q2025-4-1), 0.XII.3 (Q2022-6d, Q2023-4-1, Q2025-4-2), 0.XII.4 (Q2021-6, Q2022-6a, Q2023-4-2, Q2025-3-2), 0.XII.6 (Q2022-6e) and 0.XII.7 (Q2021-8). Drills 21 and 25 cover 0.XII.1 and 0.XII.8 (added 18 Nov 2026).
 
 ### 0.XII.2 — Which appeal track (O 18 or O 19); when time runs; no automatic stay
 

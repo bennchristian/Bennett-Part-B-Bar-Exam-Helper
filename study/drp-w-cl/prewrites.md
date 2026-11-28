@@ -63,8 +63,8 @@ strike out 0-40 to 0-41, summary judgment 0-42 to 0-43, question of law 0-44. Do
 order to attend 0-53, absent witness or video link 0-54, absent party 0-55. Interim relief:
 0-56 to 0-61 (Mareva 0-59, search order 0-60). After judgment: further arguments 0-62,
 appeal track and time 0-63, which appellate court 0-64, permission 0-65, security for the
-appeal 0-66, appeal from a District Court or Magistrate's Court 0-84, enforcement 0-67 to 0-69, stay 0-70. Costs: 0-71 to 0-75 (offers 0-75). Background
-only (not examinable, SYL p1): SICC 0-76, pre-action protocols and party status (minor,
+appeal 0-66, appeal from a District Court or Magistrate's Court 0-84, enforcement 0-67 to 0-69, stay 0-70. Costs: 0-71 to 0-75 (offers 0-75). Non-core
+(background only, not examinable, SYL p1; printed blue): SICC 0-76, pre-action protocols and party status (minor,
 bankrupt, estate, representative action) 0-77, converting an OA 0-78, adding parties and
 consolidation 0-79, judgment on admissions and third party notices 0-80, AEIC form and
 objections, expert reports, independent witnesses 0-81, permission-to-appeal procedure 0-82,
@@ -75,7 +75,7 @@ Contents: 0.I Courts 1–4, 76 · 0.II Pre-action 5–9, 77 · 0.III Commencing 
 pre-trial applications 32–39, 79 · 0.VIII Striking out and summary judgment 40–44, 80 ·
 0.IX Documents 45–50 · 0.X Witnesses and trial 51–55, 81 · 0.XI Interim relief 56–61 ·
 0.XII Appeals 62–66, 84, 82 · 0.XIII Enforcement 67–70 · 0.XIV Costs 71–75, 83 (76–83 are
-background only, not examinable).
+non-core: background only, not examinable).
 
 ---
 
@@ -100,8 +100,8 @@ background only, not examinable).
 - **When does a deadline fall?**
   - "Within 14 days after" X: day 1 is the day after X; a deadline on a non-court day moves to the next court day (O 3 r 3) → [0-4](#drp-w-0-4)
   - Need more time: Court may extend before or after expiry; once by written consent for up to 14 days (O 3 r 4) → [0-4](#drp-w-0-4)
-- **Is the SICC an option? (background only — not examinable per SYL p1)**
-  - International and commercial action the General Division could hear; an SICC clause is exclusive unless it says otherwise; transfer between the General Division and the SICC; ROC 2021 does not apply (SCJA ss 18A–18M; O 1 r 2(10)) → [0-76](#drp-w-0-76)
+- **(non-core) Is the SICC an option?**
+  - (non-core) International and commercial action the General Division could hear; an SICC clause is exclusive unless it says otherwise; transfer between the General Division and the SICC; ROC 2021 does not apply (SCJA ss 18A–18M; O 1 r 2(10)) → [0-76](#drp-w-0-76)
 
 ### drp-w-0-1 — Which court to sue in; jurisdiction of the General Division
 *Keywords: which court, State Courts, State Courts Act s 3, recovery of immovable property, s 25, equity jurisdiction, trust, mortgage, specific performance, partnership, s 26, distress for rent, s 28, interpleader, s 29, General Division, High Court, District Court, Magistrate's Court, District Court limit, Magistrate's Court limit, $250,000, $60,000, Small Claims Tribunal, jurisdiction in personam, submission to jurisdiction, SCJA s 16, SCJA s 17, SCJA s 3, Appellate Division, Court of Appeal*
@@ -237,7 +237,7 @@ background only, not examinable).
 
 *Source note: O 3 rr 3–4 ROC p55–56; O 6 r 3(1) ROC p69; O 22 r 2(3) L5 s6; costs of extension application L6 s16 (O 21 r 3(4)). Not a syllabus paragraph; added because every deadline answer needs it.*
 
-### drp-w-0-76 — The Singapore International Commercial Court (SICC) (background only — not examinable per SYL p1)
+### drp-w-0-76 — The Singapore International Commercial Court (SICC) (non-core)
 *Keywords: SICC, Singapore International Commercial Court, international and commercial, SCJA s 18A, s 18D, s 18F, jurisdiction agreement, exclusive jurisdiction, transfer to the SICC, s 18J, foreign lawyer, foreign law on submissions, O 1 r 2(10), ROC 2021 does not apply, background only*
 
 **I** The issue is whether [Client]'s dispute with [D] can be heard in the Singapore International Commercial Court ("SICC"). **C** The SICC [has / lacks] jurisdiction because the action [is / is not] international and commercial in nature and is one the General Division could hear in its original civil jurisdiction (s 18D(1) SCJA).
@@ -287,9 +287,9 @@ background only, not examinable).
 - **Client lacks information to sue (who to sue, where the property went, whether a claim exists)?**
   - Pre-action production of documents or information (O 11 r 11; *ED&F Man*, *Dorsey*, *Gillingham*) → [0-9](#drp-w-0-9)
   - Same rule for production from a non-party after action begins; non-party gets reasonable costs (O 11 r 11(3)) → [0-9](#drp-w-0-9)
-- **Pre-action protocol, or a party with special status? (background only — not examinable per SYL p1)**
-  - Medical negligence protocol (PD 163, Appendix H); State Courts protocols for personal injury, motor accident and defamation claims → [0-77](#drp-w-0-77)
-  - Minor below 21 or person lacking capacity: litigation representative acting by a solicitor (O 4 r 2; O 44 r 3); group with a common interest: representative action (O 4 r 6); dead defendant, no grant: sue the estate and apply for a representative (O 4 r 4); bankrupt: Official Assignee's sanction first (IRDA s 401(1); *Aathar Ah Kong*) → [0-77](#drp-w-0-77)
+- **(non-core) Pre-action protocol, or a party with special status?**
+  - (non-core) Medical negligence protocol (PD 163, Appendix H); State Courts protocols for personal injury, motor accident and defamation claims → [0-77](#drp-w-0-77)
+  - (non-core) Minor below 21 or person lacking capacity: litigation representative acting by a solicitor (O 4 r 2; O 44 r 3); group with a common interest: representative action (O 4 r 6); dead defendant, no grant: sue the estate and apply for a representative (O 4 r 4); bankrupt: Official Assignee's sanction first (IRDA s 401(1); *Aathar Ah Kong*) → [0-77](#drp-w-0-77)
 
 ### drp-w-0-5 — Managing the client relationship before action
 *Keywords: engagement letter, terms of engagement, conflict check, conflict of interest, anti-money laundering, AML, customer due diligence, instructions, attendance note, documenting instructions, pre-action checklist*
@@ -416,7 +416,7 @@ background only, not examinable).
 
 *Source note: O 11 r 11 ROC p112; SYL p4 [21], p18 [134]–[136]; L1 s12; case propositions: ED&F Man and Ching Mun Fong SYL p4 [21(b)]; Gillingham SYL p4 [21(b)]; Dorsey proposition from Cyril-Notes and Cyril-Exam ("Pre-action production") and Nic-Muggers (pre-action production) (secondary); relevance-and-necessity test Cyril-Notes (secondary); mode of application: PD 74(2) requires an O 11 r 11 application against a network service provider to be made by originating application in Form 15 (current SCPD, epd2021, 15 Jul 2026); for other pre-action applications no action yet exists, so an originating application follows from O 6 r 1(3); tested PYP21 Q1, Q5 (non-party tapes).*
 
-### drp-w-0-77 — Pre-action protocols and the special status of a party (background only — not examinable per SYL p1)
+### drp-w-0-77 — Pre-action protocols and the special status of a party (non-core)
 *Keywords: pre-action protocol, medical negligence protocol, PD 163, Appendix H, personal injury protocol, motor accident, defamation protocol, State Courts PD 39, 40, 108, bankrupt, Official Assignee, sanction, locus standi, IRDA s 401, Aathar Ah Kong Andrew v OUE Lippo Healthcare, minor, below 21, person lacking capacity, Mental Capacity Act, litigation representative, O 4 r 2, O 44 r 3, representative action, numerous persons common interest, O 4 r 6, estate of deceased, personal representatives of deceased, O 4 r 4, Public Trustee, background only*
 
 **I** The issue is whether [Client] must follow a pre-action protocol, and whether [Client's / D's] status as [a bankrupt / a minor / a person lacking capacity / a group / a deceased's estate] affects how the action is brought. **C** [Client] must [comply with the medical negligence protocol in Appendix H of the Supreme Court Practice Directions / sue through a litigation representative (O 4 r 2) / sue as a representative group (O 4 r 6) / sue the estate and apply to appoint a representative (O 4 r 4)].
@@ -452,8 +452,8 @@ background only, not examinable).
   - Not served in time: apply to extend; at most twice, 3 months each, except in a special case; good reason needed (O 6 r 3(2)–(5); *Lim Hong Kan*) → [0-12](#drp-w-0-12)
 - **Drafting the originating application**
   - Form 15 (to be served) or Form 16 (no service); supporting affidavit with all necessary or material evidence (O 6 rr 11, 13) → [0-13](#drp-w-0-13)
-- **Disputes of fact in an originating application? (background only — not examinable per SYL p1)**
-  - Further affidavits, cross-examination, or conversion into an originating claim with directions (O 15 r 7(5)–(6)) → [0-78](#drp-w-0-78)
+- **(non-core) Disputes of fact in an originating application?**
+  - (non-core) Further affidavits, cross-examination, or conversion into an originating claim with directions (O 15 r 7(5)–(6)) → [0-78](#drp-w-0-78)
 
 ### drp-w-0-10 — Choosing the mode: originating claim or originating application (O 6 r 1)
 *Keywords: mode of commencement, originating claim, originating application, OC, OA, O 6 r 1, material facts in dispute, construction of document, question of law, application under written law, writ, originating summons, wrong mode, conversion*
@@ -469,7 +469,7 @@ background only, not examinable).
 >   - (b) the proceedings concern an application made to the Court under any written law; or
 >   - (c) the proceedings concern solely or primarily the construction of any written law, instrument or document or some question of law and the material facts are not in dispute.
 > - The course's order of questions (L1 s14): (1) does written law or the ROC require an OA, or is it an application under written law? If yes, OA. (2) If not, are material facts in dispute? If yes, OC. (3) If not, is the sole or primary issue construction or a question of law? If yes, OA.
-> - An OA wrongly begun where facts are disputed may be converted to an OC (O 15 r 7(6)(c); background only).
+> - (non-core) An OA wrongly begun where facts are disputed may be converted to an OC (O 15 r 7(6)(c)).
 
 **P** No case is set on the choice of mode; apply the text of O 6 r 1 in the order the course gives (L1 s14).
 
@@ -543,7 +543,7 @@ background only, not examinable).
 
 *Source note: O 6 rr 11, 13 ROC p73–74; SYL p5 [28]–[31]; L1 s17; CZD v CZE SYL p9 [61].*
 
-### drp-w-0-78 — Converting an originating application into an originating claim (O 15 r 7(6)(c)) (background only — not examinable per SYL p1)
+### drp-w-0-78 — Converting an originating application into an originating claim (O 15 r 7(6)(c)) (non-core)
 *Keywords: convert originating application, conversion to originating claim, disputes of fact in affidavits, O 15 r 7(5), O 15 r 7(6), further affidavits, cross-examination of deponents, wrong mode of commencement, costs schedule PD 137, background only*
 
 **I** The issue is what the Court may do where [Client]'s originating application raises disputes of fact on the affidavits. **C** The Court may order the originating application to be converted into an originating claim, with the necessary directions (O 15 r 7(6)(c)).
@@ -1108,10 +1108,10 @@ background only, not examinable).
   - By written agreement up to 14 days before trial; otherwise with permission; no amendment within 14 days of trial except a special case; later events in a special case; inferences from amended facts (O 9 r 14) → [0-37](#drp-w-0-37)
   - Will permission be granted? Three-step framework (*Wang Piao*, *Maag*); real issues and procedural fairness; no second bite (*Sheagar*, *Review Publishing*) → [0-38](#drp-w-0-38)
   - Limitation has expired: correct a party's name, change capacity, or new cause of action from the same or substantially the same facts (O 9 r 14(4); *Multistar*, *Mer Vue*) → [0-39](#drp-w-0-39)
-- **Add or remove a party; consolidate or stay actions? (background only — not examinable per SYL p1)**
-  - Add or remove claimants or defendants; an added defendant is sued from the date of the amendment (O 9 r 10; SAPT O 9 r 9(4)(a)) → [0-79](#drp-w-0-79)
-  - Consolidate, joint or consecutive trial, or stay one action: common question of law, same factual situation, or appropriate (O 9 r 11; SAPT O 9 r 9(4)(b)) → [0-79](#drp-w-0-79)
-  - Security from a non-party funder or assignee (O 9 r 12(3)–(4)) → [0-34](#drp-w-0-34)
+- **(non-core) Add or remove a party; consolidate or stay actions?**
+  - (non-core) Add or remove claimants or defendants; an added defendant is sued from the date of the amendment (O 9 r 10; SAPT O 9 r 9(4)(a)) → [0-79](#drp-w-0-79)
+  - (non-core) Consolidate, joint or consecutive trial, or stay one action: common question of law, same factual situation, or appropriate (O 9 r 11; SAPT O 9 r 9(4)(b)) → [0-79](#drp-w-0-79)
+  - (non-core) Security from a non-party funder or assignee (O 9 r 12(3)–(4)) → [0-34](#drp-w-0-34)
 
 ### drp-w-0-32 — The single application pending trial (SAPT): when, what, timelines
 *Keywords: single application pending trial, SAPT, O 9 r 9, all matters necessary for the case to proceed expeditiously, list of matters, addition of parties, security for costs, further and better particulars, amendment of pleadings, striking out part, production of documents, interim relief, expert evidence, 21 days after the case conference, affidavit in reply 21 days, SAPT checklist, Form B8, PD 56(12)–(16), Registrar's case conference, RCC*
@@ -1187,7 +1187,7 @@ background only, not examinable).
 >   - (c) has not stated or has incorrectly stated the claimant's address in the originating claim or originating application, or has changed the claimant's address during the course of the proceedings, so as to evade the consequences of the litigation.
 > - O 9 r 12(2): if the claimant is a company, section 388 of the Companies Act also applies.
 > - Companies Act s 388(1): where a corporation is claimant in any action or other legal proceeding, the court may, if it appears by credible testimony that there is reason to believe that the corporation will be unable to pay the costs of the defendant if successful in the defendant's defence, require sufficient security to be given for those costs and stay all proceedings until the security is given.
-> - O 9 r 12(3)–(4): security may be sought from a non-party who took an assignment for a share of the proceeds, or funds the claimant for a share or while instigating the action (background only); by summons served personally on the non-party.
+> - (non-core) O 9 r 12(3)–(4): security may be sought from a non-party who took an assignment for a share of the proceeds, or funds the claimant for a share or while instigating the action; by summons served personally on the non-party.
 > - O 9 r 12(6): "claimant" and "defendant" mean the persons in those positions, including on a counterclaim.
 > - Security for costs is a SAPT matter (O 9 r 9(4)(d)).
 
@@ -1251,7 +1251,7 @@ background only, not examinable).
 > - O 9 r 14(5): despite (1) to (4), any pleading may, by written agreement between the parties, be amended not less than 14 days before the commencement of the trial.
 > - O 9 r 14(6): if material facts in the pleadings are amended, the Court may draw the appropriate inferences.
 > - O 9 r 14(7): the Rule applies to an originating application with the necessary modifications.
-> - O 21 r 3(3): the costs of and occasioned by any amendment made without permission must be borne by the party making it, unless the Court otherwise orders.
+> - (non-core) O 21 r 3(3): the costs of and occasioned by any amendment made without permission must be borne by the party making it, unless the Court otherwise orders.
 > - O 9 r 9(4)(f), (8): amendment is a SAPT matter; outside the SAPT, approval by letter (Request, Form B9).
 
 **P** ROC 2021 contains no right to amend once without permission before the defence; every amendment needs written agreement or the Court's permission (O 9 r 14(1), (5)). For when permission will be granted, see drp-w-0-38.
@@ -1305,7 +1305,7 @@ background only, not examinable).
 
 *Source note: O 9 r 14(4) ROC p91; SYL p12 [93(b)]; L2 s17; Multistar and Mer Vue propositions from Cyril-Exam ("Amendment of pleadings") and Nic-Muggers 5.1.5 (secondary).*
 
-### drp-w-0-79 — Adding or removing parties; consolidation, joint or consecutive trials and stays (O 9 rr 10–11) (background only — not examinable per SYL p1)
+### drp-w-0-79 — Adding or removing parties; consolidation, joint or consecutive trials and stays (O 9 rr 10–11) (non-core)
 *Keywords: add a party, remove a party, joinder, O 9 r 10, deemed commenced against added defendant, limitation, O 9 r 10(3), consolidation, joint trial, tried together, one after another, consecutive trials, stay pending another action, O 9 r 11, common question of law, same factual situation, SAPT, O 9 r 9(4)(a)–(b), non-party security, O 9 r 12(3), background only*
 
 **I** The issue is whether [X] can be [added as / removed as] a party, and whether [Action A] and [Action B] can be [consolidated / tried together / one stayed]. **C** The Court may [add / remove] [X] under O 9 r 10(1) and may [consolidate / order a joint or consecutive trial / stay] under O 9 r 11 because [the actions share a common question of law / arise out of the same factual situation], and the application belongs in the SAPT (O 9 r 9(4)(a)–(b)).
@@ -1342,9 +1342,9 @@ background only, not examinable).
   - Orders: dismiss, unconditional permission to defend, judgment, conditional permission if dubious; stay pending counterclaim (O 9 r 17(7), (9)) → [0-43](#drp-w-0-43)
 - **The case turns on a point of law or the meaning of a document**
   - Court may decide it without a trial, on application or its own accord; judgment if it disposes of the matter (O 9 r 19; *UOB v Lippo Marina*, *Babbobox*) → [0-44](#drp-w-0-44)
-- **Admissions to enter judgment on, or a third party to bring in? (background only — not examinable per SYL p1)**
-  - Judgment on admissions of fact in pleadings or other documents (O 9 r 18(2)) → [0-80](#drp-w-0-80)
-  - Third party notice (Form 20 or 21) for contribution, indemnity, related relief or a shared question; no permission if begun by originating claim and before the defence; else Form 22 with affidavit; directions by Form 23 summons (O 10 rr 1–4) → [0-80](#drp-w-0-80)
+- **(non-core) Admissions to enter judgment on, or a third party to bring in?**
+  - (non-core) Judgment on admissions of fact in pleadings or other documents (O 9 r 18(2)) → [0-80](#drp-w-0-80)
+  - (non-core) Third party notice (Form 20 or 21) for contribution, indemnity, related relief or a shared question; no permission if begun by originating claim and before the defence; else Form 22 with affidavit; directions by Form 23 summons (O 10 rr 1–4) → [0-80](#drp-w-0-80)
 
 ### drp-w-0-40 — Striking out: procedure, and "no reasonable cause of action or defence" (O 9 r 16(1)(a))
 *Keywords: striking out, strike out, O 9 r 16, no reasonable cause of action, no reasonable defence, no evidence admissible, O 9 r 16(2), whole of action or defence, O 9 r 9(7)(h), part of action or defence, SAPT, O 9 r 9(4)(h), stay or dismiss, judgment entered, Envy Asset Management v Lau Lee Sheng, plainly unsustainable, originating application as pleading*
@@ -1466,7 +1466,7 @@ background only, not examinable).
 
 *Source note: O 9 r 19 ROC p94–95; O 9 r 9(4)(j) ROC p86; SYL p14 [107]–[108]; L2 s26; UOB v Lippo Marina L2 s26, SYL p14 [108], suitability factors from Cyril-Exam ("Determination of questions of law") (secondary); Babbobox [2026] SGHC 66 (Andre Maniam J) at [5]–[7], [50]–[52], read on eLitigation (8 Nov 2026); note that [5]–[7] record the principles as the parties accepted them, citing Hyflux, Manas Kumar Ghosh and UOB v Lippo Marina.*
 
-### drp-w-0-80 — Judgment on admissions; third party proceedings (O 9 r 18; O 10) (background only — not examinable per SYL p1)
+### drp-w-0-80 — Judgment on admissions; third party proceedings (O 9 r 18; O 10) (non-core)
 *Keywords: judgment on admissions, admission of fact in pleadings, O 9 r 18(2), agreed statement of facts, Mycitydeal, third party notice, contribution, indemnity, O 10 r 1, Form 20, Form 21, Form 22, Form 23, permission to issue third party notice, before serving defence, O 10 r 2 affidavit, service of third party notice, O 10 r 3, third party directions, O 10 r 4, set aside third party notice, Chancery Law Corp, SAPT, O 9 r 9(4)(i), O 9 r 9(7)(n), background only*
 
 **I** The issue is whether [Client] can [obtain judgment on [D]'s admissions / bring [X] into the action by a third party notice]. **C** [Client] may [apply for judgment on the admissions in [D]'s [defence] (O 9 r 18(2)) / issue a third party notice against [X] claiming [contribution / indemnity] (O 10 r 1(1)(a))], [without / with] the Court's permission (O 10 r 1(2)).
@@ -1664,11 +1664,11 @@ background only, not examinable).
   - Non-party witnesses stay outside court until called (O 15 r 4(13)–(14)) → [0-54](#drp-w-0-54)
 - **A party does not turn up**
   - Hearings: attend in person or by solicitor; the Court may dismiss or make any order (O 15 r 3); trial: proceed, give judgment or dismiss (O 15 r 8(3)–(4)) → [0-55](#drp-w-0-55)
-- **AEIC form and objections, expert reports, Court's own witnesses? (background only — not examinable per SYL p1)**
-  - AEIC: all material facts, only relevant and admissible evidence, in English, Form 31 with photograph (O 15 rr 16(4)–(5), 18, 19, 25; O 3 r 7; PD 78–83) → [0-81](#drp-w-0-81)
-  - Objecting to AEIC contents: notice at least 28 days before the hearing; ruled on at trial (O 15 r 16(6); PD 84) → [0-81](#drp-w-0-81)
-  - Expert's overriding duty to the Court; agreed issues and assumed facts; what the report must contain (O 12 rr 1(2)–(3), 4, 5) → [0-81](#drp-w-0-81)
-  - Independent witness, interested non-party, independent counsel (amicus curiae) (O 9 rr 22–23) → [0-81](#drp-w-0-81)
+- **(non-core) AEIC form and objections, expert reports, Court's own witnesses?**
+  - (non-core) AEIC: all material facts, only relevant and admissible evidence, in English, Form 31 with photograph (O 15 rr 16(4)–(5), 18, 19, 25; O 3 r 7; PD 78–83) → [0-81](#drp-w-0-81)
+  - (non-core) Objecting to AEIC contents: notice at least 28 days before the hearing; ruled on at trial (O 15 r 16(6); PD 84) → [0-81](#drp-w-0-81)
+  - (non-core) Expert's overriding duty to the Court; agreed issues and assumed facts; what the report must contain (O 12 rr 1(2)–(3), 4, 5) → [0-81](#drp-w-0-81)
+  - (non-core) Independent witness, interested non-party, independent counsel (amicus curiae) (O 9 rr 22–23) → [0-81](#drp-w-0-81)
 
 ### drp-w-0-51 — Fact witnesses: evidence by AEIC; oral evidence only in a special case (O 15 r 16)
 *Keywords: affidavit of evidence-in-chief, AEIC, O 15 r 16, general rule, trial on affidavits, cross-examination, re-examination, special case, oral evidence-in-chief, dispense with AEIC, all material facts, no new facts in oral evidence, admissible evidence only, objections to AEIC 28 days, Basil Anthony Herman v Premier Security Cooperative*
@@ -1682,7 +1682,7 @@ background only, not examinable).
 > - O 15 r 16(3): an AEIC may not be used if the maker does not attend Court for cross-examination, unless the parties otherwise agree (drp-w-0-54).
 > - O 15 r 16(4): an AEIC must contain all material facts, which may not be departed from or supplemented by new facts in oral evidence unless the new facts occurred after the AEIC was made.
 > - O 15 r 16(5): an AEIC must contain only evidence that is admissible in law.
-> - O 15 r 16(6): a party objecting to the contents of an AEIC must give notice in the prescribed form at least 28 days before the first hearing date (background).
+> - (non-core) O 15 r 16(6): a party objecting to the contents of an AEIC must give notice in the prescribed form at least 28 days before the first hearing date.
 > - Purpose of the AEIC scheme: a fair and expeditious disposal, saving costs and eliminating surprise (SYL [143(a)]).
 
 **P** Where a party opposes another party's application to call a witness to give oral evidence without an AEIC, the objection must be taken at that application; it cannot be raised collaterally at trial (*Basil Anthony Herman v Premier Security Cooperative Ltd* [2010] 3 SLR 110 at [78], decided under ROC 2014).
@@ -1791,7 +1791,7 @@ background only, not examinable).
 
 *Source note: O 15 r 3 ROC p131–132; O 15 r 8(3)–(4) ROC p136; O 3 r 2(8)–(10) ROC p54–55; SYL p22 [148]; L3 s20 (Lam Hwa at [19]).*
 
-### drp-w-0-81 — AEIC content, form and objections; expert reports and duties; independent witnesses and counsel (background only — not examinable per SYL p1)
+### drp-w-0-81 — AEIC content, form and objections; expert reports and duties; independent witnesses and counsel (non-core)
 *Keywords: AEIC contents, material facts, O 15 r 16(4), admissible evidence only, O 15 r 16(5), relevant facts only, O 15 r 25, vulgar or insulting words, English language, translation, O 3 r 7, O 15 r 18, Form 31, photograph, O 15 r 19, PD 78–80, PD 83 non-compliance, exchange of AEICs, O 9 r 8(1), objections to AEIC, 28 days before hearing, O 15 r 16(6), PD 84, Form B13, CES v International Air Transport Association, expert report, list of issues, common set of agreed or assumed facts, O 12 r 4, O 12 r 5, expert's duty to the Court, O 12 r 1(2)–(3), Pacific Recreation, Poh Soon Kiat, HSBC Institutional Trust v Toshin, independent witness, interested non-party, O 9 r 22, independent counsel, amicus curiae, O 9 r 23, background only*
 
 **I** The issue is whether [the AEIC of [W] / the expert report of [E]] complies with the Rules, and how [Client] may object to it. **C** [The AEIC / report] [complies / does not comply] with [O 15 r 16(4)–(5), r 25 / O 12 r 5], and [Client] should file its notice of objections at least 28 days before the first hearing date (O 15 r 16(6); PD 84).
@@ -2008,8 +2008,8 @@ background only, not examinable).
   - Applications: O 18 Div 3; judgments after trial: O 19 Div 2; Form 35 within 14 days; permission from the lower court first, then the General Division, 14 days each; security $3,000 (MC) or $5,000 (DC) (O 18 rr 17–20; O 19 rr 13–16) → [0-84](#drp-w-0-84)
   - Rehearing; further evidence only with permission on special grounds (s 22); Registrar to District Judge: 14 days (O 18 r 15) → [0-84](#drp-w-0-84)
   - Order 20 is for tribunal appeals and cases stated, never State Court appeals (O 20 r 1) → [0-84](#drp-w-0-84)
-- **How do I apply for permission to appeal? (background only — not examinable per SYL p1)**
-  - Application with written submissions within 14 days; 15-page submissions, 25-page bundle; no affidavit or oral argument; notice of appeal within 14 days of permission (O 18 r 29; O 19 r 26; PD 126) → [0-82](#drp-w-0-82)
+- **(non-core) How do I apply for permission to appeal?**
+  - (non-core) Application with written submissions within 14 days; 15-page submissions, 25-page bundle; no affidavit or oral argument; notice of appeal within 14 days of permission (O 18 r 29; O 19 r 26; PD 126) → [0-82](#drp-w-0-82)
 
 ### drp-w-0-62 — Further arguments (SCJA s 29B; O 18 r 28; PD 112)
 *Keywords: further arguments, request for further arguments, SCJA s 29B, decision after a hearing other than a trial, before extraction, 15th day after the decision, O 18 r 28, letter to the Registrar, Request through eLitigation, PD 112, propose arguments briefly, authorities, 14 days, deemed no further arguments, affirm vary or set aside, time to appeal runs from, TG Master v Tung Kee Development, no further arguments after trial, O 18 r 38, O 19 r 34, appellate court, ARW v Comptroller of Income Tax, further evidence, new arguments, State Courts PD 81*
@@ -2192,7 +2192,7 @@ background only, not examinable).
 
 *Source note: SCJA p33–35 (ss 20–22), p96–97 (Third Schedule), library copy in force from 1 Dec 2023, ss 20–22 checked against SSO (current as at 18 Nov 2026): unchanged; O 18 rr 1, 15, 17–20 ROC p153, p161–165; O 19 rr 1, 13–16 ROC p189, p196–198; O 20 r 1 ROC p227; ROC rules checked against SSO (current as at 18 Nov 2026): O 18 r 17(1) and O 19 r 13(1)(a) amended by S 206/2022 (quoted as amended), the rest unchanged, including the $3,000 / $5,000 security; SYL p1 [3(b)], p26–27 [157]; Digest 6A and Digest 6B (judiciary.gov.sg, last updated 14 Dec 2021, read 18 Nov 2026).*
 
-### drp-w-0-82 — Procedure for seeking permission to appeal (O 18 r 29; O 19 r 26; PD 126) (background only — not examinable per SYL p1)
+### drp-w-0-82 — Procedure for seeking permission to appeal (O 18 r 29; O 19 r 26; PD 126) (non-core)
 *Keywords: permission to appeal procedure, leave to appeal, O 18 r 29, O 19 r 26, 14 days after decision, written submissions with application, 15 pages, bundle of documents 25 pages, reply submissions 14 days, no affidavit without permission, no oral arguments, notice of appeal within 14 days of permission, Form 35, further arguments, extension of time, PD 126, Form B24, Form B25, background only*
 
 **I** The issue is how [Client] should apply for permission to appeal against [the Judge's decision of [date]]. **C** [Client] must file and serve its application for permission, with written submissions, on all interested parties within 14 days after the decision (O 18 r 29(1) / O 19 r 26(1)), in the form required by PD 126.
@@ -2331,7 +2331,7 @@ background only, not examinable).
   - No costs without a court order (unless legislation or contract); fixed by the court that heard the matter; payable from the order (O 21 rr 2(3)–(4), 3(1)) → [0-72](#drp-w-0-72)
   - Costs in the Court's discretion, at any stage, having regard to the O 21 r 2(2) factors (O 21 r 2(1)–(2)) → [0-72](#drp-w-0-72)
   - Costs follow the event: the successful party gets costs unless some other order is appropriate (O 21 r 3(2); *Comfort Management*) → [0-72](#drp-w-0-72)
-  - Amendment without permission and extensions of time: the party seeking them pays (O 21 r 3(3)–(4)) → [0-72](#drp-w-0-72)
+  - (non-core) Amendment without permission and extensions of time: the party seeking them pays (O 21 r 3(3)–(4)) → [0-72](#drp-w-0-72)
 - **Can the winner lose its costs?**
   - Failed issues that added time or cost; unreasonable conduct; no amicable resolution under Order 5; breach of an order, protocol or PD (O 21 r 4; PD 53; *Tullio Planeta*, *De Beers*, *Lim Lie Hoa*, *Raffles Town Club*) → [0-73](#drp-w-0-73)
 - **Costs against the lawyer personally**
@@ -2340,10 +2340,10 @@ background only, not examinable).
   - No formal offer-to-settle regime in ROC 2021; Order 5 offers revealed at the costs stage and weighed under O 21 rr 2(2)(a), 4 → [0-75](#drp-w-0-75)
 - **Unpaid costs order**
   - Court may stay or dismiss the defaulter's application, action or appeal (O 21 r 2(6)) → [0-72](#drp-w-0-72)
-- **Costs without an order, against a non-party, set-off, assessment? (background only — not examinable per SYL p1)**
-  - Costs under legislation or contract (O 21 rr 3(3)–(5), 9); plead an indemnity costs clause (*Abani Trading*) → [0-83](#drp-w-0-83)
-  - Non-party funder or assignee (O 21 r 5); set-off, Bullock or Sanderson order (O 21 r 2(5)) → [0-83](#drp-w-0-83)
-  - Fixed or assessed; standard or indemnity basis; interest at 5.33%; bill within 12 months; review within 14 days (O 21 rr 2(3), 10, 17–29) → [0-83](#drp-w-0-83)
+- **(non-core) Costs without an order, against a non-party, set-off, assessment?**
+  - (non-core) Costs under legislation or contract (O 21 rr 3(3)–(5), 9); plead an indemnity costs clause (*Abani Trading*) → [0-83](#drp-w-0-83)
+  - (non-core) Non-party funder or assignee (O 21 r 5); set-off, Bullock or Sanderson order (O 21 r 2(5)) → [0-83](#drp-w-0-83)
+  - (non-core) Fixed or assessed; standard or indemnity basis; interest at 5.33%; bill within 12 months; review within 14 days (O 21 rr 2(3), 10, 17–29) → [0-83](#drp-w-0-83)
 
 ### drp-w-0-71 — Costs of contentious business; solicitor-and-client and party-and-party costs
 *Keywords: costs, contentious business, Legal Profession Act s 2(1), proceedings before a court or arbitrator, Order 21, O 21 r 1, costs includes fees charges disbursements, solicitor-and-client costs, S&C costs, party-and-party costs, P&P costs, LPA s 112(2), cannot recover more than owed to own solicitor, Legis Point LLC v Tay Choon Ai, pre-action work, Maryani Sadeli v Arjun Permanand Samtani*
@@ -2384,12 +2384,12 @@ background only, not examinable).
 >   - (h) the stage at which the proceedings were concluded.
 > - O 21 r 2(3): costs payable by one party to another must be fixed by the Court which heard the matter, after an oral hearing or written submissions, unless it directs an assessment.
 > - O 21 r 2(4): costs are payable from the date of the order unless the parties otherwise agree.
-> - O 21 r 2(5): the Court may set off parties' costs against each other.
+> - (non-core) O 21 r 2(5): the Court may set off parties' costs against each other.
 > - O 21 r 2(6): if a party refuses or neglects to pay costs ordered within the time specified, the Court may stay or dismiss any application, action or appeal or make any other order, whether the costs were ordered in the present or related proceedings.
 > - O 21 r 3(1): subject to the Order, no party is entitled to recover any costs from another except under an order of the Court.
 > - O 21 r 3(2): the Court must, subject to the Order, order the costs of any proceedings in favour of a successful party, except when it appears that some other order should be made as to the whole or part of the costs.
-> - O 21 r 3(3): the costs of and occasioned by an amendment made without permission are borne by the amending party unless the Court otherwise orders.
-> - O 21 r 3(4): the costs of an application to extend time are borne by the applicant unless the Court otherwise orders.
+> - (non-core) O 21 r 3(3): the costs of and occasioned by an amendment made without permission are borne by the amending party unless the Court otherwise orders.
+> - (non-core) O 21 r 3(4): the costs of an application to extend time are borne by the applicant unless the Court otherwise orders.
 
 **P** The "successful party" is identified in substance and reality, by asking who has won; in money claims this usually turns on the net result, and in other claims on whether the claimant obtained something it could not have had without the litigation (*Comfort Management Pte Ltd v OGSP Engineering Pte Ltd* [2022] SGHC 77 at [28]–[39]). The "event" is construed pragmatically (*Alfro-Asia Shipping v Da Zhong Investment* [2004] 3 SLR(R) 274 at [20], cited in the costs lecture).
 
@@ -2464,7 +2464,7 @@ background only, not examinable).
 
 *Source note: O 5 rr 1–2 ROC p67; O 21 rr 2(2), 4 ROC p230–233; O 14 rr 1, 3, 7 ROC p123–128; not a syllabus paragraph; added because PYP21 Q7 tested offers to settle (ROC 2014 O 22A); the current ROC on SSO (as at 1 Apr 2026, last amended by S 174/2026) was searched on 8 Nov 2026 and has no "offer to settle" provision outside Order 5; neither the syllabus nor the seniors' notes mention one.*
 
-### drp-w-0-83 — Costs without a court order, non-party costs, set-off (Bullock and Sanderson), fixed or assessed costs, basis and assessment (background only — not examinable per SYL p1)
+### drp-w-0-83 — Costs without a court order, non-party costs, set-off (Bullock and Sanderson), fixed or assessed costs, basis and assessment (non-core)
 *Keywords: costs under legislation, costs under contract, indemnity costs clause, Abani Trading, Telemedia Pacific, O 21 r 3(3)–(5), O 21 r 9, discontinuance costs, payment into court, costs against non-party, funder, O 21 r 5, set-off of costs, O 21 r 2(5), Bullock order, Sanderson order, Grains and Industrial Products Trading, fixed costs, O 21 r 10, Appendix 1, costs schedule, PD 137, Costs Guidelines, PD 138, Appendix G, payable from date of order, O 21 r 2(4), standard basis, indemnity basis, O 21 r 22, QBE Insurance v Relax Beach, interest on costs, 5.33%, O 21 r 29, bill of costs, 12 months, O 21 r 17, Notice of Dispute, PD 133, Section 1 2 3 costs, Lin Jian Wei v Lim Eng Hock Peter, review by Judge 14 days, O 21 r 27, Shorvon, solicitor and client assessment, LPA s 120, O 21 r 23, background only*
 
 **I** The issue is [whether [Client] can recover costs from [non-party funder X] / how costs should be ordered where [Client] succeeded against only one of two defendants / on what basis [Client]'s costs will be assessed]. **C** [The Court may order costs against X under O 21 r 5 / The Court may make a Bullock or Sanderson order under O 21 r 2(5) / Costs will be assessed on the [standard / indemnity] basis under O 21 r 22].

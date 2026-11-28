@@ -42,3 +42,12 @@ STATUS: DONE
 - About 33 blue Insolvency cases have no holding in any source and could not be read online; they are named, not stated, in the
   Source notes of 2-70…2-75 (syllabus: blue = not tested).
 - 19 Nov 2026: `build_pack.py ccp-1 --check` passes (212 rows, 212 blocks); `check_model_qna.py ccp-1` 212/212; 0 TODO: verify.
+
+## Non-core labels (28 Nov 2026; Markdown only, no PDF — main session rebuilds)
+- Source: INS-SYL blue font (read with `pdftohtml -xml`, colours #00afef/#006fc0/#4471c4: "NON-ESSENTIAL ... will NOT be tested") and
+  CG-LP p3 ("For Information Only: Sustainability reporting – Rule 711A, 711B, PN 7.6"). Banking, Admiralty and the Insolvency LP have no
+  non-core tier.
+- Whole blocks (14): 1-20; 2-17, 2-18, 2-19 (Topic 2.V also labelled); 2-31; 2-44; 2-60; 2-69; plus the existing 2-70…2-75.
+- Partial `(non-core)` paragraphs (16): 2-3, 2-9, 2-22, 2-26, 2-28, 2-29, 2-36, 2-40, 2-41, 2-47, 2-48, 2-49, 2-52, 2-57, 2-61, 2-68;
+  5 cue lines. Coverage rows (14). Model Q&A tag lines (20).
+- `build_pack.py ccp-1 --check` passes: "Non-core (blue): 14 blocks, 14 coverage rows".

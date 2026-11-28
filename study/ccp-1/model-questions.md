@@ -1379,7 +1379,7 @@ D. The policy must be approved by SGX before adoption.
 
 ### 1.VI.2 — Sustainability reporting (Rules 711A, 711B; PN 7.6)
 
-**Q1-13** · `1.VI.2` · own question · `ccp-1-1-20`
+**Q1-13** · `1.VI.2` · own question · `ccp-1-1-20` · non-core
 
 For a financial year starting in 2026, which statement about a listed issuer's sustainability report is CORRECT?
 
@@ -2187,7 +2187,7 @@ D. Only if the company is in voluntary liquidation.
 
 ### 2.II.2 — Procedure for a winding-up application
 
-**Q21I-3** · `2.II.2` `2.V.1` · 2021 INS Q3 (no official answer) · `ccp-1-2-4` `ccp-1-2-17`
+**Q21I-3** · `2.II.2` `2.V.1` · 2021 INS Q3 (no official answer) · `ccp-1-2-4` `ccp-1-2-17` · non-core
 
 Tom wishes to apply to court to wind up a debtor company, but does not wish to nominate a private liquidator. Which statement is correct?
 
@@ -2333,7 +2333,7 @@ D. Yes, unless the shareholders object.
 
 ### 2.II.8 — Non-core (blue) liquidation cases
 
-**Q2-40** · `2.II.8` · own question · `ccp-1-2-72`
+**Q2-40** · `2.II.8` · own question · `ccp-1-2-72` · non-core
 
 A liquidator adopts a suit the company had started before liquidation and loses. The successful defendant obtains a costs order. Which statement is correct (non-core: blue case)?
 
@@ -2497,7 +2497,7 @@ Sub-points 2.V.1–2.V.3. Real questions: Q21I-3 (2.V.1, under 2.II.2), Q21I-30 
 
 See Q21I-3 under 2.II.2 and Q21I-30 under 2.IX.7.
 
-**Q2-13** · `2.V.1` · own question · `ccp-1-2-17`
+**Q2-13** · `2.V.1` · own question · `ccp-1-2-17` · non-core
 
 A liquidator sold an asset without the sanction s 144 required and now asks the Court to authorise the sale retrospectively. What is the likely result?
 
@@ -2511,7 +2511,7 @@ D. The creditors can ratify it by simple majority without the Court.
 
 ### 2.V.2 — Estate costs rule
 
-**Q2-14** · `2.V.2` · own question · `ccp-1-2-18`
+**Q2-14** · `2.V.2` · own question · `ccp-1-2-18` · non-core
 
 A liquidator sues in the company's name and loses, with costs ordered against the company. How do those adverse costs rank?
 
@@ -2525,7 +2525,7 @@ D. They cannot be recovered at all.
 
 ### 2.V.3 — Dissolution and release; declaring a dissolution void
 
-**Q2-15** · `2.V.3` · own question · `ccp-1-2-19`
+**Q2-15** · `2.V.3` · own question · `ccp-1-2-19` · non-core
 
 A company was dissolved after its liquidation 18 months ago. A creditor discovers an undisclosed asset. Can the dissolution be undone?
 
@@ -2713,7 +2713,7 @@ D. 11 October 2021.
 **Answer: B.** A bankruptcy commences on the date the order is made (s 326). (Contrast a company winding up, which relates back to the application.)
 *Cite: IRDA s 326; INS2 s9–10; `ccp-1-2-28`*
 
-**Q21I-24** · `2.VII.4` · 2021 INS Q24 (no official answer) · `ccp-1-2-28`
+**Q21I-24** · `2.VII.4` · 2021 INS Q24 (no official answer) · `ccp-1-2-28` · non-core
 
 A Singapore bank wishes to make a bankruptcy application against a debtor and asks whether it can appoint the Official Assignee to be trustee of the bankrupt's estate. The Singapore bank ____
 
@@ -2755,7 +2755,7 @@ D. If a bankrupt person had, before bankruptcy, commenced a legal proceeding, he
 
 ### 2.VII.7 — Distribution of dividends; trustee's remuneration
 
-**Q2-22** · `2.VII.7` · own question · `ccp-1-2-31`
+**Q2-22** · `2.VII.7` · own question · `ccp-1-2-31` · non-core
 
 Which is NOT one of the four factors for fixing a bankruptcy trustee's remuneration under r 47 of the IRDA Personal Insolvency Rules?
 
@@ -2769,7 +2769,7 @@ D. The number of creditors who voted for the trustee.
 
 ### 2.VII.8 — Bankruptcy hearing: stay, dismissal, adjournment, withdrawal
 
-**Q2-41** · `2.VII.8` · own question · `ccp-1-2-69`
+**Q2-41** · `2.VII.8` · own question · `ccp-1-2-69` · non-core
 
 At the hearing of a creditor's bankruptcy application, the debtor says the debt is disputed and produces evidence raising a triable issue, though his case is thin. Which statement is correct?
 
@@ -2783,7 +2783,7 @@ D. A bankruptcy application cannot be stayed once filed.
 
 ### 2.VII.9 — Non-core (blue) bankruptcy cases and rules
 
-**Q2-42** · `2.VII.9` · own question · `ccp-1-2-70`
+**Q2-42** · `2.VII.9` · own question · `ccp-1-2-70` · non-core
 
 An undischarged bankrupt files an appeal without first obtaining the Official Assignee's sanction. Halfway through, the OA purports to sanction it. What is the effect (non-core: blue case)?
 
@@ -2857,7 +2857,7 @@ D. Income tax owed to the Government.
 
 ### 2.VIII.5 — Individual voluntary arrangement (Part 14)
 
-**Q2-27** · `2.VIII.5` · own question · `ccp-1-2-36`
+**Q2-27** · `2.VIII.5` · own question · `ccp-1-2-36` · non-core
 
 Which statement about an individual voluntary arrangement is CORRECT?
 
@@ -3033,7 +3033,7 @@ See also Q21I-35 under 2.IV.2.
 
 ### 2.IX.7 — The judicial manager: powers, proposals, duration, discharge, creditor protection
 
-**Q21I-15** · `2.IX.7` · 2021 INS Q15 (no official answer) · `ccp-1-2-44`
+**Q21I-15** · `2.IX.7` · 2021 INS Q15 (no official answer) · `ccp-1-2-44` · non-core
 
 Unless extended by the court, a judicial management order lasts for ____ days after the date of the making of the order.
 
@@ -3045,7 +3045,7 @@ D. 90
 **Answer: B.** 180 days, extendable by the Court or by creditors' approval (s 111). D: 90 days is the deadline for the statement of proposals (s 107).
 *Cite: INS3 s21–26; `ccp-1-2-44`*
 
-**Q21I-16** · `2.IX.7` · 2021 INS Q16 (no official answer) · `ccp-1-2-44`
+**Q21I-16** · `2.IX.7` · 2021 INS Q16 (no official answer) · `ccp-1-2-44` · non-core
 
 David has just been appointed judicial manager of a company. To be approved at a meeting of creditors convened to consider it, a statement of proposals has to be approved by ____ of the creditors present and voting in person or by proxy.
 
@@ -3057,7 +3057,7 @@ D. all
 **Answer: A.** A majority in number and value of the creditors present and voting whose claims the JM has accepted (s 108(3); the same majority approves substantial revisions, s 110(2)(b)). C is the scheme majority.
 *Cite: IRDA-2018 ss 107–108, 110(2); `ccp-1-2-44`*
 
-**Q23-51** · `2.IX.7` · 2023 CCP Paper 1 Q51 (no official answer) · `ccp-1-2-44`
+**Q23-51** · `2.IX.7` · 2023 CCP Paper 1 Q51 (no official answer) · `ccp-1-2-44` · non-core
 
 James has been appointed judicial manager of Distress Pte Ltd. Its creditors want oversight of James' performance of his functions. Which of the following can they do under the IRDA?
 
@@ -3069,7 +3069,7 @@ D. Appoint an independent assessor.
 **Answer: C.** Where the creditors' meeting approves the proposals it may establish a committee, which may require the JM to attend and give it information about the carrying out of his functions (s 109). A, B and D have no basis in the Act.
 *Cite: IRDA-2018 s 109; `ccp-1-2-44`*
 
-**Q21I-30** · `2.IX.7` `2.V.1` `2.XIII.1` · 2021 INS Q30 (no official answer) · `ccp-1-2-44` `ccp-1-2-17` `ccp-1-2-64`
+**Q21I-30** · `2.IX.7` `2.V.1` `2.XIII.1` · 2021 INS Q30 (no official answer) · `ccp-1-2-44` `ccp-1-2-17` `ccp-1-2-64` · non-core
 
 A liquidator's powers are different from those of a judicial manager in that:
 
@@ -3083,7 +3083,7 @@ D. a liquidator can commence a legal proceeding on behalf of the company; a judi
 
 ### 2.IX.8 — Non-core (blue) JM: nominee, interim JM, remuneration and expenses
 
-**Q2-43** · `2.IX.8` · own question · `ccp-1-2-71`
+**Q2-43** · `2.IX.8` · own question · `ccp-1-2-71` · non-core
 
 A company applies for judicial management and nominates its own auditor as JM. A majority in number and value of creditors oppose the nominee and propose another licensed insolvency practitioner. Which statement is correct (non-core: blue)?
 
@@ -3253,7 +3253,7 @@ D. Yaz will not be liable for wrongful trading under section 239 of the IRDA unl
 
 ### 2.X.10 — Non-core (blue) avoidance cases
 
-**Q2-44** · `2.X.10` · own question · `ccp-1-2-73`
+**Q2-44** · `2.X.10` · own question · `ccp-1-2-73` · non-core
 
 A bank pressed an insolvent company hard for repayment, and the company paid the bank ahead of other creditors. In a later unfair preference claim, which statement reflects *Rabobank v Jurong Technologies* [2011] 4 SLR 977 (non-core: blue case)?
 
@@ -3377,7 +3377,7 @@ D. A majority in number representing two-thirds in value of each class of credit
 
 ### 2.XI.7 — Cram-down (s 70) and pre-pack schemes (s 71)
 
-**Q23-60** · `2.XI.7` `2.XI.3` · 2023 CCP Paper 1 Q60 (no official answer) · `ccp-1-2-60` `ccp-1-2-56`
+**Q23-60** · `2.XI.7` `2.XI.3` · 2023 CCP Paper 1 Q60 (no official answer) · `ccp-1-2-60` `ccp-1-2-56` · non-core
 
 Which statement concerning a scheme of arrangement is correct?
 
@@ -3405,7 +3405,7 @@ D. approved by the directors of the company.
 
 ### 2.XI.9 — Non-core (blue) scheme cases
 
-**Q2-45** · `2.XI.9` · own question · `ccp-1-2-74`
+**Q2-45** · `2.XI.9` · own question · `ccp-1-2-74` · non-core
 
 A company's scheme of arrangement is sanctioned. It says nothing about the personal guarantees its directors gave to a creditor. Can the creditor still sue the directors on the guarantees (non-core: blue case)?
 
@@ -3555,7 +3555,7 @@ D. if it has chosen Singapore law to govern its loan agreements.
 
 ### 2.XIV.5 — Non-core (blue) cross-border cases
 
-**Q2-46** · `2.XIV.5` · own question · `ccp-1-2-75`
+**Q2-46** · `2.XIV.5` · own question · `ccp-1-2-75` · non-core
 
 A Malaysian winding-up is recognised in Singapore as a foreign main proceeding. A bank with apparent security over the company's Singapore assets wants to continue its Singapore action. Which statement reflects *United Securities v UOB* [2021] SGCA 78 (non-core: blue case)?
 

@@ -29,9 +29,9 @@ Kinds: `wrong law`, `missed issue` or `failed lookup`. Fix: the content ID, plus
 
 ## Source gaps — fix before exam week
 
-1. **DPCR AI regulation (topic 0.X): closed as Non-Core, 4 Nov 2026.** The learning plan lists
+1. **(non-core) DPCR AI regulation (topic 0.X): closed as non-core on 4 Nov 2026, reopened 18 Nov.** The learning plan lists
    it in blue (Non-Core Knowledge) and only "in brief" [DP-Plan p1, p4], and the library has no
-   deck for it. Bennett decided not to cover it, so rows 0.X.1–3 are now `none`. If the 2 Nov
+   deck for it. Bennett first decided not to cover it; on 18 Nov he asked for it, and rows 0.X.1–3 now point to clk-m-0-73 to 0-75 (PDPC guidance, outside course materials). If the 2 Nov
    Contact Session II slides turn up, add one short block from them, not from memory.
 2. **Law & Tech Contact Session 2 deck** (15 Oct) is missing from the folder; only the CS2
    lecture notes are there [LT-Plan p4].

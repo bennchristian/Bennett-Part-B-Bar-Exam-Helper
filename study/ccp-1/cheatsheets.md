@@ -743,7 +743,7 @@ The customary legal representations include "governing law and enforcement", "de
 ## 1.VI Board diversity and sustainability reporting
 
 - **Board diversity policy: what must it cover and disclose?** Gender, skills and experience; targets, plans and timelines, progress, how the mix serves the issuer (Rule 710A) → [1-19](#ccp-1-1-19)
-- **Sustainability report: contents, deadline, climate disclosures, comply or explain, assurance, director training** → [1-20](#ccp-1-1-20)
+- (non-core) **Sustainability report: contents, deadline, climate disclosures, comply or explain, assurance, director training** → [1-20](#ccp-1-1-20)
 
 ### ccp-1-1-19 — Board diversity policy (Rule 710A)
 *Keywords: board diversity policy, Rule 710A, gender, skills and experience, targets, plans and timelines, progress, combination of skills talents experience, mandatory from 2022, Provision 2.4*
@@ -758,7 +758,7 @@ The customary legal representations include "governing law and enforcement", "de
 
 *Source note: CG2 s14–15; LM r 710A; CODE Provision 2.4.*
 
-### ccp-1-1-20 — Sustainability reporting (Rules 711A, 711B; PN 7.6)
+### ccp-1-1-20 — Sustainability reporting (Rules 711A, 711B; PN 7.6) (non-core)
 *Keywords: sustainability report, Rule 711A, Rule 711B, primary components, material ESG factors, climate-related disclosures, IFRS Sustainability Disclosure Standards, Practice Note 7.6, policies practices performance, targets, sustainability reporting framework, board statement, comply or explain, internal review, external assurance, 5 months, issued with annual report, one-time sustainability training*
 
 **End point:** Every issuer must prepare an annual sustainability report describing its practices against the primary components in Rule 711B(1). The Board bears ultimate responsibility for sustainability reporting and decides the material ESG factors. All directors must undergo one-time training on sustainability (if the NC thinks a director needs none because of expertise, it must disclose the basis). From 1 Jan 2025 a component could be excluded on a comply-or-explain basis, except climate-related disclosures (which must follow PN 7.6, adopting the IFRS Sustainability Disclosure Standards); from 1 Jan 2026 all components are mandatory. Timing: until 31 Dec 2025, within 4 months of FY end; from 1 Jan 2026, issued together with the annual report; if externally assured, within 5 months of FY end. The process must be subject to internal review; external assurance is optional.
@@ -1294,7 +1294,9 @@ The customary legal representations include "governing law and enforcement", "de
 ### ccp-1-2-3 — Who may apply; contingent and prospective creditors
 *Keywords: locus standi, s 124(1) IRDA, creditor, contingent creditor, prospective creditor, company, director, contributory, liquidator, judicial manager, Minister, MAS, Re People's Parkway Development, existing obligation*
 
-**End point:** A company, whether or not in voluntary liquidation, may be wound up on the application of, among others, the company, a creditor (including a contingent or prospective creditor), a contributory, a liquidator, a judicial manager, the Minister or MAS (s 124(1)); the creditor route is s 124(1)(c). A contingent or prospective creditor is a person towards whom, under an existing obligation, the company may or will become subject to a present liability to pay money on a future event or date (*Re People's Parkway Development Pte Ltd* [1991] 2 SLR(R) 567).
+**End point:** A company, whether or not in voluntary liquidation, may be wound up on the application of, among others, the company, a creditor (including a contingent or prospective creditor), a contributory, a liquidator, a judicial manager, the Minister or MAS (s 124(1)); the creditor route is s 124(1)(c).
+
+(non-core) A contingent or prospective creditor is a person towards whom, under an existing obligation, the company may or will become subject to a present liability to pay money on a future event or date (*Re People's Parkway Development Pte Ltd* [1991] 2 SLR(R) 567).
 
 *Source note: INS1 s7–8; INS-CS1 p11; INS-SYL p1; Cyril-INS §1.2.1. INS1 s8 cites People's Parkway at 576 and INS-SYL at 567; the citation here follows the Syllabus.*
 
@@ -1341,7 +1343,9 @@ The customary legal representations include "governing law and enforcement", "de
 ### ccp-1-2-9 — Court's discretion not to wind up; public interest
 *Keywords: court's discretion, s 128 IRDA, decline to wind up, temporarily insolvent, commercially viable, public interest, BNP Paribas at [19], employees, creditors, adjournment, s 201 IRDA wishes of creditors and contributories*
 
-**End point:** The Court may decline to wind up a company even if it is unable to pay its debts (s 128), e.g. where it is only temporarily insolvent but commercially viable; it considers public interest elements, such as the effect on employees, other creditors, suppliers, customers and shareholders (*BNP Paribas v Jurong Shipyard* at [19]), and may adjourn. It may also have regard to the wishes of creditors and contributories (s 201).
+**End point:** The Court may decline to wind up a company even if it is unable to pay its debts (s 128), e.g. where it is only temporarily insolvent but commercially viable; it considers public interest elements, such as the effect on employees, other creditors, suppliers, customers and shareholders (*BNP Paribas v Jurong Shipyard* at [19]), and may adjourn.
+
+(non-core) It may also have regard to the wishes of creditors and contributories (s 201).
 
 *Source note: INS1 s18; INS-CS1 p15; INS-SYL p1, p3; Cyril-INS §1.2.5.*
 
@@ -1419,27 +1423,27 @@ The customary legal representations include "governing law and enforcement", "de
 
 *Source note: INS-SYL p3 (ss 162, 170); Cyril-INS §1.4.2.*
 
-## 2.V The liquidator and the end of the liquidation
+## 2.V The liquidator and the end of the liquidation (non-core)
 
 - **Who runs the company in liquidation? Duties of the liquidator; can the court sanction his acts retrospectively?** → [2-17](#ccp-1-2-17)
 - **Liquidator sues on the company's behalf and loses — who bears the adverse costs?** Estate costs rule → [2-18](#ccp-1-2-18)
 - **Company dissolved — can the dissolution be undone?** Within 2 years → [2-19](#ccp-1-2-19)
 
-### ccp-1-2-17 — Liquidator / Official Receiver: status, duties, powers
+### ccp-1-2-17 — Liquidator / Official Receiver: status, duties, powers (non-core)
 *Keywords: liquidator, Official Receiver, appointed by court, officer of the court, fiduciary duties, independent, act fairly, remuneration, licensed insolvency practitioner, consent, s 144 IRDA powers, sanction, Re Kirkham no retrospective authorisation, statement of affairs s 141, examination s 244, close business, realise assets, adjudicate proofs, distribute, dissolve*
 
 **End point:** On a winding-up order the Official Receiver (with consent) or a private liquidator (a licensed insolvency practitioner who consents) takes over. The liquidator is appointed by and is an officer of the Court, owes fiduciary duties to the company and its creditors, must be independent and act fairly, and is entitled to remuneration (ss 139, 144). His tasks: close the business, collect and realise the assets, adjudicate proofs of debt, distribute by priority (s 203) and dissolve the company. He relies on the statement of affairs (s 141) and may apply to examine persons with knowledge of the company's affairs (s 244). His powers are in s 144 (s 177 in voluntary winding up); where sanction is required, the Court will not authorise acts retrospectively (*Re Kirkham* [2023] 5 SLR 635).
 
 *Source note: INS1 s21–25; INS-CS1 p7, p62; INS-SYL p3 (ss 139, 140, 144, 177); Cyril-INS §1.5.*
 
-### ccp-1-2-18 — Estate costs rule
+### ccp-1-2-18 — Estate costs rule (non-core)
 *Keywords: estate costs rule, liquidator sues on behalf of company, adverse costs order, priority over liquidation expenses and unsecured creditors, liquidator personally liable, Ho Wing On Christopher v ECRC Land, Lim Siew Soo v Sembawang Engineers*
 
 **End point:** A liquidator may bring proceedings in the company's name, but under the estate costs rule an adverse costs order against the company ranks in priority over the other general expenses of the liquidation and the claims of unsecured creditors; a liquidator who pays out in breach of the rule is personally liable (*Ho Wing On Christopher v ECRC Land Pte Ltd* [2006] 4 SLR(R) 817).
 
 *Source note: INS1 s35; INS-SYL p3 (Lim Siew Soo v Sembawang Engineers [2021] SGCA 16 also listed, not summarised in the materials).*
 
-### ccp-1-2-19 — Dissolution and release; dissolution declared void
+### ccp-1-2-19 — Dissolution and release; dissolution declared void (non-core)
 *Keywords: dissolution, release of liquidator, ss 147 149 IRDA, s 208 IRDA, court may declare dissolution void, within 2 years*
 
 **End point:** When the affairs are wound up, the liquidator may apply for the company's dissolution and his own release (ss 147–149). The Court may declare a dissolution void at any time within 2 years after the date of dissolution (s 208).
@@ -1482,7 +1486,9 @@ The customary legal representations include "governing law and enforcement", "de
 ### ccp-1-2-22 — Provable debts (s 218); assessing proofs
 *Keywords: provable debts, s 218 IRDA, proof of debt, debts and liabilities at commencement, future liabilities from obligations incurred before commencement, interest, not provable, unliquidated damages in tort, bailment, restitution, cannot fairly estimate, contingent liabilities, Panorama Development, Fustar Chemicals, liquidator not bound by audited accounts, basis to query*
 
-**End point:** Creditors lodge proofs of debt (Part 9 Division 2). Provable debts are the debts and liabilities, present or future, certain or contingent, to which the company is subject at the commencement of the winding up (or JM), or may become subject afterwards by reason of an obligation incurred before it, plus interest for the period before commencement in an insolvent winding up or JM (s 218(1)–(2)). Not provable: demands in unliquidated damages arising otherwise than by contract, promise or breach of trust (e.g. tort, bailment, restitution) (s 218(3)), and debts whose value cannot fairly be estimated. The liquidator must assess each proof; he is not bound by the audited accounts or audit confirmations, but must show some basis to query a debt that appears genuine on its face (*Fustar Chemicals v Liquidator of Fustar Chemicals* [2009] 4 SLR(R) 458).
+**End point:** Creditors lodge proofs of debt (Part 9 Division 2). Provable debts are the debts and liabilities, present or future, certain or contingent, to which the company is subject at the commencement of the winding up (or JM), or may become subject afterwards by reason of an obligation incurred before it, plus interest for the period before commencement in an insolvent winding up or JM (s 218(1)–(2)). Not provable: demands in unliquidated damages arising otherwise than by contract, promise or breach of trust (e.g. tort, bailment, restitution) (s 218(3)), and debts whose value cannot fairly be estimated.
+
+(non-core) The liquidator must assess each proof; he is not bound by the audited accounts or audit confirmations, but must show some basis to query a debt that appears genuine on its face (*Fustar Chemicals v Liquidator of Fustar Chemicals* [2009] 4 SLR(R) 458).
 
 *Source note: INS1 s28–30; INS-SYL p4 (s 218); Cyril-INS §1.5.2.*
 
@@ -1508,8 +1514,8 @@ The customary legal representations include "governing law and enforcement", "de
 - **Effect of the bankruptcy order: property vests in the Official Assignee; private trustee; proof within 4 months** → [2-28](#ccp-1-2-28)
 - **What must the bankrupt do?** → [2-29](#ccp-1-2-29)
 - **Can a bankrupt be a director, executor, sue, travel, borrow over S$1,000?** → [2-30](#ccp-1-2-30)
-- **Dividends to creditors; trustee's remuneration** → [2-31](#ccp-1-2-31)
-- **Debtor disputes the debt at the bankruptcy hearing — stay or dismissal? Triable issue; conditional stay if "shadowy" (Mohd Zain v Chimbusco); adjourn; withdraw the application** → ss 315, 318, 323 → [2-69](#ccp-1-2-69)
+- (non-core) **Dividends to creditors; trustee's remuneration** → [2-31](#ccp-1-2-31)
+- (non-core) **Debtor disputes the debt at the bankruptcy hearing — stay or dismissal? Triable issue; conditional stay if "shadowy" (Mohd Zain v Chimbusco); adjourn; withdraw the application** → ss 315, 318, 323 → [2-69](#ccp-1-2-69)
 - **Non-core (blue) bankruptcy cases: domicile; statutory demand served but returned unclaimed; instalment deal compounding the debt; bankrupt suing or appealing without OA's prior sanction; final dividend; nominee's report** → [2-70](#ccp-1-2-70)
 
 ### ccp-1-2-25 — Court's jurisdiction over the debtor (s 310)
@@ -1522,7 +1528,9 @@ The customary legal representations include "governing law and enforcement", "de
 ### ccp-1-2-26 — Who may apply; grounds (s 311)
 *Keywords: bankruptcy application, creditor's application s 307, debtor's application s 308, s 311 IRDA, not less than S$15,000, aggregate, liquidated sum payable immediately, unable to pay, debt incurred outside Singapore, judgment or award enforceable in Singapore, Ambank v Yong Kim Yoon, registered foreign judgment*
 
-**End point:** A bankruptcy application may be made by a creditor (s 307) or by the debtor himself (s 308). A creditor's application requires that (a) the debt, or aggregate of debts, is not less than S$15,000; (b) it is a liquidated sum payable to the applicant immediately; (c) the debtor is unable to pay his debts; and (d) where the debt was incurred outside Singapore, it is payable by virtue of a judgment or award enforceable by execution in Singapore (s 311). So the minimum is S$15,000 (SQ p20 Q5, key C). A foreign judgment must be registered in Singapore to be enforceable (*Ambank (M) Bhd v Yong Kim Yoon Raymond* [2009] 2 SLR(R) 659).
+**End point:** A bankruptcy application may be made by a creditor (s 307) or by the debtor himself (s 308). A creditor's application requires that (a) the debt, or aggregate of debts, is not less than S$15,000; (b) it is a liquidated sum payable to the applicant immediately; (c) the debtor is unable to pay his debts; and (d) where the debt was incurred outside Singapore, it is payable by virtue of a judgment or award enforceable by execution in Singapore (s 311). So the minimum is S$15,000 (SQ p20 Q5, key C).
+
+(non-core) A foreign judgment must be registered in Singapore to be enforceable (*Ambank (M) Bhd v Yong Kim Yoon Raymond* [2009] 2 SLR(R) 659).
 
 *Source note: INS2 s5–6, s8; INS-SYL p5; Cyril-INS §2.1.2–2.1.3; IRDA s 311(1)(a) (SSO, current at 11 Nov 2026; the Minister may change the figure by order, s 311(2)); SQ p20 Q5 and p114 (key C).*
 
@@ -1536,14 +1544,18 @@ The customary legal representations include "governing law and enforcement", "de
 ### ccp-1-2-28 — Effect of a bankruptcy order; Official Assignee and private trustee
 *Keywords: bankruptcy order, commencement on date of order s 326, Gazette, s 327 effects, property vests in Official Assignee, OA receiver of bankrupt's property, private trustee s 36, mandatory private trustee unless OA consents in public interest, proof of debt 4 months, s 329 divisible property, s 352 order of distribution*
 
-**End point:** A bankruptcy commences on the date the order is made and continues until discharge (s 326); the order is advertised in the Gazette. The bankrupt's property vests in the Official Assignee, who is receiver of the property and administers the bankrupt's affairs (s 327(1)); the property divisible among creditors is defined in s 329, and the order of distribution is in s 352. A private trustee in bankruptcy must be appointed in all cases (s 36(2)) unless the OA considers it in the public interest and consents to act. Creditors must file proofs of debt within 4 months.
+**End point:** A bankruptcy commences on the date the order is made and continues until discharge (s 326); the order is advertised in the Gazette. Creditors must file proofs of debt within 4 months.
+
+(non-core) The bankrupt's property vests in the Official Assignee, who is receiver of the property and administers the bankrupt's affairs (s 327(1)); the property divisible among creditors is defined in s 329, and the order of distribution is in s 352. A private trustee in bankruptcy must be appointed in all cases (s 36(2)) unless the OA considers it in the public interest and consents to act.
 
 *Source note: INS2 s9–10, s18, s20; INS-SYL p6 (ss 22–23, 36–39, 327).*
 
 ### ccp-1-2-29 — Duties of the bankrupt
 *Keywords: duties of bankrupt, s 399 IRDA, assist Official Assignee, disclose property, deliver documents, attend creditors' meetings, statement of affairs s 332, accounts s 333*
 
-**End point:** The bankrupt has a general duty to assist the Official Assignee in identifying and recovering the property of his estate (s 399), e.g. disclosing all property and proceedings, delivering documents and attending creditors' meetings; he must file a statement of affairs (s 332(1)) and submit accounts when the OA directs (s 333).
+**End point:** The bankrupt has a general duty to assist the Official Assignee in identifying and recovering the property of his estate (s 399), e.g. disclosing all property and proceedings, delivering documents and attending creditors' meetings.
+
+(non-core) He must file a statement of affairs (s 332(1)) and submit accounts when the OA directs (s 333).
 
 *Source note: INS2 s11; INS-SYL p7; Cyril-INS §2.2.*
 
@@ -1554,14 +1566,14 @@ The customary legal representations include "governing law and enforcement", "de
 
 *Source note: INS2 s12 (section list); INS-SYL p7; Cyril-INS §2.3.*
 
-### ccp-1-2-31 — Distribution of dividends; trustee's remuneration
+### ccp-1-2-31 — Distribution of dividends; trustee's remuneration (non-core)
 *Keywords: dividend distribution, s 385 IRDA, Official Assignee declares dividends, end administration, trustee's remuneration, Rule 47 factors, complexity, exceptional responsibility, effectiveness, value and nature of assets, ss 41 42*
 
 **End point:** The OA declares and distributes dividends whenever he has sufficient funds (s 385), and may end the administration once he has realised as much of the estate as he can without needlessly protracting the bankruptcy. A trustee's remuneration is fixed having regard to four factors (IRDA PI Rules r 47): the complexity of the case; any exceptional responsibility assumed; the effectiveness of the trustee's performance; and the value and nature of the estate's assets.
 
 *Source note: INS2 s19, s21; INS-SYL p7 (ss 41–42, 385–387).*
 
-### ccp-1-2-69 — Bankruptcy hearing: stay, dismissal, adjournment, withdrawal (ss 315, 318, 323); disputed debt (Mohd Zain)
+### ccp-1-2-69 — Bankruptcy hearing: stay, dismissal, adjournment, withdrawal (ss 315, 318, 323); disputed debt (Mohd Zain) (non-core)
 *Keywords: s 315 IRDA, stay bankruptcy proceedings, sufficient reason, just terms, dismiss bankruptcy application, s 315(2) contravention, s 318 debtor's own application, unable to pay debts, adjourn refer to Official Assignee, voluntary arrangement feasible, s 323 withdrawal, leave of court, deemed withdrawn no step one year, Mohd Zain bin Abdullah v Chimbusco, triable issue, disputed debt bankruptcy, shadowy case, conditional stay, bankruptcy not a debt collection tool, summary judgment standard*
 
 **End point:** The Court may, at any time and for sufficient reason, stay the proceedings on a bankruptcy application altogether or for a time, on just terms (s 315). It may also dismiss an application where the applicant has contravened the Act (s 315(2)). To get a stay or dismissal on the ground that the debt is disputed, the debtor need only raise triable issues. Bankruptcy is not a proper way to enforce a disputed debt, and the bankruptcy court is not placed to try a commercial dispute without a trial (*Mohd Zain bin Abdullah v Chimbusco International Petroleum (Singapore) Pte Ltd* [2014] 2 SLR 446). The same triable-issue standard applies to a disputed debt in winding up (see [2-8](#ccp-1-2-8)). Conditions are attached to a stay only if the debtor's case is "shadowy", which protects a creditor facing a weak defence from having to bring a separate summary judgment application (*Mohd Zain*). On a debtor's own application, the Court must not make an order unless satisfied that the debtor cannot pay his debts. Where an order could be made, it may instead adjourn and refer the matter to the Official Assignee to assess whether a voluntary arrangement is feasible (s 318). A bankruptcy application cannot be withdrawn without the Court's leave, and it is deemed withdrawn if no party takes a step for more than one year (s 323).
@@ -1623,7 +1635,9 @@ The customary legal representations include "governing law and enforcement", "de
 ### ccp-1-2-36 — Individual voluntary arrangement (Part 14)
 *Keywords: individual voluntary arrangement, IVA, Part 14 IRDA, binding arrangement with creditors, avoids bankruptcy, not available to undischarged bankrupt s 275, interim order ss 276-279, nominee, qualified and willing, creditors' meeting ss 280-285, nominee's report, approved implement, rejected discharged*
 
-**End point:** An IVA lets a debtor make a binding voluntary arrangement with his creditors for repaying debts, avoiding bankruptcy; it is not available to an undischarged bankrupt (s 275). The Court may make an interim order (protecting the debtor while the proposal is considered) if the debtor intends to propose an arrangement, his nominee is qualified and willing to act, and the order is appropriate to facilitate the proposal (ss 276–279). The nominee reports and a creditors' meeting considers the proposal (ss 280–285); if approved it is implemented, if not the interim order is discharged and creditors can proceed.
+**End point:** An IVA lets a debtor make a binding voluntary arrangement with his creditors for repaying debts, avoiding bankruptcy; it is not available to an undischarged bankrupt (s 275).
+
+(non-core) The Court may make an interim order (protecting the debtor while the proposal is considered) if the debtor intends to propose an arrangement, his nominee is qualified and willing to act, and the order is appropriate to facilitate the proposal (ss 276–279). The nominee reports and a creditors' meeting considers the proposal (ss 280–285); if approved it is implemented, if not the interim order is discharged and creditors can proceed.
 
 *Source note: INS2 s13–15; INS-SYL p6; Cyril-INS §2.5.*
 
@@ -1642,7 +1656,7 @@ The customary legal representations include "governing law and enforcement", "de
 - **Bank with a floating charge over the whole undertaking opposes JM** → s 91(6); public interest override → [2-41](#ccp-1-2-41)
 - **JM without a court order — creditors' resolution; interim judicial manager** → [2-42](#ccp-1-2-42)
 - **Effect of filing for JM / of the JM order on enforcement, winding up, leases, receivers, set-off** → [2-43](#ccp-1-2-43)
-- **Judicial manager: who, powers, cannot pay old debts, proposals in 90 days, 180 days, extension, discharge, s 115 relief** → [2-44](#ccp-1-2-44)
+- (non-core) **Judicial manager: who, powers, cannot pay old debts, proposals in 90 days, 180 days, extension, discharge, s 115 relief** → [2-44](#ccp-1-2-44)
 - **Non-core (blue) JM: who can be nominated as JM; creditors oppose the company's nominee; interim JM (Re KS Energy); JM's remuneration and expenses priority; bona fide application** → [2-71](#ccp-1-2-71)
 
 ### ccp-1-2-38 — Aims and features of judicial management; which companies
@@ -1667,14 +1681,18 @@ The customary legal representations include "governing law and enforcement", "de
 ### ccp-1-2-40 — Who may apply (s 90); procedure; interim judicial manager
 *Keywords: s 90 IRDA, who can apply, company by members' resolution, directors by board resolution, any creditor, originating application, affidavit, s 91 court's power, s 92 interim judicial manager, licensed insolvency practitioner, s 50, nominee opposed by creditors, Marina, Mr Shenton, creditor apply for judicial management, locus standi, standing, sell business as a going concern, smoother transition to liquidation, interests of shareholders*
 
-**End point:** A court JM application may be made by (a) the company (by members' resolution), (b) its directors (by board resolution), or (c) any creditor (s 90), by originating application in open court supported by affidavit. A creditor of a struggling company can therefore apply, if JM is likely to achieve a s 89 purpose — e.g. there is a reasonable prospect of selling the business as a going concern (SQ p22 Q9, key C); a smoother route to liquidation, or benefit to shareholders, is not the test. The Court may appoint an interim judicial manager pending the hearing (s 92). The judicial manager must be a licensed insolvency practitioner (s 50); creditors may oppose the company's nominee.
+**End point:** A court JM application may be made by (a) the company (by members' resolution), (b) its directors (by board resolution), or (c) any creditor (s 90), by originating application in open court supported by affidavit. A creditor of a struggling company can therefore apply, if JM is likely to achieve a s 89 purpose — e.g. there is a reasonable prospect of selling the business as a going concern (SQ p22 Q9, key C); a smoother route to liquidation, or benefit to shareholders, is not the test. The Court may appoint an interim judicial manager pending the hearing (s 92).
+
+(non-core) The judicial manager must be a licensed insolvency practitioner (s 50); creditors may oppose the company's nominee.
 
 *Source note: INS3 s14–15, s17; INS-CS1 p39; INS-SYL p8 (ss 90–92); Cyril-INS §3.2; SQ p22 Q9 and p114 (key C).*
 
 ### ccp-1-2-41 — Opposition by floating charge holder (s 91(6)); public interest (s 91(10))
 *Keywords: s 91(6) IRDA, opposition to judicial management, person entitled to appoint receiver and manager, debenture secured by floating charge, disproportionately greater prejudice, unsecured creditors, s 91(10) public interest, Re Cosmotron Electronics, Re Bintan Lagoon Resort, public interest requires*
 
-**End point:** The Court must dismiss a JM application if it is opposed by a person entitled to appoint a receiver and manager of the whole (or substantially the whole) of the company's property under a debenture secured by a floating charge, and the prejudice to that person from the order would be disproportionately greater than the prejudice to the unsecured creditors if it were not made (s 91(6)). But the Court may still make the order if the public interest so requires (s 91(10)). The question is not merely whether JM is in the public interest but whether the public interest requires it (*Re Bintan Lagoon Resort Ltd* [2005] 4 SLR(R) 336); in *Re Cosmotron Electronics* no public interest was found.
+**End point:** The Court must dismiss a JM application if it is opposed by a person entitled to appoint a receiver and manager of the whole (or substantially the whole) of the company's property under a debenture secured by a floating charge, and the prejudice to that person from the order would be disproportionately greater than the prejudice to the unsecured creditors if it were not made (s 91(6)). But the Court may still make the order if the public interest so requires (s 91(10)).
+
+(non-core) The question is not merely whether JM is in the public interest but whether the public interest requires it (*Re Bintan Lagoon Resort Ltd* [2005] 4 SLR(R) 336); in *Re Cosmotron Electronics* no public interest was found.
 
 *Source note: INS3 s9–13; INS-CS1 p41; INS-SYL p8; RL-Sec p7; Cyril-INS §3.2.*
 
@@ -1692,7 +1710,7 @@ The customary legal representations include "governing law and enforcement", "de
 
 *Source note: INS3 s18–20; INS-CS1 p44–45; INS-SYL p8; RL-Sec p6–7.*
 
-### ccp-1-2-44 — The judicial manager: powers, proposals, duration, discharge
+### ccp-1-2-44 — The judicial manager: powers, proposals, duration, discharge (non-core)
 *Keywords: judicial manager powers, s 99 IRDA, First Schedule, take possession of records, secure premises, cannot deal with trust property, no payment of pre-JM debts except s 99(6), s 107 statement of proposals 90 days, 180 days, extension by court, s 111(3) creditors' approval majority in number and value, s 112 discharge purpose achieved or cannot be achieved, s 115 unfairly prejudicial, one quarter in value, s 101 rescue financing*
 
 **End point:** The judicial manager has the powers in s 99 and the First Schedule; his immediate steps are to take possession of records, secure premises, review operations and meet key employees. He cannot deal with property held on trust, or pay debts incurred before JM except as allowed by s 99(6). He must send creditors a statement of proposals for achieving the purposes within 90 days of the order (s 107). The order lasts 180 days unless discharged, extendable by the Court, or by creditors' approval (majority in number and value) without a court order (s 111(3)). He must apply for discharge if the purposes have been achieved or cannot be achieved (s 112). A creditor or member may seek relief if he manages the company in a way unfairly prejudicial to creditors or members generally, some of them, or a creditor holding at least a quarter in value of the debts (s 115). He may also apply for rescue financing priority (s 101, see [2-62](#ccp-1-2-62)).
@@ -1741,26 +1759,32 @@ A former JM whose remuneration was not approved may apply to the Court, which ma
 ### ccp-1-2-47 — Desire to prefer: test, presumption, defence
 *Keywords: desire to prefer, influenced by, not dominant intention, subjective state of mind, direct evidence or inference, one of the factors, presumption for connected persons s 225(5), Liquidators of Progen Engineering v Progen Holdings, burden on payee, DBS Bank v Tam Chee Chong, proper commercial consideration, genuine belief, Rabobank v Jurong Technologies, creditor pressure*
 
-**End point:** The test is not whether there was a dominant intention to prefer, but whether the company's decision was influenced by a desire to prefer the creditor — a subjective state of mind, shown by direct evidence or inferred from the circumstances; it need only be one of the factors, not the sole or decisive one (*DBS Bank v Tam Chee Chong* [2011] 4 SLR 948). A transaction actuated by a proper commercial consideration is not a preference, and a genuine belief in such a consideration may suffice even if objectively unsustainable. Where the preferred person is connected with the company, the desire to prefer is presumed (s 225(5)), and the payee bears the burden of rebutting it (*Progen Engineering v Progen Holdings* [2010] 4 SLR 1089). Creditor pressure does not necessarily negate the desire (*Rabobank v Jurong Technologies* [2011] 4 SLR 977).
+**End point:** The test is not whether there was a dominant intention to prefer, but whether the company's decision was influenced by a desire to prefer the creditor — a subjective state of mind, shown by direct evidence or inferred from the circumstances; it need only be one of the factors, not the sole or decisive one (*DBS Bank v Tam Chee Chong* [2011] 4 SLR 948). A transaction actuated by a proper commercial consideration is not a preference, and a genuine belief in such a consideration may suffice even if objectively unsustainable. Where the preferred person is connected with the company, the desire to prefer is presumed (s 225(5)), and the payee bears the burden of rebutting it (*Progen Engineering v Progen Holdings* [2010] 4 SLR 1089).
+
+(non-core) Creditor pressure does not necessarily negate the desire (*Rabobank v Jurong Technologies* [2011] 4 SLR 977).
 
 *Source note: INS4 s9–13; INS-CS1 p27–28; INS-SYL p9.*
 
 ### ccp-1-2-48 — Transaction at an undervalue (s 224)
 *Keywords: transaction at an undervalue, s 224 IRDA, s 361 bankruptcy, gift, no consideration, consideration significantly less in money or money's worth, consideration of marriage, 3 years, s 226(1)(a), connected person presumption of insolvency s 226(3), transaction includes unilateral payment Mercator v Velstra, mistaken payment not a transaction Velstra v Dexia, valuation at time Buildspeed, defence good faith business purposes reasonable grounds benefit s 224(4), Rothstar v Leow Quek Shiong*
 
-**End point:** A company enters into a transaction at an undervalue if it makes a gift or receives no consideration, or receives consideration significantly less in money or money's worth than the value it provides (s 224(3); for individuals also a transaction in consideration of marriage, s 361). The company must have been insolvent at the time or become so as a result; if the counterparty is connected, insolvency is presumed (s 226(3)). The look-back is 3 years before the commencement of the winding up or JM (s 226(1)(a); 3 years before the bankruptcy application, s 363). A "transaction" includes a unilateral payment or gift (*Mercator & Noordstar v Velstra*), but the company must have intended to transact with the recipient, so a mistaken payment is not one (*Velstra v Dexia Bank*); values are assessed as at the time of the transaction (*Buildspeed v Theme Corp*). Defence: no order if the company acted in good faith for the purposes of its business with reasonable grounds for believing the transaction would benefit it (s 224(4)). *Rothstar Group Ltd v Leow Quek Shiong* [2022] SGCA 25 (decided under the identical Bankruptcy Act provision) sets out how the value comparison works:
+**End point:** A company enters into a transaction at an undervalue if it makes a gift or receives no consideration, or receives consideration significantly less in money or money's worth than the value it provides (s 224(3); for individuals also a transaction in consideration of marriage, s 361). The company must have been insolvent at the time or become so as a result; if the counterparty is connected, insolvency is presumed (s 226(3)). The look-back is 3 years before the commencement of the winding up or JM (s 226(1)(a); 3 years before the bankruptcy application, s 363). A "transaction" includes a unilateral payment or gift (*Mercator & Noordstar v Velstra*); values are assessed as at the time of the transaction (*Buildspeed v Theme Corp*). Defence: no order if the company acted in good faith for the purposes of its business with reasonable grounds for believing the transaction would benefit it (s 224(4)). *Rothstar Group Ltd v Leow Quek Shiong* [2022] SGCA 25 (decided under the identical Bankruptcy Act provision) sets out how the value comparison works:
 - "consideration" has its contractual meaning; the "no consideration" limb asks only whether consideration exists, while the "significantly less" limb compares values;
 - the comparison is made from the insolvent grantor's side, so only value that actually accrues to the grantor counts (it need not be received directly), and the grantor's mere perception of value does not count;
 - both values are measured in money or money's worth, so they must be quantifiable in money, and abstract or speculative benefits need evidence.
 
 On the facts, a director and his company that granted a legal mortgage securing a third party's loan received nothing in money's worth, so the mortgage was a transaction at an undervalue. Such a transaction is not "void": the Court restores the position under its remedial power, and in *Rothstar* it discharged the mortgage with prospective effect. The good-faith business defence failed because there was no evidence of a business purpose or a benefit to the grantor.
 
+(non-core) The company must have intended to transact with the recipient, so a mistaken payment is not a transaction (*Velstra v Dexia Bank*).
+
 *Source note: INS4 s14–20; INS-CS1 p29–31; INS-SYL p9–10 (s 225 heading as listed; Rothstar essential); NIC-ANT p3–5 (Rothstar [2022] 2 SLR 158; [2022] SGCA 25 — on BA s 98(3), now IRDA ss 224/361); RL-Sec p8–9.*
 
 ### ccp-1-2-49 — Void dispositions after commencement (s 130; s 328)
 *Keywords: void disposition, s 130 IRDA, after commencement of winding up by court, unless court otherwise orders, validation, s 328 IRDA disposition by bankrupt after bankruptcy application, Cheo Sharon Andriesz v Official Assignee, consent judgment in divorce, bankruptcy search, QCD Sdn Bhd v Wah Nam Plastic, disposition excludes beneficial owner obtaining its property*
 
-**End point:** Any disposition of the company's property, transfer of shares or alteration in members' status after the commencement of a winding up by the Court (the application date) is void unless the Court orders otherwise (s 130). For individuals, dispositions by the bankrupt after the bankruptcy application are similarly restricted (s 328) — even a transfer under a consent order in divorce proceedings (*Cheo Sharon Andriesz v Official Assignee* [2013] 2 SLR 297), so litigants should do bankruptcy searches. "Disposition" does not include a beneficial owner obtaining its own property, or its proceeds, from the company when entitled to it (*QCD Sdn Bhd v Wah Nam Plastic* [1997] 1 SLR(R) 270).
+**End point:** Any disposition of the company's property, transfer of shares or alteration in members' status after the commencement of a winding up by the Court (the application date) is void unless the Court orders otherwise (s 130). For individuals, dispositions by the bankrupt after the bankruptcy application are similarly restricted (s 328). "Disposition" does not include a beneficial owner obtaining its own property, or its proceeds, from the company when entitled to it (*QCD Sdn Bhd v Wah Nam Plastic* [1997] 1 SLR(R) 270).
+
+(non-core) The s 328 restriction catches even a transfer under a consent order in divorce proceedings (*Cheo Sharon Andriesz v Official Assignee* [2013] 2 SLR 297), so litigants should do bankruptcy searches.
 
 *Source note: INS4 s21–23; INS-CS1 p32.*
 
@@ -1781,7 +1805,9 @@ On the facts, a director and his company that granted a legal mortgage securing 
 ### ccp-1-2-52 — Fraudulent trading (s 238)
 *Keywords: fraudulent trading, s 238 IRDA, intent to defraud creditors, fraudulent purpose, knowingly party, personal liability, winding up and judicial management, Tang Yoke Kheng v Lek Benedict, actual dishonesty, real moral blame*
 
-**End point:** If in a winding up or JM it appears that the company's business was carried on with intent to defraud creditors (of the company or any other person) or for any fraudulent purpose, the Court may declare any person who was knowingly a party to carrying it on in that manner personally liable for the company's debts (s 238). "Defraud" and "fraudulent purpose" connote actual dishonesty involving real moral blame by current notions of fair trading (*Tang Yoke Kheng v Lek Benedict* [2004] 4 SLR(R) 788).
+**End point:** If in a winding up or JM it appears that the company's business was carried on with intent to defraud creditors (of the company or any other person) or for any fraudulent purpose, the Court may declare any person who was knowingly a party to carrying it on in that manner personally liable for the company's debts (s 238).
+
+(non-core) "Defraud" and "fraudulent purpose" connote actual dishonesty involving real moral blame by current notions of fair trading (*Tang Yoke Kheng v Lek Benedict* [2004] 4 SLR(R) 788).
 
 *Source note: INS4 s4, s26–27; INS-SYL p10; Cyril-INS §4.3.*
 
@@ -1811,7 +1837,7 @@ On the facts, a director and his company that granted a legal mortgage securing 
 - **Explanatory statement: what must it contain?** → [2-57](#ccp-1-2-57)
 - **Why classify creditors? Secured v unsecured; related creditors** → common interest (SQ p21 Q8, key D) → [2-58](#ccp-1-2-58)
 - **What majority approves the scheme?** Majority in number + 75% in value present and voting, each class → [2-59](#ccp-1-2-59)
-- **One class voted against — cram down? Approval without a meeting (pre-pack)?** → [2-60](#ccp-1-2-60)
+- (non-core) **One class voted against — cram down? Approval without a meeting (pre-pack)?** → [2-60](#ccp-1-2-60)
 - **Court sanction: factors; binding on dissenters; third-party releases; lodgement** → [2-61](#ccp-1-2-61)
 - **Non-core (blue) scheme cases: stay before filing (Conchubar 2015); fairness (Conchubar 2017); pre-pack (DSG, Zipmex); binding on dissenters (Oriental Insurance, Eltraco); guarantees and third parties (Daewoo, Econ Piling)** → [2-74](#ccp-1-2-74)
 
@@ -1839,7 +1865,9 @@ On the facts, a director and his company that granted a legal mortgage securing 
 ### ccp-1-2-57 — Notice and explanatory statement (s 211 CA)
 *Keywords: notice of meeting, explanatory statement, s 211(1)(a) Companies Act, effect of scheme, material interests of directors, full and fair disclosure, advertised notice s 211(1)(b), proofs of debt, proxies, s 68 IRDA adjudication*
 
-**End point:** After leave, a notice of the meeting with an explanatory statement must be sent to creditors (and advertised notices must state where it can be obtained) (s 211(1) CA). The statement must explain the effect of the scheme, state any material interests of the directors (and how the scheme affects them differently from others), and give full and fair disclosure of the information reasonably necessary for creditors to decide how to vote. Proofs of debt are filed and adjudicated for voting (s 68 IRDA).
+**End point:** After leave, a notice of the meeting with an explanatory statement must be sent to creditors (and advertised notices must state where it can be obtained) (s 211(1) CA). The statement must explain the effect of the scheme, state any material interests of the directors (and how the scheme affects them differently from others), and give full and fair disclosure of the information reasonably necessary for creditors to decide how to vote.
+
+(non-core) Proofs of debt are filed and adjudicated for voting (s 68 IRDA).
 
 *Source note: INS5 s11; INS-CS1 p54, p57; INS-SYL p11.*
 
@@ -1857,7 +1885,7 @@ On the facts, a director and his company that granted a legal mortgage securing 
 
 *Source note: INS5 s6, s15; INS-CS1 p53, p57; INS-SYL p11.*
 
-### ccp-1-2-60 — Cram-down (s 70) and pre-pack schemes (s 71)
+### ccp-1-2-60 — Cram-down (s 70) and pre-pack schemes (s 71) (non-core)
 *Keywords: cram down, s 70 IRDA, dissenting class, at least one approving class, majority in number and three-quarters in value overall, no unfair discrimination between classes, fair and equitable to each dissenting class, pre-packaged scheme, pre-pack, s 71 IRDA, approval without meeting, would have been approved had meeting been summoned, re-vote s 69*
 
 **End point:** The Court may sanction a scheme despite a dissenting class ("cram-down", s 70) if: at least one class approved it; the creditors meant to be bound, taken as a whole, approved it by a majority in number and three-quarters in value; it does not discriminate unfairly between two or more classes; and it is fair and equitable to each dissenting class. Under s 71 the Court may approve a scheme without any creditors' meeting (a "pre-pack") if it is satisfied the conditions for approval would have been met had a meeting been summoned.
@@ -1867,7 +1895,9 @@ On the facts, a director and his company that granted a legal mortgage securing 
 ### ccp-1-2-61 — Court sanction; effect on creditors and third parties
 *Keywords: court approval of scheme, s 210(4), statutory provisions complied with, fairly representative, no coercion of minority, intelligent and honest man of business would reasonably approve, Wah Yuen Electrical, Re Econ Corp, Re Horizon Knowledge Solutions, transparency, binding on dissenting creditors, Oriental Insurance v Reliance National, third-party releases, Daewoo v CEL Tractors, Pathfinder, lodgement with Registrar s 210(5), effective, termination events*
 
-**End point:** Before sanctioning, the Court must be satisfied that (1) the statutory provisions have been complied with; (2) those who attended were fairly representative of the class and the majority did not coerce the minority; and (3) the scheme is one an intelligent and honest man of business, a member of the class acting in his own interest, would reasonably approve. It retains a discretion despite the vote, and will refuse sanction for lack of transparency (e.g. *Wah Yuen Electrical v Singapore Cables* [2003] 3 SLR(R) 629; *Re Econ Corp*; *Re Horizon Knowledge Solutions*). Once sanctioned, the scheme binds all creditors of the classes, including dissenters (*Oriental Insurance v Reliance National Asia Re* [2008] 3 SLR(R) 121), and may include terms affecting third parties' rights (*Daewoo v CEL Tractors*; *Pathfinder*). The order takes effect when a copy is lodged with the Registrar (or from an earlier date the Court specifies) (s 210(5)). The scheme document sets its own termination events.
+**End point:** Before sanctioning, the Court must be satisfied that (1) the statutory provisions have been complied with; (2) those who attended were fairly representative of the class and the majority did not coerce the minority; and (3) the scheme is one an intelligent and honest man of business, a member of the class acting in his own interest, would reasonably approve. A sanctioned scheme may include terms affecting third parties' rights (*Pathfinder*). The order takes effect when a copy is lodged with the Registrar (or from an earlier date the Court specifies) (s 210(5)). The scheme document sets its own termination events.
+
+(non-core) The Court retains a discretion despite the vote, and will refuse sanction for lack of transparency (e.g. *Wah Yuen Electrical v Singapore Cables* [2003] 3 SLR(R) 629; *Re Econ Corp*; *Re Horizon Knowledge Solutions*). Once sanctioned, the scheme binds all creditors of the classes, including dissenters (*Oriental Insurance v Reliance National Asia Re* [2008] 3 SLR(R) 121); third parties' rights may be affected (*Daewoo v CEL Tractors*).
 
 *Source note: INS5 s18–22; INS-CS1 p58–59; INS-SYL p12.*
 
@@ -1974,7 +2004,9 @@ On the facts, a director and his company that granted a legal mortgage securing 
 ### ccp-1-2-68 — Foreign companies using Singapore schemes and judicial management
 *Keywords: Model Law does not restructure debts, foreign company scheme of arrangement Singapore, liable to be wound up, s 63(3) IRDA, s 210(11) CA, judicial management foreign company, s 88 definition company, Deutsche Bank v Asia Pulp & Paper, control of foreign subsidiaries*
 
-**End point:** The Model Law does not itself restructure a company's debts; a foreign company must start a Singapore scheme or JM to do so. It can do either only if it is liable to be wound up in Singapore, i.e. has a substantial connection (s 63(3) IRDA; s 210(11) CA; s 88 IRDA "company"). The Court may weigh other factors too: in *Deutsche Bank v Asia Pulp & Paper* [2003] 2 SLR(R) 320 a JM application was dismissed partly because it was uncertain the judicial managers could control key foreign subsidiaries.
+**End point:** The Model Law does not itself restructure a company's debts; a foreign company must start a Singapore scheme or JM to do so. It can do either only if it is liable to be wound up in Singapore, i.e. has a substantial connection (s 63(3) IRDA; s 210(11) CA; s 88 IRDA "company").
+
+(non-core) The Court may weigh other factors too: in *Deutsche Bank v Asia Pulp & Paper* [2003] 2 SLR(R) 320 a JM application was dismissed partly because it was uncertain the judicial managers could control key foreign subsidiaries.
 
 *Source note: INS6 s15–18; INS-SYL p8.*
 

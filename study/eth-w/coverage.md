@@ -138,6 +138,6 @@ and 6 (QB-23, QB-42), which test II.24 and III.9, do not appear there.
 | VII.5 | Contingency fees, r 18, LPA s 107 | QB-6, QB-25, QB-29, QB-32, QB-35 | eth-w-0-33 |
 | VII.6 | Fee-sharing with unauthorised persons; debt collectors, r 19, PD 5.4.1 | QB-21 | eth-w-0-34 |
 
-## Not examinable (SYL p4, p7, p10, p13)
+## Not examinable (SYL p4, p7, p10, p13) (non-core)
 r 15A–15B family proceedings; r 18A conditional fees; r 49A–49B third-party funding;
 r 35–36 practice management and trainees.

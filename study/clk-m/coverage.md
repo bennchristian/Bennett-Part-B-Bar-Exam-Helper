@@ -80,7 +80,7 @@ failure).
 | 0.III.4 | Accuracy obligation | — | clk-m-0-24 |
 | 0.III.5 | Retention limitation | — | clk-m-0-25 |
 | 0.III.6 | Transfer limitation | — | clk-m-0-26 |
-| 0.III.7 | Do Not Call (non-core) | — | clk-m-0-27 |
+| 0.III.7 | Do Not Call | — | clk-m-0-27 |
 
 ### 0.IV Individual rights and private action
 
@@ -108,9 +108,9 @@ failure).
 | 0.V.8 | Part 10 offences and penalties (ss 51, 54-56) | — | clk-m-0-78 |
 | 0.V.9 | Corporate officers and employer liability (ss 52, 52A, 53) | — | clk-m-0-79 |
 | 0.V.10 | Re-identification defence: Eleventh Schedule specified purposes | — | clk-m-0-80 |
-| 0.V.11 | PDPC Guide on Active Enforcement (optional) | — | clk-m-0-81 |
-| 0.V.12 | Re Spize Concepts [2019] SGPDPC 22 (optional) | — | clk-m-0-82 |
-| 0.V.13 | Re RedMart [2023] SGPDPC 1 (optional) | — | clk-m-0-83 |
+| 0.V.11 | PDPC Guide on Active Enforcement (non-core) | — | clk-m-0-81 |
+| 0.V.12 | Re Spize Concepts [2019] SGPDPC 22 (non-core) | — | clk-m-0-82 |
+| 0.V.13 | Re RedMart [2023] SGPDPC 1 (non-core) | — | clk-m-0-83 |
 
 ### 0.VI Protection obligation and data breach notification
 
@@ -122,9 +122,9 @@ failure).
 | 0.VI.4 | Assessing a suspected breach | — | clk-m-0-43 |
 | 0.VI.5 | Notifying the PDPC — 3 calendar days | — | clk-m-0-44 |
 | 0.VI.6 | Notifying affected individuals | — | clk-m-0-45 |
-| 0.VI.7 | Singtel, Case DP-2102-B7878: no breach (optional) | — | clk-m-0-84 |
-| 0.VI.8 | Re Marina Bay Sands [2025] SGPDPC 6 (optional) | — | clk-m-0-85 |
-| 0.VI.9 | PDPC Guide on Managing and Notifying Data Breaches (optional) | — | clk-m-0-86 |
+| 0.VI.7 | Singtel, Case DP-2102-B7878: no breach (non-core) | — | clk-m-0-84 |
+| 0.VI.8 | Re Marina Bay Sands [2025] SGPDPC 6 (non-core) | — | clk-m-0-85 |
+| 0.VI.9 | PDPC Guide on Managing and Notifying Data Breaches (non-core) | — | clk-m-0-86 |
 
 ### 0.VII Cybersecurity Act — critical information infrastructure
 
@@ -144,8 +144,8 @@ failure).
 | 0.VII.12 | What is a "computer" and a "computer system" (CYSA s 2) | — | clk-m-0-72 |
 | 0.VII.13 | Emergency measures, technical experts and ID cards (ss 21-23) | — | clk-m-0-87 |
 | 0.VII.14 | Essential services (First Schedule) | — | clk-m-0-88 |
-| 0.VII.15 | The Singapore Cybersecurity Strategy 2021 (optional) | — | clk-m-0-89 |
-| 0.VII.16 | Singapore Cyber Landscape 2021 (optional) | — | clk-m-0-90 |
+| 0.VII.15 | The Singapore Cybersecurity Strategy 2021 (non-core) | — | clk-m-0-89 |
+| 0.VII.16 | Singapore Cyber Landscape 2021 (non-core) | — | clk-m-0-90 |
 
 ### 0.VIII POHA — offences and civil remedies
 
@@ -158,7 +158,7 @@ failure).
 | 0.VIII.5 | Unlawful stalking (s 7) | — | clk-m-0-59 |
 | 0.VIII.6 | Statutory tort and abolition of the common-law tort | — | clk-m-0-60 |
 | 0.VIII.7 | Protection orders | — | clk-m-0-61 |
-| 0.VIII.8 | Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95 (optional) | — | clk-m-0-91 |
+| 0.VIII.8 | Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95 (non-core) | — | clk-m-0-91 |
 | 0.VIII.9 | POHA (Exempt Class of Persons) Order 2014 (non-core) | — | clk-m-0-92 |
 
 ### 0.IX False statements — POHA orders and POFMA
@@ -185,9 +185,9 @@ failure).
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.X.1 | PDPC Model AI Governance Framework | — | clk-m-0-73 |
-| 0.X.2 | Application of the PDPA to AI systems | — | clk-m-0-74 |
-| 0.X.3 | AI ethics and data governance | — | clk-m-0-75 |
+| 0.X.1 | PDPC Model AI Governance Framework (non-core) | — | clk-m-0-73 |
+| 0.X.2 | Application of the PDPA to AI systems (non-core) | — | clk-m-0-74 |
+| 0.X.3 | AI ethics and data governance (non-core) | — | clk-m-0-75 |
 
 Non-Core Topic: the learning plan marks Non-Core Knowledge in blue, and candidates can pass on the Core Knowledge alone [DP-Plan p1]. This topic is listed only "in brief" [DP-Plan p4], and the library has no slides or Contact Session II deck for it; Cyril's and Nic's notes only name it. Bennett left it uncovered on 4 Nov and asked for it to be covered on 18 Nov. The end points use the PDPC/IMDA Model AI Governance Framework (2nd ed, 21 Jan 2020) and the PDPC Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems (1 Mar 2024), both read on pdpc.gov.sg on 18 Nov 2026. Swap in the course's own source if a 2 Nov deck turns up.
 

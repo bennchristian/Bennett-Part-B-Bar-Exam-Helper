@@ -696,7 +696,7 @@ D. An offence carrying the general penalty in s 56 only.
 **Answer: B.** Destroying or concealing a record with intent to evade an access or correction request is an offence (s 51(3)(a)); a non-individual faces up to $50,000 (s 51(4)(b)). A: it is a crime as well as a breach. C: Part 9B covers individuals' unauthorised disclosure, use and re-identification. D: s 56 applies only where no penalty is stated, and s 51(4) states one.
 *Cite: PDPA p78-80 (s 51)*
 
-**Q0-105** · `0.V.11` · New (not from a past paper; outside the library) · `clk-m-0-81`
+**Q0-105** · `0.V.11` · New (not from a past paper; outside the library) · `clk-m-0-81` · non-core
 
 Under the PDPC's Guide on Active Enforcement, what must an organisation do to use the expedited decision procedure?
 
@@ -708,7 +708,7 @@ D. Hold IMDA Data Protection Trustmark certification.
 **Answer: B.** The EDP requires an early, upfront admission of liability, the facts of the incident, and written confirmation of willingness to comply; the admission is a favourable factor on penalty except for repeat offenders. A: that describes a voluntary undertaking, a different outcome. C: harm affects the penalty, not eligibility. D: accountable practices such as certification are relevant to a voluntary undertaking, not the EDP.
 *Cite: PDPC, Guide on Active Enforcement (rev 1 Oct 2022) p18-19, p23-24 (outside the library)*
 
-**Q0-106** · `0.V.12` · New (not from a past paper; outside the library) · `clk-m-0-82`
+**Q0-106** · `0.V.12` · New (not from a past paper; outside the library) · `clk-m-0-82` · non-core
 
 In Re Spize Concepts [2019] SGPDPC 22, the organisation used a US-based vendor to host its online ordering system. What did the Commissioner hold about that?
 
@@ -720,7 +720,7 @@ D. There was no breach because the vendor had no Singapore presence.
 **Answer: B.** Sending data to an overseas data intermediary is a transfer; Spize had to ensure comparable protection or rely on a documented deeming provision, and its failure breached s 26 ([25]-[27]). It also breached ss 11(3), 12 and 24, and was fined $20,000. A, C, D: contrary to the decision.
 *Cite: Re Spize Concepts Pte Ltd [2019] SGPDPC 22 at [25]-[27], [29]-[30] (outside the library)*
 
-**Q0-107** · `0.V.13` · New (not from a past paper; outside the library) · `clk-m-0-83`
+**Q0-107** · `0.V.13` · New (not from a past paper; outside the library) · `clk-m-0-83` · non-core
 
 In Re RedMart [2023] SGPDPC 1, RedMart photographed delivery suppliers' NRICs at its warehouses for food safety. Which statement is CORRECT?
 
@@ -842,7 +842,7 @@ D. Before the breach, the data was protected by technology that makes significan
 **Answer: D.** Individuals need not be told if remedial action or prior technological protection makes harm unlikely, if the PDPC or a law-enforcement agency directs otherwise, or if the PDPC waives it. A: individuals are notified on or after notifying the PDPC. B and C: neither is an exception.
 *Cite: PDPA p36-37 (s 26D(2), (5)-(7)); DP-2 p49-50. Conflict: Nic-DP p6 says "concurrently"; the Act says on or after.*
 
-**Q0-108** · `0.VI.7` · New (not from a past paper; outside the library) · `clk-m-0-84`
+**Q0-108** · `0.VI.7` · New (not from a past paper; outside the library) · `clk-m-0-84` · non-core
 
 Hackers exploited a zero-day vulnerability in a third-party file transfer appliance that Singtel licensed; only the vendor had the source code, and Singtel patched within five days of each update. What did the PDPC decide?
 
@@ -854,7 +854,7 @@ D. Singtel was liable as a data intermediary.
 **Answer: B.** Singtel had no control or visibility of the vulnerability and patched promptly, so it met s 24; no enforcement action was taken (paras 4-7). A: s 24 requires reasonable arrangements, not perfect security. C and D: not in issue.
 *Cite: PDPC Case DP-2102-B7878, Singapore Telecommunications Ltd, summary paras 4-7 (outside the library)*
 
-**Q0-109** · `0.VI.8` · New (not from a past paper; outside the library) · `clk-m-0-85`
+**Q0-109** · `0.VI.8` · New (not from a past paper; outside the library) · `clk-m-0-85` · non-core
 
 In Re Marina Bay Sands [2025] SGPDPC 6, MBS argued its breach was not "negligent" because it could not have known its conduct would necessarily lead to the data leak. What did the Commissioner hold?
 
@@ -866,7 +866,7 @@ D. A financial penalty requires an intentional breach.
 **Answer: C.** The Commissioner rejected MBS's test as conflating negligence with recklessness; the question is what risks were reasonably foreseeable and what arrangements a reasonable organisation would have had ([44]-[47]). MBS was fined $315,000. A and B: rejected. D: s 48J covers intentional or negligent breaches.
 *Cite: Re Marina Bay Sands Pte Ltd [2025] SGPDPC 6 at [44]-[47], [120] (outside the library)*
 
-**Q0-110** · `0.VI.9` · New (not from a past paper; outside the library) · `clk-m-0-86`
+**Q0-110** · `0.VI.9` · New (not from a past paper; outside the library) · `clk-m-0-86` · non-core
 
 Under the PDPC's Guide on Managing and Notifying Data Breaches, which is CORRECT?
 
@@ -1132,7 +1132,7 @@ D. Online food delivery services.
 **Answer: D.** The First Schedule lists 46 services in 11 sectors; acute hospital care (healthcare), bunker supply (maritime) and newspaper publication (media) are all listed, but food delivery is not.
 *Cite: SSO-CYSA First Sch; Cybersecurity Act 2018 (SSO current) p118-121*
 
-**Q0-112** · `0.VII.15` · New (not from a past paper; outside the library) · `clk-m-0-89`
+**Q0-112** · `0.VII.15` · New (not from a past paper; outside the library) · `clk-m-0-89` · non-core
 
 Which is one of the three strategic pillars of the Singapore Cybersecurity Strategy 2021?
 
@@ -1144,7 +1144,7 @@ D. Strengthen capabilities for AI and quantum.
 **Answer: B.** The pillars are build resilient infrastructure, enable a safer cyberspace, and enhance international cyber cooperation. A and C: these are the two foundational enablers. D: that is a pillar of the later 2026 strategy.
 *Cite: CSA, The Singapore Cybersecurity Strategy 2021 p1-3 (outside the library)*
 
-**Q0-113** · `0.VII.16` · New (not from a past paper; outside the library) · `clk-m-0-90`
+**Q0-113** · `0.VII.16` · New (not from a past paper; outside the library) · `clk-m-0-90` · non-core
 
 According to CSA's Singapore Cyber Landscape 2021, how did ransomware cases reported to SingCERT change between 2020 and 2021?
 
@@ -1242,7 +1242,7 @@ D. That the respondent has been convicted of an offence.
 **Answer: D.** A, B and C are the requirements; a conviction is not required (the block notes a deeming rule where there is a conviction or voluntarily causing hurt, but a conviction is not a precondition). Since 29 Jun 2026 an order may also require the respondent to stop publishing an offending communication (s 12(2B)(b)), but none lies against passive network or search providers.
 *Cite: SSO-POHA s 12; POHA p24-26 (s 12); DP-3 p17, p24*
 
-**Q0-114** · `0.VIII.8` · New (not from a past paper; outside the library) · `clk-m-0-91`
+**Q0-114** · `0.VIII.8` · New (not from a past paper; outside the library) · `clk-m-0-91` · non-core
 
 A harasser deletes his posts after being served with an application for a protection order. Following Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95, which statement is CORRECT?
 
@@ -1254,7 +1254,7 @@ D. Deleting the posts is a complete defence.
 **Answer: C.** The s 12(2) requirements are cumulative, there is no presumption once a contravention is shown ([26], [49]), conduct during the proceedings is relevant ([56]-[57]), and insincere de-escalation gets less weight ([61]). A and B: rejected. D: no such defence.
 *Cite: Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95 at [26], [49], [56]-[61] (outside the library)*
 
-**Q0-115** · `0.VIII.9` · New (not from a past paper; non-core) · `clk-m-0-92`
+**Q0-115** · `0.VIII.9` · New (not from a past paper) · `clk-m-0-92` · non-core
 
 A search engine automatically displays, in its results index, a link to a harassing post. The victim applies for a protection order against the search engine. Which is CORRECT?
 
@@ -1388,7 +1388,7 @@ D. Q must show, on a balance of probabilities, a false statement of fact about Q
 **Answer: D.** The respondent need not know it is false, and orders may issue even if it was amended or taken down. A and B: neither is a bar. C: the standard is a balance of probabilities.
 *Cite: SSO-POHA ss 15, 15A(2); POHA p37-38; SampleQs p89 Q3, key p130*
 
-**Q0-94** · `0.IX.7` · New · `clk-m-0-68`
+**Q0-94** · `0.IX.7` · New · `clk-m-0-68` · non-core
 
 A Minister issues a correction direction to a publisher over a false statement. Which is MOST ACCURATE?
 
@@ -1412,7 +1412,7 @@ D. A disabling order (s 15C).
 **Answer: B.** Section 15CB lets the court order the administrator of an online location (including a chat group) to publish a correction notice; s 15CA instead stops publication. A: that is stopping, not correcting. C and D: these are against internet intermediaries, and an administrator does not include an intermediary. The usual s 15 requirements apply.
 *Cite: SSO-POHA ss 2, 15, 15CA, 15CB*
 
-**Q0-116** · `0.IX.9` · New (not from a past paper; non-core) · `clk-m-0-93`
+**Q0-116** · `0.IX.9` · New (not from a past paper) · `clk-m-0-93` · non-core
 
 Under the POHA (Prescribed Internet Intermediaries and Others) Regulations 2020, for which order is WeChat a prescribed internet intermediary?
 
@@ -1424,7 +1424,7 @@ D. All the POHA false-statement orders.
 **Answer: B.** WeChat and YouTube are listed in regs 2 and 3 only. For s 15E (reg 4(4)) the intermediaries are Facebook, Instagram, Twitter, HardwareZone, Google Search and Baidu.
 *Cite: POHA (Prescribed Internet Intermediaries and Others) Regulations 2020 regs 2-4*
 
-**Q0-117** · `0.IX.10` · New (not from a past paper; non-core) · `clk-m-0-94`
+**Q0-117** · `0.IX.10` · New (not from a past paper) · `clk-m-0-94` · non-core
 
 Under POFMA, who issues a Correction Direction, and on what conditions?
 
@@ -1436,7 +1436,7 @@ D. IMDA, only if the communicator knew the statement was false.
 **Answer: B.** Part 3 Directions issue on a Minister's instruction if (a) a false statement of fact has been or is being communicated in Singapore and (b) it is in the public interest, even if the statement has been amended or removed (s 10). A: court orders are POHA. D: knowledge is an element of the s 7 offence, not a condition for a direction.
 *Cite: POFMA p18 (s 10), p13 (s 7)*
 
-**Q0-118** · `0.IX.11` · New (not from a past paper; non-core) · `clk-m-0-95`
+**Q0-118** · `0.IX.11` · New (not from a past paper) · `clk-m-0-95` · non-core
 
 Under POFMA, which direction requires an internet intermediary to send a correction notice to all its Singapore users who access the false material?
 
@@ -1448,7 +1448,7 @@ D. Account Restriction Direction.
 **Answer: B.** A Targeted Correction Direction (s 21) goes to the intermediary to notify Singapore users who access the material. A: a Part 3 direction to the communicator. C: disables access (s 22). D: restricts specified inauthentic accounts (s 40).
 *Cite: POFMA p25-28 (ss 20-22)*
 
-**Q0-119** · `0.IX.12` · New (not from a past paper; non-core) · `clk-m-0-96`
+**Q0-119** · `0.IX.12` · New (not from a past paper) · `clk-m-0-96` · non-core
 
 When may the Minister declare an online location under POFMA s 32?
 
@@ -1460,7 +1460,7 @@ D. Only with a court order.
 **Answer: B.** Those are the s 32(1) conditions; a Declaration lasts at most 2 years (s 32(3)(d)). A, C, D: not the test.
 *Cite: POFMA p36 (s 32)*
 
-**Q0-120** · `0.IX.13` · New (not from a past paper; non-core) · `clk-m-0-97`
+**Q0-120** · `0.IX.13` · New (not from a past paper) · `clk-m-0-97` · non-core
 
 Under the POFMA Code of Practice for Giving Prominence to Credible Online Sources of Information, what must prescribed internet intermediaries do?
 
@@ -1472,7 +1472,7 @@ D. Pay a levy to IMDA.
 **Answer: B.** That is para 5 (due diligence) and para 6 (annual report) of the Prominence Code, issued under s 48. A, C, D: not required by the Code.
 *Cite: POFMA p55 (s 48); Prominence Code paras 4-6*
 
-**Q0-121** · `0.IX.14` · New (not from a past paper; non-core) · `clk-m-0-98`
+**Q0-121** · `0.IX.14` · New (not from a past paper) · `clk-m-0-98` · non-core
 
 Under the POFMA Regulations 2019, which must a Part 3 or Part 4 Direction contain?
 
@@ -1484,7 +1484,7 @@ D. A court's endorsement.
 **Answer: B.** Regulation 6 also requires the email address and process for applying to the Minister to vary or cancel the direction. A, C, D: not required.
 *Cite: POFMA Regulations 2019 reg 6*
 
-**Q0-122** · `0.IX.15` · New (not from a past paper; non-core) · `clk-m-0-99`
+**Q0-122** · `0.IX.15` · New (not from a past paper) · `clk-m-0-99` · non-core
 
 Under the Online Safety (Relief and Accountability) Act 2025, which statement is CORRECT?
 
@@ -1498,7 +1498,7 @@ D. The Act is still a Bill and has no effect.
 
 ### 0.X AI regulation
 
-**Q0-96** · `0.X.2` · New (not from a past paper; non-core, outside course materials) · `clk-m-0-74`
+**Q0-96** · `0.X.2` · New (not from a past paper; outside course materials) · `clk-m-0-74` · non-core
 
 R, a Singapore online retailer, collected its customers' purchase histories with consent to fulfil their orders. R now wants to use those histories to train an in-house AI engine that recommends products to the same customers. R does not want to seek fresh consent. Under the PDPC's Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems (1 Mar 2024), which statement is MOST ACCURATE?
 
@@ -1510,7 +1510,7 @@ D. R may rely on the legitimate interests exception without any assessment, beca
 **Answer: A.** Personalising and recommending products to existing customers is a business improvement purpose (First Sch Pt 5; Guidelines paras 5.1, 5.4). The two conditions are that identifiable data is needed and that a reasonable person would consider the use appropriate (para 5.2). B: the Research Exception is for R&D with no product roadmap; a recommendation engine for R's own product fits Business Improvement (paras 4.2, 6.1). C: the PDPA applies to collecting and using personal data to develop, test and monitor AI systems, as well as to deploy them (para 2.1). D: the Guidelines are not legally binding (para 2.2). Legitimate interests always needs an assessment that the interests outweigh any adverse effect (para 9.9; clk-m-0-17).
 *Cite: PDPC, Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems (1 Mar 2024) paras 2.1-2.2, 4.2, 5.1-5.4, 6.1, 9.9 (outside the library); PDPA p103-105 (First Sch Pt 5)*
 
-**Q0-97** · `0.X.1` · New (not from a past paper; non-core, outside course materials) · `clk-m-0-73`
+**Q0-97** · `0.X.1` · New (not from a past paper; outside course materials) · `clk-m-0-73` · non-core
 
 A hospital uses an AI tool to suggest diagnoses, but a doctor always makes the final decision. Under the PDPC/IMDA Model AI Governance Framework (2nd ed), which statement is MOST ACCURATE?
 
@@ -1522,7 +1522,7 @@ D. The Framework does not apply, because it covers only personal data.
 **Answer: B.** Human-in-the-loop means the human keeps full control and the AI only recommends, as with a doctor using AI for diagnosis (para 3.14(a)). The Framework is voluntary (paras 2.2-2.3), and its probability-severity matrix guides the choice of approach (paras 3.15-3.17). A: human-over-the-loop is a supervisory role with the ability to take over, and nothing is mandatory. C: out-of-the-loop means no human oversight or override. D: the Framework is algorithm-, technology- and sector-agnostic and is not limited to personal data (para 1.1).
 *Cite: PDPC/IMDA, Model AI Governance Framework (2nd ed, 21 Jan 2020) paras 1.1, 2.2-2.3, 3.14-3.17 (outside the library)*
 
-**Q0-98** · `0.X.3` · New (not from a past paper; non-core, outside course materials) · `clk-m-0-75`
+**Q0-98** · `0.X.3` · New (not from a past paper; outside course materials) · `clk-m-0-75` · non-core
 
 An organisation cannot explain how its deep-learning credit model reaches individual decisions. Under the PDPC/IMDA Model AI Governance Framework, what may it document instead?
 
@@ -3801,7 +3801,7 @@ Every Sub-point in `coverage.md` with an end-point ID, and the questions that te
 | 0.III.4 | Accuracy obligation | Q0-29 |
 | 0.III.5 | Retention limitation | Q0-30 |
 | 0.III.6 | Transfer limitation | Q0-31 |
-| 0.III.7 | Do Not Call (non-core) | Q0-32 |
+| 0.III.7 | Do Not Call | Q0-32 |
 | 0.IV.1 | Access requests — duty and timing | Q0-33 |
 | 0.IV.2 | Access requests — refusal grounds | Q0-34 |
 | 0.IV.3 | Correction requests | Q0-35 |
@@ -3819,18 +3819,18 @@ Every Sub-point in `coverage.md` with an end-point ID, and the questions that te
 | 0.V.8 | Part 10 offences and penalties (ss 51, 54-56) | Q0-104 |
 | 0.V.9 | Corporate officers and employer liability (ss 52, 52A, 53) | Q0-99 |
 | 0.V.10 | Re-identification defence: Eleventh Schedule specified purposes | Q0-101 |
-| 0.V.11 | PDPC Guide on Active Enforcement (optional) | Q0-105 |
-| 0.V.12 | Re Spize Concepts [2019] SGPDPC 22 (optional) | Q0-106 |
-| 0.V.13 | Re RedMart [2023] SGPDPC 1 (optional) | Q0-107 |
+| 0.V.11 | PDPC Guide on Active Enforcement (non-core) | Q0-105 |
+| 0.V.12 | Re Spize Concepts [2019] SGPDPC 22 (non-core) | Q0-106 |
+| 0.V.13 | Re RedMart [2023] SGPDPC 1 (non-core) | Q0-107 |
 | 0.VI.1 | The Protection Obligation | Q0-49, Q0-50, Q0-51 |
 | 0.VI.2 | Breach within the organisation | Q0-52 |
 | 0.VI.3 | When a breach is notifiable | Q0-53 |
 | 0.VI.4 | Assessing a suspected breach | Q0-54, Q0-55 |
 | 0.VI.5 | Notifying the PDPC — 3 calendar days | Q0-56 |
 | 0.VI.6 | Notifying affected individuals | Q0-57 |
-| 0.VI.7 | Singtel, Case DP-2102-B7878: no breach (optional) | Q0-108 |
-| 0.VI.8 | Re Marina Bay Sands [2025] SGPDPC 6 (optional) | Q0-109 |
-| 0.VI.9 | PDPC Guide on Managing and Notifying Data Breaches (optional) | Q0-110 |
+| 0.VI.7 | Singtel, Case DP-2102-B7878: no breach (non-core) | Q0-108 |
+| 0.VI.8 | Re Marina Bay Sands [2025] SGPDPC 6 (non-core) | Q0-109 |
+| 0.VI.9 | PDPC Guide on Managing and Notifying Data Breaches (non-core) | Q0-110 |
 | 0.VII.1 | Designation of CII | Q0-58, Q0-59 |
 | 0.VII.2 | Reporting changes — 30 days and 7 days | Q0-60 |
 | 0.VII.3 | Reporting cybersecurity incidents | Q0-61 |
@@ -3845,8 +3845,8 @@ Every Sub-point in `coverage.md` with an end-point ID, and the questions that te
 | 0.VII.12 | What is a "computer" and a "computer system" (CYSA s 2) | Q0-75, Q0-76 |
 | 0.VII.13 | Emergency measures, technical experts and ID cards (ss 21-23) | Q0-100 |
 | 0.VII.14 | Essential services (First Schedule) | Q0-111 |
-| 0.VII.15 | The Singapore Cybersecurity Strategy 2021 (optional) | Q0-112 |
-| 0.VII.16 | Singapore Cyber Landscape 2021 (optional) | Q0-113 |
+| 0.VII.15 | The Singapore Cybersecurity Strategy 2021 (non-core) | Q0-112 |
+| 0.VII.16 | Singapore Cyber Landscape 2021 (non-core) | Q0-113 |
 | 0.VIII.1 | Intentionally causing harassment, alarm or distress (s 3) | Q0-77 |
 | 0.VIII.2 | Harassment likely to be caused (s 4) — fine only | Q0-78 |
 | 0.VIII.3 | Fear or provocation of violence (s 5) | Q0-79 |
@@ -3854,7 +3854,7 @@ Every Sub-point in `coverage.md` with an end-point ID, and the questions that te
 | 0.VIII.5 | Unlawful stalking (s 7) | Q0-81 |
 | 0.VIII.6 | Statutory tort and abolition of the common-law tort | Q0-82 |
 | 0.VIII.7 | Protection orders | Q0-83 |
-| 0.VIII.8 | Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95 (optional) | Q0-114 |
+| 0.VIII.8 | Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95 (non-core) | Q0-114 |
 | 0.VIII.9 | POHA (Exempt Class of Persons) Order 2014 (non-core) | Q0-115 |
 | 0.IX.1 | Stop publication order (s 15A) | Q0-84 |
 | 0.IX.2 | Correction order (s 15B) | Q0-85, Q0-86 |
@@ -3871,9 +3871,9 @@ Every Sub-point in `coverage.md` with an end-point ID, and the questions that te
 | 0.IX.13 | POFMA codes of practice and the Prominence Code (s 48) (non-core) | Q0-120 |
 | 0.IX.14 | POFMA Regulations 2019, regs 3-8 (non-core) | Q0-121 |
 | 0.IX.15 | Online Safety (Relief and Accountability) Act 2025 (non-core) | Q0-122 |
-| 0.X.1 | PDPC Model AI Governance Framework | Q0-97 |
-| 0.X.2 | Application of the PDPA to AI systems | Q0-96 |
-| 0.X.3 | AI ethics and data governance | Q0-98 |
+| 0.X.1 | PDPC Model AI Governance Framework (non-core) | Q0-97 |
+| 0.X.2 | Application of the PDPA to AI systems (non-core) | Q0-96 |
+| 0.X.3 | AI ethics and data governance (non-core) | Q0-98 |
 | 1.I.1 | The Big Question | Q1-1 |
 | 1.I.2 | Easterbrook — the Law of the Horse | Q1-2, Q1-3 |
 | 1.I.3 | Lessig — the four constraints; code versus law | Q1-4, Q1-5, Q1-6 |

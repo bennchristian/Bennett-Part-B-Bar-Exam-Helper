@@ -4500,7 +4500,7 @@ p22; Wee Shuo Woon L1 p28; BOI v BOJ at [3]–[4] L4 p8.*
 Question: `3. PYP/2025 PYP/EPR 2025 Paper.pdf` p4–5. Marks: 2.1 25, 2.2 25. No official answer
 is held. Pre-writes used: 0-26, 0-5, 0-38, 0-3, 0-4, 0-18, 0-53, 0-45, 0-17, 0-35.
 
-*Note.* A's and N's appeal is in matrimonial proceedings. Rules 15A–15B PCR (family
+(non-core) *Note.* A's and N's appeal is in matrimonial proceedings. Rules 15A–15B PCR (family
 proceedings) apply to it but are non-examinable, so they are not relied on.
 
 ### 2.1 S's conduct at paragraphs 3–4 (25 marks)

@@ -128,12 +128,12 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.I.1 | Succession planning tools | — | pcp-m-0-1 |
+| 0.I.1 | Succession planning tools (non-core) | — | pcp-m-0-1 |
 | 0.I.2 | What a will can and cannot dispose of | — | pcp-m-0-2 |
 | 0.I.3 | Joint tenancy: survivorship, severance; legal v beneficial interest (*Chan Yuen Lan*; *Ong Chai Soon*) | — | pcp-m-0-3 |
 | 0.I.4 | Joint bank accounts | — | pcp-m-0-4 |
 | 0.I.5 | CPF monies: nomination only | — | pcp-m-0-5 |
-| 0.I.6 | Insurance nominations and payment without grant | — | pcp-m-0-6 |
+| 0.I.6 | Insurance nominations and payment without grant (non-core) | — | pcp-m-0-6 |
 | 0.I.7 | Landed property, HDB flats and mortgaged property | — | pcp-m-0-7 |
 
 ### 0.II Wills: who can make one, formalities, witnesses, capacity
@@ -141,8 +141,8 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
 | 0.II.1 | What a will is; ambulatory nature | — | pcp-m-0-8 |
-| 0.II.2 | Mutual wills, mirror wills, joint wills (*VTL v VTM*) | — | pcp-m-0-9 |
-| 0.II.3 | Who can make a will: age 21, s 27 exceptions, Muslims | — | pcp-m-0-10 |
+| 0.II.2 | Mutual wills, mirror wills, joint wills (*VTL v VTM*) (non-core) | — | pcp-m-0-9 |
+| 0.II.3 | Who can make a will: age 21, s 27 exceptions, Muslims (non-core) | — | pcp-m-0-10 |
 | 0.II.4 | Testamentary capacity, knowledge and approval, undue influence (*WWI v WWJ*) | — | pcp-m-0-11 |
 | 0.II.5 | Formal validity of wills made abroad (s 5 WA) | — | pcp-m-0-12 |
 | 0.II.6 | Execution under s 6 WA | — | pcp-m-0-13 |
@@ -154,21 +154,21 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.III.1 | Principles of construction; precatory words | — | pcp-m-0-17 |
+| 0.III.1 | Principles of construction; precatory words (non-core) | — | pcp-m-0-17 |
 | 0.III.2 | Trust for sale v power of sale; executor's power of sale | — | pcp-m-0-18 |
 | 0.III.3 | Types of gift | — | pcp-m-0-19 |
 | 0.III.4 | What passes: ss 18–25 WA | — | pcp-m-0-20 |
 | 0.III.5 | Lapse: beneficiary predeceases; gift over | — | pcp-m-0-21 |
 | 0.III.6 | s 26 WA: gifts to children or issue; class gifts (Re Loke Soh Lui) | — | pcp-m-0-22 |
-| 0.III.7 | Commorientes: s 30 Civil Law Act | — | pcp-m-0-23 |
+| 0.III.7 | Commorientes: s 30 Civil Law Act (non-core) | — | pcp-m-0-23 |
 | 0.III.8 | Ademption | — | pcp-m-0-24 |
 | 0.III.9 | Abatement | — | pcp-m-0-25 |
 | 0.III.10 | Disclaimer and other reasons a gift fails | — | pcp-m-0-26 |
 | 0.III.11 | Revocation: marriage, later will, destruction; revival | — | pcp-m-0-27 |
 | 0.III.12 | Alterations after execution (s 16 WA) | — | pcp-m-0-28 |
 | 0.III.13 | Codicils | — | pcp-m-0-29 |
-| 0.III.14 | Rectification of a will (s 28 WA) | — | pcp-m-0-30 |
-| 0.III.15 | Civil Law Act provisions on wills (ss 23–27, 30) | — | pcp-m-0-31 |
+| 0.III.14 | Rectification of a will (s 28 WA) (non-core) | — | pcp-m-0-30 |
+| 0.III.15 | Civil Law Act provisions on wills (ss 23–27, 30) (non-core) | — | pcp-m-0-31 |
 
 ### 0.IV Taking instructions, will clauses, executors and ethics
 
@@ -176,7 +176,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 |---|---|---|---|
 | 0.IV.1 | Taking instructions to prepare a will | — | pcp-m-0-32 |
 | 0.IV.2 | Structure and clauses of a will | — | pcp-m-0-33 |
-| 0.IV.3 | Who cannot or should not be appointed executor | — | pcp-m-0-34 |
+| 0.IV.3 | Who cannot or should not be appointed executor (non-core) | — | pcp-m-0-34 |
 | 0.IV.4 | Testamentary guardians | — | pcp-m-0-35 |
 | 0.IV.5 | Conflicts of interest and ethics in will work | — | pcp-m-0-36 |
 | 0.IV.6 | After execution: safekeeping and the Wills Registry | — | pcp-m-0-37 |
@@ -188,8 +188,8 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.V.1 | Scope of the ISA | — | pcp-m-0-38 |
 | 0.V.2 | Distribution on intestacy: s 7 rules 1–9 | — | pcp-m-0-39 |
 | 0.V.3 | Per stirpes and the two provisos to rule 3 | — | pcp-m-0-40 |
-| 0.V.4 | Who counts as a "child": illegitimate, adopted, step and foster children | — | pcp-m-0-41 |
-| 0.V.5 | Whole blood and half blood; child en ventre sa mere | — | pcp-m-0-42 |
+| 0.V.4 | Who counts as a "child": illegitimate, adopted, step and foster children (non-core) | — | pcp-m-0-41 |
+| 0.V.5 | Whole blood and half blood; child en ventre sa mere (non-core) | — | pcp-m-0-42 |
 | 0.V.6 | No hotchpot for lifetime gifts (s 9) | — | pcp-m-0-43 |
 | 0.V.7 | Partial intestacy (s 10 ISA; s 24 CLA) | — | pcp-m-0-44 |
 | 0.V.8 | Bona vacantia (rule 9; s 27 CLA) | — | pcp-m-0-45 |
@@ -205,12 +205,12 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.VII.1 | Scope of the IFPA | — | pcp-m-0-48 |
-| 0.VII.2 | Who is a dependant | — | pcp-m-0-49 |
-| 0.VII.3 | What the court may order; the two-thirds exception; lump sum | — | pcp-m-0-50 |
-| 0.VII.4 | Time limit for an IFPA application | — | pcp-m-0-51 |
-| 0.VII.5 | Matters the court considers; deceased's reasons; effect of an order | — | pcp-m-0-52 |
-| 0.VII.6 | Court of Appeal IFPA cases: AAG and AOS | — | pcp-m-0-53 |
+| 0.VII.1 | Scope of the IFPA (non-core) | — | pcp-m-0-48 |
+| 0.VII.2 | Who is a dependant (non-core) | — | pcp-m-0-49 |
+| 0.VII.3 | What the court may order; the two-thirds exception; lump sum (non-core) | — | pcp-m-0-50 |
+| 0.VII.4 | Time limit for an IFPA application (non-core) | — | pcp-m-0-51 |
+| 0.VII.5 | Matters the court considers; deceased's reasons; effect of an order (non-core) | — | pcp-m-0-52 |
+| 0.VII.6 | Court of Appeal IFPA cases: AAG and AOS (non-core) | — | pcp-m-0-53 |
 | 0.VII.7 | Maintenance of Parents Act | — | pcp-m-0-54 |
 
 ### 0.VIII Grants of representation: probate, administration, resealing, contentious matters
@@ -230,10 +230,10 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.VIII.11 | Supporting affidavit, Schedule of Assets and issue of the grant | — | pcp-m-0-65 |
 | 0.VIII.12 | Administration bond and sureties (s 29 PAA) | — | pcp-m-0-66 |
 | 0.VIII.13 | Resealing a foreign grant (ss 47–49 PAA; *WKR v WKQ*) | — | pcp-m-0-67 |
-| 0.VIII.14 | Contentious probate: probate actions; administration pending trial (s 20); costs (P 16 r 3(5)) | — | pcp-m-0-68 |
-| 0.VIII.15 | Caveats | — | pcp-m-0-69 |
-| 0.VIII.16 | Citations | — | pcp-m-0-70 |
-| 0.VIII.17 | When personal representatives can act; acting jointly | — | pcp-m-0-71 |
+| 0.VIII.14 | Contentious probate: probate actions; administration pending trial (s 20); costs (P 16 r 3(5)) (non-core) | — | pcp-m-0-68 |
+| 0.VIII.15 | Caveats (non-core) | — | pcp-m-0-69 |
+| 0.VIII.16 | Citations (non-core) | — | pcp-m-0-70 |
+| 0.VIII.17 | When personal representatives can act; acting jointly (non-core) | — | pcp-m-0-71 |
 
 ### 0.IX Mental Capacity Act: principles, LPAs, deputies, Public Guardian
 
@@ -242,7 +242,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.IX.1 | Statutory principles (s 3 MCA) | — | pcp-m-0-72 |
 | 0.IX.2 | Lack of capacity: the test (ss 4–5; Re BKR) | — | pcp-m-0-73 |
 | 0.IX.3 | Best interests (s 6) | — | pcp-m-0-74 |
-| 0.IX.4 | Acts in connection with care or treatment (ss 7–10) | — | pcp-m-0-75 |
+| 0.IX.4 | Acts in connection with care or treatment (ss 7–10) (non-core) | — | pcp-m-0-75 |
 | 0.IX.5 | General powers of the court (ss 19, 20, 22, 23) | — | pcp-m-0-76 |
 | 0.IX.6 | Excluded decisions (ss 26–29) | — | pcp-m-0-77 |
 | 0.IX.7 | Lasting power of attorney: nature, donor, Form 1 and Form 2 | — | pcp-m-0-78 |
@@ -250,7 +250,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.IX.9 | Donee's powers and restrictions (ss 11(4), 13, 14) | — | pcp-m-0-80 |
 | 0.IX.10 | Certificate issuers (reg 7 MCR; Sum Chong Mun) | — | pcp-m-0-81 |
 | 0.IX.11 | Registering an LPA | — | pcp-m-0-82 |
-| 0.IX.12 | Revocation, termination and the court's powers over LPAs (ss 15–18) | — | pcp-m-0-83 |
+| 0.IX.12 | Revocation, termination and the court's powers over LPAs (ss 15–18) (non-core) | — | pcp-m-0-83 |
 | 0.IX.13 | Deputies: when, who and the principles (ss 20, 21, 24, 25A) | — | pcp-m-0-84 |
 | 0.IX.14 | Deputyship application procedure; litigation representative; third-party intervention (*TWD v UQE*); costs | — | pcp-m-0-85 |
 | 0.IX.15 | Deputy's powers and restrictions (ss 22, 23, 25) | — | pcp-m-0-86 |
@@ -322,7 +322,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 1.VI.2 | Shortfall: bank v CPF priority, worked example | — | pcp-m-1-33 |
 | 1.VI.3 | CPF Board's requirements before completion | — | pcp-m-1-34 |
 | 1.VI.4 | The solicitors involved and their duties | — | pcp-m-1-35 |
-| 1.VI.5 | Buying from a developer: progress payments and defects liability (non-examinable) | — | pcp-m-1-36 |
+| 1.VI.5 | Buying from a developer: progress payments and defects liability (non-core) | — | pcp-m-1-36 |
 
 ### 1.VII Mortgages and CPF
 
@@ -532,8 +532,8 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 4.I.1 | Tort: the four elements | — | pcp-m-4-1 |
-| 4.I.2 | Contract and insurance law in PIPD | — | pcp-m-4-2 |
+| 4.I.1 | Tort: the four elements (non-core) | — | pcp-m-4-1 |
+| 4.I.2 | Contract and insurance law in PIPD (non-core) | — | pcp-m-4-2 |
 | 4.I.3 | PIPD reference works | — | pcp-m-4-3 |
 | 4.I.4 | Heads of claim and supporting documents | — | pcp-m-4-4 |
 
@@ -550,10 +550,10 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 4.III.1 | Advising a claimant | — | pcp-m-4-9 |
-| 4.III.2 | Advising a defendant | — | pcp-m-4-10 |
-| 4.III.3 | Repudiation by the motor insurer | — | pcp-m-4-11 |
-| 4.III.4 | Motor Insurers' Bureau (MIB) | — | pcp-m-4-12 |
+| 4.III.1 | Advising a claimant (non-core) | — | pcp-m-4-9 |
+| 4.III.2 | Advising a defendant (non-core) | — | pcp-m-4-10 |
+| 4.III.3 | Repudiation by the motor insurer (non-core) | — | pcp-m-4-11 |
+| 4.III.4 | Motor Insurers' Bureau (MIB) (non-core) | — | pcp-m-4-12 |
 
 ### 4.IV Pre-action protocol for PI and NIMA claims (State Courts PD Appendix B)
 
@@ -579,9 +579,9 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 4.VI.1 | Multiple (chain) collisions | — | pcp-m-4-22 |
-| 4.VI.2 | Limitation periods (Limitation Act s 24A) | — | pcp-m-4-23 |
-| 4.VI.3 | One accident, one action (Ng Koon Choon) | — | pcp-m-4-24 |
+| 4.VI.1 | Multiple (chain) collisions (non-core) | — | pcp-m-4-22 |
+| 4.VI.2 | Limitation periods (Limitation Act s 24A) (non-core) | — | pcp-m-4-23 |
+| 4.VI.3 | One accident, one action (Ng Koon Choon) (non-core) | — | pcp-m-4-24 |
 
 ### 4.VII Where to sue and how the courts manage PIPD cases
 
@@ -604,5 +604,5 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
 | 4.IX.1 | Usual consequential orders and the Public Trustee | — | pcp-m-4-31 |
-| 4.IX.2 | Intervention by insurers | — | pcp-m-4-32 |
-| 4.IX.3 | Work injury: WICA or common law | — | pcp-m-4-33 |
+| 4.IX.2 | Intervention by insurers (non-core) | — | pcp-m-4-32 |
+| 4.IX.3 | Work injury: WICA or common law (non-core) | — | pcp-m-4-33 |

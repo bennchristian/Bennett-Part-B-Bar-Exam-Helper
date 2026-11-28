@@ -65,6 +65,15 @@ ERRORS, WARNINGS = [], []
 
 # ---- Markdown -> HTML (just what the study files use) ---------------------------------------
 
+NC_LABEL = re.compile(r"\(non-core\b|^[\W_]*non-core\b", re.I)  # a labelled non-core paragraph, item, row or box
+NC_TITLE = re.compile(r"\bnon-core\b", re.I)  # a non-core block, Topic, Sub-point or question
+
+
+def nc(text, pattern=NC_LABEL):
+    """' nc' (blue, non-core) when the text carries a non-core label; unlabelled text is core."""
+    return " nc" if pattern.search(text) else ""
+
+
 def inline(t):
     t = html.escape(t, quote=False)  # quotes stay straight and exactly as typed (AD-6 step 6)
     t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
@@ -84,7 +93,7 @@ def md(text, where):
     def flush():
         nonlocal para, lst
         if para:
-            out.append("<p>" + inline(" ".join(para)) + "</p>")
+            out.append(f"<p class='{nc(' '.join(para))}'>" + inline(" ".join(para)) + "</p>")
             para = []
         if lst:
             out.append(f"<{lst}>" + "".join(lst_items) + f"</{lst}>")
@@ -111,14 +120,15 @@ def md(text, where):
             while j < len(lines) and lines[j].startswith(">"):
                 j += 1
             inner = [re.sub(r"^> ?", "", t) for t in lines[i:j]]
-            out.append(f"<div class='box'>{md(chr(10).join(inner), where)}</div>")
+            first = next((t for t in inner if t.strip()), "")
+            out.append(f"<div class='box{nc(first)}'>{md(chr(10).join(inner), where)}</div>")
             i = j
             continue
         h = re.match(r"(#{1,6}) +(.*)", ln)
         if h:
             flush()
             n = min(max(len(h.group(1)), 2), 4)
-            out.append(f"<h{n}>{inline(h.group(2))}</h{n}>")
+            out.append(f"<h{n} class='{nc(h.group(2))}'>{inline(h.group(2))}</h{n}>")
         elif ln.startswith("|"):
             flush()
             rows = []
@@ -127,14 +137,14 @@ def md(text, where):
                     rows.append(cells(lines[i]))
                 i += 1
             out.append("<table>" + "".join(
-                "<tr>" + "".join(f"<{t}>{inline(c)}</{t}>" for c in row) + "</tr>"
+                f"<tr class='{nc(row[0] if row else '')}'>" + "".join(f"<{t}>{inline(c)}</{t}>" for c in row) + "</tr>"
                 for r, row in enumerate(rows) for t in ["th" if r == 0 else "td"]) + "</table>")
             continue
         elif re.fullmatch(r"\s*(-{3,}|\*{3,})\s*", ln) or not ln.strip():
             flush()
         elif m := re.match(r"(\s*)([-*+]|\d+\.) (.*)", ln):
             if para:
-                out.append("<p>" + inline(" ".join(para)) + "</p>")
+                out.append(f"<p class='{nc(' '.join(para))}'>" + inline(" ".join(para)) + "</p>")
                 para = []
             kind = "ol" if m.group(2)[0].isdigit() else "ul"
             if lst != kind:
@@ -145,7 +155,7 @@ def md(text, where):
                     and not re.match(r"\s*([-*+]|\d+\.) ", lines[i + 1]):
                 i += 1
                 item += " " + lines[i].strip()
-            lst_items.append(f"<li class='d{len(m.group(1)) // 2}'>{inline(item)}</li>")
+            lst_items.append(f"<li class='d{len(m.group(1)) // 2}{nc(item)}'>{inline(item)}</li>")
         else:
             if lst:
                 flush()
@@ -328,6 +338,7 @@ pre{font-size:8.5pt;white-space:pre-wrap} li.d1{margin-left:14px} li.d2{margin-l
 .kw,.box > p:first-child{break-after:avoid} .kw{break-inside:avoid} .box p,.box li{orphans:3;widows:2}
 .box p{margin:0 0 3px} .box ul,.box ol{list-style:none;padding-left:0;margin:0 0 3px}
 .box li.d0{margin-left:0} .box li.d1{margin-left:16px} .box li.d2{margin-left:32px} .box li.d3{margin-left:48px}
+.nc,.nc *{color:#1546c8} .legend{font-size:9pt}
 """
 
 
@@ -345,6 +356,8 @@ def build_html(paper, parts, rows, blocks, index, built, pages):
            "<p>Find things by Ctrl-F (keyword, case name, section or rule number), by the Contents below "
            "(Subject → Topic → Sub-point → block, with page numbers), or by the Keyword index at the end. "
            "Grey Source notes are for checking and are not retyped.</p>",
+           "<p class='legend'><span class='nc'>Blue text is non-core</span> (the Learning Plan's blue, Non-core or "
+           "background-only material). Anything not blue is core.</p>",
            "<h2>Contents</h2><div class='secs'>"]
     for part in parts:
         secs = " · ".join(f"{link(s['anchor'], inline(s['title']))} p {link(s['anchor'], pg(s['anchor']))}"
@@ -362,14 +375,14 @@ def build_html(paper, parts, rows, blocks, index, built, pages):
             out.append(f"<tr class='topic'><td colspan=3>{inline(topic)}</td></tr>")
         cov = ANY_ID.sub(lambda m: link(m.group(0), m.group(0)), inline(r["covered"]))
         where = ", ".join(link(i, pg(i)) for i in dict.fromkeys(r["ids"]))
-        out.append(f"<tr><td>{r['key']} {inline(r['sub'])}</td><td>{cov}</td><td class='pg'>{where}</td></tr>")
+        out.append(f"<tr class='{nc(r['sub'] + ' ' + r['tested'], NC_TITLE)}'><td>{r['key']} {inline(r['sub'])}</td><td>{cov}</td><td class='pg'>{where}</td></tr>")
     out.append("</table>")
     for part in parts:
         out.append(f"<div class='part part-{part['file'][:-3]}'>{part['preamble']}")
         for s in part["sections"]:
-            out.append(f"<section><h2 id='{s['anchor']}'>{inline(s['title'])}</h2>{s['intro']}")
+            out.append(f"<section class='{nc(s['title'], NC_TITLE)}'><h2 id='{s['anchor']}'>{inline(s['title'])}</h2>{s['intro']}")
             for b in s["blocks"]:
-                out.append(f"<div class='block' id='{b['id']}'><h3>{b['id']} — {inline(b['title'])}</h3>"
+                out.append(f"<div class='block{nc(b['title'], NC_TITLE)}' id='{b['id']}'><h3>{b['id']} — {inline(b['title'])}</h3>"
                            f"<p class='kw'>Keywords: {inline(b['kw_raw'])}</p>{b['html']}"
                            f"<p class='note'>Source note: {inline(b['note'])}</p></div>{b['trail_html']}")
             out.append("</section>")
@@ -483,7 +496,7 @@ def question_html(q, topic, subs, kws, written=False):
         title, words = kws.get(i, ("", []))
         terms += [t for t in ([title] if written and title else [] if written else words) if t not in terms]
     ends = ", ".join(re.sub(r"^\w+-\w+-", "", i) for i in q["ids"])
-    return (f"<div class='q{' long' if written else ''}' id='q-{q['id']}'><h4>{q['id']} · {inline(q['source'])}"
+    return (f"<div class='q{' long' if written else ''}{nc(q['source'], NC_TITLE)}' id='q-{q['id']}'><h4>{q['id']} · {inline(q['source'])}"
             + (f" · end point {ends}" if ends else "") + "</h4>"
             f"<p class='kw'>Keywords: {inline(', '.join(terms))}</p>{md(ask, q['id'])}"
             + (f"<div class='ans'>{md(ans, q['id'])}</div>" if ans else "") + "</div>")
@@ -537,6 +550,7 @@ def questions_html(paper, subjects, rendered, built, pages, facts, rows, written
            "rebuild and copy this file again.</p>",
            "<p>Find a question by Ctrl-F on its Keywords (Topic, Sub-point, terms, sections, cases), or by the "
            "Contents below. \"End point\" names the block in the Reference Pack that holds the rule.</p>",
+           "<p class='legend'><span class='nc'>Blue questions are non-core.</span> Anything not blue is core.</p>",
            "<h2>Contents</h2>"]
     out += contents_table(PAPERS[paper][2], subjects, rows, written, pg)
     if written:  # the body runs by paper
@@ -640,6 +654,9 @@ def report(paper, rows, blocks, parts, wide_verify, cov_verify):
         print(f"  {r['key']:<10} {r['sub'][:60]}  (Tested: {r['tested']}; Covered by: {r['covered']})")
     per_file = " · ".join(f"{p['file']} {sum(len(s['blocks']) for s in p['sections'])}" for p in parts)
     print(f"Blocks: {per_file}")
+    ncb = [i for i, b in blocks.items() if NC_TITLE.search(b["title"])]
+    ncr = [r for r in rows if NC_TITLE.search(r["sub"] + " " + r["tested"])]
+    print(f"Non-core (blue): {len(ncb)} block{'s' * (len(ncb) != 1)}, {len(ncr)} coverage row{'s' * (len(ncr) != 1)}")
 
 
 # ---- Main ---------------------------------------------------------------------------------

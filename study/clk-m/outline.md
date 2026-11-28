@@ -10,8 +10,8 @@ is skipped.
 - In 2023 the split by subject was: DPCR 17, Law & Tech 17, Comparative 12, Conflicts 14
   [PYP-CLK p1]. Assume a similar split.
 - The pass mark is not 50% (Handbook §7.5).
-- Every subject's materials divide into **core** and **non-core**; candidates can pass on core
-  knowledge [DP-Plan p1].
+- Only DPCR divides its materials into **core** and **non-core** (blue font); candidates can pass on
+  core knowledge [DP-Plan p1]. The Law & Tech, Comparative and Conflicts plans have no non-core tier.
 - **Conflict of Laws** is examined **only on the lectures and slides** [CoL-Plan p4].
 - **Law & Tech** does not test esoteric rote detail [LT-CS1 p73].
 - The 40 official sample questions [SampleQs p89–106; key p130–131] form Part A of the
@@ -32,7 +32,7 @@ Contact sessions still to come:
 - **Conflicts CS II on Fri 13 Nov, 5:30–7:30pm**, covering ASIs and foreign judgments
   [CoL-Plan p3].
 - The DPCR CS II, which covered the AI materials, was on 2 Nov [DP-Plan p5]. Topic 0.X (AI
-  regulation) is Non-Core and left uncovered unless its slides turn up.
+  regulation) is non-core; it was covered on 18 Nov from the PDPC's published guidance (§1.8).
 
 ## Source key
 
@@ -157,8 +157,9 @@ number. Paths are under `Bar Exam/`.
 - the Cybersecurity Act (CYSA) Parts 1, 3, 4, ss 16A and 17, and Schedule 1;
 - POHA ss 3–7, 11, 12, 15, 15A–15E [DP-Plan p5].
 
-**Non-core:** POFMA, the POHA subsidiary orders, and the Online Safety (Relief and Accountability)
-Bill 2025 [DP-Plan p6].
+**Non-core:** POFMA, the POHA subsidiary orders, the Online Safety (Relief and Accountability)
+Bill 2025 and the POFMA Prominence Code [DP-Plan p6]; AI regulation [DP-Plan p4]; and every
+"Optional" reading [DP-Plan p6–7].
 
 Statute page references are to the Go Pack copies: PDPA in force from 1/10/2022, CYSA from
 11/4/2022, POHA from 1/5/2023. All three were checked against SSO on 3 Nov 2026:
@@ -417,14 +418,14 @@ Statute page references are to the Go Pack copies: PDPA in force from 1/10/2022,
   knowingly communicating a false statement that is likely to cause a listed harm [DP-3 p27;
   POFMA p13–15].
 
-### 1.8 AI regulation
+### 1.8 AI regulation (non-core)
 
 - The learning plan covers, "in brief": PDPC's **Model AI Governance Framework**, how the PDPA
   applies to AI systems, and AI ethics and data governance [DP-Plan p4].
-- **Non-Core, not covered (Bennett, 4 Nov 2026).** The topic is in blue, which the learning
-  plan uses for Non-Core Knowledge [DP-Plan p1]. No AI deck is in the DPCR folder, and none of
-  the official sample questions test AI. If the 2 Nov Contact Session II slides turn up, add one
-  short block; don't write it from memory or seniors' notes.
+- **(non-core)** The topic is in blue, which the learning plan uses for Non-Core Knowledge
+  [DP-Plan p1]. No AI deck is in the DPCR folder, and none of the official sample questions test
+  AI. Bennett first left it uncovered (4 Nov), then asked for it on 18 Nov: clk-m-0-73 to 0-75,
+  from the PDPC's published guidance, outside course materials.
 - Related material in Law & Tech: the AI lecture (§2.7). Note that EU law is
   not examined [LT-CS2n p4].
 

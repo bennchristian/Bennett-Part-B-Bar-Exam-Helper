@@ -54,6 +54,11 @@ tracker** artifact (<https://claude.ai/artifact/QKBF5HvcsMUjirCfmZAMzK>), which 
   question, timed by Topic), then the answer key. It only rearranges the Model Q&A Markdown — fix
   content there and rebuild. A question counts as past-paper if its tag-line source starts
   `PYP <year>`, `<year> ` or names the Sample Questions.
+- **Non-core = blue (Bennett, 28 Nov):** label only non-core material; unlabelled means core.
+  Markers the builders print blue: `(non-core)` at the end of a `###`/`##` heading or coverage
+  Sub-point; a paragraph, bullet, box or first table cell starting with `(non-core`; `· non-core`
+  as the last field of a question tag line. Classify from the 2026 Learning Plan's markings only.
+  Borderline rule (Bennett, 28 Nov): core unless the 2026 materials explicitly mark it optional or non-core; see `audits/non-core-todos.md`.
 - **Recording progress:** only on Bennett's word; read the doc, update the `subj` / `full` /
   `tasks` fields, set `updated`, pin `if_version`.
 - **Finding sources** (in `RULES.md` source order): `Bar Exam/Modules/<module>/<n.

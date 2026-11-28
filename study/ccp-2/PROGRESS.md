@@ -35,3 +35,10 @@ STATUS: DONE
 - 2023 questions left out: Q22, Q33, Q37, Q48, Q53, Q54 (the reasons are in the file header).
 - Three 2023 answers rest on the CCCS register rather than the course materials: Q41 Grab/Uber directions, Q42 LSEG/Refinitiv commitments, and Q36 (backed by the CL1 s6 slide). Two rest on elimination, where the sources contradict every other option: Q13 (I-Admin remedy) and Q28 (stamp duty paid upfront, per Cyril-TX §3.2.3).
 - The earlier candidate's on-screen selections are wrong in places: Q3, Q8, Q27 (and others not flagged).
+
+## Non-core labels (28 Nov 2026)
+- Labelled per Bennett's rule (unlabelled = core); the builder prints labelled items blue. `build_pack.py ccp-2 --check` passes: "Non-core (blue): 7 blocks, 7 coverage rows".
+- Blocks: `0-55`, `0-56`, `0-59` (IP optional guides, IP-LP p6); `1-44`, `1-45` (M&A "Reading List (optional)", MA-LP p5); `3-21`, `3-22` under Topic 3.VII (Taxation Lecture 4 in blue font, TX-LP p3). Topics: 3.VII.
+- Partial labels: `0-35` re-examination bullet (slides: non-examinable); `0-41` duration-exceptions box (Copyright 101); `0-57` CMO/© paragraph (s 121(b) equitable remuneration left core, so the block and row 0.X.6 are not labelled); `2-15` MG Annex C joint-control paragraph (outside Ch 4 Pts 3–11, CL-LP p5 FYI); 5 cue lines pointing only to non-core blocks.
+- Coverage rows: 0.I.8, 0.VII.6, 0.XII.4, 1.IV.5, 1.VI.5, 3.VII.1, 3.VII.2. Questions: Q0-45, Q0-46, Q0-49, Q23-54, Q1-37, QSQ-TX6, QSQ-TX7, Q3-14.
+- Competition enforcement (Act Part 3 Div 5), appeals, private actions and leniency are taught in Lecture 4, so they stay core.

@@ -362,7 +362,7 @@ def render(paper, qs, facts, built, pages, written):
         out = []
         for q in items:
             out.append(section_context(q, shown) + facts_html(q["facts"], shown))
-            out.append(f"<div class='q{' long' if written else ''}'>{q_head(q, written)}{bp.md(q['stem_text'], q['id'])}</div>")
+            out.append(f"<div class='q{' long' if written else ''}{bp.nc(q['tag'], bp.NC_TITLE)}'>{q_head(q, written)}{bp.md(q['stem_text'], q['id'])}</div>")
         return "".join(out)
 
     def answers(items):
@@ -370,7 +370,7 @@ def render(paper, qs, facts, built, pages, written):
         for q in items:
             ans = "\n".join(q["answer"]).strip() or "_No answer in the Model Q&A._"
             tag = re.sub(r"`([^`]+)`", r"\1", q["tag"])
-            out.append(f"<div class='a'><p class='qid'><b>{html.escape(q['id'])}</b></p>"
+            out.append(f"<div class='a{bp.nc(q['tag'], bp.NC_TITLE)}'><p class='qid'><b>{html.escape(q['id'])}</b></p>"
                        f"<p class='kw'>{bp.inline(tag)}</p>{bp.md(ans, q['id'])}</div>")
         return "".join(out)
 

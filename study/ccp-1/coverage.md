@@ -259,7 +259,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
 | 1.VI.1 | Board diversity policy (Rule 710A) | — | ccp-1-1-19 |
-| 1.VI.2 | Sustainability reporting (Rules 711A, 711B; PN 7.6): components, timing, climate disclosures, training | — | ccp-1-1-20 |
+| 1.VI.2 | Sustainability reporting (Rules 711A, 711B; PN 7.6): components, timing, climate disclosures, training (non-core) | — | ccp-1-1-20 |
 
 ### 1.VII Interested person transactions: scope (Chapter 9)
 
@@ -383,9 +383,9 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 2.V.1 | Liquidator / Official Receiver: status, duties, powers, statement of affairs | — | ccp-1-2-17 |
-| 2.V.2 | Estate costs rule | — | ccp-1-2-18 |
-| 2.V.3 | Dissolution and release; declaring a dissolution void | — | ccp-1-2-19 |
+| 2.V.1 | Liquidator / Official Receiver: status, duties, powers, statement of affairs (non-core) | — | ccp-1-2-17 |
+| 2.V.2 | Estate costs rule (non-core) | — | ccp-1-2-18 |
+| 2.V.3 | Dissolution and release; declaring a dissolution void (non-core) | — | ccp-1-2-19 |
 
 ### 2.VI Claims and distribution in liquidation
 
@@ -407,8 +407,8 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 2.VII.4 | Effect of a bankruptcy order; Official Assignee and private trustee | — | ccp-1-2-28 |
 | 2.VII.5 | Duties of the bankrupt | — | ccp-1-2-29 |
 | 2.VII.6 | Restrictions on the bankrupt | — | ccp-1-2-30 |
-| 2.VII.7 | Distribution of dividends; trustee's remuneration | — | ccp-1-2-31 |
-| 2.VII.8 | Bankruptcy hearing: stay, dismissal, adjournment, withdrawal (ss 315, 318, 323); disputed debt (Mohd Zain v Chimbusco) | — | ccp-1-2-69 |
+| 2.VII.7 | Distribution of dividends; trustee's remuneration (non-core) | — | ccp-1-2-31 |
+| 2.VII.8 | Bankruptcy hearing: stay, dismissal, adjournment, withdrawal (ss 315, 318, 323); disputed debt (Mohd Zain v Chimbusco) (non-core) | — | ccp-1-2-69 |
 | 2.VII.9 | Non-core (blue) bankruptcy cases and rules: domicile, statutory demands, OA sanction, s 387, r 56 | — | ccp-1-2-70 |
 
 ### 2.VIII Bankruptcy: annulment, discharge and alternatives
@@ -432,7 +432,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 2.IX.4 | Opposition by a floating charge holder (s 91(6)); public interest (s 91(10)) | — | ccp-1-2-41 |
 | 2.IX.5 | Judicial management by creditors' resolution (s 94) | — | ccp-1-2-42 |
 | 2.IX.6 | Moratoria (ss 95, 96); contractual set-off | — | ccp-1-2-43 |
-| 2.IX.7 | The judicial manager: powers, proposals, duration, discharge, creditor protection | — | ccp-1-2-44 |
+| 2.IX.7 | The judicial manager: powers, proposals, duration, discharge, creditor protection (non-core) | — | ccp-1-2-44 |
 | 2.IX.8 | Non-core (blue) JM: nominee (s 91(3)), interim JM (Re KS Energy), JM remuneration and expenses (ss 102, 104, 113, 114), bona fides | — | ccp-1-2-71 |
 
 ### 2.X Avoidance of antecedent transactions; officers' liability
@@ -460,7 +460,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 2.XI.4 | Notice and explanatory statement (s 211 CA) | — | ccp-1-2-57 |
 | 2.XI.5 | Classification of creditors | — | ccp-1-2-58 |
 | 2.XI.6 | Voting: statutory majority (s 210(3AB) CA) | — | ccp-1-2-59 |
-| 2.XI.7 | Cram-down (s 70) and pre-pack schemes (s 71) | — | ccp-1-2-60 |
+| 2.XI.7 | Cram-down (s 70) and pre-pack schemes (s 71) (non-core) | — | ccp-1-2-60 |
 | 2.XI.8 | Court sanction; effect on creditors and third parties | — | ccp-1-2-61 |
 | 2.XI.9 | Non-core (blue) scheme cases: Conchubar, DSG, Zipmex, Oriental Insurance, Eltraco, Daewoo, Econ Piling | — | ccp-1-2-74 |
 

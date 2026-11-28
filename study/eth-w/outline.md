@@ -691,6 +691,6 @@ duty to the court, and must uphold the standing of the legal system and professi
   lawyer with an expired practising certificate posing as a lawyer — *Tan See Leh Jonathan*
   (L10 p54). No debt collectors for legal fees (PD 5.4.1, L10 p55).
 
-## 8. Non-examinable (skip)
+## 8. Non-examinable (skip) (non-core)
 Conditional fee agreements (r 18A) and third-party funding (r 49A–49B) (SYL p13);
 family-proceedings rules (r 15A–15B) (SYL p4, p7); r 35–36 (SYL p10).

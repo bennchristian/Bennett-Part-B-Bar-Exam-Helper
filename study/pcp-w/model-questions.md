@@ -1385,7 +1385,7 @@ Therefore Celeste can file on adultery but should prefer divorce by mutual agree
 
 ### 1.V Children
 
-Sub-points 1.V.1–1.V.7. Tested: 1.V.1 (2022), 1.V.2 (2023, 2025), 1.V.3 (2021, 2023, 2025), 1.V.4 (2023), 1.V.6 (2021). Own question F7 covers 1.V.7 and F12 (added 18 Nov, non-core) 1.V.6; 1.V.5 is answered within PYP 2025 Q6 and 2022 Q1.
+Sub-points 1.V.1–1.V.7. Tested: 1.V.1 (2022), 1.V.2 (2023, 2025), 1.V.3 (2021, 2023, 2025), 1.V.4 (2023), 1.V.6 (2021). Own question F7 covers 1.V.7 and F12 (added 18 Nov) 1.V.6; 1.V.5 is answered within PYP 2025 Q6 and 2022 Q1.
 
 ### 1.V.1 — Child of the marriage; welfare as paramount; wishes of parents and child
 
@@ -1491,7 +1491,7 @@ The issue is how the court will find out what is best for Mia and how much weigh
 
 Therefore the court will decide on Mia's welfare, listening to but not bound by her wishes; Rachel should seek a custody evaluation report (and possibly a Child Representative) and object to Sean's private assessment, which needs the court's permission.
 
-### 1.V.6 — Taking a child out of Singapore and relocation (non-core)
+### 1.V.6 — Taking a child out of Singapore and relocation
 
 **Q2021F-1b** · `1.V.6` `1.V.3` `1.V.4` `1.V.2` · PYP 2021 FAM Q1 (children) · not mark-weighted · `pcp-w-1-22` `pcp-w-1-19` `pcp-w-1-20` `pcp-w-1-18`
 
@@ -1513,7 +1513,7 @@ The issue is what orders the court is likely to make for the twins and whether C
 
 Therefore Christine should seek joint custody (or sole custody if Ken's obstruction continues), care and control of both twins with conditions on Ken's access, an immediate interim order for Charlotte, and, if she still wishes to relocate, Ken's written consent or the court's leave with a full plan; she should not leave Charlotte behind or remove either child without consent or leave.
 
-**Own question F12 facts** (non-core; not from a past paper). Lena, an Australian, and Marc, a Singaporean, married in 2014 and moved to Singapore in 2016 for Marc's job; Lena gave up her teaching post in Melbourne. They have two children, Ella (9) and Sam (6). Interim judgment was granted last month; at the ancillary hearing Lena expects joint custody and care and control of both children, who have lived with her since the separation. Marc has had access every Wednesday evening and alternate weekends, which he has never missed, and he coaches Sam's football team. Lena has no family here, has been treated for depression since the separation, and has been offered a teaching job in Melbourne, where her parents will house them and the children have school places. She proposes that Marc have the children for most of the June and December school holidays and daily video calls, and offers to pay half the airfares. Lena asks: (a) whether she can take the children to Melbourne for two weeks over Christmas this year; and (b) whether she can move there with them for good, and what the court will consider.
+**Own question F12 facts** (not from a past paper). Lena, an Australian, and Marc, a Singaporean, married in 2014 and moved to Singapore in 2016 for Marc's job; Lena gave up her teaching post in Melbourne. They have two children, Ella (9) and Sam (6). Interim judgment was granted last month; at the ancillary hearing Lena expects joint custody and care and control of both children, who have lived with her since the separation. Marc has had access every Wednesday evening and alternate weekends, which he has never missed, and he coaches Sam's football team. Lena has no family here, has been treated for depression since the separation, and has been offered a teaching job in Melbourne, where her parents will house them and the children have school places. She proposes that Marc have the children for most of the June and December school holidays and daily video calls, and offers to pay half the airfares. Lena asks: (a) whether she can take the children to Melbourne for two weeks over Christmas this year; and (b) whether she can move there with them for good, and what the court will consider.
 
 **Q1-F12-1** · `1.V.6` `1.V.4` · own question, not from a past paper · 10 marks · `pcp-w-1-22` `pcp-w-1-20`
 
@@ -1537,7 +1537,7 @@ Therefore Lena may take the children on a two-week Christmas holiday once she ha
 
 **Own question F7 facts.** Ivy and Jon lived with their son Kai (6) in Country X, a Contracting State to the Hague Convention that has accepted Singapore's accession, where they had joint rights of custody. Eight months ago Ivy flew with Kai to Singapore for a holiday and did not return; Jon did not consent. Jon has applied in Singapore for Kai's return. Ivy says Jon was violent towards her in Country X and that Kai is now happily settled in a Singapore school.
 
-**Q1-F7-1** · `1.V.7` · own question · 8 marks · `pcp-w-1-23`
+**Q1-F7-1** · `1.V.7` · own question · 8 marks · `pcp-w-1-23` · non-core
 
 Advise Ivy on Jon's application.
 
@@ -1656,7 +1656,7 @@ Therefore the court will pool the house, CPF, bank accounts and car, apply the *
 
 See Q2025-5 under 1.VII.6 (a pre-marital apartment used as the family home and renovated by the wife), Q2022F-1d under 1.VII.9 and Q2021F-1d under 1.VII.3.
 
-### 1.VII.3 — Gifts, inheritance, inter-spousal gifts and windfalls (non-core)
+### 1.VII.3 — Gifts, inheritance, inter-spousal gifts and windfalls
 
 **Q2021F-1d** · `1.VII.3` `1.VII.2` `1.VII.10` `1.VII.1` · PYP 2021 FAM Q1 (division) · not mark-weighted · `pcp-w-1-30` `pcp-w-1-29` `pcp-w-1-37` `pcp-w-1-28`
 
@@ -1770,7 +1770,7 @@ The issue is how the pool will be divided between Cherry, a homemaker for 16 of 
 
 Therefore Cherry can expect close to an equal share of the pool (around 45–50%), possibly more if the court draws an adverse inference against Daniel, provided she fully discloses her own assets.
 
-### 1.VII.8 — Pre- and post-nuptial agreements; consent orders (non-core)
+### 1.VII.8 — Pre- and post-nuptial agreements; consent orders
 
 **Own question F10 facts.** Quinn and Ray married in Country Z in 2012 after signing a pre-nuptial agreement, each with independent legal advice, that each would keep the assets in his or her own name on divorce. They moved to Singapore in 2014. Since then they have had three children, and Quinn gave up her career in 2016 to look after them; most assets acquired since are in Ray's name. Ray says the agreement means Quinn gets nothing.
 
@@ -1792,7 +1792,7 @@ Therefore Ray is wrong that Quinn gets nothing: the agreement is one factor unde
 
 **Own question F13 facts** (non-core; not from a past paper). Hana (Japanese) and Tom (Singaporean) married in Tokyo in 2010 after signing, each with independent Japanese lawyers, a pre-nuptial agreement under Japanese law that on divorce each keeps the property in his or her own name and that the children will live with Tom. They lived in Singapore from 2011 to 2024; Hana gave up her career in 2013 to raise their two children, and Tom bought a condominium in his sole name in 2015, which they lived in, and built up his CPF and bank savings here. In 2024 Hana returned to Tokyo with the children with Tom's agreement. In March 2026 a Tokyo court granted a divorce, recognised in Singapore, but made no order on the Singapore property; Japanese law gave Hana a right to claim a division of property, but its limitation period expired while she was ill. Tom, still living in Singapore, relies on the agreement.
 
-**Q1-F13-1** · `1.VII.1` `1.VII.8` `1.VII.2` · own question, not from a past paper · 10 marks · `pcp-w-1-28` `pcp-w-1-35` `pcp-w-1-29`
+**Q1-F13-1** · `1.VII.1` `1.VII.8` `1.VII.2` · own question, not from a past paper · 10 marks · `pcp-w-1-28` `pcp-w-1-35` `pcp-w-1-29` · non-core
 
 Advise Hana whether she can claim a share of the Singapore assets and what effect the pre-nuptial agreement will have.
 

@@ -29,7 +29,7 @@ not yet confirmed against the current statute or an authoritative source.
   - **Assets settled on an inter vivos trust** → not part of the estate → [0-2](#pcp-m-0-2)
 - **Gift of a landed house to a foreigner; HDB flat; mortgaged property** → RPA approval or sale; HDB consent; mortgage debt borne by the land (s 26 CLA) → [0-7](#pcp-m-0-7)
 
-### pcp-m-0-1 — Succession planning tools
+### pcp-m-0-1 — Succession planning tools (non-core)
 *Keywords: succession planning, estate planning, will, inter vivos gift, lasting power of attorney, LPA, trust, family office, non-core*
 
 **End point:** The syllabus lists five tools for succession planning: (a) wills; (b) inter vivos gifts; (c) Lasting Powers of Attorney; (d) trusts; (e) family office. The Learning Plan aims at advising on a will and an LPA, applying for a grant and for deputyship, and advising on succession law and the effect of mental incapacity.
@@ -88,7 +88,7 @@ not yet confirmed against the current statute or an authoritative source.
 
 *Source note: PR1 s19; PR-6a p9; PR-SYL p3 item 6(d); CPF Act s 25(1), (5) (SSO, current at 10 Nov 2026); CPF Board FAQ "If I have not made a CPF nomination…" (cpf.gov.sg, Nov 2026) for distribution through the Public Trustee's Office. Conflict: Cyril-PR §1.5.4 cites s 25(2)(a) for the Public Trustee rule; s 25(2) was deleted by Act 39 of 2021 wef 18 Jun 2022, so the block relies on the CPF Board's statement of current practice.*
 
-### pcp-m-0-6 — Insurance nominations and payment without grant
+### pcp-m-0-6 — Insurance nominations and payment without grant (non-core)
 *Keywords: insurance nomination, Insurance Act s 132, trust nomination, s 133 revocable nomination, Part 3C Insurance Act, policies after 1 September 2009, s 150(2), Insurance (General Provisions) Regulations reg 7, S$150,000 without grant, proper claimant*
 
 **End point:** For policies after 1 Sep 2009, a policy owner may make a trust nomination (s 132 IA, irrevocable; proceeds held for the nominees, outside the estate) or a revocable nomination (s 133 IA, changeable without the nominee's consent). An insurer may pay up to S$150,000 of policy moneys without a grant (s 150(2) IA read with the Insurance (General Provisions) Regulations 2003, reg 7). An LPA donee or deputy cannot make or revoke an insurance nomination.
@@ -132,7 +132,7 @@ not yet confirmed against the current statute or an authoritative source.
 
 *Source note: PR1 s2–3, s6; PR-6a p5 (s 19 quoted), p14 (s 2); PR-6d p1 (Ambulatory).*
 
-### pcp-m-0-9 — Mutual wills, mirror wills, joint wills
+### pcp-m-0-9 — Mutual wills, mirror wills, joint wills (non-core)
 *Keywords: mutual wills, mirror wills, joint will, VTL v VTM, Hiroto Watanabe v Law Yen Yen, agreement not to revoke, irrevocable, later will, mutual wills take precedence, constructive trust, reciprocal wills, spouses, medical memo, beneficiary present at execution*
 
 **End point:**
@@ -148,7 +148,7 @@ not yet confirmed against the current statute or an authoritative source.
 
 *Source note: PR-SYL p1 item 1 (VTL v VTM [2021] SGHCF 30; joint wills); PR-6a p27–28 (para 15.2); Cyril-PR §1.1 (test from Hiroto Watanabe: prior agreement intended to be irrevocable on the first death, plus making the wills). VTL v VTM is not summarised in the Course Materials; the box is taken from the judgment ([2021] SGHCF 30 at [1]–[16], eLitigation, read 18 Nov 2026).*
 
-### pcp-m-0-10 — Who can make a will: age 21, s 27 exceptions, Muslims
+### pcp-m-0-10 — Who can make a will: age 21, s 27 exceptions, Muslims (non-core)
 *Keywords: minimum age, 21 years, s 4 Wills Act, s 27, soldier in actual military service, mariner or seaman at sea, nuncupative will, privileged will, Muslim testator, one-third, AMLA, Mohamed Ismail bin Ibrahim v Mohd Taha, domicile, forced heirship*
 
 **End point:** A will made by a person under 21 is invalid (WA s 4). The exception is a soldier in actual military service, or a mariner or seaman at sea (s 27), who may make a will under 21; a nuncupative (oral) will is valid only for them. A Muslim domiciled in Singapore can dispose by will of no more than one-third of his estate. Muslim wills are outside this course. Ask the client's domicile, since a foreign domicile may bring forced heirship.
@@ -289,7 +289,7 @@ P 6 r 10 lets the Registrar call for any such affidavit. If no witness affidavit
 - **Error in the will: rectification (s 28 WA)** → [0-30](#pcp-m-0-30)
 - **Civil Law Act provisions on wills: ss 23–27, 30** → [0-31](#pcp-m-0-31)
 
-### pcp-m-0-17 — Principles of construction; precatory words
+### pcp-m-0-17 — Principles of construction; precatory words (non-core)
 *Keywords: construction of wills, testamentary intention, Foo Jee Seng v Foo Jhee Tuang, Zhao Hui Fang v Commissioner of Stamp Duties, Goh Nellie v Goh Lian Teck, a testator does not will in vain, purposive interpretation, armchair, surrounding circumstances, Lau Tyng Tyng v Lau Boon Wee, precatory words, wish and strong desire, evidence of drafting lawyer*
 
 **End point:** The court's overriding aim is to find and give effect to the testator's intention as expressed. It derives that intention mainly from the words of the will, and may consider the circumstances when the will was executed. A literal reading clearly out of step with the will as a whole gives way to a purposive one. Effect is given to every word where possible ("a testator does not will in vain") (*Foo Jee Seng* [17]; *Zhao Hui Fang* [46]–[54]). Precatory words such as "my wish and strong desire" only express a hope. They are not binding and the court will not strain to make them imperative (*Lau Tyng Tyng*). The drafting lawyer's evidence and attendance notes may be relevant.
@@ -363,7 +363,7 @@ To send the share elsewhere, or to the dead child's issue, say so expressly.
 
 *Source note: PR1 s21–22, s32; PR-6a p28–30 (para 15.3, s 26 quoted, Re Loke Soh Lui [1997] 3 SLR(R) 956 at [20]–[28], [37]); Cyril-PR §1.6.3. Conflict: Cyril says under s 26 the gift "goes to the descendants"; the Course Materials (Re Loke Soh Lui) say it goes to the deceased child's estate, which is followed. WA current per SSO listing.*
 
-### pcp-m-0-23 — Commorientes: s 30 Civil Law Act
+### pcp-m-0-23 — Commorientes: s 30 Civil Law Act (non-core)
 *Keywords: commorientes, simultaneous death, same accident, uncertain order of death, s 30 Civil Law Act, presumption of survivorship, younger deemed to survive elder, order of seniority, survivorship clause*
 
 **End point:** Where two or more persons die in circumstances making it uncertain who survived, the deaths are presumed (subject to any court order) to have occurred in order of seniority, so the younger is deemed to have survived the elder (CLA s 30). A gift by the elder to the younger therefore takes effect and passes to the younger's estate. A gift by the younger to the elder lapses.
@@ -441,14 +441,14 @@ A disclaimed gift goes to a gift over if there is one. Otherwise it follows the 
 
 *Source note: PR-6a p25 (para 13); PR-6d p1 (Codicil); PR1 s8.*
 
-### pcp-m-0-30 — Rectification of a will (s 28 WA)
+### pcp-m-0-30 — Rectification of a will (s 28 WA) (non-core)
 *Keywords: rectification of will, s 28 Wills Act, clerical error, failure to understand instructions, testator's intentions, 6 months after first grant, permission of court, personal representatives distribute after 6 months*
 
 **End point:** The court may order a will to be rectified to carry out the testator's intentions if it fails to do so because of (a) a clerical error or (b) a failure to understand his instructions (s 28(1)). The application must be made within 6 months after the grant is first made, unless the court permits a later one (s 28(2)). Personal representatives who distribute after those 6 months are not liable merely because a rectification order might later be made (s 28(3)).
 
 *Source note: PR-SYL p5 item 10(b); MU3 s22 (same two grounds); WA s 28 (SSO, current at 10 Nov 2026; inserted by Act 16 of 2016).*
 
-### pcp-m-0-31 — Civil Law Act provisions on wills (ss 23–27, 30)
+### pcp-m-0-31 — Civil Law Act provisions on wills (ss 23–27, 30) (non-core)
 *Keywords: Civil Law Act s 23 illusory appointment, s 24 executor trustee of undisposed residue, s 25 chain of executorship, executor of executor, s 26 mortgage debt, s 27 bona vacantia, s 30 commorientes*
 
 **End point:**
@@ -507,7 +507,7 @@ Take instructions from the testator, alone if a beneficiary brought him, and kee
 
 *Source note: PR-6a p10–25 (paras 5–9); PR-SYL p4 item 8(e)–(j); Cyril-PR §1.7.2 (clause table and model wording).*
 
-### pcp-m-0-34 — Who cannot or should not be appointed executor
+### pcp-m-0-34 — Who cannot or should not be appointed executor (non-core)
 *Keywords: executor, minor executor, infant, s 21 PAA, lunatic, mentally disordered executor, s 22 PAA, undischarged bankrupt, s 400 IRDA, leave of court, failure of executors, s 13 PAA, s 15 PAA, s 27 PAA, substitute executor, renounce, letters of administration with will annexed, executor lacks mental capacity, executor mentally incapable, LPA donee of executor, deputy of executor, grant for use and benefit, who can apply for grant of representation*
 
 **End point:**
@@ -598,7 +598,7 @@ Note: siblings never share with parents; parents never share with issue. If the 
 
 *Source note: PR2 s8–10. Contrast s 26 WA for gifts by will, where the gift goes into the dead child's estate ([0-22](#pcp-m-0-22)).*
 
-### pcp-m-0-41 — Who counts as a "child": illegitimate, adopted, step and foster children
+### pcp-m-0-41 — Who counts as a "child": illegitimate, adopted, step and foster children (non-core)
 *Keywords: illegitimate child, Legitimacy Act s 10, mother's estate, legitimated child, s 2, s 3 Legitimacy Act, adopted child, s 47 Adoption of Children Act 2022, step-child, Low Guang Hong David v Suryono Wino Goei, foster child, Lim Weipin v Lim Boh Chuan, AAG v Estate of AAH, disowned child*
 
 **End point:**
@@ -611,7 +611,7 @@ Note: siblings never share with parents; parents never share with issue. If the 
 
 *Source note: PR2 s21–25; PR-SYL p5 item 2(a)–(c); SQ p71 Q2 (step-daughter excluded; key p128: B); Legitimacy Act s 10(1)–(2), ACA s 47(1) and ISA s 3 (SSO, current at 10 Nov 2026).*
 
-### pcp-m-0-42 — Whole blood and half blood; child en ventre sa mere
+### pcp-m-0-42 — Whole blood and half blood; child en ventre sa mere (non-core)
 *Keywords: half blood, whole blood, half-brother, half-sister, s 6 ISA, Chng Heng Tee v Estate & Trust Agencies, paternal and maternal relatives equal, en ventre sa mere, child in the womb, posthumous child*
 
 **End point:** No distinction is drawn between relatives through the father and through the mother. A child conceived before the death and later born alive counts as if born (s 6(a)). Half-blood relatives rank immediately after whole-blood relatives of the same degree (s 6(b)). So a whole-blood aunt excludes half-blood aunts and uncles entirely (*Chng Heng Tee v Estate & Trust Agencies* [2010] 1 SLR 681).
@@ -691,14 +691,14 @@ A delay of more than 6 months must be explained in both probate and administrati
 - **Widow claims half the estate as if divorcing (AOS); illegitimate daughters claim (AAG)** → maintenance, not legacies → [0-53](#pcp-m-0-53)
 - **Elderly parent claims maintenance from a child (Maintenance of Parents Act)** → [0-54](#pcp-m-0-54)
 
-### pcp-m-0-48 — Scope of the IFPA
+### pcp-m-0-48 — Scope of the IFPA (non-core)
 *Keywords: Inheritance (Family Provision) Act, IFPA, s 1(2) Muslims excluded, domiciled in Singapore, s 3(1), family provision, testamentary freedom limited, Family Justice Courts, UK 1975 Act not in pari materia*
 
 **End point:** The IFPA lets a dependant ask the court for reasonable maintenance from the estate where the will, the intestacy rules, or both do not make reasonable provision. It does not apply to Muslim estates (s 1(2)), and it applies only where the deceased died domiciled in Singapore (s 3(1)). The application goes to the Family Justice Courts. English cases on the UK 1975 Act are not in pari materia.
 
 *Source note: PR4 s2–3, s6; PR-SYL p5–6 Other issues item 1(a)–(b); IFPA ss 1(2), 3(1)–(5), 4 (SSO, current at 10 Nov 2026).*
 
-### pcp-m-0-49 — Who is a dependant
+### pcp-m-0-49 — Who is a dependant (non-core)
 *Keywords: dependant, wife, husband, unmarried daughter, daughter incapable of maintaining herself, infant son, son under disability, adopted child, en ventre sa mere, illegitimate child excluded, AAG v Estate of AAH, adult son not dependant, Jeanne Christine Monteiro, IFPA s 2, s 3(1)*
 
 **End point:** Dependants (s 3(1)) are:
@@ -711,7 +711,7 @@ A delay of more than 6 months must be explained in both probate and administrati
 
 *Source note: PR4 s4–5, s12, s14; Cyril-PR §3.1.2.*
 
-### pcp-m-0-50 — What the court may order; the two-thirds exception; lump sum
+### pcp-m-0-50 — What the court may order; the two-thirds exception; lump sum (non-core)
 *Keywords: reasonable provision for maintenance, periodical payments, s 3(2) IFPA, termination remarriage, daughter marries, infant son 21, disability ceases, two-thirds of income, s 3(1) proviso, lump sum, net estate not exceeding $50,000, s 3(4), APZ v AQA, s 3(3) annual income cap, Soh Siew Yok*
 
 **End point:** The court may order reasonable provision out of the net estate for the dependant's maintenance (s 3(1)). The claim fails where the surviving spouse gets at least two-thirds of the income of the net estate and the only other dependants are children of that spouse (s 3(1) proviso; *Soh Siew Yok*). The order is by periodical payments (s 3(2)), not exceeding the annual income of the net estate (s 3(3)). A lump sum is possible only if the net estate does not exceed $50,000 (s 3(4); *APZ v AQA* [2011] 3 SLR 1110).
@@ -725,7 +725,7 @@ A delay of more than 6 months must be explained in both probate and administrati
 
 *Source note: PR4 s6, s8–9; Cyril-PR §3.1.3 (s 3(3) cap). Conflict: Cyril says the spouse exception applies to "more than 2/3"; PR4 s6 says "not less than 2/3rds", which is followed.*
 
-### pcp-m-0-51 — Time limit for an IFPA application
+### pcp-m-0-51 — Time limit for an IFPA application (non-core)
 *Keywords: time limit, 6 months, IFPA s 4, representation first taken out, grant, extension of time, discovery of will or codicil, s 4(2), s 6*
 
 **End point:** The application must be made within 6 months from the date representation is first taken out (s 4(1)), not from death. The court may extend time if the limit would operate unfairly because of:
@@ -735,7 +735,7 @@ A delay of more than 6 months must be explained in both probate and administrati
 
 *Source note: PR4 s7; Cyril-PR §3.1.3.*
 
-### pcp-m-0-52 — Matters the court considers; deceased's reasons; effect of an order
+### pcp-m-0-52 — Matters the court considers; deceased's reasons; effect of an order (non-core)
 *Keywords: s 3(5) nature of net estate, s 3(6) dependant's means, conduct towards deceased, s 3(7) deceased's reasons, signed and dated statement, letter of wishes, s 5 effect of order, will deemed varied from death, s 5(2)*
 
 **End point:** The court considers:
@@ -748,7 +748,7 @@ So advise a testator who leaves out a dependant to record dated reasons. An orde
 
 *Source note: PR4 s9–11; Cyril-PR §3.1.3.*
 
-### pcp-m-0-53 — Court of Appeal IFPA cases: AAG and AOS
+### pcp-m-0-53 — Court of Appeal IFPA cases: AAG and AOS (non-core)
 *Keywords: AAG v Estate of AAH, illegitimate children cannot claim, AOS v Estate of AOT, widow, decree nisi, pending ancillary matters, division of matrimonial assets, Women's Charter just and equitable division, maintenance not legacies, adult son with cerebral palsy must apply himself, inter vivos gifts*
 
 **End point:**
@@ -940,7 +940,7 @@ The Public Trustee gives no security (s 29(4)). Sureties may ordinarily be dispe
 
 *Source note: PR5 s5, s47–56; PR-SYL p6 item 3(a)(iv)–(v). WKR v WKQ is not summarised in the Course Materials; the box is taken from the judgment ([2023] SGHC(A) 35 at [1]–[6], [39], [44]–[45], [50]–[63], [66]–[71], eLitigation, read 18 Nov 2026), which applied the FJR 2014 caveat rules (now FJ(PAOM)R 2024 P 6).*
 
-### pcp-m-0-68 — Contentious probate: probate actions
+### pcp-m-0-68 — Contentious probate: probate actions (non-core)
 *Keywords: probate action, contentious probate, Part 7 Probate Rules, P 7 r 1, testamentary capacity dispute, undue influence, forgery, revoked by marriage, passing over executor s 8 PAA, revocation of grant s 32 PAA, originating claim P 7 r 2, intervener P 7 r 4, notice of action P 4 r 9, discontinuance P 7 r 16, administration pending trial s 20, P 7 r 21, costs P 16 r 3(5), solemn form*
 
 **End point:** A probate action is for a grant, for revocation of a grant, or for a decree for or against a will's validity. Typical issues are capacity, undue influence, fraud or forgery, revocation by later marriage, passing over a named executor (s 8 PAA) and revocation of a grant (s 32 PAA).
@@ -957,7 +957,7 @@ The Public Trustee gives no security (s 29(4)). Sureties may ordinarily be dispe
 
 *Source note: PR-SYL p8–10 item 5(a)–(e); PR-PAA s 20; Cyril-PR §4.5.3–4.5.4 (r 271 and r 855 FJR 2014, now P 7 r 21 and P 16 r 3); FJ(PAOM)R 2024 P 7 rr 2, 4, 5, 16, 21 and P 16 r 3(5) (SSO, current at 10 Nov 2026). Conflict: Cyril-PR §4.5 describes the 2014 procedure (writs, appearances); the 2024 Rules use originating claims and notices of intention to contest.*
 
-### pcp-m-0-69 — Caveats
+### pcp-m-0-69 — Caveats (non-core)
 *Keywords: caveat, s 33 PAA, P 6 r 34, Form 170, enter caveat, warning to caveat, Form 171, notice of intention to contest or not contest, Form 172, 14 days, summons for directions 21 days, caveat expires 6 months, P 6 r 34(3), caveat cease to have effect, withdraw caveat, P 6 r 37*
 
 **End point:** Anyone claiming an interest may enter a caveat after the death and before a grant, so no grant is made without notice to him (s 33 PAA; P 6 r 34). It lasts 6 months from entry (P 6 r 34(3)) unless extended or ended.
@@ -969,7 +969,7 @@ The Public Trustee gives no security (s 29(4)). Sureties may ordinarily be dispe
 
 *Source note: PR-SYL p9 item 5(c)(i); FJ(PAOM)R 2024 P 6 rr 34–37 (SSO, current at 10 Nov 2026). Conflict: Cyril-PR §4.5.2 gives the 2014 procedure (appearance in 8 days, summons for directions within 14 days after the time for appearance); the 2024 Rules (14 days to file Form 172; summons within 21 days of service) are followed.*
 
-### pcp-m-0-70 — Citations
+### pcp-m-0-70 — Citations (non-core)
 *Keywords: citation, citor, citation to accept or refuse a grant, citation to propound a will, caveat before citation, P 6 r 38(4), P 6 r 39, P 6 r 40, served personally, affidavit verifying citation, Form 173, notice of intention to contest Form 172, 14 days, deemed renounced, intermeddling executor, grant as if will invalid*
 
 **End point:** A citation issues from the Registry in Form 173, verified by the citor's affidavit (P 6 r 38(1)–(2)). The citor must enter a caveat first (r 38(4)) and serve the citation personally unless substituted service is ordered (r 38(5)). The person cited may file a notice of intention to contest or not contest (Form 172) within 14 days after service (r 38(7)).
@@ -979,7 +979,7 @@ The Public Trustee gives no security (s 29(4)). Sureties may ordinarily be dispe
 
 *Source note: PR-SYL p9 item 5(c)(ii); PR5 s36; FJ(PAOM)R 2024 P 6 rr 38–40 (SSO, current at 10 Nov 2026). Conflict: Cyril-PR §4.5.2 gives 8 days to enter an appearance (2014 Rules); the 2024 Rules give 14 days to file Form 172, which is followed.*
 
-### pcp-m-0-71 — When personal representatives can act; acting jointly
+### pcp-m-0-71 — When personal representatives can act; acting jointly (non-core)
 *Keywords: executor before grant, Lee Han Tiong v Tay Yok Swee, executor authority from will, administrator only after grant, Teo Gim Tiong v Krishnasamy Pushpavathi, relation back, Wong Moy exception, beneficiary sues to protect estate, Mustaq Ahmad v Ayaz Ahmed, one executor binds estate, administrators act jointly, Tacplas Property Services v Lee Peter Michael, ratified, legal capacity, commence legal proceedings, continue legal proceedings, sue on behalf of estate, standing, locus standi, LPA donee no authority after death, spouse or child cannot sue, applicant before grant extracted*
 
 **End point:**
@@ -1063,7 +1063,7 @@ Anyone other than the court complies if, having done this, he reasonably believe
 
 *Source note: PR6 s11–16; Cyril-PR §5.1.2.*
 
-### pcp-m-0-75 — Acts in connection with care or treatment (ss 7–10)
+### pcp-m-0-75 — Acts in connection with care or treatment (ss 7–10) (non-core)
 *Keywords: s 7 MCA, protection from liability, care or treatment, reasonable steps to establish lack of capacity, reasonable belief, best interests, s 8 restraint, necessary to prevent harm, proportionate, s 9 necessaries reasonable price, s 10 use P's money, reimbursement, negligence not excluded*
 
 **End point:** A person (D) doing an act in connection with P's care or treatment is not liable beyond what he would be if P had consented, if D first took reasonable steps to establish P's lack of capacity and reasonably believed P lacked capacity and the act was in P's best interests (s 7). Liability for negligence remains. Restraint is also covered only if D reasonably believes it is needed to prevent harm to P and it is proportionate (s 8). P must pay a reasonable price for necessaries (s 9). D may use P's money for the expense, or be reimbursed (s 10). Section 7 does not authorise acts against a donee's or deputy's decision.
@@ -1170,7 +1170,7 @@ SQ p74 Q9 (key A): the partner may certify for the firm's tea lady appointing he
 
 *Source note: PR6 s23, s38–50; PR-SYL p11 item 4(a)(iii); Mental Capacity (Public Guardian Fees) Regulations 2010 Schedule (SSO, current at 10 Nov 2026), amended by S 272/2026 wef 1 May 2026 and S 436/2026 wef 1 Jul 2026. Conflict: PR6 s41 gives the old fees ($185 / $90 / $230 / $230 / $275; Form 1 waived to 31 Mar 2026); the current Schedule is followed.*
 
-### pcp-m-0-83 — Revocation, termination and the court's powers over LPAs (ss 15–18)
+### pcp-m-0-83 — Revocation, termination and the court's powers over LPAs (ss 15–18) (non-core)
 *Keywords: revoke LPA, s 15 MCA, donor with capacity, revocation form, reg 21 MCR, notice to donees and Public Guardian, revocation fee $28, donor bankrupt, donee dies, donee loses capacity, donee bankrupt, disclaims, replacement donee, jointly and severally survives, s 17 validity, fraud undue pressure, s 18 directions, interpret LPA, authorise gifts*
 
 **End point:** A donor with capacity may revoke an LPA (s 15(2)), by a new OPGO application or the revocation form with written notice to all donees and the Public Guardian (reg 21 MCR), for a $28 fee. Automatic effects (s 15(3)–(8)):
@@ -1207,11 +1207,11 @@ Professional deputies must register with the Public Guardian (s 25A). The court 
 - **Medical report:** not more than 6 months old when filed, from an examination less than 12 months before the report, with a clear opinion on incapacity and prognosis, exhibited to the doctor's affidavit (Form 61). It must match the application on welfare or property.
 - **Relevant persons:** spouse, children and siblings 21 and above, parents, others interested or caring. Serve them, or file their consents (Form 108B). Serve a care home within 1 week. An objector applies to be joined.
 - **Notify P** in a suitable way (P 7 r 22; Form 81).
-- **Third-party intervention:** the court has a discretion to join a person as a party (P 6 r 6), weighing the advantages and disadvantages of joinder. An alleged tortfeasor liable to P who wants to be joined to dispute P's capacity generally should not be joined: the disadvantages (delay, cost, access to P's information) outweigh the advantages (*TWD v UQE* [2019] 3 SLR 662 at [56]–[84]).
-- **Litigation representative for P** (where there is no deputy or donee): see the box.
-- **Costs** are paid by P or charged to P's estate unless the court otherwise directs (P 22 r 4); the court may order that a deputy or LPA donee be paid remuneration out of P's estate.
+- (non-core) **Third-party intervention:** the court has a discretion to join a person as a party (P 6 r 6), weighing the advantages and disadvantages of joinder. An alleged tortfeasor liable to P who wants to be joined to dispute P's capacity generally should not be joined: the disadvantages (delay, cost, access to P's information) outweigh the advantages (*TWD v UQE* [2019] 3 SLR 662 at [56]–[84]).
+- (non-core) **Litigation representative for P** (where there is no deputy or donee): see the box.
+- (non-core) **Costs** are paid by P or charged to P's estate unless the court otherwise directs (P 22 r 4); the court may order that a deputy or LPA donee be paid remuneration out of P's estate.
 
-> **Litigation representative for P (P 6 rr 4, 10 General Rules; FJC PD paras 64, 67)**
+> (non-core) **Litigation representative for P (P 6 rr 4, 10 General Rules; FJC PD paras 64, 67)**
 > - The supporting affidavit must satisfy the court that the applicant is competent and willing to conduct proceedings for P and has no interest adverse to P's (P 6 r 4(5)(a); FJC PD para 64(2)).
 > - If no one suitable: Director-General of Social Welfare (personal welfare only); Public Trustee (property and affairs only); for both, the Director-General alone or with the Public Trustee.
 > - The court may, on its own motion or on application, bar, terminate or replace a litigation representative.
@@ -1275,7 +1275,7 @@ SQ p75 Q10 (Louise in a coma; daughter Pansy deputy): collecting rent (II) and m
 *Keywords: Register of Deeds, common law title, Land Titles Register, Torrens system, HDB flat, minimum occupation period, JTC industrial property, non-residential, commercial, residential property, strata property, BMSMA, Land Titles (Strata) Act, zoning*
 
 **End point:** Singapore has two land registration systems: the Register of Deeds (common law, unregistered land) and the Land Titles Register (Torrens). The type of property drives the rules:
-- **HDB flats:** HDB rules (e.g. minimum occupation period); for information only in this course.
+- (non-core) **HDB flats:** HDB rules (e.g. minimum occupation period); for information only in this course.
 - **JTC industrial property:** JTC rules.
 - **Non-residential** (commercial or industrial): GST may apply; no ABSD.
 - **Residential:** RPA restrictions on foreign persons; ABSD.
@@ -1699,7 +1699,7 @@ SQ p77 Q2: a foreigner may buy the condominium unit (key C).
 - **Sale proceeds not enough to repay bank and CPF: who is paid first?** → bank first for post-1 Sep 2002 purchases; worked example → [1-33](#pcp-m-1-33)
 - **What does CPF Board need before completion?** → [1-34](#pcp-m-1-34)
 - **How many solicitors; vendor's solicitor's duties; bank's and CPF's solicitors** → [1-35](#pcp-m-1-35)
-- **Buying from a developer (BUC): progress payments; defects liability period (non-examinable)** → [1-36](#pcp-m-1-36)
+- **Buying from a developer (BUC): progress payments; defects liability period (non-core)** → [1-36](#pcp-m-1-36)
 
 ### pcp-m-1-32 — Vendor's considerations in setting the price
 *Keywords: vendor considerations, redemption amount, lock-in period, prepayment penalty, CPF refund, principal withdrawn, accrued interest, seller's stamp duty, legal fees, agent's commission, negative sale*
@@ -1757,7 +1757,7 @@ The bank's solicitor delivers the cashier's order to the bank by 10am the next w
 
 *Source note: RE4 s29–41; RE7 s19–21.*
 
-### pcp-m-1-36 — Buying from a developer: progress payments and defects liability (non-examinable)
+### pcp-m-1-36 — Buying from a developer: progress payments and defects liability (non-core)
 *Keywords: building under construction, BUC, progressive payments, Housing Developers Rules Form 5, booking fee 5%, S&P within 8 weeks, 15%, foundation 10%, TOP 25%, CSC 15%, project account, late payment interest, repudiation 21 days notice, forfeit 20%, defects liability period 12 months, rectify within one month, 14 days further notice, non-examinable*
 
 **End point:** (Non-examinable.) Developer sales use the prescribed Form 5 S&P. The price is paid in stages into a project account: 5% booking fee, 15% on signing the S&P (within 8 weeks of the option), then construction stages, 25% on TOP and 15% on CSC and title. Late payment attracts interest. Persistent default lets the developer annul after 21 days' notice and forfeit 20%. The defects liability period is 12 months from vacant possession (or the 15th day after TOP or CSC notice, if earlier). The developer has 1 month to rectify after notice, then a further 14 days, after which the buyer may rectify and recover the cost.
@@ -3019,7 +3019,7 @@ Discrimination claims are separate (WFA: [3-24](#pcp-m-3-24)). The mediation req
 - **Reference works: Motor Accident Guide, Guidelines for General Damages, Blue Book, Actuarial Tables, MACO, BOLA** → [4-3](#pcp-m-4-3)
 - **What heads of claim go into a PI or NIMA claim? (general and special damages, loss of income, medical expenses, repairs, loss of use, rental)** → [4-4](#pcp-m-4-4)
 
-### pcp-m-4-1 — Tort: the four elements
+### pcp-m-4-1 — Tort: the four elements (non-core)
 *Keywords: negligence, tort, duty of care, breach of duty, causation, damage, personal injury, property damage, consequential loss, Tan Woo Thian*
 
 **End point:** To succeed in negligence, the claimant must prove:
@@ -3032,7 +3032,7 @@ Loss must be proved even in a bifurcated trial (*Tan Woo Thian*: see [4-29](#pcp
 
 *Source note: PI1 s3; PI4 s8.*
 
-### pcp-m-4-2 — Contract and insurance law in PIPD
+### pcp-m-4-2 — Contract and insurance law in PIPD (non-core)
 *Keywords: contract law, repairs, vehicle owner, repairer, workshop, hospital contract of service, insurance law, insurer and insured, duty of good faith, policyholder, third party claim*
 
 **End point:** Contract law governs the relationships behind a claim: the client, the vehicle owner and the repairers, and an injured claimant and the hospitals. Insurance law governs insurer and insured (including the duty of good faith). Acting for an insurer, you advise on its rights against the policyholder and against third parties claiming on the motor policy.
@@ -3046,11 +3046,11 @@ Loss must be proved even in a bifurcated trial (*Tan Woo Thian*: see [4-29](#pcp
 
 | Reference | Use |
 |---|---|
-| Motor Accident Guide (MAG) | Liability scenarios (junctions, straight roads, carparks, opening doors, cyclists, pedestrians, passengers) with cases |
-| Guidelines for the Assessment of General Damages in PI Cases (3rd ed) | Ranges of awards by injury and body part |
-| Practitioners' Library: Assessment of Damages (3rd ed, "Blue Book") | Quantum textbook, by injury and on the law of quantum |
-| Actuarial Tables with Explanatory Notes | Multipliers for future losses (loss of earning capacity, future earnings, future medical expenses), using mortality data and a yield curve for inflation and other economic factors |
-| MACO (Motor Accident Claims Online) | A useful tool, not an authority |
+| (non-core) Motor Accident Guide (MAG) | Liability scenarios (junctions, straight roads, carparks, opening doors, cyclists, pedestrians, passengers) with cases |
+| (non-core) Guidelines for the Assessment of General Damages in PI Cases (3rd ed) | Ranges of awards by injury and body part |
+| (non-core) Practitioners' Library: Assessment of Damages (3rd ed, "Blue Book") | Quantum textbook, by injury and on the law of quantum |
+| (non-core) Actuarial Tables with Explanatory Notes | Multipliers for future losses (loss of earning capacity, future earnings, future medical expenses), using mortality data and a yield curve for inflation and other economic factors |
+| (non-core) MACO (Motor Accident Claims Online) | A useful tool, not an authority |
 | GIA's BOLA | Insurers' liability reference (like the MAG); used by all motor insurers and shapes their claim handling |
 
 *Source note: PI1 s6–10; PI2 s7.*
@@ -3125,14 +3125,14 @@ SQ p85 Q1: bringing the vehicle to a reporting centre or authorised workshop wit
 
 *Source note: PI2 s10–11.*
 
-## 4.III At the lawyer's office: claimant's and defendant's options; repudiation; MIB
+## 4.III At the lawyer's office: claimant's and defendant's options; repudiation; MIB (non-core)
 
 - **Client is the innocent driver: workshop, lawyer or DIY? Own damage (OD) claim or third-party claim? Private settlement?** → [4-9](#pcp-m-4-9)
 - **Client is the driver at fault: private settlement or let insurers handle** → [4-10](#pcp-m-4-10)
 - **When can a motor insurer refuse cover (repudiate)? (drunk, invalid licence, admitting fault, not notifying)** → [4-11](#pcp-m-4-11)
 - **Defendant uninsured, untraced or insurance void: Motor Insurers' Bureau** → [4-12](#pcp-m-4-12)
 
-### pcp-m-4-9 — Advising a claimant
+### pcp-m-4-9 — Advising a claimant (non-core)
 *Keywords: claimant options, workshop, lawyers, do it yourself, own damage claim, OD claim, no-claim bonus lost, third party claim, other driver's insurer, private settlement, pre-action protocol bypassed*
 
 **End point:** A claimant can claim through a workshop (which may repair and claim for him), through lawyers, or himself. The options:
@@ -3142,7 +3142,7 @@ SQ p85 Q1: bringing the vehicle to a reporting centre or authorised workshop wit
 
 *Source note: PI2 s12–13.*
 
-### pcp-m-4-10 — Advising a defendant
+### pcp-m-4-10 — Advising a defendant (non-core)
 *Keywords: defendant options, private settlement, no admission of fault, motor policy prohibits admission, preserve no-claim bonus, let insurers handle, insurer appoints lawyers, defend in person*
 
 **End point:** The at-fault driver may:
@@ -3152,7 +3152,7 @@ SQ p85 Q1: bringing the vehicle to a reporting centre or authorised workshop wit
 
 *Source note: PI2 s14.*
 
-### pcp-m-4-11 — Repudiation by the motor insurer
+### pcp-m-4-11 — Repudiation by the motor insurer (non-core)
 *Keywords: repudiation, disclaim liability, refuse insurance cover, drink driving, drugs, unregistered vehicle, illegal modifications, invalid driving licence, exceeding seating capacity, admitting fault, failing to notify insurer of accident or proceedings, India International Insurance v Ho Chai Hong Joanne, composition offer accepted, traffic police, SQ*
 
 **End point:** An insurer may refuse to cover the insured or driver (repudiate) for:
@@ -3167,7 +3167,7 @@ In *India International Insurance v Ho Chai Hong Joanne* [2013] SGDC 193, the in
 
 *Source note: PI2 s15–18; SQ p85 Q2 (key p129: B).*
 
-### pcp-m-4-12 — Motor Insurers' Bureau (MIB)
+### pcp-m-4-12 — Motor Insurers' Bureau (MIB) (non-core)
 *Keywords: Motor Insurers' Bureau, MIB Agreement, uninsured defendant, untraced defendant, unknown driver, void insurance, insurer concerned, apply to MIB directly, Motor Vehicles (Third-Party Risks and Compensation) Act*
 
 **End point:** Where the defendant is untraced, unknown, cannot be found, or has void insurance, the MIB Agreement (with the Motor Vehicles (Third-Party Risks and Compensation) Act) provides compensation, since motor insurance is compulsory. If the defendant is uninsured, the MIB asks his last known motor insurer (the "insurer concerned") to handle the claim. If he is completely unknown, apply to the MIB directly.
@@ -3334,20 +3334,20 @@ There are no sanctions for good reasons (para 19.2), and the court may stay the 
 
 *Source note: PI-PD App B paras 19–20; PI3 s15.*
 
-## 4.VI Other pre-writ issues: multiple collisions, limitation, one action
+## 4.VI Other pre-writ issues: multiple collisions, limitation, one action (non-core)
 
 - **Chain collision: whose insurer pays the NIMA claim?** → the vehicle directly behind → [4-22](#pcp-m-4-22)
 - **Limitation: personal injury 3 years; property damage 6 years; date of knowledge (s 24A)** → [4-23](#pcp-m-4-23)
 - **Separate suits for repairs, injury and excess?** → one cause of action (*Ng Koon Choon*) → [4-24](#pcp-m-4-24)
 
-### pcp-m-4-22 — Multiple (chain) collisions
+### pcp-m-4-22 — Multiple (chain) collisions (non-core)
 *Keywords: multiple collision, chain collision, multi-vehicle accident, market agreement, insurer of vehicle directly behind claimant pays, no contribution sought, NIMA, SQ*
 
 **End point:** In a chain collision with a NIMA claim, by a market agreement among insurers, the motor insurer of the vehicle directly behind the claimant pays and settles the NIMA claim. It does not seek contribution from the drivers or insurers further behind. The agreement binds insurers, not claimants (SQ p86 Q4, key A).
 
 *Source note: PI3 s16; Cyril-PI (binds insurers); SQ p86 Q4 (key p129: A).*
 
-### pcp-m-4-23 — Limitation periods (Limitation Act s 24A)
+### pcp-m-4-23 — Limitation periods (Limitation Act s 24A) (non-core)
 *Keywords: limitation period, personal injury 3 years, PIMA, property damage 6 years, NIMA, s 24A Limitation Act, date of knowledge, latent damage, 3 years from knowledge, accrual, negligence nuisance breach of duty*
 
 **End point:** For negligence, nuisance or breach of duty:
@@ -3361,7 +3361,7 @@ There are no sanctions for good reasons (para 19.2), and the court may stay the 
 
 *Source note: PI3 s16; PI-Statutes Limitation Act s 24A(2)–(3) (as amended by Act 25 of 2021 wef 1 Apr 2022); LA s 24A(2)–(3) (SSO, current at 10 Nov 2026).*
 
-### pcp-m-4-24 — One accident, one action (Ng Koon Choon)
+### pcp-m-4-24 — One accident, one action (Ng Koon Choon) (non-core)
 *Keywords: one cause of action, Ng Koon Choon v Tang Wee Goh, Ng Kong Choon, separate suits, NIMA, personal injury, insurance excess, abuse of process, splitting cause of action, single action*
 
 **End point:** A claimant filed three suits for one accident (NIMA repairs, personal injury, insurance excess). There is only one cause of action, with different reliefs, so all claims must be brought in a single action. Splitting it into several suits is not allowed (*Ng Koon Choon v Tang Wee Goh* [2016] 3 SLR 935).
@@ -3438,7 +3438,7 @@ This is usually dealt with at a CDR or case conference, or by a Single Applicati
 *Keywords: consent interlocutory judgment, reserve causation, Salmizan bin Abdullah v Crapper Ian Anthony 2023 SGHC 75, Crapper Ian Anthony v Salmizan bin Abdullah 2024 SGCA 21, disputed injuries, assessment of damages, issue-based judgment, duty and breach only, standard wording, percentage, registrar assessing damages*
 
 **End point:**
-- **High Court** (*Salmizan v Crapper* [2023] SGHC 75): once interlocutory judgment is entered, causation of disputed injuries cannot be raised at AD, so it must be dealt with at the liability stage.
+- (non-core) **High Court** (*Salmizan v Crapper* [2023] SGHC 75): once interlocutory judgment is entered, causation of disputed injuries cannot be raised at AD, so it must be dealt with at the liability stage.
 - **Court of Appeal** (*Crapper v Salmizan* [2024] SGCA 21): parties may enter a consent interlocutory judgment reserving causation. Liability need not be fully established first. A determination of duty and breach alone is still a proper (issue-based) judgment.
 
 State Courts wording: "By consent an interlocutory judgment is entered for the claimant against the defendant at [x]% of the damages to be assessed, leaving the issues of causation, damages, interest and costs reserved to the registrar assessing the damages."
@@ -3463,14 +3463,14 @@ The settlement or judgment sum is paid directly to the claimant; only the solici
 
 *Source note: PI4 s15–17; MVA ss 2 ("relevant amount"), 18(3), (5), (7), (8) (SSO, current at 10 Nov 2026).*
 
-### pcp-m-4-32 — Intervention by insurers
+### pcp-m-4-32 — Intervention by insurers (non-core)
 *Keywords: insurer intervene, leave of court, repudiation, refuses indemnity, financial interest, Rules of Court intervention*
 
 **End point:** Where an insurer refuses to indemnify its policyholder or driver for breach of the policy, its financial interest is still affected. It commonly applies for the court's permission to intervene and take part in the claim, under the Rules of Court provisions on intervention.
 
 *Source note: PI4 s18.*
 
-### pcp-m-4-33 — Work injury: WICA or common law
+### pcp-m-4-33 — Work injury: WICA or common law (non-core)
 *Keywords: work injury compensation, WICA, workman injured in course of employment, compensation scheme, right to sue employer at common law, election, State Courts CDR special provisions*
 
 **End point:** A workman injured in the course of employment may claim under the work injury compensation scheme (WICA), or sue the employer at common law in court. In the State Courts, CDR has special provisions for these cases. See also the Employment Subject on WICA ([3-13](#pcp-m-3-13)).

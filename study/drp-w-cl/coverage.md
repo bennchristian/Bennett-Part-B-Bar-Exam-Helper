@@ -13,8 +13,9 @@ Bank entries (`question-bank.md`) that raise it. *Covered by* = the Pre-write ID
 **What is left out.** Nothing. Parts of the syllabus marked "Background information only"
 are not examinable (SYL p1; LP p5), but Bennett asked for them to be covered for lookup
 (18 Nov 2026). Their 8 rows (0.I.6 [3(c)], 0.II.6, 0.III.5, 0.VII.9, 0.VIII.6, 0.X.6, 0.XII.5,
-0.XIV.5) now point to short Pre-writes `drp-w-0-76` to `drp-w-0-83`, each titled and cued
-"(background only — not examinable per SYL p1)". They have no Model Q&A questions or Drills.
+0.XIV.5) now point to short Pre-writes `drp-w-0-76` to `drp-w-0-83`. Each block, Cheatsheet cue and
+coverage row is labelled "(non-core)" and prints in blue (28 Nov 2026); 0.I.6 stays core
+because its [3(b)] half is core, and only its pointer to `drp-w-0-76` is labelled. They have no Model Q&A questions or Drills.
 Past papers set before 2026 sometimes tested them; the Tested column still records that.
 
 **Status (18 Nov 2026):** all 87 Subject 0 Sub-points have a Pre-write (84 blocks): the 79
@@ -44,7 +45,7 @@ list covers Civil Litigation only.
 | 0.I.3 | Powers of the General Division (SCJA ss 17B–17C, 18, First Schedule) and the Court's general powers (O 3 r 2); inherent jurisdiction [3(a)(ii)], [7] | — | drp-w-0-2 |
 | 0.I.4 | Sources of civil procedure; when ROC 2021 applies (O 1 r 2(3)); the Ideals (O 3 r 1) [8]–[12] | — | drp-w-0-3 |
 | 0.I.5 | Calculating, extending and shortening time (O 3 rr 3–4) — not a syllabus paragraph, but every deadline answer needs it | — | drp-w-0-4 |
-| 0.I.6 | Appellate jurisdiction of the General Division (SCJA ss 20–22); the SICC [3(b)–(c)] | — | drp-w-0-76 (background only — not examinable per SYL p1) for [3(c)] SICC; [3(b)] SCJA ss 20–22 in drp-w-0-84 (row 0.XII.8) |
+| 0.I.6 | Appellate jurisdiction of the General Division (SCJA ss 20–22); the SICC [3(b)–(c)] | — | drp-w-0-76 (non-core) for [3(c)] SICC; [3(b)] SCJA ss 20–22 in drp-w-0-84 (row 0.XII.8) |
 
 ### 0.II Pre-action considerations (SYL p3–4)
 
@@ -55,7 +56,7 @@ list covers Civil Litigation only.
 | 0.II.3 | Amicable resolution: duty to consider it, offer before action, Court may order it (O 5 rr 1–3) [16(d)] | QB-18, QB-32 | drp-w-0-7 |
 | 0.II.4 | Dispute resolution clauses (exclusive or non-exclusive jurisdiction, arbitration) [18] | QB-2, QB-17, QB-32, QB-33, QB-47 | drp-w-0-8 |
 | 0.II.5 | Pre-action production of documents and information (O 11 r 11; *Ching Mun Fong*, *ED&F Man*, *Dorsey*, *Gillingham*) [21] | QB-1 | drp-w-0-9 |
-| 0.II.6 | Pre-action protocols; special status of a party (bankrupt, person lacking capacity, representative action, estate) [19]–[20] | — | drp-w-0-77 (background only — not examinable per SYL p1) |
+| 0.II.6 | Pre-action protocols; special status of a party (bankrupt, person lacking capacity, representative action, estate) [19]–[20] (non-core) | — | drp-w-0-77 (non-core) |
 
 ### 0.III Commencing the action (SYL p4–5)
 
@@ -65,7 +66,7 @@ list covers Civil Litigation only.
 | 0.III.2 | Originating claim: form, general endorsement or statement of claim, personal injury annexures (O 6 r 5(1)–(4)) [24] | — | drp-w-0-11 |
 | 0.III.3 | Issue, validity and renewal of the originating process (O 6 rr 2–3; *Lim Hong Kan*, *Kleinwort Benson*) [25]–[26], [30]–[31] | QB-2, QB-10, QB-19 | drp-w-0-12 |
 | 0.III.4 | Originating application: form and supporting affidavit (O 6 rr 11, 13) [28]–[29] | — | drp-w-0-13 |
-| 0.III.5 | Converting an originating application to an originating claim (O 15 r 7(6)(c)) [32] | — | drp-w-0-78 (background only — not examinable per SYL p1) |
+| 0.III.5 | Converting an originating application to an originating claim (O 15 r 7(6)(c)) [32] (non-core) | — | drp-w-0-78 (non-core) |
 
 ### 0.IV Service (SYL p5–7)
 
@@ -112,7 +113,7 @@ list covers Civil Litigation only.
 | 0.VII.6 | Amendment of pleadings: by agreement or with permission; timing; inferences (O 9 r 14(1)–(3), (5)–(6)) [90]–[92], [94]–[96] | QB-3, QB-12, QB-23, QB-24, QB-37, QB-38 | drp-w-0-37 |
 | 0.VII.7 | Amendment: when permission is granted (*Wang Piao*, *Maag*, *Sheagar*, *Review Publishing*) [93(a)] | QB-12, QB-23, QB-24, QB-37 | drp-w-0-38 |
 | 0.VII.8 | Amendment after the limitation period has expired (O 9 r 14(4); *Multistar*, *Mer Vue*) [93(b)] | — | drp-w-0-39 |
-| 0.VII.9 | Addition and removal of parties; consolidation, joint and consecutive trials, stays (O 9 rr 10–11); non-party security [79]–[82], [85] | — | drp-w-0-79 (background only — not examinable per SYL p1); non-party security [85] in drp-w-0-34 |
+| 0.VII.9 | Addition and removal of parties; consolidation, joint and consecutive trials, stays (O 9 rr 10–11); non-party security [79]–[82], [85] (non-core) | — | drp-w-0-79 (non-core); non-party security [85] in drp-w-0-34 |
 
 ### 0.VIII Striking out, summary judgment, questions of law (SYL p13–14)
 
@@ -123,7 +124,7 @@ list covers Civil Litigation only.
 | 0.VIII.3 | Summary judgment: when to apply and the affidavit timetable (O 9 r 17(1)–(6), (13); O 9 r 9(7)(g)) [100]–[102] | QB-4, QB-11, QB-25, QB-39 | drp-w-0-42 |
 | 0.VIII.4 | Summary judgment: the test, the orders, counterclaims (O 9 r 17(7), (9), (11)–(12); *Horizon Capital*, *M2B*, *Ling Yew Kong*, *Ritzland*) [103]–[106] | QB-4, QB-11, QB-25, QB-39 | drp-w-0-43 |
 | 0.VIII.5 | Determining a question of law or construction without a trial (O 9 r 19; *UOB v Lippo Marina*, *Babbobox*) [107]–[108] | — | drp-w-0-44 |
-| 0.VIII.6 | Judgment on admissions; third party proceedings (O 9 r 18; O 10) [109]–[116] | — | drp-w-0-80 (background only — not examinable per SYL p1) |
+| 0.VIII.6 | Judgment on admissions; third party proceedings (O 9 r 18; O 10) [109]–[116] (non-core) | — | drp-w-0-80 (non-core) |
 
 ### 0.IX Production of documents (SYL p15–18)
 
@@ -146,7 +147,7 @@ list covers Civil Litigation only.
 | 0.X.3 | Order to attend court or produce documents: issue, service, setting aside, compliance, Riddick undertaking (O 15 r 4; PD 76; *Lao PDR v Sanum*) [146] | QB-41 | drp-w-0-53 |
 | 0.X.4 | Witness must attend for cross-examination; evidence by video link; letters of request; excluding witnesses (O 15 r 16(3); EA s 62A; O 15 rr 4(13)–(14), 5) [147] | QB-41 | drp-w-0-54 |
 | 0.X.5 | Absence of a party at trial (O 15 r 3; O 15 r 8(3)–(4)) [148] | — | drp-w-0-55 |
-| 0.X.6 | AEIC content, form, exchange and objections; experts' reports and duties; independent witnesses and independent counsel [143(c)–(f)], [144(d)–(e)], [145] | — | drp-w-0-81 (background only — not examinable per SYL p1) |
+| 0.X.6 | AEIC content, form, exchange and objections; experts' reports and duties; independent witnesses and independent counsel [143(c)–(f)], [144(d)–(e)], [145] (non-core) | — | drp-w-0-81 (non-core) |
 
 ### 0.XI Interim relief before trial (SYL p23–25)
 
@@ -167,7 +168,7 @@ list covers Civil Litigation only.
 | 0.XII.2 | Which appeal track (O 18 or O 19); when time starts to run; no automatic stay (O 18 rr 1, 3, 6, 26; O 19 rr 1, 3, 4, 6, 24) [157]–[159(a)] | QB-15, QB-40, QB-43, QB-45 | drp-w-0-63 |
 | 0.XII.3 | Which appellate court: Appellate Division or Court of Appeal (SCJA s 29C, Sixth Schedule; *Noor Azlin*, *Seow Fook Sen*) [159(b)] | QB-8, QB-15, QB-28, QB-44 | drp-w-0-64 |
 | 0.XII.4 | No right of appeal, and permission to appeal (SCJA ss 29, 29A, Fourth and Fifth Schedules; *Telecom Credit*, *Zhu Su*, *VietJet*, *DRH v DRI*) [159(c)(i)–(ii)] | QB-6, QB-15, QB-29, QB-40 | drp-w-0-65 |
-| 0.XII.5 | Procedure for seeking permission to appeal (O 18 r 29; O 19 r 26; PD 126) [159(c)(iii)] | — | drp-w-0-82 (background only — not examinable per SYL p1) |
+| 0.XII.5 | Procedure for seeking permission to appeal (O 18 r 29; O 19 r 26; PD 126) [159(c)(iii)] (non-core) | — | drp-w-0-82 (non-core) |
 | 0.XII.6 | Security for the costs of an appeal; the appeal papers (O 18 r 30; O 19 r 27) — not a syllabus paragraph; from L4 s17, s24–s25 | QB-15 | drp-w-0-66 |
 | 0.XII.7 | Appeal filed in the wrong appellate court: transfer between the Appellate Division and the Court of Appeal (SCJA ss 29D–29E; O 18 rr 40–41; O 19 rr 39–40) — not a syllabus paragraph; from L4 s29–s30 | QB-8 | drp-w-0-64 |
 | 0.XII.8 | Appeals from a District Court or Magistrate's Court to the General Division: appellate jurisdiction, permission, rehearing (SCJA ss 20–22, Third Schedule); O 18 Div 3, O 19 Div 2; the appeals map (O 18 r 1, O 19 r 1, O 20 r 1) [3(b)], [157(b)–(d)] | — | drp-w-0-84 |
@@ -190,4 +191,4 @@ list covers Civil Litigation only.
 | 0.XIV.3 | Departing from the usual order: O 21 r 4; unreasonable refusal of ADR (PD 53; *Tullio Planeta*, *De Beers*, *Lim Lie Hoa*, *Raffles Town Club*) [168(c)(ii)] | QB-7 | drp-w-0-73 |
 | 0.XIV.4 | Personal costs orders against solicitors; fictitious authorities and misuse of AI (O 21 r 6; *Nagaenthran*, *Tan Hai Peng Micheal*) [168(c)(ii)(4)] | — | drp-w-0-74 |
 | 0.XIV.6 | Offers to settle and their costs consequences (O 14) — not a syllabus paragraph; tested PYP21 Q7 | QB-7 | drp-w-0-75 |
-| 0.XIV.5 | Costs under legislation or contract; costs against non-parties; set-off, Bullock and Sanderson orders; fixed or assessed costs; standard and indemnity basis; assessment procedure [168(a)–(b)], [169]–[172] | — | drp-w-0-83 (background only — not examinable per SYL p1) |
+| 0.XIV.5 | Costs under legislation or contract; costs against non-parties; set-off, Bullock and Sanderson orders; fixed or assessed costs; standard and indemnity basis; assessment procedure [168(a)–(b)], [169]–[172] (non-core) | — | drp-w-0-83 (non-core) |

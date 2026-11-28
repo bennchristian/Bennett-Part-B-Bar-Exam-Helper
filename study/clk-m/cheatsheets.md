@@ -19,7 +19,7 @@ pages, which match the printed slide numbers. Where a secondary source disagrees
 Course Materials, the block follows the Course Materials and the Source note records it in
 a `Conflict:` sentence.
 
-Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see `coverage.md`.
+(non-core) Topic 0.X (AI regulation) is non-core and has no course source; its blocks use the PDPC's published guidance. See `coverage.md`.
 
 ## 0.I PDPA scope and personal data
 
@@ -241,7 +241,7 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
   - Accuracy: only if the data is used for a decision about the individual or disclosed → [0-24](#clk-m-0-24)
   - Retention: stop or anonymise once the purpose and legal or business need have both gone → [0-25](#clk-m-0-25)
   - Transfer overseas: comparable-standard obligations (law, contract, BCRs, CBPR), or consent or contractual necessity → [0-26](#clk-m-0-26)
-  - Marketing calls or texts: Do Not Call register checks (non-core) → [0-27](#clk-m-0-27)
+  - Marketing calls or texts: Do Not Call register checks → [0-27](#clk-m-0-27)
 
 ### clk-m-0-21 — Accountability obligations
 *Keywords: accountability, data protection officer, DPO, policies and practices, complaints process, data inventory, DPIA, PDPA s 11, s 12*
@@ -285,7 +285,7 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
 
 *Source note: PDPA p33-34 (s 26); PDPR p10-14 (Part 3, regs 10-12). Conflict: Cyril-Exam DP §1.2.2 cites "s 10 PDPR"; it is reg 10.*
 
-### clk-m-0-27 — Do Not Call (non-core)
+### clk-m-0-27 — Do Not Call
 *Keywords: Do Not Call, DNC register, specified message, calling line identity, PDPA s 43, s 44, s 45*
 
 **End point:** Before sending specified marketing messages the sender must check the DNC register (s 43), identify itself with contact details valid for 30 days (s 44), and not conceal its calling line identity (s 45); Part 9 is outside the core reading list.
@@ -404,11 +404,11 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
   - Officers who consented, connived or failed to take reasonable steps are guilty of the company's offence (s 52; s 52A for partnerships and associations) → [0-79](#clk-m-0-79)
 - **Re-identifying anonymised data: is testing a defence?**
   - Yes, if the accused reasonably believed it was for a specified purpose (Eleventh Schedule: testing anonymisation or the security of anonymised data) and notified the PDPC or the organisation as soon as practicable (s 48F(2)(c)) → [0-80](#clk-m-0-80)
-- **How does the PDPC choose its enforcement outcome? (Guide on Active Enforcement)**
-  - Suspend or discontinue; voluntary undertaking; breach findings (no breach, warning, directions, penalty); expedited decision procedure on an upfront admission → [0-81](#clk-m-0-81)
-- **Optional reading: decisions**
-  - Spize Concepts: no DPO or policies, overseas vendor with no transfer safeguards; $20,000 → [0-82](#clk-m-0-82)
-  - RedMart [2023]: NRIC photos of suppliers; no valid consent, but legitimate interests later met → [0-83](#clk-m-0-83)
+- **(non-core) How does the PDPC choose its enforcement outcome? (Guide on Active Enforcement)**
+  - (non-core) Suspend or discontinue; voluntary undertaking; breach findings (no breach, warning, directions, penalty); expedited decision procedure on an upfront admission → [0-81](#clk-m-0-81)
+- **(non-core) Optional reading: decisions**
+  - (non-core) Spize Concepts: no DPO or policies, overseas vendor with no transfer safeguards; $20,000 → [0-82](#clk-m-0-82)
+  - (non-core) RedMart [2023]: NRIC photos of suppliers; no valid consent, but legitimate interests later met → [0-83](#clk-m-0-83)
 
 ### clk-m-0-35 — PDPC investigation and enforcement powers
 *Keywords: PDPC, investigation, mediation, directions, voluntary undertaking, PDPA s 50, s 48G, s 48H, s 48I, s 48L*
@@ -548,7 +548,7 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
 
 *Source note: PDPA p58-60 (s 48F), p121 (Eleventh Sch); DP-Plan p5 (Eleventh Schedule is core reading).*
 
-### clk-m-0-81 — PDPC Guide on Active Enforcement (optional reading)
+### clk-m-0-81 — PDPC Guide on Active Enforcement (non-core)
 *Keywords: Guide on Active Enforcement, enforcement outcomes, suspension, discontinuation, advisory notice, voluntary undertaking, remediation plan, breach findings, no breach, warning, directions, financial penalty, expedited decision procedure, EDP, upfront admission of liability, harm, culpability, aggravating, mitigating, first-time offender, cooperation*
 
 **End point:** After an investigation the PDPC may (1) suspend or discontinue it, usually where the impact is low, (2) accept a voluntary undertaking backed by a remediation plan, or (3) make breach findings: no breach, a warning, directions, a financial penalty, or both. Under the expedited decision procedure the organisation admits liability upfront, which shortens the process and counts in its favour on penalty. Penalties are assessed on harm and culpability, then adjusted for mitigation, past breaches, admission, cooperation and proportionality.
@@ -570,7 +570,7 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
 
 *Source note: Outside the library. PDPC, Guide on Active Enforcement (revised 1 Oct 2022), pdpc.gov.sg, read 19 Nov 2026: p13-14, p18-20, p22-24, p27-28. Listed as optional reading [DP-Plan p6].*
 
-### clk-m-0-82 — Re Spize Concepts [2019] SGPDPC 22 (optional reading)
+### clk-m-0-82 — Re Spize Concepts [2019] SGPDPC 22 (non-core)
 *Keywords: Spize Concepts, Spize, online ordering, Call Center link, administrator account, password management, data protection officer, DPO, no policies, openness obligation, data intermediary overseas, Novadine, transfer limitation, comparable protection, contractual necessity, financial penalty $20,000, PDPA s 11(3), s 12, s 24, s 26*
 
 **End point:** A food-delivery business's online portal exposed about 148 customers' names, contact details and addresses because someone used the managing director's shared administrator account to make an internal link public. The Commissioner found breaches of the Protection Obligation (poor password and administrator-account controls), the then Openness Obligation (no DPO, no data protection policies), s 12(d)(i) (no information on how its US vendor processed data) and the Transfer Limitation Obligation (no assessment of comparable protection or contractual necessity before using a US data intermediary). Penalty: $20,000.
@@ -583,7 +583,7 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
 
 *Source note: Outside the library. Re Spize Concepts Pte Ltd [2019] SGPDPC 22 (Tan Kiat How, Commissioner, 4 Jul 2019), pdpc.gov.sg, read 19 Nov 2026: [2], [4], [15]-[18], [25]-[27], [29]-[30]. The decision cites the old PDPR 2014 and s 29 numbering; the transfer rules are now in PDPR 2021 Part 3 and directions in s 48I. Listed as optional reading [DP-Plan p6].*
 
-### clk-m-0-83 — Re RedMart [2023] SGPDPC 1 (optional reading)
+### clk-m-0-83 — Re RedMart [2023] SGPDPC 1 (non-core)
 *Keywords: RedMart, NRIC photographs, ID photographs, suppliers, visitors, warehouse, food safety, consent not appropriate, condition of entry, notification, deemed consent, national interest exception, investigations exception, legitimate interests exception, LIE assessment, no direction, PDPA s 13, s 14, s 15, s 18, s 20, First Schedule Part 3 para 1*
 
 **End point:** RedMart photographed suppliers' NRICs at its warehouses for food-safety reasons without notifying them of the purpose. Consent was not valid: the purpose was not notified, and photographing IDs as a condition of making deliveries for work was not consent to a product or service they chose. Deemed consent, the national interest exception and the investigations exception (which needs an ongoing, not a future, investigation) were all rejected. Legitimate interests could apply, and once RedMart did and documented a proper assessment with mitigating controls, no direction was needed.
@@ -609,11 +609,11 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
   - The organisation notifies the PDPC within 3 calendar days of assessing the breach as notifiable, not of discovering it → [0-44](#clk-m-0-44)
   - The organisation notifies individuals on or after notifying the PDPC; harm-type breaches only, with exceptions → [0-45](#clk-m-0-45)
   - The DI does not notify the PDPC → [0-6](#clk-m-0-6)
-- **How should an organisation respond to a breach? (PDPC data breach guide)**
-  - C.A.R.E.: Contain, Assess, Report, Evaluate; assess whether notifiable within 30 calendar days of credible grounds → [0-86](#clk-m-0-86)
-- **Optional reading: decisions**
-  - Singtel (DP-2102-B7878): zero-day in a third-party file transfer appliance; patched within 5 days; no breach of s 24 → [0-84](#clk-m-0-84)
-  - Marina Bay Sands [2025]: API identifier dropped in a software migration, 665,495 patrons exposed; negligent breach; $315,000 → [0-85](#clk-m-0-85)
+- **(non-core) How should an organisation respond to a breach? (PDPC data breach guide)**
+  - (non-core) C.A.R.E.: Contain, Assess, Report, Evaluate; assess whether notifiable within 30 calendar days of credible grounds → [0-86](#clk-m-0-86)
+- **(non-core) Optional reading: decisions**
+  - (non-core) Singtel (DP-2102-B7878): zero-day in a third-party file transfer appliance; patched within 5 days; no breach of s 24 → [0-84](#clk-m-0-84)
+  - (non-core) Marina Bay Sands [2025]: API identifier dropped in a software migration, 665,495 patrons exposed; negligent breach; $315,000 → [0-85](#clk-m-0-85)
 
 ### clk-m-0-40 — The Protection Obligation
 *Keywords: protection obligation, reasonable security arrangements, storage medium, ISO 27001, administrative, technical, physical, PDPA s 24*
@@ -657,14 +657,14 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
 
 *Source note: PDPA p36-37 (s 26D(2), (5)-(7)); DP-2 p49-50. Conflict: Nic-DP p6 says "concurrently"; the Act says on or after.*
 
-### clk-m-0-84 — Singtel, PDPC Case DP-2102-B7878: no breach (optional reading)
+### clk-m-0-84 — Singtel, PDPC Case DP-2102-B7878: no breach (non-core)
 *Keywords: Singtel, Singapore Telecommunications, no breach, zero-day vulnerability, third-party file transfer appliance, FTA, Accellion, vendor-controlled source code, patching within five days, reasonable security arrangements, Protection Obligation, PDPA s 24*
 
 **End point:** Threat actors exploited two zero-day vulnerabilities in a third-party file transfer appliance that Singtel licensed, exfiltrating personal data of 163,370 individuals. Only the developer (Accellion) had the source code and could find and fix the flaws, and Singtel patched the appliance within five days of each update. The Deputy Commissioner held Singtel had made reasonable security arrangements and could not be liable for zero-day vulnerabilities in a third party's system: no breach of s 24, no enforcement action.
 
 *Source note: Outside the library. PDPC, Summary of the Decision, Case No DP-2102-B7878, Singapore Telecommunications Ltd (published 19 May 2022), pdpc.gov.sg, read 19 Nov 2026: paras 1-7. Listed as optional reading [DP-Plan p7]. Compare SingHealth (clk-m-0-39), where the organisation's own measures fell short.*
 
-### clk-m-0-85 — Re Marina Bay Sands [2025] SGPDPC 6 (optional reading)
+### clk-m-0-85 — Re Marina Bay Sands [2025] SGPDPC 6 (non-core)
 *Keywords: Marina Bay Sands, MBS, software migration, API identifier omitted, single employee, no second-layer check, six months undetected, 665,495 patrons, dark web, negligent breach, standard of negligence, reasonably foreseeable risk, recklessness distinguished, revised penalty cap 10% of turnover, financial penalty $315,000, PDPA s 24, s 48J*
 
 **End point:** During a large software migration, one API identifier was left out, so a webpage lost its security policies and 665,495 patrons' data was exfiltrated and offered for sale. One employee had compiled the API list manually with no second check, and the gap went unnoticed for six months. The Commissioner held this a negligent breach of the Protection Obligation and imposed $315,000, crediting MBS's voluntary admission and immediate remediation. Negligence under s 48J is objective: if the risk was reasonably foreseeable and the arrangements fell below what a reasonable organisation would have done, the breach is negligent; it need not be reckless.
@@ -676,7 +676,7 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
 
 *Source note: Outside the library. Re Marina Bay Sands Pte Ltd [2025] SGPDPC 6 (Lew Chuen Hong, Commissioner, 28 Oct 2025) and PDPC executive summary, pdpc.gov.sg, read 19 Nov 2026: [44]-[47], [120], [123]. Listed as optional reading [DP-Plan p7].*
 
-### clk-m-0-86 — PDPC Guide on Managing and Notifying Data Breaches (optional reading)
+### clk-m-0-86 — PDPC Guide on Managing and Notifying Data Breaches (non-core)
 *Keywords: Guide on Managing and Notifying Data Breaches, data breach management plan, C.A.R.E., CARE, contain, assess, report, evaluate, root cause, 30 calendar days to assess, reasonable and expeditious steps, document the assessment, data intermediary notifies the organisation, significant harm, significant scale, 500 individuals, 3 calendar days*
 
 **End point:** The PDPC's guide frames breach response as C.A.R.E.: Contain the breach and mitigate harm, Assess its cause and effect, Report to the PDPC (mandatory if notifiable) and affected individuals, and Evaluate the response to prevent recurrence. Once it has credible grounds to believe a breach occurred, the organisation must take reasonable and expeditious steps to assess whether it is notifiable, normally within 30 calendar days, and document those steps. A notifiable breach must then be reported to the PDPC within 3 calendar days (clk-m-0-44).
@@ -716,9 +716,9 @@ Not covered: topic 0.X (AI regulation), which is Non-Core and has no source; see
   - The Minister, by certificate, may direct any person to take measures against a serious and imminent threat; non-compliance or obstruction: up to $50,000 and/or 10 years → [0-87](#clk-m-0-87)
 - **Which services are "essential services"? (First Schedule)** → [0-88](#clk-m-0-88)
   - 11 sectors: energy, info-communications, water, healthcare, banking and finance, security and emergency services, aviation, land transport, maritime, functioning of Government, media → [0-88](#clk-m-0-88)
-- **Optional reading: CSA reports**
-  - Singapore Cybersecurity Strategy 2021: three pillars and two enablers → [0-89](#clk-m-0-89)
-  - Singapore Cyber Landscape 2021: ransomware 137 cases (+54%), 55,000 phishing URLs → [0-90](#clk-m-0-90)
+- **(non-core) Optional reading: CSA reports**
+  - (non-core) Singapore Cybersecurity Strategy 2021: three pillars and two enablers → [0-89](#clk-m-0-89)
+  - (non-core) Singapore Cyber Landscape 2021: ransomware 137 cases (+54%), 55,000 phishing URLs → [0-90](#clk-m-0-90)
 
 ### clk-m-0-46 — Designation of CII
 *Keywords: critical information infrastructure, CII, provider-owned CII, designation, essential service, 5 years, outside Singapore, Cybersecurity Act s 7, s 7(1A), First Schedule*
@@ -885,7 +885,7 @@ The owner must also report any other incident the Commissioner specifies, and ke
 
 *Source note: SSO-CYSA First Sch; `study/clk-m/authorities/0 Data Protection/Cybersecurity Act 2018 (SSO current).pdf` p118-121. The First Schedule is core reading [DP-Plan p5].*
 
-### clk-m-0-89 — The Singapore Cybersecurity Strategy 2021 (optional reading)
+### clk-m-0-89 — The Singapore Cybersecurity Strategy 2021 (non-core)
 *Keywords: Singapore Cybersecurity Strategy 2021, CSA, strategic pillars, foundational enablers, build resilient infrastructure, enable a safer cyberspace, enhance international cyber cooperation, vibrant cybersecurity ecosystem, robust cyber talent pipeline, beyond CII, voluntary non-binding norms*
 
 **End point:** CSA's Strategy 2021 (5 Oct 2021, refreshing the 2016 strategy) has three strategic pillars: build resilient infrastructure, enable a safer cyberspace, and enhance international cyber cooperation. It has two foundational enablers: a vibrant cybersecurity ecosystem and a robust cyber talent pipeline. It flagged expanding the Cybersecurity Act beyond CII, which the 2024 amendments did (clk-m-0-69, clk-m-0-70).
@@ -899,7 +899,7 @@ The owner must also report any other incident the Commissioner specifies, and ke
 
 *Source note: Outside the library. CSA, The Singapore Cybersecurity Strategy 2021 (5 Oct 2021), csa.gov.sg, read 19 Nov 2026: p1-3 (overview, pillars and enablers). Listed as optional reading [DP-Plan p6].*
 
-### clk-m-0-90 — Singapore Cyber Landscape 2021 (optional reading)
+### clk-m-0-90 — Singapore Cyber Landscape 2021 (non-core)
 *Keywords: Singapore Cyber Landscape 2021, SCL, CSA, SingCERT, ransomware, phishing URLs, command and control servers, botnet drones, website defacements, cybercrime, online cheating, Computer Misuse Act cases, spoofed brands*
 
 **End point:** CSA's review of 2021 (published 29 Aug 2022) reported rising threats: 137 ransomware cases reported to SingCERT (up 54% from 89), about 55,000 Singapore-linked phishing URLs (up from 47,000), and 3,300 unique C&C servers (more than triple 2020's 1,026). Cybercrime was 48% of all crime, mainly online cheating (18,068 cases).
@@ -925,10 +925,10 @@ The owner must also report any other incident the Commissioner specifies, and ke
 - **What civil remedy?**
   - Damages under the s 11 statutory tort, and s 11A enhanced damages; the common-law tort is abolished → [0-60](#clk-m-0-60)
   - Protection order: contravention, likely to continue, just and equitable → [0-61](#clk-m-0-61)
-- **Protection order refused because the harassment has stopped? (*Lai Kwok Kin v Teo Zien Jackson*)**
-  - All three s 12(2) limbs must be met; no presumption once a contravention is shown; the court may weigh conduct after filing, giving less weight to de-escalation that only "games the system" → [0-91](#clk-m-0-91)
-- **Who can never get a protection order made against them? (Exempt Class of Persons Order)**
-  - Network access, data transmission and search-index providers acting automatically, not originating or selecting the audience, not modifying the content → [0-92](#clk-m-0-92)
+- **(non-core) Protection order refused because the harassment has stopped? (*Lai Kwok Kin v Teo Zien Jackson*)**
+  - (non-core) All three s 12(2) limbs must be met; no presumption once a contravention is shown; the court may weigh conduct after filing, giving less weight to de-escalation that only "games the system" → [0-91](#clk-m-0-91)
+- **(non-core) Who can never get a protection order made against them? (Exempt Class of Persons Order)**
+  - (non-core) Network access, data transmission and search-index providers acting automatically, not originating or selecting the audience, not modifying the content → [0-92](#clk-m-0-92)
 
 ### clk-m-0-55 — Intentionally causing harassment, alarm or distress (s 3)
 *Keywords: intentional harassment, humiliation, sexual or indecent, doxxing, identity information, related person, POHA s 3*
@@ -1000,7 +1000,7 @@ Enhanced damages are separate from punitive and aggravated damages.
 
 *Source note: SSO-POHA s 12; POHA p24-26 (s 12); DP-3 p17, p24. Since 29 Jun 2026 a protection order can also require the respondent to stop publishing an offending communication (s 12(2B)(b)).*
 
-### clk-m-0-91 — Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95 (optional reading)
+### clk-m-0-91 — Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95 (non-core)
 *Keywords: Lai Kwok Kin, Teo Zien Jackson, WeR1, protection order, likely to continue, just and equitable, conjunctive requirements, pre-emptive approach rejected, conduct after filing, expedited protection order, de-escalation, genuine contrition, game the system, without prejudice, POHA s 12(2)*
 
 **End point:** A former employee harassed his ex-employer's managing director by email and online posts, but the conduct stopped and the posts were taken down. The High Court (See Kee Oon J) upheld the refusal of a protection order. The three s 12(2) requirements (a contravention; likely to continue or recur; just and equitable) are conjunctive, and there is no "starting position" that an order follows once a contravention is shown. The court may consider the respondent's conduct after the application is filed: escalation supports an order, while de-escalation gets weight only if it reflects genuine contrition rather than an attempt to "game the system".
@@ -1032,7 +1032,7 @@ Enhanced damages are separate from punitive and aggravated damages.
 
 - **Is it POHA or POFMA?**
   - The victim applies to court for an *order*: POHA ss 15–15E
-  - A Minister issues a *direction* (correction direction, stop communication direction, access blocking): POFMA, non-core → [0-68](#clk-m-0-68)
+  - (non-core) A Minister issues a *direction* (correction direction, stop communication direction, access blocking): POFMA → [0-68](#clk-m-0-68)
 - **What must the applicant prove for any POHA false-statement order?** → [0-67](#clk-m-0-67)
   - A false statement of fact about the applicant, on the balance of probabilities
   - The respondent published or carried it (not needed for s 15E)
@@ -1053,17 +1053,17 @@ Enhanced damages are separate from punitive and aggravated damages.
 - **Trap words**
   - "Specific correction order": there is no such order. The intermediary order is the *targeted* correction order → [0-65](#clk-m-0-65), [0-67](#clk-m-0-67)
   - The slides label s 15B "(SPO)" and s 15C "correction order (DO)". Use the statute's names → [0-63](#clk-m-0-63), [0-64](#clk-m-0-64)
-  - "Direction" means POFMA, not POHA → [0-68](#clk-m-0-68)
-- **Which intermediaries are prescribed? (POHA Prescribed Internet Intermediaries Regulations, non-core)**
-  - Disabling and targeted correction orders: Facebook, Instagram, Twitter, HardwareZone, WeChat, YouTube; general correction order: SPH, Mediacorp and others, telcos, and Facebook, Instagram, Twitter, HardwareZone, Google Search, Baidu → [0-93](#clk-m-0-93)
-- **POFMA in detail (non-core)**
-  - Offence of communicating a known falsehood (s 7: up to $50,000 and/or 5 years); Part 3 directions to the communicator: correction and stop communication (ss 10-16) → [0-94](#clk-m-0-94)
-  - Part 4 directions to intermediaries and mass media: targeted correction, disabling, general correction (ss 20-28) → [0-95](#clk-m-0-95)
-  - Declared online locations (3 or more directed statements, at least 3 within 6 months) and account restriction directions (ss 32-34, 40-43) → [0-96](#clk-m-0-96)
-  - Codes of practice; the Prominence Code (s 48) → [0-97](#clk-m-0-97)
-  - POFMA Regulations regs 3-8: who is prescribed; what a direction must contain → [0-98](#clk-m-0-98)
-- **The Online Safety (Relief and Accountability) Act 2025 (non-core)**
-  - Commissioner of Online Safety; victim reports; Part 5 directions; new statutory torts; in force in part from 29 Jun 2026 → [0-99](#clk-m-0-99)
+  - (non-core) "Direction" means POFMA, not POHA → [0-68](#clk-m-0-68)
+- **(non-core) Which intermediaries are prescribed? (POHA Prescribed Internet Intermediaries Regulations)**
+  - (non-core) Disabling and targeted correction orders: Facebook, Instagram, Twitter, HardwareZone, WeChat, YouTube; general correction order: SPH, Mediacorp and others, telcos, and Facebook, Instagram, Twitter, HardwareZone, Google Search, Baidu → [0-93](#clk-m-0-93)
+- **(non-core) POFMA in detail**
+  - (non-core) Offence of communicating a known falsehood (s 7: up to $50,000 and/or 5 years); Part 3 directions to the communicator: correction and stop communication (ss 10-16) → [0-94](#clk-m-0-94)
+  - (non-core) Part 4 directions to intermediaries and mass media: targeted correction, disabling, general correction (ss 20-28) → [0-95](#clk-m-0-95)
+  - (non-core) Declared online locations (3 or more directed statements, at least 3 within 6 months) and account restriction directions (ss 32-34, 40-43) → [0-96](#clk-m-0-96)
+  - (non-core) Codes of practice; the Prominence Code (s 48) → [0-97](#clk-m-0-97)
+  - (non-core) POFMA Regulations regs 3-8: who is prescribed; what a direction must contain → [0-98](#clk-m-0-98)
+- **(non-core) The Online Safety (Relief and Accountability) Act 2025**
+  - (non-core) Commissioner of Online Safety; victim reports; Part 5 directions; new statutory torts; in force in part from 29 Jun 2026 → [0-99](#clk-m-0-99)
 
 ### clk-m-0-62 — Stop publication order (s 15A)
 *Keywords: stop publication order, publisher, POHA s 15A*
@@ -1264,7 +1264,7 @@ An administrator is whoever develops, maintains or manages the location, control
 
 *Source note: Outside the library. Online Safety (Relief and Accountability) Act 2025 (No 23 of 2025), SSO current version as at 18 Nov 2026 (sso.agc.gov.sg/Act/OSRAA2025), read 19 Nov 2026: commencement note, ss 2, 3, 9, 22, 26, 43-45, 83-94. The reading list names the Bill [DP-Plan p6]; it has since been enacted. Non-core.*
 
-## 0.X AI regulation
+## 0.X AI regulation (non-core)
 
 - **Non-core; outside course materials.** The learning plan lists this topic "in brief" only, and the library has no slides for it. These blocks use the PDPC's own published guidance → [0-73](#clk-m-0-73)
 - **What is the Model AI Governance Framework? Is it binding?** → [0-73](#clk-m-0-73)

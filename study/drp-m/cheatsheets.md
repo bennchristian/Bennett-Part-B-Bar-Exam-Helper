@@ -63,7 +63,7 @@ Paper `drp-m`: DRP Paper 2 (MCQ), Wed 2 Dec 2026, 2:30–4:30pm. Subjects follow
 - the law applicable to non-contractual claims;
 - the law governing each party's capacity.
 The seat supplies the procedural law. A Singapore seat means the IAA (international) or the AA (domestic).
-- **The process in outline (background, ARB-SN para 1):** arbitration agreement → notice of arbitration and response (0.XIV) → constitution of the tribunal (0.X) → jurisdiction objections (0.VIII–0.IX) → written submissions, document production, witness and expert evidence, hearing (0.XIII) → award (0.XVII) → setting aside at the seat (0.XVIII) or resisting enforcement (0.XIX).
+- **The process in outline (non-core: background, ARB-SN para 1):** arbitration agreement → notice of arbitration and response (0.XIV) → constitution of the tribunal (0.X) → jurisdiction objections (0.VIII–0.IX) → written submissions, document production, witness and expert evidence, hearing (0.XIII) → award (0.XVII) → setting aside at the seat (0.XVIII) or resisting enforcement (0.XIX).
 
 *Source note: ARB-SN p3 paras 1–2 (para 1 only links to an overview), p6 paras 13–14*
 
@@ -86,7 +86,8 @@ The seat supplies the procedural law. A Singapore seat means the IAA (internatio
 *Keywords: Model Law, UNCITRAL Model Law, force of law, IAA s 3(1), Chapter VIII excluded, Article 35, Article 36, 2006 amendments not enacted, First Media, travaux, s 4*
 
 **End point:** The 1985 Model Law, except Chapter VIII (Arts 35–36 on recognition and enforcement), has the force of law in Singapore (IAA s 3(1)). Chapter VIII was left out so that foreign awards are enforced under one regime, the NYC, which rests on reciprocity (*PT First Media v Astro* [2013] SGCA 57 at [86]). Singapore has not enacted the 2006 amendments (Art 7 options, Arts 17–17J interim measures). Model Law travaux may be used to interpret it (s 4).
-- **Background (non-core):** the IAA was first drafted by a sub-committee of the Singapore Academy of Law's Law Reform Committee, which recommended excluding Arts 35–36 to avoid conflict with the reciprocity-based NYC (IAA Hansard col 627; *First Media* at [86]). The exclusion left a gap for Singapore-seated international awards, now filled by IAA s 19 (0-154). UNCITRAL is the UN body that harmonises international trade law; States may enact the Model Law wholesale or in part, and the IAA enacts it with additions and modifications. Other Model Law jurisdictions include Germany, Hong Kong, New Zealand, Australia and Canada; their case law (collected in the UNCITRAL 2012 Digest of Case Law on the Model Law) and the travaux may be used to interpret it.
+- **Why Chapter VIII is excluded:** the IAA was first drafted by a sub-committee of the Singapore Academy of Law's Law Reform Committee, which recommended excluding Arts 35–36 to avoid conflict with the reciprocity-based NYC (IAA Hansard col 627; *First Media* at [86]). The exclusion left a gap for Singapore-seated international awards, now filled by IAA s 19 (0-154). Other Model Law jurisdictions include Germany, Hong Kong, New Zealand, Australia and Canada; their case law (collected in the UNCITRAL 2012 Digest of Case Law on the Model Law) and the travaux may be used to interpret it.
+- **Background (non-core):** UNCITRAL is the UN body that harmonises international trade law; States may enact the Model Law wholesale or in part, and the IAA enacts it with additions and modifications.
 
 *Source note: IAA ss 3(1), 4; ARB-SN p3–5 paras 5–7 (fns 1–3); [2013] SGCA 57 at [86]; ARB-Plan reading list (UNCITRAL 2012 Digest); PYP23 p54 Q1*
 
@@ -400,7 +401,7 @@ These remedies are in Guideline 26. The Guidelines do not displace mandatory law
 - unless a party objects, the tribunal may help the parties settle (Art 9.1);
 - with all parties' prior written consent, an arbitrator may act as mediator and, with written consent at the end, carry on as arbitrator if mediation fails (Arts 9.2–9.3).
 
-> **Prague Rules, article by article (non-core beyond the end point)**
+> **Prague Rules, article by article**
 > - **Art 2 Case management conference:** held without unjustified delay after the tribunal receives the file (2.1). The tribunal discusses the timetable and clarifies relief sought, disputed and undisputed facts, and legal grounds (2.2). It may indicate disputed facts, suitable evidence, its view of the legal grounds and preliminary views on burden of proof, relief and weight of evidence; preliminary views are not evidence of partiality and are not grounds for disqualification (2.4). It may decide preliminary issues, limit the number and length of submissions, and fix strict time limits (2.5).
 > - **Art 3 Fact-finding:** the tribunal is entitled and encouraged to be proactive, but the parties keep the burden of proof (3.1). It may on its own initiative request documents or witnesses, appoint experts (including on legal issues) and order site inspections (3.2). It shall consider a cut-off date for evidence, with no new evidence afterwards save in exceptional circumstances (3.3).
 > - **Art 4 Documents:** submit documents relied on as early as possible (4.1). A party needing documents raises it at the CMC (4.3); later requests only in exceptional circumstances (4.4). A request must be for a specific document that is relevant and material, not public, and in the other party's possession or control (4.5). Non-public documents are confidential (4.8).
