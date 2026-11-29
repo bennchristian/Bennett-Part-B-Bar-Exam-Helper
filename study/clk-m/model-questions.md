@@ -636,30 +636,6 @@ D. SingHealth was fined $250,000 and IHiS $750,000, and the controller's protect
 **Answer: D.** After 1.5 million patients' data was taken, SingHealth was fined $250,000 and IHiS $750,000. A and C: the controller was penalised too. B: the amounts are swapped.
 *Cite: SingH p7, p49; Nic-DP p7-8*
 
-**Q0-99** · `0.V.9` · New (not from a past paper) · `clk-m-0-79`
-
-A clinic receptionist, without the clinic's knowledge, gives a patient list to a friend's company in breach of the clinic's instructions. Under the PDPA, which statement is CORRECT?
-
-A. The act is the receptionist's alone, because the clinic did not know of or approve it.
-B. The act is treated as the clinic's act as well (s 53(1)); if the clinic is prosecuted, it has a defence if it proves it took such steps as were practicable to prevent it (s 53(2)).
-C. The clinic is liable only if a director consented or connived.
-D. The receptionist is an "organisation" bound by the Protection Obligation in her own right.
-
-**Answer: B.** An employee's act in the course of employment is treated as done by the employer as well, whether or not with the employer's knowledge or approval (s 53(1)); in offence proceedings the employer may prove it took practicable steps to prevent it (s 53(2)). A: knowledge and approval are irrelevant under s 53(1). C: that is s 52(2), which makes an officer personally liable; it is not a precondition of the corporation's liability. D: an employee acting in the course of employment is excluded from the Parts 3-6 obligations (s 4(1)(b)).
-*Cite: PDPA p84-85 (s 53), p80-82 (s 52), p14 (s 4(1)(b))*
-
-**Q0-101** · `0.V.10` · New (not from a past paper) · `clk-m-0-80`
-
-T, a security tester engaged by a bank, re-identifies some customers in the bank's anonymised dataset to test how well it was anonymised, and tells the bank the same day. T is charged under PDPA s 48F(1). Which is T's BEST defence?
-
-A. None: re-identification of anonymised data is a strict-liability offence.
-B. T reasonably believed it was for a specified purpose in the Eleventh Schedule (testing the effectiveness of anonymisation) and notified the organisation as soon as practicable (s 48F(2)(c)).
-C. The information was not publicly available.
-D. T did not profit from the re-identification.
-
-**Answer: B.** Testing the effectiveness of an organisation's anonymisation is a specified purpose (Eleventh Sch para 1), and prompt notification completes the s 48F(2)(c) defence, which T proves on a balance of probabilities. A: s 48F requires knowledge or recklessness that it was unauthorised, and s 48F(2) provides defences. C: public availability helps the accused (s 48F(2)(a)); its absence is no defence. D: gain is not an element of s 48F.
-*Cite: PDPA p58-60 (s 48F), p121 (Eleventh Sch)*
-
 **Q0-102** · `0.V.6` · New (not from a past paper) · `clk-m-0-76`
 
 Which body is designated as the Personal Data Protection Commission?
@@ -695,6 +671,30 @@ D. An offence carrying the general penalty in s 56 only.
 
 **Answer: B.** Destroying or concealing a record with intent to evade an access or correction request is an offence (s 51(3)(a)); a non-individual faces up to $50,000 (s 51(4)(b)). A: it is a crime as well as a breach. C: Part 9B covers individuals' unauthorised disclosure, use and re-identification. D: s 56 applies only where no penalty is stated, and s 51(4) states one.
 *Cite: PDPA p78-80 (s 51)*
+
+**Q0-99** · `0.V.9` · New (not from a past paper) · `clk-m-0-79`
+
+A clinic receptionist, without the clinic's knowledge, gives a patient list to a friend's company in breach of the clinic's instructions. Under the PDPA, which statement is CORRECT?
+
+A. The act is the receptionist's alone, because the clinic did not know of or approve it.
+B. The act is treated as the clinic's act as well (s 53(1)); if the clinic is prosecuted, it has a defence if it proves it took such steps as were practicable to prevent it (s 53(2)).
+C. The clinic is liable only if a director consented or connived.
+D. The receptionist is an "organisation" bound by the Protection Obligation in her own right.
+
+**Answer: B.** An employee's act in the course of employment is treated as done by the employer as well, whether or not with the employer's knowledge or approval (s 53(1)); in offence proceedings the employer may prove it took practicable steps to prevent it (s 53(2)). A: knowledge and approval are irrelevant under s 53(1). C: that is s 52(2), which makes an officer personally liable; it is not a precondition of the corporation's liability. D: an employee acting in the course of employment is excluded from the Parts 3-6 obligations (s 4(1)(b)).
+*Cite: PDPA p84-85 (s 53), p80-82 (s 52), p14 (s 4(1)(b))*
+
+**Q0-101** · `0.V.10` · New (not from a past paper) · `clk-m-0-80`
+
+T, a security tester engaged by a bank, re-identifies some customers in the bank's anonymised dataset to test how well it was anonymised, and tells the bank the same day. T is charged under PDPA s 48F(1). Which is T's BEST defence?
+
+A. None: re-identification of anonymised data is a strict-liability offence.
+B. T reasonably believed it was for a specified purpose in the Eleventh Schedule (testing the effectiveness of anonymisation) and notified the organisation as soon as practicable (s 48F(2)(c)).
+C. The information was not publicly available.
+D. T did not profit from the re-identification.
+
+**Answer: B.** Testing the effectiveness of an organisation's anonymisation is a specified purpose (Eleventh Sch para 1), and prompt notification completes the s 48F(2)(c) defence, which T proves on a balance of probabilities. A: s 48F requires knowledge or recklessness that it was unauthorised, and s 48F(2) provides defences. C: public availability helps the accused (s 48F(2)(a)); its absence is no defence. D: gain is not an element of s 48F.
+*Cite: PDPA p58-60 (s 48F), p121 (Eleventh Sch)*
 
 **Q0-105** · `0.V.11` · New (not from a past paper; outside the library) · `clk-m-0-81` · non-core
 
@@ -1498,18 +1498,6 @@ D. The Act is still a Bill and has no effect.
 
 ### 0.X AI regulation
 
-**Q0-96** · `0.X.2` · New (not from a past paper; outside course materials) · `clk-m-0-74` · non-core
-
-R, a Singapore online retailer, collected its customers' purchase histories with consent to fulfil their orders. R now wants to use those histories to train an in-house AI engine that recommends products to the same customers. R does not want to seek fresh consent. Under the PDPC's Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems (1 Mar 2024), which statement is MOST ACCURATE?
-
-A. R may rely on the Business Improvement Exception, provided the purpose cannot reasonably be achieved without identifiable data and a reasonable person would consider the use appropriate.
-B. R must rely on the Research Exception, so it must show a clear public benefit.
-C. The PDPA does not apply to training an AI model, only to deploying it.
-D. R may rely on the legitimate interests exception without any assessment, because the Guidelines are legally binding.
-
-**Answer: A.** Personalising and recommending products to existing customers is a business improvement purpose (First Sch Pt 5; Guidelines paras 5.1, 5.4). The two conditions are that identifiable data is needed and that a reasonable person would consider the use appropriate (para 5.2). B: the Research Exception is for R&D with no product roadmap; a recommendation engine for R's own product fits Business Improvement (paras 4.2, 6.1). C: the PDPA applies to collecting and using personal data to develop, test and monitor AI systems, as well as to deploy them (para 2.1). D: the Guidelines are not legally binding (para 2.2). Legitimate interests always needs an assessment that the interests outweigh any adverse effect (para 9.9; clk-m-0-17).
-*Cite: PDPC, Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems (1 Mar 2024) paras 2.1-2.2, 4.2, 5.1-5.4, 6.1, 9.9 (outside the library); PDPA p103-105 (First Sch Pt 5)*
-
 **Q0-97** · `0.X.1` · New (not from a past paper; outside course materials) · `clk-m-0-73` · non-core
 
 A hospital uses an AI tool to suggest diagnoses, but a doctor always makes the final decision. Under the PDPC/IMDA Model AI Governance Framework (2nd ed), which statement is MOST ACCURATE?
@@ -1521,6 +1509,18 @@ D. The Framework does not apply, because it covers only personal data.
 
 **Answer: B.** Human-in-the-loop means the human keeps full control and the AI only recommends, as with a doctor using AI for diagnosis (para 3.14(a)). The Framework is voluntary (paras 2.2-2.3), and its probability-severity matrix guides the choice of approach (paras 3.15-3.17). A: human-over-the-loop is a supervisory role with the ability to take over, and nothing is mandatory. C: out-of-the-loop means no human oversight or override. D: the Framework is algorithm-, technology- and sector-agnostic and is not limited to personal data (para 1.1).
 *Cite: PDPC/IMDA, Model AI Governance Framework (2nd ed, 21 Jan 2020) paras 1.1, 2.2-2.3, 3.14-3.17 (outside the library)*
+
+**Q0-96** · `0.X.2` · New (not from a past paper; outside course materials) · `clk-m-0-74` · non-core
+
+R, a Singapore online retailer, collected its customers' purchase histories with consent to fulfil their orders. R now wants to use those histories to train an in-house AI engine that recommends products to the same customers. R does not want to seek fresh consent. Under the PDPC's Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems (1 Mar 2024), which statement is MOST ACCURATE?
+
+A. R may rely on the Business Improvement Exception, provided the purpose cannot reasonably be achieved without identifiable data and a reasonable person would consider the use appropriate.
+B. R must rely on the Research Exception, so it must show a clear public benefit.
+C. The PDPA does not apply to training an AI model, only to deploying it.
+D. R may rely on the legitimate interests exception without any assessment, because the Guidelines are legally binding.
+
+**Answer: A.** Personalising and recommending products to existing customers is a business improvement purpose (First Sch Pt 5; Guidelines paras 5.1, 5.4). The two conditions are that identifiable data is needed and that a reasonable person would consider the use appropriate (para 5.2). B: the Research Exception is for R&D with no product roadmap; a recommendation engine for R's own product fits Business Improvement (paras 4.2, 6.1). C: the PDPA applies to collecting and using personal data to develop, test and monitor AI systems, as well as to deploy them (para 2.1). D: the Guidelines are not legally binding (para 2.2). Legitimate interests always needs an assessment that the interests outweigh any adverse effect (para 9.9; clk-m-0-17).
+*Cite: PDPC, Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems (1 Mar 2024) paras 2.1-2.2, 4.2, 5.1-5.4, 6.1, 9.9 (outside the library); PDPA p103-105 (First Sch Pt 5)*
 
 **Q0-98** · `0.X.3` · New (not from a past paper; outside course materials) · `clk-m-0-75` · non-core
 
@@ -2686,18 +2686,6 @@ D. They are admitted much more expansively, though not conclusively, moving towa
 **Answer: D.** Civil law is much more expansive in admitting negotiations, which are not conclusive, and moves towards subjective intention. A: that is the common-law exclusionary rule. B: they are not conclusive. C: the move is towards subjective, not objective, intention.
 *Cite: Cmp-2 p6; Cmp-2T p5*
 
-**Q2-48** · `2.II.10` · New (not from a past paper; fact pattern Q1(b), outside the slides) · `clk-m-2-47`
-
-On the course fact pattern (Thai law governs), SP knew before signing that its editor, Ms Moreau, planned to leave, and said nothing to SMM. Under the Thai Civil and Commercial Code, which statement is MOST ACCURATE?
-
-A. Silence can never be fraud under Thai law.
-B. SP's intentional silence is deemed fraud, making the contract voidable, if SMM proves it would not have contracted without it (s 162); if it only led to worse terms, SMM gets compensation only (s 161).
-C. The contract is void because of a mistake as to the person.
-D. Clause 15's non-reliance wording bars any claim based on fraud.
-
-**Answer: B.** In bilateral acts, intentional silence about a fact the other party does not know is deemed fraud if, without it, the act would not have been made (s 162). Fraud makes the act voidable (s 159), and incidental fraud gives compensation only (s 161). A: s 162 says otherwise. C: s 156 covers mistake as to the person who is party, and SMM knew who SP was. D: an advance exclusion of liability for one's own fraud is void (s 373).
-*Cite: Thai CCC ss 156, 159, 161, 162, 373 (outside the course materials); Fact p1-3*
-
 **Q2-50** · `2.II.9` · New (not from a past paper; outside the library) · `clk-m-2-46`
 
 Under the Indonesian Civil Code, a party induced to contract by fraud wants to undo the contract. Which is CORRECT?
@@ -2709,6 +2697,18 @@ D. Any mistake, however minor, invalidates the contract.
 
 **Answer: B.** Arts 1328, 1449 and 1454. A: the contract is voidable on a claim, not void. C: fraud is not presumed (Art 1328). D: mistake must go to the substance of the subject matter (Art 1322).
 *Cite: Indonesian Civil Code (trilingual) p291-292, p315 (Arts 1321-1328, 1449-1454)*
+
+**Q2-48** · `2.II.10` · New (not from a past paper; fact pattern Q1(b), outside the slides) · `clk-m-2-47`
+
+On the course fact pattern (Thai law governs), SP knew before signing that its editor, Ms Moreau, planned to leave, and said nothing to SMM. Under the Thai Civil and Commercial Code, which statement is MOST ACCURATE?
+
+A. Silence can never be fraud under Thai law.
+B. SP's intentional silence is deemed fraud, making the contract voidable, if SMM proves it would not have contracted without it (s 162); if it only led to worse terms, SMM gets compensation only (s 161).
+C. The contract is void because of a mistake as to the person.
+D. Clause 15's non-reliance wording bars any claim based on fraud.
+
+**Answer: B.** In bilateral acts, intentional silence about a fact the other party does not know is deemed fraud if, without it, the act would not have been made (s 162). Fraud makes the act voidable (s 159), and incidental fraud gives compensation only (s 161). A: s 162 says otherwise. C: s 156 covers mistake as to the person who is party, and SMM knew who SP was. D: an advance exclusion of liability for one's own fraud is void (s 373).
+*Cite: Thai CCC ss 156, 159, 161, 162, 373 (outside the course materials); Fact p1-3*
 
 ### 2.III Good faith (Thailand)
 
