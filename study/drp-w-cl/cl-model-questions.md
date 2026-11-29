@@ -2,7 +2,7 @@
 
 Paper `drp-w`, DRP Paper 1 (written), Tue 1 Dec 2026, 2:30–4:30pm. Subject 0 Civil Litigation only (Written Advocacy has its own pack). Written 11 Nov 2026 as Markdown only, on Bennett's instruction of that day; no PDF is built until Phase 2 (`python3 tools/build_pack.py drp-w-cl --questions`).
 
-**How the file runs.** Topic → Sub-point, in `coverage.md` order. Part 1 holds every Civil Litigation past-paper question part held, each placed under the Sub-point it mainly tests; a Sub-point it also tests carries a "see" line pointing to it. Part 2 holds Drills for every Sub-point no past paper has tested (and for two tested only in passing), so every Topic has at least one model answer. Each Topic opens with a heading line listing its Sub-points and where their questions are.
+**How the file runs.** One continuous run, Topic → Sub-point, in `coverage.md` order, with every question on a Sub-point under that Sub-point wherever it comes from (merged into one order 29 Nov 2026). Every Civil Litigation past-paper question part held is placed under the Sub-point it mainly tests; a Sub-point it also tests carries a "see" line pointing to it. Drills cover every Sub-point no past paper has tested (and two tested only in passing), so every Topic has at least one model answer. Each Topic opens with a heading line listing its Sub-points and where their questions are.
 
 **How to read a question.** The tag line gives the question ID · the Sub-point Keys it raises (`coverage.md`) · the source · marks · the Pre-writes in `prewrites.md` that hold the rules. Cover the answer, answer it in I-CRUPAC prose, then check.
 
@@ -20,19 +20,99 @@ No 2018–2020 or 2024 Civil Litigation paper is held. 2021 and 2022 tell candid
 
 Self-study only — never use this file with a live quiz, the Mock Exam or another assessment (Handbook §7.11). The 2025 paper is the closest to 2026: if you mean to sit it unseen as a Practice Paper, skip its questions here (they are tagged `PYP 2025`).
 
-## 0 · Civil Litigation — past-paper questions
+## 0 · Civil Litigation
 
 ### 0.I Courts, jurisdiction and sources
 
-Sub-points 0.I.1–0.I.5. Only 0.I.1 has been tested, inside a service-out question: Q2023-1-1 (under 0.IV.5). Drills 1–4 in Part 2 cover 0.I.2–0.I.5.
+Sub-points 0.I.1–0.I.5. Only 0.I.1 has been tested, inside a service-out question: Q2023-1-1 (under 0.IV.5). Drills 1–4 cover 0.I.2–0.I.5.
 
 ### 0.I.1 — Supreme Court structure; the General Division's original civil jurisdiction
 
 See Q2023-1-1 under 0.IV.5 (General Division jurisdiction over an Australian defendant through service out: s 16(1)(a)(ii) SCJA).
 
+### 0.I.2 — Which court to sue in: State Courts limits and Small Claims Tribunals
+
+**Qdrill-1** · `0.I.2` `0.I.1` · drill-1 · `drp-w-0-1`
+
+Kopi Pte Ltd has three unpaid customers: (a) Alpha Pte Ltd owes $180,000 for coffee machines supplied last year; (b) Beta Pte Ltd owes $262,000 under a distribution agreement; (c) Gamma, a café owner, owes $14,000 for beans supplied 18 months ago. Kopi asks in which court or tribunal it should sue each, and whether it can bring the Beta claim in the District Court.
+
+**Answer.**
+
+The issue is which forum has jurisdiction over each claim. Kopi should sue Alpha in the District Court, Beta in the General Division (or in the District Court only by abandoning the excess or by agreement), and Gamma in the Small Claims Tribunals if the claim is of a kind they hear, or otherwise in the Magistrate's Court.
+
+A District Court has no jurisdiction where "(a) the amount claimed exceeds the District Court limit" of $250,000 (ss 2, 19(4) State Courts Act 1970), and a Magistrate's Court none where the amount claimed exceeds the Magistrate's Court limit of $60,000 (s 52(1A)). The test is whether the claim "exceeds" the limit, so a claim of exactly $250,000 stays in the District Court. A claimant may abandon the excess, in which case it cannot recover more than the limit and the judgment fully discharges the cause of action (s 22), or the parties may agree by a signed memorandum that the District Court has jurisdiction despite the excess (s 23). The Small Claims Tribunals hear specified claims not exceeding $20,000, or up to $30,000 if the parties agree by signed memorandum, brought within 2 years of accrual (Small Claims Tribunals Act 1984 ss 2, 5). Above these limits, the General Division has jurisdiction in personam once the defendant is served or submits (s 16(1) SCJA).
+
+(a) $180,000 is within the District Court limit and above the Magistrate's Court limit, so Kopi sues Alpha in the District Court. Suing in the General Division is possible but disproportionate, contrary to the Ideal of cost-effective work proportionate to the value of the claim (O 3 r 1(2)(c)), and risks costs consequences. (b) $262,000 exceeds the District Court limit. Kopi may sue in the General Division; or sue in the District Court by abandoning the $12,000 excess (s 22), which forfeits that sum for good; or ask Beta to sign a memorandum agreeing to the District Court's jurisdiction (s 23). (c) $14,000 is within the Tribunals' $20,000 limit and the claim accrued 18 months ago, within 2 years; a claim for the price of goods supplied is the kind of contract claim the Tribunals hear, so Kopi may file there (confirm against the prescribed claims under s 5); otherwise the Magistrate's Court.
+
+Therefore Kopi should sue Alpha in the District Court, Beta in the General Division unless it chooses to abandon $12,000 or Beta agrees to the District Court, and Gamma in the Small Claims Tribunals (or the Magistrate's Court).
+
+### 0.I.3 — Powers of the General Division (SCJA s 18, First Schedule) and O 3 r 2
+
+**Qdrill-2** · `0.I.3` · drill-2 · `drp-w-0-2`
+
+In Kopi's General Division action against Beta, Kopi's solicitors obtained an order without notice extending the time for Kopi's reply affidavit in an application. Beta's solicitors learned of the order 10 days later. Separately, Beta has missed the Court's deadline to file a list of documents by 5 days, and Kopi asks what the Court can do about that. Advise both sides.
+
+**Answer.**
+
+The issues are whether Beta can undo the order made without notice, and what the Court may do about Beta's late list. Beta may apply to set aside the order under O 3 r 2(8)(a) ROC, and must do so within 14 days after it learned of it; the Court may deal with Beta's default under O 3 r 2(4), most likely by waiving it on terms as to costs.
+
+**Setting aside.** O 3 r 2(8) provides that the Court may, on its own accord or on application, if in the interests of justice, revoke any judgment or order obtained "(a) without notice to, or in the absence of, the party affected". The application must be taken out within 14 days after the applicant knows or should have known of the ground (O 3 r 2(9)–(10)). Beta learned of the order 10 days ago, so it has 4 days left. It should explain why the extension was unjustified and why it should have been heard.
+
+**Non-compliance.** Where there is non-compliance with the Rules or the Court's orders, the Court may "(a) … waive the non-compliance; (b) disallow or reject the filing or use of any document; (c) refuse to hear any matter or dismiss it without a hearing; (d) dismiss, stay or set aside any proceedings … if the non-compliance is inconsistent with any of the Ideals in a material way; (e) impose a late filing fee of $50 for each day a document remains unfiled after the deadline, excluding non-court days; (f) make costs orders" (O 3 r 2(4)). A 5-day delay in a list of documents is not inconsistent with the Ideals in a material way, so dismissal under (d) is unlikely; the realistic outcomes are waiver with a late filing fee and costs. Where no rule covers a step, the Court may do whatever is necessary to ensure justice or prevent abuse, consistent with the Ideals (O 3 r 2(2)); and the General Division's powers also include the First Schedule powers, such as preserving property, evidence and assets (s 18 SCJA, First Schedule para 5).
+
+Therefore Beta should apply within the next 4 days to set aside the without-notice order under O 3 r 2(8)(a), and Kopi can expect the Court to waive Beta's late list on terms (a late filing fee and costs) rather than strike out its defence.
+
+### 0.I.4 — Sources of civil procedure; when ROC 2021 applies; the Ideals
+
+**Qdrill-3** · `0.I.4` · drill-3 · `drp-w-0-3`
+
+Delta commenced an action by writ on 15 March 2022; Echo commenced an action by originating claim on 5 April 2022. Judgment in Delta's action was given in 2025, and the defendant filed its notice of appeal in 2025. A trainee asks which Rules govern each case, and why counsel keep citing "the Ideals" in argument.
+
+**Answer.**
+
+The issue is which procedural rules apply. Echo's action is governed by the Rules of Court 2021; Delta's action, begun before 1 April 2022, is a legacy case under the ROC 2014, but the ROC 2021 apply with necessary modifications to its appeal filed after that date.
+
+O 1 r 2(3) states that the ROC 2021 "(a) apply to and in relation to all civil proceedings in the Supreme Court or the State Courts which are commenced on or after 1 April 2022, including appeals arising from those proceedings; and (b) apply with the necessary modifications to every appeal to the Court of Appeal or the Appellate Division … filed on or after 1 April 2022, relating to a decision of a lower court made in proceedings to which the revoked Rules of Court apply". The saving and transitional provisions in the First Schedule keep the revoked ROC 2014 for legacy cases (O 1 r 2(2)). The Rules "are to be given a purposive interpretation" (O 3 r 1(1)) and seek to achieve the Ideals: fair access to justice, expeditious proceedings, cost-effective work proportionate to the nature and importance of the action, its complexity and its value, efficient use of court resources, and fair and practical results suited to the parties' needs (O 3 r 1(2)); the Court must seek to achieve them in all its orders, and the parties must assist it (O 3 r 1(3)–(4)). Cases decided under the ROC 2014 remain relevant where the principle has not changed (*Iskandar bin Rahmat v Attorney-General* [2022] 2 SLR 1018 at [17]–[19]).
+
+Echo's action began on 5 April 2022, so the ROC 2021 apply under r 2(3)(a). Delta's began on 15 March 2022, so the ROC 2014 govern the proceedings in the lower court; its 2025 appeal is governed by the ROC 2021 with necessary modifications under r 2(3)(b). Counsel cite the Ideals because every discretionary power is exercised in their light: for example, a late application runs against expeditious proceedings, and a disproportionate production request against cost-effective work.
+
+Therefore Echo's action is under the ROC 2021, Delta's action under the ROC 2014 with its appeal under the ROC 2021 as modified, and the Ideals (O 3 r 1) are the touchstone for every discretionary argument.
+
+### 0.I.5 — Calculating, extending and shortening time
+
+**Qdrill-4** · `0.I.5` `0.V.2` `0.V.4` · drill-4 · `drp-w-0-4` `drp-w-0-21` `drp-w-0-22`
+
+Foxtrot Pte Ltd's process server personally served an originating claim and statement of claim on Golf in Singapore at 6.15pm on Monday 5 October 2026. Golf's solicitors ask for the deadlines for Golf's notice of intention to contest and defence, and whether they can get more time to file the defence.
+
+**Answer.**
+
+The issue is when Golf's deadlines fall and how they can be extended. Service is deemed effected on Tuesday 6 October 2026; the notice of intention to contest is due by Tuesday 20 October and the defence by Tuesday 27 October 2026; the defence deadline may be extended once by up to 14 days with Foxtrot's written consent, or by the Court.
+
+"Service effected after 5pm on a day is deemed effected on the following day" (O 7 r 8(2)). Time is calculated under O 3 r 3, not the Interpretation Act (O 3 r 3(1)): "where an act must be done within a specified period after or from a specified date, the period begins immediately after that date" (O 3 r 3(3)); periods of 6 days or less exclude non-court days (O 3 r 3(6)); and if time expires on a non-court day, the act is in time on the next court day (O 3 r 3(7)). A defendant served in Singapore must file and serve a notice of intention to contest or not contest within 14 days after service of the statement of claim (O 6 r 6(1)), and a defence within 21 days (O 6 r 7(1)). The Court may extend or shorten any period, before or after it expires (O 3 r 4(1)–(2)), and the time to serve, file or amend a pleading "may be extended once by consent in writing for a maximum period of 14 days without an order of the Court" (O 3 r 4(3)).
+
+Service at 6.15pm on 5 October is deemed made on 6 October. The 14 days begin on 7 October and end on Tuesday 20 October 2026; the 21 days end on Tuesday 27 October 2026, both court days. Golf's solicitors should ask Foxtrot in writing, before 27 October, to agree to a single extension of up to 14 days for the defence; if Foxtrot refuses, they must apply to Court, ideally before expiry, explaining why, and Golf will normally bear the costs of that application (O 21 r 3(4)).
+
+Therefore Golf must file its notice by 20 October and its defence by 27 October 2026, and may extend the defence deadline once by written consent for up to 14 days, or otherwise by application under O 3 r 4.
+
 ### 0.II Pre-action considerations
 
 Sub-points 0.II.1–0.II.5. Tested: 0.II.2, 0.II.3, 0.II.4, 0.II.5. Drill 5 covers 0.II.1.
+
+### 0.II.1 — Managing the client relationship
+
+**Qdrill-5** · `0.II.1` `0.II.2` · drill-5 · `drp-w-0-5` `drp-w-0-6`
+
+Hotel Pte Ltd's new finance director calls your firm wanting to sue India Pte Ltd "this week" for a 2021 breach of a supply contract. The call was arranged by an investor who has offered to fund the litigation. What must the firm do before acting, and is the claim in time?
+
+**Answer.**
+
+The issues are what the firm must do before taking the case, and whether the claim is time-barred. Before acting, the firm must document its terms of engagement, run conflict and anti-money laundering checks, and take and record Hotel's instructions; the claim must be filed within 6 years of the 2021 breach.
+
+The course identifies four steps in managing the client relationship before action: documenting the terms of engagement; ensuring there are no conflicts of interest (proper conflict checks before engagement); running anti-money laundering checks; and taking and documenting the client's instructions. An action founded on contract "shall not be brought after the expiration of 6 years from the date on which the cause of action accrued" (s 6(1)(a) Limitation Act 1959), which in contract is the date of breach.
+
+The firm should issue an engagement letter setting out the scope of work and fees; check its records for any conflict with India Pte Ltd, its group companies and the investor before accepting instructions; carry out customer due diligence on Hotel, including its directors and the third-party funder, which also needs care because a non-party funder is relevant to security for costs (O 9 r 12(1)(b)); and take written instructions from a person authorised by Hotel on the claim, the relief sought and settlement authority, not merely from the finance director's call. On limitation, a breach in 2021 means the 6 years end in 2027, so the claim is in time but the firm should fix the exact breach date; there is no reason to rush to file "this week", and Hotel must first make an offer of amicable resolution open for at least 14 days unless it has reasonable grounds not to (O 5 rr 1(2), 2(2)).
+
+Therefore the firm should complete the engagement letter, conflict and AML checks and documented instructions before acting, confirm the breach date (the claim is in time until 2027), and make an Order 5 offer before suing.
 
 ### 0.II.2 — Cause of action and limitation
 
@@ -102,6 +182,38 @@ Therefore P could apply under O 11 r 11 for specific documents bearing on D1's i
 
 Sub-points 0.III.1–0.III.4. Tested: 0.III.3. Drills 6–8 cover 0.III.1, 0.III.2 and 0.III.4.
 
+### 0.III.1 — Choosing the mode: originating claim or originating application
+
+**Qdrill-6** · `0.III.1` · drill-6 · `drp-w-0-10`
+
+Juliet Pte Ltd has three matters: (a) a declaration as to the meaning of a rent-review clause in its lease, where the parties agree all the facts; (b) a claim for the price of goods, where the buyer says the goods were defective; (c) an application for documents from a bank, before suing, to trace money it paid by mistake. Which mode of commencement should each use?
+
+**Answer.**
+
+The issue is whether each matter is begun by originating claim or originating application. (a) and (c) by originating application; (b) by originating claim.
+
+O 6 r 1(2) ROC states that "a claimant must commence proceedings by an originating claim where the material facts are in dispute". O 6 r 1(3) states that a claimant "must commence proceedings by an originating application where (a) these Rules or any written law require it; (b) the proceedings concern an application made to the Court under any written law; or (c) the proceedings concern solely or primarily the construction of any written law, instrument or document or some question of law and the material facts are not in dispute". The course applies these in order: is an OA required by law, or is this an application under written law; if not, are material facts disputed (OC); if not, is the issue solely or primarily construction or law (OA).
+
+(a) The only issue is the meaning of the rent-review clause and the facts are agreed, so r 1(3)(c) requires an originating application. (b) The buyer's allegation of defects puts material facts in dispute, so an originating claim is required (r 1(2)); even if Juliet thinks the defence is weak, it should use an OC and then seek summary judgment once the defence is in. (c) An application for pre-action production under O 11 r 11 is an application to the Court under written law with no action yet on foot, so it is made by originating application (r 1(3)(b)) with a supporting affidavit.
+
+Therefore Juliet should commence (a) and (c) by originating application (Form 15 with a supporting affidavit), and (b) by originating claim (Form 8 endorsed with a Form 9 statement of claim).
+
+### 0.III.2 — Originating claim: form, endorsement, personal injury annexures
+
+**Qdrill-7** · `0.III.2` `0.II.2` · drill-7 · `drp-w-0-11` `drp-w-0-6`
+
+Kilo was injured in a workplace accident on 20 November 2023. He instructs you on 10 November 2026. Medical reports are still being prepared, and he cannot yet quantify his losses. How should the originating claim be prepared?
+
+**Answer.**
+
+The issue is how to commence Kilo's personal injury claim when limitation is about to expire and the papers are not ready. Kilo should issue a Form 8 originating claim endorsed generally, which the Rules allow because the limitation period expires within 14 days, and serve a full statement of claim within 14 days after serving the originating claim; the medical report and statement of special damages must be annexed.
+
+A personal injury claim must be brought within 3 years from accrual or from the claimant's date of knowledge, whichever is later (s 24A(2) Limitation Act 1959). An originating claim must be in Form 8 (O 6 r 5(1)); for personal injuries "the claimant must annex a medical report and a statement of the special damages claimed" (O 6 r 5(2)). It "may be endorsed generally with a concise description of the claim or with a statement of claim in Form 9" (O 6 r 5(3)), but "except in a special case, an originating claim may be endorsed generally only if the limitation period for the cause of action will expire within 14 days after the originating claim is issued" (O 6 r 5(4)). If endorsed generally, a statement of claim must be served within 14 days after the originating claim is served (O 6 r 5(5)).
+
+The accident on 20 November 2023 means the 3 years expire on 20 November 2026, ten days after instructions, so Kilo qualifies for a general endorsement under r 5(4). The originating claim should state concisely that the claim is for damages for personal injuries caused by the defendant's negligence in the accident at [place] on 20 November 2023. The annexures under r 5(2) are mandatory, so the firm should obtain at least an interim medical report and a provisional statement of special damages before issue. It must then serve the originating claim (reasonable steps within 14 days of issue: O 6 r 5(6)) and serve a Form 9 statement of claim within 14 days after that service.
+
+Therefore Kilo should issue, before 20 November 2026, a Form 8 originating claim endorsed generally, annexing a medical report and a statement of special damages, and serve a full Form 9 statement of claim within 14 days after serving it.
+
 ### 0.III.3 — Issue, validity and renewal of the originating process
 
 **PYP 2023 Q1 facts.** As for Q2023-1-2 above (X Pte Ltd v B Pty Ltd, Australian buyer of food-grade containers, SGD 453,000 unpaid). X has obtained approval to serve out.
@@ -119,6 +231,22 @@ O 6 r 3(1) ROC, as amended by S 780/2023 with effect from 1 December 2023, state
 Here the originating claim, issued on 23 July 2023 and to be served out with approval, is valid until 22 January 2024 under the current rule, so service in late October is in time. **When the paper was set** the period was 3 months in every case, so the claim expired on 22 October 2023; the answer the paper expected was that X must apply at once, on 21 October, under O 6 r 3(2) to extend validity by up to 3 months, giving as good reason that service is being effected abroad through Australian lawyers and that B suffers no prejudice from a week's delay. Either way, X has a second problem: reasonable steps to serve out of Singapore must be made as soon as possible and in any event within 28 days after issue (O 6 r 5(7)), that is by 20 August 2023, and "taking time to confirm instructions" is not a reasonable step. If the claim is still unserved at the first case conference, the Court may dismiss the action if it is not satisfied that X took reasonable steps to serve expeditiously (O 9 r 5(1)(a)). X should be ready with an affidavit of its service steps (PD 64(3)).
 
 Therefore, on the current law, X needs no extension (validity runs to 22 January 2024) but should serve now and document why it did not act within 28 days; on the law the paper assumed, X had to apply under O 6 r 3(2) on 21 October to extend validity before it expired.
+
+### 0.III.4 — Originating application: form and supporting affidavit
+
+**Qdrill-8** · `0.III.4` `0.V.8` · drill-8 · `drp-w-0-13` `drp-w-0-27`
+
+Lima, a beneficiary, wants the Court to construe a clause in a family trust deed; the trustees, both in Singapore, agree on the facts but disagree on the clause's meaning. Lima's solicitor plans to file a short affidavit now and "add the evidence later". Advise.
+
+**Answer.**
+
+The issue is how Lima's originating application must be prepared. It must be in Form 15, because it has to be served on the trustees, and be supported by an affidavit containing all the evidence necessary or material to Lima's claim now; there is no right to add evidence later.
+
+An originating application "must be in Form 15 or Form 16, whichever is appropriate, and must be supported by affidavit" (O 6 r 11(1)); Form 15 is used when it has to be served, Form 16 when it need not be served on anyone where written law permits (O 6 r 11(2)–(3)). "An affidavit filed in an originating application must contain all the evidence that is necessary or material to the claim or to the defence" (O 6 r 13). Reasonable steps to serve the application and affidavit in Singapore must be made as soon as possible and within 14 days after issue (O 6 r 11(4)). Except in a special case, no further affidavits may be filed after the defendant's affidavit on the merits (O 6 r 12(6)), which reflects that there is to be only one round of affidavits from each party; an applicant cannot adopt a wait-and-see approach (*CZD v CZE* [2023] 5 SLR 806 at [19]–[21]).
+
+A construction question on agreed facts belongs in an originating application (O 6 r 1(3)(c)). It must be served on the trustees, so Form 15. The plan to "add the evidence later" fails: Lima's affidavit must now exhibit the trust deed, the facts relevant to construing the clause (for example the circumstances when the deed was made, so far as admissible), and any correspondence showing the dispute. A second affidavit will be allowed only if the trustees' affidavits raise new matters Lima could not reasonably have anticipated.
+
+Therefore Lima should file a Form 15 originating application with a supporting affidavit containing all her evidence, and take reasonable steps to serve both on the trustees within 14 days of issue.
 
 ### 0.IV Service
 
@@ -382,6 +510,38 @@ See Q2023-1-4 under 0.V.2, Q2025-1-4 under 0.V.3 and Q2023S-1-3 under 0.VI.3.
 
 See Q2025-1-4 under 0.V.3.
 
+### 0.V.7 — Further pleadings
+
+**Qdrill-9** · `0.V.7` `0.II.2` · drill-9 · `drp-w-0-26` `drp-w-0-6`
+
+Mike sues November Pte Ltd for losses from a 2017 investment scheme. November's defence pleads that the claim is time-barred and denies all allegations. Mike says he discovered the fraud only in 2024 because November concealed it. His junior wants to file a reply "to deny everything in the defence and plead the concealment". Advise.
+
+**Answer.**
+
+The issue is whether Mike may file a reply. Mike needs no reply merely to deny the defence, but he should seek the Court's approval at the case conference to file a reply pleading concealment, because that is a material matter in answer to the limitation defence.
+
+"Parties must seek the approval of the Court at the case conference to file any further pleadings beyond the defence or defence to counterclaim, in cases where it is necessary for certain matters to be pleaded" (O 6 r 10(1)), and "no further pleadings may be filed unless the Court otherwise orders" (O 6 r 10(2)). The Court "must not order further pleadings to be filed if they merely deny or repeat assertions in earlier pleadings without adding anything material" (O 9 r 15(2)). A claimant "need not file a reply to the defence if the claimant merely wishes to deny assertions without adding anything material" (O 6 r 9(1)).
+
+The plan to "deny everything" adds nothing material and will not be allowed. But November's limitation plea raises a new issue to which Mike has a positive answer: that the right of action was concealed by fraud, so time did not run until he discovered it or could with reasonable diligence have discovered it (s 29(1)(b) Limitation Act 1959; *Chua Teck Chew Robert v Goh Eng Wah* [2009] 4 SLR(R) 716 at [25]–[33]). That is a material matter November must know before trial. Mike should raise it at the case conference (filing further pleadings is also a SAPT matter: O 9 r 9(4)(g)), explaining the matter to be pleaded.
+
+Therefore Mike should not file a bare denial, but should ask the Court at the case conference for approval to file a reply pleading concealment under s 29(1)(b), with particulars of when and how he discovered the fraud.
+
+### 0.V.8 — Originating application: defendant's affidavit, no further affidavits, counterclaim
+
+**Qdrill-10** · `0.V.8` `0.III.4` · drill-10 · `drp-w-0-27`
+
+Oscar Pte Ltd was served in Singapore on 1 October 2026 with Papa Pte Ltd's originating application (and affidavit) seeking a declaration on the construction of a shareholders' agreement. Oscar wants to resist and to counterclaim for a declaration on a related clause. After Oscar files, Papa wants to file an affidavit "to strengthen its evidence". Advise both sides.
+
+**Answer.**
+
+The issues are Oscar's deadline and what its affidavit must contain, and whether Papa may file a further affidavit. Oscar must file and serve one affidavit containing all its evidence, including its counterclaim, within 21 days after service; Papa may file a further affidavit only in a special case, which a wish to strengthen its evidence is not.
+
+A defendant served in Singapore "must file and serve the defendant's affidavit within 21 days after being served with the claimant's originating application and affidavit, if the defendant wishes to introduce evidence" (O 6 r 12(1)). The affidavit must contain all the evidence necessary or material to the defence (O 6 r 13), and a defendant who intends to counterclaim "must include it in the defendant's affidavit together with all the evidence necessary for the counterclaim" (O 6 r 14). "Except in a special case, no further affidavits may be filed after the defendant files the defendant's affidavit on the merits" (O 6 r 12(6)). The parallel rule for applications intends "only one round of affidavits from each party, except in a 'special case'"; new issues in an opponent's affidavit may be a special case if they could not reasonably have been within the applicant's contemplation, but a wait-and-see approach is not (*CZD v CZE* [2023] 5 SLR 806 at [19]–[21]).
+
+Oscar's 21 days begin on 2 October and end on 22 October 2026 (O 3 r 3(3)). Its affidavit must set out its whole case on the clause and its counterclaim on the related clause, with all supporting evidence. Papa's wish "to strengthen its evidence" is not a special case; Papa could respond only if Oscar's affidavit raised matters Papa could not reasonably have foreseen, such as a new allegation about the parties' negotiations, and even then only on those matters.
+
+Therefore Oscar must file one affidavit with all its evidence and its counterclaim by 22 October 2026, and Papa may not file a further affidavit unless it shows a special case under O 6 r 12(6).
+
 ### 0.VI Case conferences, jurisdiction challenges and AEICs before documents
 
 Sub-points 0.VI.1–0.VI.4. Tested: 0.VI.1, 0.VI.3. Q2023S-1-3 sits under 0.VI.3. Drills 11–12 cover 0.VI.2 and 0.VI.4.
@@ -389,6 +549,22 @@ Sub-points 0.VI.1–0.VI.4. Tested: 0.VI.1, 0.VI.3. Q2023S-1-3 sits under 0.VI.3
 ### 0.VI.1 — Case conferences: when held, purpose, PCQ
 
 See Q2025-1-4 under 0.V.3 and Q2023S-1-3 under 0.VI.3.
+
+### 0.VI.2 — Absence of parties at a case conference; no defence by the first case conference
+
+**Qdrill-11** · `0.VI.2` `0.VI.1` · drill-11 · `drp-w-0-29` `drp-w-0-28`
+
+(a) Quebec's solicitor missed the first case conference in Quebec's originating claim against Romeo because of a diary error; the Court dismissed the action. (b) In Sierra's action against Tango, both attended the first case conference, but Tango had filed no defence and its time had expired. What happens in each case?
+
+**Answer.**
+
+The issues are the consequences of a claimant's absence, and of a defendant's failure to file a defence, by the first case conference. (a) Quebec should apply promptly to set aside the dismissal, showing a valid reason for its absence. (b) The Court may enter judgment in default of defence against Tango, though it may in a special case extend Tango's time.
+
+"If no party attends the case conference or if the claimant is absent, the Court may dismiss the action" (O 9 r 4(1)); "if the claimant attends but the defendant is absent, the Court may give judgment for the claimant upon proof of service" (O 9 r 4(2)); and the Court "may set aside or vary the dismissal or default judgment on proof that there were valid reasons for the absence" (O 9 r 4(3)). If both parties attend and no defence has been served by the first case conference although the time has expired, "the Court may enter judgment against the defendant in default of a defence" (O 9 r 6(1)); it may set aside or vary that judgment (O 9 r 6(2)) and may, in a special case, extend time for the defence, failing which the defendant is deemed not to have served one (O 9 r 6(3)). A case conference is held 8 weeks after issue where the defendant is served in Singapore (O 9 r 1(1)(a)).
+
+(a) A diary error is a genuine, if unimpressive, reason; Quebec should apply at once under O 9 r 4(3), with an affidavit from the solicitor explaining the error, and offer to bear the costs of the application and the wasted conference. (b) Sierra should ask for judgment under O 9 r 6(1). Tango's only hope is to show a special case for an extension under O 9 r 6(3), for example a defence ready for filing that raises a real issue, with a good explanation for the delay.
+
+Therefore Quebec should apply to set aside the dismissal for valid reasons under O 9 r 4(3), and Sierra may obtain default judgment against Tango under O 9 r 6(1) unless Tango shows a special case.
 
 ### 0.VI.3 — Directions for a jurisdictional challenge
 
@@ -411,6 +587,22 @@ The issue is how and when Z, served in Australia, must raise and pursue its chal
 **4. The application and its hearing.** Given that Z is challenging the jurisdiction of the Court, the Court will at the case conference direct Z to file and serve the necessary application with supporting affidavit within 14 days after the date of the case conference (O 9 r 7(2)(a)). The Court will direct that A file and serve any affidavit in reply within 14 days thereafter, with no further affidavits without the Court's approval (O 9 r 7(2)(b)). Unless the Court otherwise orders, the hearing will be fixed on a date no later than 14 days after all affidavits have been filed and served (O 9 r 7(2)(c)). Z should therefore put all its evidence on forum and service into its first affidavit. If the challenge fails, the Court will direct Z to file a defence on the merits (*Beltran* at [51]).
 
 Therefore Z's timeline is: Form 10 notice within 21 days of service of the statement of claim; a defence stating the jurisdictional ground within 5 weeks; the first case conference about 12 weeks after issue; Z's application and affidavit within 14 days of that conference; A's reply affidavit 14 days later; and the hearing within 14 days after that.
+
+### 0.VI.4 — AEICs before documents (AB4D)
+
+**Qdrill-12** · `0.VI.4` `0.IX.3` · drill-12 · `drp-w-0-31`
+
+Uniform Pte Ltd sues Victor Pte Ltd, alleging an oral agreement made at two meetings to extend a distribution term. Victor's internal board papers about the meetings are held only by Victor. At the case conference the Registrar proposes that the parties exchange witness lists and AEICs before any exchange of documents. Uniform asks whether to object.
+
+**Answer.**
+
+The issue is whether the Court should order AEICs before documents, and what that means for Uniform. The Court has power to make the order and treats it as the default, but Uniform has a recognised ground to resist it: highly relevant documents it needs to prepare its witnesses' evidence are held only by Victor.
+
+O 9 r 8(1) provides that, after pleadings and before any exchange of documents, "the Court may, in any particular case, order the parties to file and serve their lists of witnesses and the affidavits of evidence-in-chief of all or some of the witnesses simultaneously or in any sequence". The Courts' Digest 4 (para 12) states that "an order for AB4D will be the default and is not confined only to exceptional circumstances", but that it may not be appropriate where highly relevant documents necessary for a party to prepare its evidence are in the possession or control of the other party only. Once AB4D is ordered, production of requested documents may not be ordered before the parties comply with it, except in a special case (O 11 r 3(3)). Parties state their position in the Pre-Case Conference Questionnaire (Form B6, question 5a; PD 56(10)–(11)).
+
+AB4D suits a dispute about what was said at meetings, because witnesses' independent recollections are captured before documents can shape them. But Uniform's witnesses need Victor's board papers, which record Victor's own account of the meetings and are available only from Victor; without them, Uniform's AEICs would be incomplete, which is the Digest's exception. Uniform should object on that ground, or ask that, if AB4D is ordered, Victor first produce the board papers as a specific category, since after the order it will need a special case to get them.
+
+Therefore Uniform should object to AB4D, or at least seek production of Victor's board papers first, because O 11 r 3(3) will otherwise bar requested-document production until AEICs are exchanged.
 
 ### 0.VII The SAPT and pre-trial applications
 
@@ -586,6 +778,22 @@ The issue is whether Mr X can plead an uncertain oral representation now and ame
 
 Therefore Mr X should search his records before the statement of claim is filed and plead only the representation he can certify, rather than plead now and amend later.
 
+### 0.VII.8 — Amendment after the limitation period has expired
+
+**Qdrill-13** · `0.VII.8` `0.VII.7` · drill-13 · `drp-w-0-39` `drp-w-0-38`
+
+In 2025 Whiskey sued "Xray Pte Ltd" for breach of warranty over a machine sold in May 2019. It is now November 2026 and the 6-year limitation period has expired. Whiskey wants to amend to: (a) correct the defendant's name to "Xray Holdings Pte Ltd", the company that actually sold the machine and has defended throughout; (b) add a claim in misrepresentation based on the same sales statements; (c) add a claim based on statements made at a different meeting in 2020 about a second machine. Advise.
+
+**Answer.**
+
+The issue is which amendments the Court may allow after the limitation period has expired. Amendments (a) and (b) fall within O 9 r 14(4) ROC and may be allowed; (c) relies on new facts and should be refused.
+
+O 9 r 14(4) provides that where permission to amend is sought after the relevant limitation period has expired, the Court may allow "(a) an amendment to correct the name of a party even if its alleged effect will be to substitute a new party, if it was a genuine mistake and was not misleading as to the identity of the party in question"; "(b) an amendment to alter the capacity in which a party sues …"; and "(c) an amendment to add or substitute a new cause of action, if the new cause of action arises out of the same or substantially the same facts as an existing cause of action for which relief has already been claimed in the same action". A new cause of action relying on new factual material is not allowed (*Management Corporation Strata Title Plan No 3322 v Mer Vue Developments Pte Ltd* [2016] 4 SLR 351 at [48]; *Multistar Holdings Ltd v Geocon Piling & Engineering Pte Ltd* [2016] 2 SLR 1). Even within r 14(4), the general discretion applies (*Wang Piao v Lee Wee Ching* [2024] 4 SLR 540 at [16]–[19]).
+
+(a) The mistake was genuine and misled no one: Xray Holdings sold the machine and has defended throughout, so it knew it was the intended defendant. (b) The misrepresentation claim relies on the very sales statements already pleaded as warranties, so it arises out of substantially the same facts. (c) Statements at a different 2020 meeting about a different machine are new factual material; the claim is time-barred and r 14(4)(c) does not save it. Whiskey will also bear the costs occasioned by the amendments.
+
+Therefore the Court may allow amendments (a) under O 9 r 14(4)(a) and (b) under r 14(4)(c), but should refuse (c).
+
 ### 0.VIII Striking out, summary judgment, questions of law
 
 Sub-points 0.VIII.1–0.VIII.5. Tested: 0.VIII.1–0.VIII.4. Questions sit under 0.VIII.1 (Q2022-2), 0.VIII.3 (Q2023-3-1) and 0.VIII.4 (Q2025-3-1); Q2021-4 sits under 0.VII.5. Drill 14 covers 0.VIII.5.
@@ -667,9 +875,41 @@ The issue is how P can obtain judgment against M quickly. After suing by origina
 
 Therefore P should commence an originating claim and, within 28 days after M's defence is served, apply without permission for summary judgment under O 9 r 17 with an affidavit exhibiting the contract, the part payment and any record of M's approval of the influencers; P has a reasonable chance of judgment, or at least of conditional permission to defend, but an undefined "A-list" term may lead the Court to find a triable issue.
 
+### 0.VIII.5 — Determining a question of law or construction without a trial
+
+**Qdrill-14** · `0.VIII.5` `0.VII.1` · drill-14 · `drp-w-0-44` `drp-w-0-32`
+
+Yankee Pte Ltd sues Zulu Logistics Pte Ltd for $900,000 for goods damaged in storage. Zulu relies on cl 14 of the storage contract, which excludes liability "for any loss howsoever caused"; Yankee says cl 14 does not cover Zulu's own negligence. The facts of the storage and the damage are agreed. Can the cl 14 issue be decided before trial?
+
+**Answer.**
+
+The issue is whether the Court can decide the construction of cl 14 without a trial. Yes: it may do so under O 9 r 19 ROC, because the question is one of construction on agreed facts, and deciding it would dispose of the claim or a major issue.
+
+O 9 r 19(1) provides that, "upon a party's application or on the Court's own accord, the Court may decide any question of law or the construction of any document arising in any action without a trial or hearing on the facts, whether or not such decision will fully determine the action"; where it fully determines the matter or a claim or issue, the Court may give judgment or dismiss the action (O 9 r 19(2)). Two conjunctive requirements apply: the issue must be suitable for determination without a full trial, and resolving it must fully determine the whole matter or at least one claim or issue (*Hyflux Ltd v SM Investments Pte Ltd* [2020] 4 SLR 1265 at [34]). A suitable question is one based on facts that are agreed or undisputed and duly pleaded (*United Overseas Bank Ltd v Lippo Marina Collection Pte Ltd* [2016] 2 SLR 597 at [15]), and the Court will decline where the meaning turns on disputed facts (*Babbobox Pte Ltd v Epiq Singapore Pte Ltd* [2026] SGHC 66 at [50]–[52]).
+
+The meaning of cl 14 is a question of construction; the material facts are agreed; and if cl 14 excludes liability for negligence, Yankee's claim fails, while if it does not, the exclusion defence falls away and only quantum may remain. Either way the determination saves the cost of a trial on the clause. If Zulu relied on disputed background (for example, negotiations about insurance), the question would become unsuitable. Procedure: determination of questions of law or construction is a SAPT matter (O 9 r 9(4)(j)), or the Court may raise it of its own accord at a case conference.
+
+Therefore either party may apply in its SAPT for the Court to construe cl 14 under O 9 r 19, and if the answer disposes of the claim the Court may give judgment or dismiss the action under r 19(2).
+
 ### 0.IX Production of documents
 
 Sub-points 0.IX.1–0.IX.7. Tested: 0.IX.2, 0.IX.3, 0.IX.4, 0.IX.6, 0.IX.7. Questions sit under 0.IX.2 (Q2023-3-2), 0.IX.3 (Q2021-5b) and 0.IX.7 (Q2022-4); Q2021-1 (pre-action production) sits under 0.II.5. Drills 15–16 cover 0.IX.1 and 0.IX.5.
+
+### 0.IX.1 — What a document is; Order 11's principles; broader discovery
+
+**Qdrill-15** · `0.IX.1` `0.IX.3` · drill-15 · `drp-w-0-45`
+
+Alpha Pte Ltd sues its former CTO for breach of confidence. It wants (a) the CTO's WhatsApp messages with a competitor and (b) "all of the CTO's personal emails from 2023 to 2025, in case they show something". The CTO says chat messages are not "documents" and that Alpha is fishing. Advise.
+
+**Answer.**
+
+The issues are whether chat messages are documents for production, and whether Alpha can obtain a wide trawl of personal emails. The messages are documents; the trawl is unlikely to be ordered unless the CTO agrees or the Court allows broader discovery, which Alpha would have to justify as aiding a fair disposal.
+
+Electronically stored information is a "document" for production (*Sanae Achar v Sci-Gen Ltd* [2011] 3 SLR 967 at [10]; Evidence Act 1893 s 3(1)). In exercising its powers under Order 11 the Court bears in mind the Ideals and "(a) that a claimant is to sue and proceed on the strength of the claimant's case and not on the weakness of the defendant's case; (b) that a party who sues or is sued in court does not thereby give up the party's right to privacy and confidentiality" (O 11 r 1(2)). Order 11 does not affect an agreement to broaden production, or the Court's power to allow broader discovery in the interests of justice (O 11 r 1(1), (3)), which exists "where broader discovery could aid in disposing fairly of the proceedings" (O 11 r 1(4)); on such an application r 1(2) does not apply (O 11 r 1(5)).
+
+(a) The WhatsApp messages are documents. If they are material to Alpha's pleaded case (that confidential information passed to the competitor), Alpha can request them under O 11 r 3 by identifying them properly (for example, messages with named persons at the competitor in a stated period). (b) A request for all personal emails "in case they show something" offends r 1(2)(a) and (b): Alpha must prove its case on its own strength and the CTO keeps his privacy. Unless the CTO agrees, Alpha must apply for broader discovery and show that it could aid a fair disposal, which a speculative trawl cannot; private correspondence is in any case protected unless it is a known adverse document or a special case (O 11 r 5(2)).
+
+Therefore the WhatsApp messages are documents that may be ordered produced if properly identified and material, but the request for all personal emails will be refused unless Alpha narrows it or justifies broader discovery under O 11 r 1(4).
 
 ### 0.IX.2 — Initial production: when, scope, known adverse documents
 
@@ -719,6 +959,22 @@ Therefore P should request the footage from D1 under O 11 r 3 (in the SAPT or wi
 
 See Q2021-5b under 0.IX.3.
 
+### 0.IX.5 — Limits on production: train of inquiry, internal correspondence, privilege, confidentiality
+
+**Qdrill-16** · `0.IX.5` `0.IX.2` · drill-16 · `drp-w-0-49`
+
+In Bravo Pte Ltd's claim against Charlie Pte Ltd over a price-adjustment clause, Charlie refuses to produce: (a) internal emails between its sales staff about the clause; (b) its in-house counsel's advice on the clause; (c) its confidential pricing spreadsheets, which Bravo says are material; and (d) "any documents that might lead to evidence of how the clause was negotiated". Bravo also received one of Charlie's privileged emails by mistake. Advise Bravo.
+
+**Answer.**
+
+The issue is which categories Charlie may withhold. Charlie may withhold the privileged advice and need not produce documents that merely lead to a train of inquiry; it need not produce internal emails unless they are known adverse documents or there is a special case, but it must itself say whether any are adverse; and it cannot withhold the spreadsheets for confidentiality. Bravo cannot rely on the misdirected privileged email.
+
+Except in a special case, the Court must not order production of a document "that merely leads a party on a train of inquiry to other documents" (O 11 r 5(1)), or of a party's "private or internal correspondence … (including email …) unless (a) it is a special case; or (b) such correspondence are known adverse documents" (O 11 r 5(2)); and it must not order production of privileged documents or where production would be contrary to the public interest (O 11 r 5(3)). A party "may not withhold or object to production on the ground that a document is confidential" (O 11 r 9(1)). A privileged document "must not be relied on unless the party entitled to the privilege consents or the Court approves", and does not lose its privilege if disclosed inadvertently (O 11 r 8). The requested party must deny the existence of known adverse documents (including internal ones), assert privilege, or disclose them; it is not for the requesting party to prove they exist (*Cachet Multi Strategy Fund SPC v Feng Shi* [2024] SGHC 327 at [24]).
+
+(a) Internal sales emails are protected by r 5(2), but Charlie must say whether any of them are known adverse documents and produce those (*Cachet*). (b) Legal advice is privileged (r 5(3)). (c) Material pricing spreadsheets must be produced; confidentiality can be managed by redaction of irrelevant parts or a confidentiality order, but is no ground to refuse (r 9). (d) A request for anything "that might lead to evidence" is a train of inquiry and fails absent a special case (r 5(1)). As to the misdirected email, Bravo must not rely on it without Charlie's consent or the Court's approval (r 8), and should tell Charlie's solicitors.
+
+Therefore Bravo can obtain the pricing spreadsheets and any internal emails that are known adverse documents, but not the privileged advice, the train-of-inquiry category or the misdirected privileged email.
+
 ### 0.IX.6 — Production against a non-party, before or after action
 
 See Q2021-1 under 0.II.5 (pre-action) and Q2021-5b under 0.IX.3 (non-party restaurants).
@@ -748,6 +1004,20 @@ Sub-points 0.X.1–0.X.5. Tested: 0.X.1–0.X.4 (0.X.1 only inside Q2025-3-3). Q
 ### 0.X.1 — Fact witnesses: evidence by AEIC; oral evidence only in a special case
 
 See Q2025-3-3 under 0.X.3 (permission for a hostile witness to give oral evidence-in-chief: O 15 r 16(2)).
+
+**Qdrill-17** · `0.X.1` `0.X.3` · drill-17 · `drp-w-0-51` `drp-w-0-53`
+
+Delta Pte Ltd wants two witnesses to give oral evidence-in-chief at trial instead of filing AEICs: (a) its own operations manager, who "finds affidavits tedious"; (b) a former employee of the defendant who saw the key events but refuses to cooperate, and whom Delta will compel by an order to attend court. Delta's opponent says it will object to both at trial. Advise.
+
+**Answer.**
+
+The issue is whether either witness may give evidence-in-chief orally. Only in a special case, with the Court's permission: the cooperative manager must file an AEIC, but the hostile former employee is a proper special case; and the opponent must object when Delta applies, not at trial.
+
+"As a general rule, the trial in an originating claim … must be decided on the basis of the witnesses' AEICs, cross-examination, re-examination and oral or written submissions" (O 15 r 16(1)), and "in a special case, the Court may allow a witness' evidence-in-chief to be given orally instead of by AEIC" (O 15 r 16(2)). An AEIC must contain all material facts, which may not be departed from or supplemented in oral evidence unless they occurred after it was made (O 15 r 16(4)). An objection to a party's application to call a witness without an AEIC must be taken at that application, not collaterally at trial (*Basil Anthony Herman v Premier Security Cooperative Ltd* [2010] 3 SLR 110 at [78]).
+
+(a) Finding affidavits tedious is mere convenience; the AEIC system exists to save costs and prevent surprise, so the manager must file an AEIC with all material facts. (b) A non-party who refuses to cooperate cannot be made to sign an AEIC; Delta will serve an order to attend court (O 15 r 4) and should apply for permission for his evidence-in-chief to be given orally, which is a special case. The opponent must oppose that application when Delta makes it; if it stays silent, it cannot raise the point at trial (*Basil Anthony Herman*).
+
+Therefore the manager must give evidence by AEIC, while Delta should apply under O 15 r 16(2) for the former employee to give oral evidence-in-chief, and the opponent must object then or not at all.
 
 ### 0.X.2 — Expert evidence
 
@@ -813,9 +1083,41 @@ Therefore P should obtain and personally serve a Form 29 order to attend court o
 
 See Q2025-3-3 under 0.X.3.
 
+### 0.X.5 — Absence of a party at trial
+
+**Qdrill-18** · `0.X.5` `0.I.3` · drill-18 · `drp-w-0-55` `drp-w-0-2`
+
+On the first day of trial of Echo's claim against Foxtrot, neither Foxtrot nor its solicitors appear. The Judge proceeds and gives judgment for Echo. Foxtrot's director says the firm had "forgotten the date". Advise Echo on what the Court could do, and Foxtrot on how to respond.
+
+**Answer.**
+
+The issue is the consequence of a party's absence at the start of trial, and how the absent party may undo it. The Court may proceed with the trial and give judgment against Foxtrot; Foxtrot may apply to set the judgment aside within 14 days of learning of it, but must explain its absence and show a real defence.
+
+"If one of the parties does not attend when the trial begins, the Court may proceed with the trial or give judgment against or dismiss the claim of the absent party or make any other appropriate order" (O 15 r 8(4)); if none attends, the Court may dismiss the claim and any counterclaim (O 15 r 8(3)). Parties must attend in person, if unrepresented, or by a solicitor (O 15 r 3(1)); a party represented by counsel who attends is not absent (*Lam Hwa Engineering & Trading Pte Ltd v Yang Qiang* [2013] 2 SLR 524 at [19]). A judgment obtained in the absence of the party affected may be revoked or set aside if in the interests of justice, on an application made within 14 days after the party knows or should have known of the ground (O 3 r 2(8)(a), (9)–(10)).
+
+Echo was entitled to ask the Judge to proceed on its evidence, and the judgment stands unless set aside. Foxtrot must apply immediately, within 14 days of learning of the judgment, with an affidavit explaining the absence and showing that it has a real defence. A solicitor's diary error is an explanation the Court may accept if promptly raised and if Foxtrot shows a defence worth trying; Foxtrot will almost certainly be ordered to pay the costs thrown away, and its solicitors risk a personal costs order for costs incurred unreasonably (O 21 r 6).
+
+Therefore the Court may give judgment against the absent Foxtrot under O 15 r 8(4), and Foxtrot's only remedy is a prompt application under O 3 r 2(8)(a), on terms as to costs.
+
 ### 0.XI Interim relief before trial
 
 Sub-points 0.XI.1–0.XI.6. Tested: 0.XI.2, 0.XI.3, 0.XI.4, 0.XI.6. Questions sit under 0.XI.2 (Q2025-3-4) and 0.XI.4 (Q2021-5a); Q2021-5b (preserving the tapes) sits under 0.IX.3. Drills 19–20 cover 0.XI.1 and 0.XI.5.
+
+### 0.XI.1 — Source of the power; interim and interlocutory injunctions; freestanding injunctions
+
+**Qdrill-19** · `0.XI.1` `0.XI.2` `0.XI.4` · drill-19 · `drp-w-0-56` `drp-w-0-57` `drp-w-0-59`
+
+Golf Pty Ltd has sued Hotel Ltd in the Federal Court of Australia for US$2 million. Hotel has no assets in Australia but holds money in a Singapore bank account, and Golf has evidence that Hotel is moving it. Golf has no claim to bring in Singapore. Can the Singapore court help, and how?
+
+**Answer.**
+
+The issue is whether a Singapore court can grant interim relief in aid of foreign proceedings where no Singapore action exists. Yes: the court may grant interim relief, including a Mareva injunction, in aid of proceedings commenced outside Singapore if it appears just or convenient (s 4(10A) Civil Law Act 1909), provided the Australian judgment would be enforceable here.
+
+A court may grant an injunction by interlocutory order "in all cases in which it appears to the court to be just or convenient" (s 4(10) CLA). Under s 4(10A), it "has power to grant interim relief in aid of proceedings in any civil or commercial matter … which have been or are to be commenced outside Singapore, if it appears just or convenient"; it may refuse if (a) its lack of jurisdiction apart from s 4(10A) makes the order inappropriate, or (b) the foreign proceedings cannot give rise to a judgment enforceable in Singapore (s 4(10C)); "interim relief" excludes arrest of property and obtaining evidence (s 4(10D)). Interim and interlocutory injunctions are the same thing, an injunction made pending final disposal (*Tay Long Kee Impex Pte Ltd v Tan Beng Huwah* [2000] SGCA 22). The Court has also recognised freestanding injunctions not tied to a substantive claim before it (*Sulzer Pumps Spain, SA v Hyflux Membrane Manufacturing (S) Pte Ltd* [2020] 5 SLR 634 at [75]–[81]); for Mareva relief in aid of foreign proceedings see *Bi Xiaoqiong v China Medical Technologies, Inc* [2019] 2 SLR 595 at [27]–[126], now read with s 4(10A).
+
+Golf's claim is a civil or commercial matter commenced in Australia. Golf must show that an Australian judgment would be enforceable in Singapore (s 4(10C)(b)), with Australian law evidence on the route to enforcement here. It then needs the Mareva requirements: a good arguable case in the Australian action, assets in Singapore, and a real risk of dissipation shown by solid evidence (*Farooq Ahmad Mann v Xia Zheng* [2024] SGHC 182 at [21]–[23]). Procedure: because no Singapore action exists, Golf applies by originating application without notice, supported by an affidavit stating the urgency, why Hotel should not be told and the merits (O 13 r 1(3)), using Form 24 (O 13 r 1(6)), with full and frank disclosure (O 13 r 1(5)) and an undertaking as to damages; if Hotel is outside Singapore, Golf needs the Court's approval to serve the OA and the order on it there (O 8 r 1).
+
+Therefore Golf may apply by originating application without notice for a Mareva injunction over Hotel's Singapore account under s 4(10A) CLA, showing that the Australian judgment would be enforceable here and a real risk of dissipation.
 
 ### 0.XI.2 — Procedure for an injunction; urgent and without-notice applications; full and frank disclosure
 
@@ -870,6 +1172,22 @@ The issue is whether P can freeze D1's assets, mostly outside Singapore, pending
 
 Therefore P may apply without notice for a worldwide Mareva injunction in Form 25, but on the evidence of deteriorating finances alone it is unlikely to succeed; she should look for solid evidence of dissipation first, and meanwhile press on to trial.
 
+### 0.XI.5 — Search orders
+
+**Qdrill-20** · `0.XI.5` `0.XI.2` · drill-20 · `drp-w-0-60` `drp-w-0-57`
+
+India Pte Ltd owns the registered mark "ZESTO" for sauces. Test purchases show Juliet Pte Ltd selling identical-looking "ZESTO" bottles from an unmarked warehouse; a former Juliet employee says Juliet's director keeps the supply records on one laptop and has twice before "cleared everything" when complaints arrived. India wants to seize the stock and records before Juliet is warned. Advise.
+
+**Answer.**
+
+The issue is whether India can obtain a search order. It can apply without notice to a Judge for a search order in Form 26, and on these facts has a good chance, if it frames the order narrowly and uses an independent supervising solicitor.
+
+A search order is an exceptional remedy, granted only if "(a) there is an extremely strong prima facie case; (b) the damage the claimant would suffer would be very serious; (c) there is a real possibility the defendant would destroy relevant documents; and (d) the effect of the order is proportionate to its legitimate object" (*Asian Corporate Services (SEA) Pte Ltd v Eastwest Management Ltd (Singapore Branch)* [2006] 1 SLR(R) 901 at [14], applied in *Arfat Pannir Selvam v Sharad Selvam Ramachandra* [2026] SGHC 56 at [34]). The risk of destruction may be inferred from the defendant's conduct and propensity ([41], [47]–[50] of *Arfat*); where goods are sold openly, there may be no real risk of destruction (*Bengawan Solo Pte Ltd v Season Confectionary Co Pte Ltd* [1994] 1 SLR(R) 448). The order must be in Form 26 (O 13 r 1(8)), is heard by a Judge (PD 72(1)), and must be served and carried out under an experienced independent supervising solicitor, not from the applicant's firm, identified in the affidavit (PD 72(5)). The application is made without notice with a PD 73 affidavit, full and frank disclosure (O 13 r 1(5)) and an undertaking as to damages, and needs no prior approval (O 9 r 9(7)(a)).
+
+(a) The test purchases of identical bottles bearing India's registered mark make a very strong prima facie case. (b) Counterfeit sauces threaten lost sales and harm to India's reputation, potentially to health. (c) The former employee's evidence that the director has twice "cleared everything" when warned shows propensity, and the records are on a single portable laptop; unlike *Bengawan Solo*, the stock is held in an unmarked warehouse, not sold openly from a shop. (d) To be proportionate, the order should cover only the warehouse and the laptop's supply records, not Juliet's whole business; India should consider whether a preservation order or Mareva would suffice and explain why not.
+
+Therefore India should apply without notice to a Judge for a narrowly framed Form 26 search order, supported by a PD 73 affidavit with full disclosure, an undertaking as to damages and an identified independent supervising solicitor.
+
 ### 0.XI.6 — Detention and preservation of property
 
 See Q2021-5b under 0.IX.3 (preserving the surveillance footage under O 13 r 2).
@@ -877,6 +1195,22 @@ See Q2021-5b under 0.IX.3 (preserving the surveillance footage under O 13 r 2).
 ### 0.XII Further arguments and appeals
 
 Sub-points 0.XII.1–0.XII.8 (0.XII.5 is non-core: background only). Tested: 0.XII.2, 0.XII.3, 0.XII.4, 0.XII.6, 0.XII.7. Questions sit under 0.XII.2 (Q2022-6b, Q2022-6c, Q2025-4-1), 0.XII.3 (Q2022-6d, Q2023-4-1, Q2025-4-2), 0.XII.4 (Q2021-6, Q2022-6a, Q2023-4-2, Q2025-3-2), 0.XII.6 (Q2022-6e) and 0.XII.7 (Q2021-8). Drills 21 and 25 cover 0.XII.1 and 0.XII.8 (added 18 Nov 2026).
+
+### 0.XII.1 — Further arguments
+
+**Qdrill-21** · `0.XII.1` `0.XII.4` · drill-21 · `drp-w-0-62` `drp-w-0-65`
+
+On Monday 2 November 2026 a General Division Judge, in chambers, dismissed Kilo Pte Ltd's application to strike out Lima's claim. Kilo's counsel has since found a Court of Appeal decision the Judge was not referred to, and wants to put it to the Judge before deciding whether to appeal. The order has not been extracted. Advise.
+
+**Answer.**
+
+The issue is whether Kilo can ask the Judge to reconsider before appealing, and how that affects the time to appeal. Kilo may request further arguments under s 29B SCJA, by letter to the Registrar, before the order is extracted and by Tuesday 17 November 2026; no appeal or permission application may be filed until the Judge decides, and time runs from then.
+
+Section 29B applies to a decision of a General Division Judge "after any hearing other than a trial of an action" (s 29B(1)). Before any notice of appeal is filed, the Judge may hear further arguments if a party requests them before the earlier of "(a) the time the judgment or order is extracted" and "(b) the 15th day after the date of the decision" (s 29B(2)); the Judge may then affirm, vary or set aside the decision (s 29B(3)); no notice of appeal may be filed until the Judge does so or certifies that no further arguments are required, and time for appealing begins on that date (s 29B(4)). The request is a letter to the Registrar, served on all parties, setting out the arguments briefly with copies of authorities; if the Registrar does not respond within 14 days, the Judge is deemed not to require further arguments (O 18 r 28; PD 112). Where permission to appeal is needed, the request must be made before the permission application (O 18 r 29(2)). Further arguments are not available after a trial (*TG Master Pte Ltd v Tung Kee Development (Singapore) Pte Ltd* [2023] SGHC 64 at [21]–[50]), and further evidence may support new arguments but not strengthen old ones (*ARW v Comptroller of Income Tax* [2019] 1 SLR 499 at [85]–[92]).
+
+The decision was made in chambers on an application, not after a trial, so s 29B applies. The 15th day after 2 November 2026 is 17 November 2026; Kilo must file before then, and before the order is extracted. The new Court of Appeal authority is a proper new argument. Kilo should also note that an appeal against "an order refusing to strike out an action, pleading or part" needs permission (Fifth Schedule para 3(e) SCJA), which is why the further-arguments request must come first (O 18 r 29(2)).
+
+Therefore Kilo should file a Request for further arguments with the new authority before extraction and by 17 November 2026; its time to seek permission to appeal will run from the Judge's response (or 14 days of silence).
 
 ### 0.XII.2 — Which appeal track (O 18 or O 19); when time runs; no automatic stay
 
@@ -1084,6 +1418,22 @@ The issue is whether a contract claim's appeal belongs in the Court of Appeal, a
 
 Therefore the appeal was filed in the wrong court; P should apply to the Court of Appeal within 14 days after service of the notice of appeal to transfer it to the Appellate Division under s 29E SCJA, and ask for its costs of the application against D1.
 
+### 0.XII.8 — Appeals from a District Court or Magistrate's Court to the General Division
+
+**Qdrill-25** · `0.XII.8` · drill-25 · `drp-w-0-84`
+
+Mike Pte Ltd sued November Pte Ltd in the District Court for $48,000. On Thursday 5 November 2026 the District Judge, in chambers, gave November unconditional permission to defend on Mike's summary judgment application. In a separate District Court action, Oscar Pte Ltd's $180,000 claim against Papa Pte Ltd was dismissed after trial on the same day. Advise Mike and Oscar on whether and how they can appeal.
+
+**Answer.**
+
+The issues are whether an appeal lies to the General Division in each case, whether permission is needed, and the steps and deadlines. Mike needs permission, both because the amount in dispute is $60,000 or less and because the order gave unconditional permission to defend, and must first ask the District Judge within 14 days; Oscar may appeal as of right and must file its notice of appeal within 14 days of the judgment.
+
+The appellate civil jurisdiction of the General Division includes "the hearing of appeals from District Courts and Magistrates' Courts" (s 20(b) SCJA). An appeal lies "only with the permission of that District Court or Magistrate's Court or the General Division" in "(a) any case where the amount in dispute, or the value of the subject matter … (excluding interest and costs) does not exceed $60,000 …; (b) any case specified in the Third Schedule" (s 21(1)), and the Third Schedule includes an order "giving unconditional permission to defend any proceedings" (para (a)). The General Division's order on permission is final (s 21(2A)). Decisions on applications are appealed under Order 18 Division 3: where permission is required, the party applies to the District Judge within 14 days after the decision, and, if refused, to the General Division within 14 days after the refusal; if granted, the Form 35 notice of appeal is due within 14 days after the grant (O 18 rr 17, 19). Judgments after the trial of an originating claim are appealed under Order 19 Division 2, with the Form 35 notice due within 14 days after the judgment (O 19 rr 13(1)(a), 14(1)). Security for the respondent's costs of $5,000 for a District Court action must be provided when the notice of appeal is filed (O 18 r 20(5)(b); O 19 r 16(5)(b)). The appeal is a rehearing, and further evidence needs permission and special grounds unless it concerns later events (s 22(1), (4)–(5)).
+
+Mike: the order on a summary judgment application is a decision on an application in the action, so Order 18 Division 3 applies. Permission is needed twice over: $48,000 does not exceed $60,000 (s 21(1)(a)), and the order is in the Third Schedule (para (a)). Mike must apply to the District Judge by Thursday 19 November 2026 (14 days after 5 November, O 3 r 3); if refused, it must apply to the General Division within 14 days of the refusal, and that decision is final. If permission is granted, it files Form 35 within 14 days with a $5,000 Form 36 certificate. Oscar: the dismissal after trial is a judgment in a trial of an originating claim, so Order 19 Division 2 applies; $180,000 exceeds $60,000 and a dismissal after trial is not a Third Schedule order, so no permission is needed. Oscar must file and serve Form 35 by Thursday 19 November 2026, with $5,000 security. Order 20 does not apply to either, because it does not apply to an appeal from a State Court (O 20 r 1(2)).
+
+Therefore Mike must seek the District Judge's permission to appeal by 19 November 2026 (then, if refused, the General Division's), and Oscar may appeal to the General Division as of right by filing its notice of appeal and $5,000 security by 19 November 2026.
+
 ### 0.XIII Enforcement of court orders
 
 Sub-points 0.XIII.1–0.XIII.4, all tested. Questions sit under 0.XIII.1 (Q2022-7, Q2023-4-4), 0.XIII.2 (Q2023-4-3), 0.XIII.3 (Q2021-9) and 0.XIII.4 (Q2025-4-3).
@@ -1209,436 +1559,6 @@ Therefore Doctor T's understanding is incorrect: an appeal does not stay enforce
 
 Sub-points 0.XIV.1–0.XIV.4 and 0.XIV.6. Tested: 0.XIV.2, 0.XIV.3 and 0.XIV.6 (every 2021 question asked about costs; 0.XIV.3 only inside Q2021-7). Q2021-7 sits under 0.XIV.6. Drills 22 and 24 cover 0.XIV.1 and 0.XIV.4; Drill 23 gives 0.XIV.3 a question of its own.
 
-### 0.XIV.2 — Entitlement under a court order; costs follow the event
-
-See the costs paragraphs in Q2021-1 (under 0.II.5), Q2021-4 (under 0.VII.5), Q2021-5a (under 0.XI.4), Q2021-8 (under 0.XII.7), Q2021-9 (under 0.XIII.3) and Q2021-7 below.
-
-### 0.XIV.3 — Departing from the usual order: O 21 r 4; unreasonable refusal of ADR
-
-See Q2021-7 under 0.XIV.6 (a successful party who rejected a better offer: O 21 r 4(b)–(c)).
-
-### 0.XIV.6 — Offers to settle and their costs consequences
-
-**PYP 2021 facts.** See Q2021-1 under 0.II.5. After trial, the Judge found D1 in breach of contract but awarded P less than she claimed: judgment for US$350,000. Three months before trial, D1 had served on P an offer to settle in Form 33 [ROC 2014] offering to pay US$400,000; the offer had not expired when judgment was entered.
-
-**Q2021-7** · `0.XIV.6` `0.XIV.2` `0.XIV.3` · PYP 2021 Q7 · not mark-weighted · `drp-w-0-75` `drp-w-0-72` `drp-w-0-73`
-
-Advise P on the costs implications of the offer to settle.
-
-**Answer.**
-
-The issue is whether P, who won but recovered less than D1's unaccepted offer, will be penalised in costs. Under ROC 2021 there is no fixed offer-to-settle costs regime; D1's offer is an offer of amicable resolution that the Court weighs when deciding costs, and because P did worse at trial than the offer, the Court is likely to reduce her costs, or order her to pay D1's costs, for the period after the offer unless she had reasonable grounds to reject it.
-
-**Rule.** An offer of amicable resolution includes an offer to settle the action (O 5 r 1(3)); it must be in writing and open for at least 14 days, and its terms must not be revealed to the Court "until after the Court has determined the merits … and is dealing with costs" (O 5 r 2(1)–(3)). A party "must not reject an offer of amicable resolution unless the party has reasonable grounds to do so" (O 5 r 1(4)). In fixing costs, the Court must have regard to "(a) efforts made by the parties at amicable resolution" (O 21 r 2(2)), and it may disallow or reduce a successful party's costs, or order it to pay costs, if it "(b) has done or omitted to do anything unreasonably" or "(c) has not discharged [its] duty to consider amicable resolution" (O 21 r 4). The ROC 2021 contain no rule fixing costs consequences for failing to beat an offer; the old Form 33 regime in ROC 2014 O 22A, under which this paper was set, has no counterpart.
-
-**Application.** P is the successful party, so the starting point is that she gets her costs (O 21 r 3(2)). But D1 offered US$400,000, US$50,000 more than the judgment, three months before trial. At the costs stage D1 will disclose the offer and argue that P rejected it without reasonable grounds (O 5 r 1(4)), so that her costs after the offer should be disallowed or she should pay D1's post-offer costs (O 21 r 4(b)–(c)). P's answers depend on the facts: whether the offer covered interest and costs (if it excluded costs already incurred, its true value may have been lower than the judgment plus costs); whether, when it was made, she reasonably expected to recover her US$22,000 expenses claim and the full prize; and whether D1's cheating allegation, still live then, made the offer look like a tactical discount. Departures from the usual order are exceptional (*Tullio Planeta v Maoro Andrew G* [1994] 2 SLR(R) 501 at [21]–[24]), but rejecting an offer better than the eventual result is the kind of conduct O 21 r 4 targets. The Court has a discretion, not a formula.
-
-Therefore P will probably receive her costs up to the date of the offer, but the Court is likely to reduce or disallow her costs after it, or order her to pay some of D1's costs from then, unless she shows reasonable grounds for rejecting it; she should gather the facts that made the rejection reasonable before the costs hearing.
-
-## 0 · Civil Litigation — Drills
-
-Part 2. One drill for each of the 23 Sub-points no past paper has tested (Drill 25, for 0.XII.8, added 18 Nov 2026), in `coverage.md` order, plus Drills 17 (0.X.1) and 23 (0.XIV.3), whose Sub-points past papers raised only inside a larger question. Each is a short hypothetical, a question and a model answer, written for this file on 11 Nov 2026 from `prewrites.md`. Self-study only.
-
-### 0.I Courts, jurisdiction and sources — drills
-
-Drills 1–4 cover 0.I.2, 0.I.3, 0.I.4 and 0.I.5.
-
-### 0.I.2 — Which court to sue in: State Courts limits and Small Claims Tribunals
-
-**Qdrill-1** · `0.I.2` `0.I.1` · drill-1 · `drp-w-0-1`
-
-Kopi Pte Ltd has three unpaid customers: (a) Alpha Pte Ltd owes $180,000 for coffee machines supplied last year; (b) Beta Pte Ltd owes $262,000 under a distribution agreement; (c) Gamma, a café owner, owes $14,000 for beans supplied 18 months ago. Kopi asks in which court or tribunal it should sue each, and whether it can bring the Beta claim in the District Court.
-
-**Answer.**
-
-The issue is which forum has jurisdiction over each claim. Kopi should sue Alpha in the District Court, Beta in the General Division (or in the District Court only by abandoning the excess or by agreement), and Gamma in the Small Claims Tribunals if the claim is of a kind they hear, or otherwise in the Magistrate's Court.
-
-A District Court has no jurisdiction where "(a) the amount claimed exceeds the District Court limit" of $250,000 (ss 2, 19(4) State Courts Act 1970), and a Magistrate's Court none where the amount claimed exceeds the Magistrate's Court limit of $60,000 (s 52(1A)). The test is whether the claim "exceeds" the limit, so a claim of exactly $250,000 stays in the District Court. A claimant may abandon the excess, in which case it cannot recover more than the limit and the judgment fully discharges the cause of action (s 22), or the parties may agree by a signed memorandum that the District Court has jurisdiction despite the excess (s 23). The Small Claims Tribunals hear specified claims not exceeding $20,000, or up to $30,000 if the parties agree by signed memorandum, brought within 2 years of accrual (Small Claims Tribunals Act 1984 ss 2, 5). Above these limits, the General Division has jurisdiction in personam once the defendant is served or submits (s 16(1) SCJA).
-
-(a) $180,000 is within the District Court limit and above the Magistrate's Court limit, so Kopi sues Alpha in the District Court. Suing in the General Division is possible but disproportionate, contrary to the Ideal of cost-effective work proportionate to the value of the claim (O 3 r 1(2)(c)), and risks costs consequences. (b) $262,000 exceeds the District Court limit. Kopi may sue in the General Division; or sue in the District Court by abandoning the $12,000 excess (s 22), which forfeits that sum for good; or ask Beta to sign a memorandum agreeing to the District Court's jurisdiction (s 23). (c) $14,000 is within the Tribunals' $20,000 limit and the claim accrued 18 months ago, within 2 years; a claim for the price of goods supplied is the kind of contract claim the Tribunals hear, so Kopi may file there (confirm against the prescribed claims under s 5); otherwise the Magistrate's Court.
-
-Therefore Kopi should sue Alpha in the District Court, Beta in the General Division unless it chooses to abandon $12,000 or Beta agrees to the District Court, and Gamma in the Small Claims Tribunals (or the Magistrate's Court).
-
-### 0.I.3 — Powers of the General Division (SCJA s 18, First Schedule) and O 3 r 2
-
-**Qdrill-2** · `0.I.3` · drill-2 · `drp-w-0-2`
-
-In Kopi's General Division action against Beta, Kopi's solicitors obtained an order without notice extending the time for Kopi's reply affidavit in an application. Beta's solicitors learned of the order 10 days later. Separately, Beta has missed the Court's deadline to file a list of documents by 5 days, and Kopi asks what the Court can do about that. Advise both sides.
-
-**Answer.**
-
-The issues are whether Beta can undo the order made without notice, and what the Court may do about Beta's late list. Beta may apply to set aside the order under O 3 r 2(8)(a) ROC, and must do so within 14 days after it learned of it; the Court may deal with Beta's default under O 3 r 2(4), most likely by waiving it on terms as to costs.
-
-**Setting aside.** O 3 r 2(8) provides that the Court may, on its own accord or on application, if in the interests of justice, revoke any judgment or order obtained "(a) without notice to, or in the absence of, the party affected". The application must be taken out within 14 days after the applicant knows or should have known of the ground (O 3 r 2(9)–(10)). Beta learned of the order 10 days ago, so it has 4 days left. It should explain why the extension was unjustified and why it should have been heard.
-
-**Non-compliance.** Where there is non-compliance with the Rules or the Court's orders, the Court may "(a) … waive the non-compliance; (b) disallow or reject the filing or use of any document; (c) refuse to hear any matter or dismiss it without a hearing; (d) dismiss, stay or set aside any proceedings … if the non-compliance is inconsistent with any of the Ideals in a material way; (e) impose a late filing fee of $50 for each day a document remains unfiled after the deadline, excluding non-court days; (f) make costs orders" (O 3 r 2(4)). A 5-day delay in a list of documents is not inconsistent with the Ideals in a material way, so dismissal under (d) is unlikely; the realistic outcomes are waiver with a late filing fee and costs. Where no rule covers a step, the Court may do whatever is necessary to ensure justice or prevent abuse, consistent with the Ideals (O 3 r 2(2)); and the General Division's powers also include the First Schedule powers, such as preserving property, evidence and assets (s 18 SCJA, First Schedule para 5).
-
-Therefore Beta should apply within the next 4 days to set aside the without-notice order under O 3 r 2(8)(a), and Kopi can expect the Court to waive Beta's late list on terms (a late filing fee and costs) rather than strike out its defence.
-
-### 0.I.4 — Sources of civil procedure; when ROC 2021 applies; the Ideals
-
-**Qdrill-3** · `0.I.4` · drill-3 · `drp-w-0-3`
-
-Delta commenced an action by writ on 15 March 2022; Echo commenced an action by originating claim on 5 April 2022. Judgment in Delta's action was given in 2025, and the defendant filed its notice of appeal in 2025. A trainee asks which Rules govern each case, and why counsel keep citing "the Ideals" in argument.
-
-**Answer.**
-
-The issue is which procedural rules apply. Echo's action is governed by the Rules of Court 2021; Delta's action, begun before 1 April 2022, is a legacy case under the ROC 2014, but the ROC 2021 apply with necessary modifications to its appeal filed after that date.
-
-O 1 r 2(3) states that the ROC 2021 "(a) apply to and in relation to all civil proceedings in the Supreme Court or the State Courts which are commenced on or after 1 April 2022, including appeals arising from those proceedings; and (b) apply with the necessary modifications to every appeal to the Court of Appeal or the Appellate Division … filed on or after 1 April 2022, relating to a decision of a lower court made in proceedings to which the revoked Rules of Court apply". The saving and transitional provisions in the First Schedule keep the revoked ROC 2014 for legacy cases (O 1 r 2(2)). The Rules "are to be given a purposive interpretation" (O 3 r 1(1)) and seek to achieve the Ideals: fair access to justice, expeditious proceedings, cost-effective work proportionate to the nature and importance of the action, its complexity and its value, efficient use of court resources, and fair and practical results suited to the parties' needs (O 3 r 1(2)); the Court must seek to achieve them in all its orders, and the parties must assist it (O 3 r 1(3)–(4)). Cases decided under the ROC 2014 remain relevant where the principle has not changed (*Iskandar bin Rahmat v Attorney-General* [2022] 2 SLR 1018 at [17]–[19]).
-
-Echo's action began on 5 April 2022, so the ROC 2021 apply under r 2(3)(a). Delta's began on 15 March 2022, so the ROC 2014 govern the proceedings in the lower court; its 2025 appeal is governed by the ROC 2021 with necessary modifications under r 2(3)(b). Counsel cite the Ideals because every discretionary power is exercised in their light: for example, a late application runs against expeditious proceedings, and a disproportionate production request against cost-effective work.
-
-Therefore Echo's action is under the ROC 2021, Delta's action under the ROC 2014 with its appeal under the ROC 2021 as modified, and the Ideals (O 3 r 1) are the touchstone for every discretionary argument.
-
-### 0.I.5 — Calculating, extending and shortening time
-
-**Qdrill-4** · `0.I.5` `0.V.2` `0.V.4` · drill-4 · `drp-w-0-4` `drp-w-0-21` `drp-w-0-22`
-
-Foxtrot Pte Ltd's process server personally served an originating claim and statement of claim on Golf in Singapore at 6.15pm on Monday 5 October 2026. Golf's solicitors ask for the deadlines for Golf's notice of intention to contest and defence, and whether they can get more time to file the defence.
-
-**Answer.**
-
-The issue is when Golf's deadlines fall and how they can be extended. Service is deemed effected on Tuesday 6 October 2026; the notice of intention to contest is due by Tuesday 20 October and the defence by Tuesday 27 October 2026; the defence deadline may be extended once by up to 14 days with Foxtrot's written consent, or by the Court.
-
-"Service effected after 5pm on a day is deemed effected on the following day" (O 7 r 8(2)). Time is calculated under O 3 r 3, not the Interpretation Act (O 3 r 3(1)): "where an act must be done within a specified period after or from a specified date, the period begins immediately after that date" (O 3 r 3(3)); periods of 6 days or less exclude non-court days (O 3 r 3(6)); and if time expires on a non-court day, the act is in time on the next court day (O 3 r 3(7)). A defendant served in Singapore must file and serve a notice of intention to contest or not contest within 14 days after service of the statement of claim (O 6 r 6(1)), and a defence within 21 days (O 6 r 7(1)). The Court may extend or shorten any period, before or after it expires (O 3 r 4(1)–(2)), and the time to serve, file or amend a pleading "may be extended once by consent in writing for a maximum period of 14 days without an order of the Court" (O 3 r 4(3)).
-
-Service at 6.15pm on 5 October is deemed made on 6 October. The 14 days begin on 7 October and end on Tuesday 20 October 2026; the 21 days end on Tuesday 27 October 2026, both court days. Golf's solicitors should ask Foxtrot in writing, before 27 October, to agree to a single extension of up to 14 days for the defence; if Foxtrot refuses, they must apply to Court, ideally before expiry, explaining why, and Golf will normally bear the costs of that application (O 21 r 3(4)).
-
-Therefore Golf must file its notice by 20 October and its defence by 27 October 2026, and may extend the defence deadline once by written consent for up to 14 days, or otherwise by application under O 3 r 4.
-
-### 0.II Pre-action considerations — drills
-
-Drill 5 covers 0.II.1.
-
-### 0.II.1 — Managing the client relationship
-
-**Qdrill-5** · `0.II.1` `0.II.2` · drill-5 · `drp-w-0-5` `drp-w-0-6`
-
-Hotel Pte Ltd's new finance director calls your firm wanting to sue India Pte Ltd "this week" for a 2021 breach of a supply contract. The call was arranged by an investor who has offered to fund the litigation. What must the firm do before acting, and is the claim in time?
-
-**Answer.**
-
-The issues are what the firm must do before taking the case, and whether the claim is time-barred. Before acting, the firm must document its terms of engagement, run conflict and anti-money laundering checks, and take and record Hotel's instructions; the claim must be filed within 6 years of the 2021 breach.
-
-The course identifies four steps in managing the client relationship before action: documenting the terms of engagement; ensuring there are no conflicts of interest (proper conflict checks before engagement); running anti-money laundering checks; and taking and documenting the client's instructions. An action founded on contract "shall not be brought after the expiration of 6 years from the date on which the cause of action accrued" (s 6(1)(a) Limitation Act 1959), which in contract is the date of breach.
-
-The firm should issue an engagement letter setting out the scope of work and fees; check its records for any conflict with India Pte Ltd, its group companies and the investor before accepting instructions; carry out customer due diligence on Hotel, including its directors and the third-party funder, which also needs care because a non-party funder is relevant to security for costs (O 9 r 12(1)(b)); and take written instructions from a person authorised by Hotel on the claim, the relief sought and settlement authority, not merely from the finance director's call. On limitation, a breach in 2021 means the 6 years end in 2027, so the claim is in time but the firm should fix the exact breach date; there is no reason to rush to file "this week", and Hotel must first make an offer of amicable resolution open for at least 14 days unless it has reasonable grounds not to (O 5 rr 1(2), 2(2)).
-
-Therefore the firm should complete the engagement letter, conflict and AML checks and documented instructions before acting, confirm the breach date (the claim is in time until 2027), and make an Order 5 offer before suing.
-
-### 0.III Commencing the action — drills
-
-Drills 6–8 cover 0.III.1, 0.III.2 and 0.III.4.
-
-### 0.III.1 — Choosing the mode: originating claim or originating application
-
-**Qdrill-6** · `0.III.1` · drill-6 · `drp-w-0-10`
-
-Juliet Pte Ltd has three matters: (a) a declaration as to the meaning of a rent-review clause in its lease, where the parties agree all the facts; (b) a claim for the price of goods, where the buyer says the goods were defective; (c) an application for documents from a bank, before suing, to trace money it paid by mistake. Which mode of commencement should each use?
-
-**Answer.**
-
-The issue is whether each matter is begun by originating claim or originating application. (a) and (c) by originating application; (b) by originating claim.
-
-O 6 r 1(2) ROC states that "a claimant must commence proceedings by an originating claim where the material facts are in dispute". O 6 r 1(3) states that a claimant "must commence proceedings by an originating application where (a) these Rules or any written law require it; (b) the proceedings concern an application made to the Court under any written law; or (c) the proceedings concern solely or primarily the construction of any written law, instrument or document or some question of law and the material facts are not in dispute". The course applies these in order: is an OA required by law, or is this an application under written law; if not, are material facts disputed (OC); if not, is the issue solely or primarily construction or law (OA).
-
-(a) The only issue is the meaning of the rent-review clause and the facts are agreed, so r 1(3)(c) requires an originating application. (b) The buyer's allegation of defects puts material facts in dispute, so an originating claim is required (r 1(2)); even if Juliet thinks the defence is weak, it should use an OC and then seek summary judgment once the defence is in. (c) An application for pre-action production under O 11 r 11 is an application to the Court under written law with no action yet on foot, so it is made by originating application (r 1(3)(b)) with a supporting affidavit.
-
-Therefore Juliet should commence (a) and (c) by originating application (Form 15 with a supporting affidavit), and (b) by originating claim (Form 8 endorsed with a Form 9 statement of claim).
-
-### 0.III.2 — Originating claim: form, endorsement, personal injury annexures
-
-**Qdrill-7** · `0.III.2` `0.II.2` · drill-7 · `drp-w-0-11` `drp-w-0-6`
-
-Kilo was injured in a workplace accident on 20 November 2023. He instructs you on 10 November 2026. Medical reports are still being prepared, and he cannot yet quantify his losses. How should the originating claim be prepared?
-
-**Answer.**
-
-The issue is how to commence Kilo's personal injury claim when limitation is about to expire and the papers are not ready. Kilo should issue a Form 8 originating claim endorsed generally, which the Rules allow because the limitation period expires within 14 days, and serve a full statement of claim within 14 days after serving the originating claim; the medical report and statement of special damages must be annexed.
-
-A personal injury claim must be brought within 3 years from accrual or from the claimant's date of knowledge, whichever is later (s 24A(2) Limitation Act 1959). An originating claim must be in Form 8 (O 6 r 5(1)); for personal injuries "the claimant must annex a medical report and a statement of the special damages claimed" (O 6 r 5(2)). It "may be endorsed generally with a concise description of the claim or with a statement of claim in Form 9" (O 6 r 5(3)), but "except in a special case, an originating claim may be endorsed generally only if the limitation period for the cause of action will expire within 14 days after the originating claim is issued" (O 6 r 5(4)). If endorsed generally, a statement of claim must be served within 14 days after the originating claim is served (O 6 r 5(5)).
-
-The accident on 20 November 2023 means the 3 years expire on 20 November 2026, ten days after instructions, so Kilo qualifies for a general endorsement under r 5(4). The originating claim should state concisely that the claim is for damages for personal injuries caused by the defendant's negligence in the accident at [place] on 20 November 2023. The annexures under r 5(2) are mandatory, so the firm should obtain at least an interim medical report and a provisional statement of special damages before issue. It must then serve the originating claim (reasonable steps within 14 days of issue: O 6 r 5(6)) and serve a Form 9 statement of claim within 14 days after that service.
-
-Therefore Kilo should issue, before 20 November 2026, a Form 8 originating claim endorsed generally, annexing a medical report and a statement of special damages, and serve a full Form 9 statement of claim within 14 days after serving it.
-
-### 0.III.4 — Originating application: form and supporting affidavit
-
-**Qdrill-8** · `0.III.4` `0.V.8` · drill-8 · `drp-w-0-13` `drp-w-0-27`
-
-Lima, a beneficiary, wants the Court to construe a clause in a family trust deed; the trustees, both in Singapore, agree on the facts but disagree on the clause's meaning. Lima's solicitor plans to file a short affidavit now and "add the evidence later". Advise.
-
-**Answer.**
-
-The issue is how Lima's originating application must be prepared. It must be in Form 15, because it has to be served on the trustees, and be supported by an affidavit containing all the evidence necessary or material to Lima's claim now; there is no right to add evidence later.
-
-An originating application "must be in Form 15 or Form 16, whichever is appropriate, and must be supported by affidavit" (O 6 r 11(1)); Form 15 is used when it has to be served, Form 16 when it need not be served on anyone where written law permits (O 6 r 11(2)–(3)). "An affidavit filed in an originating application must contain all the evidence that is necessary or material to the claim or to the defence" (O 6 r 13). Reasonable steps to serve the application and affidavit in Singapore must be made as soon as possible and within 14 days after issue (O 6 r 11(4)). Except in a special case, no further affidavits may be filed after the defendant's affidavit on the merits (O 6 r 12(6)), which reflects that there is to be only one round of affidavits from each party; an applicant cannot adopt a wait-and-see approach (*CZD v CZE* [2023] 5 SLR 806 at [19]–[21]).
-
-A construction question on agreed facts belongs in an originating application (O 6 r 1(3)(c)). It must be served on the trustees, so Form 15. The plan to "add the evidence later" fails: Lima's affidavit must now exhibit the trust deed, the facts relevant to construing the clause (for example the circumstances when the deed was made, so far as admissible), and any correspondence showing the dispute. A second affidavit will be allowed only if the trustees' affidavits raise new matters Lima could not reasonably have anticipated.
-
-Therefore Lima should file a Form 15 originating application with a supporting affidavit containing all her evidence, and take reasonable steps to serve both on the trustees within 14 days of issue.
-
-### 0.V Pleadings and the defendant's response — drills
-
-Drills 9–10 cover 0.V.7 and 0.V.8.
-
-### 0.V.7 — Further pleadings
-
-**Qdrill-9** · `0.V.7` `0.II.2` · drill-9 · `drp-w-0-26` `drp-w-0-6`
-
-Mike sues November Pte Ltd for losses from a 2017 investment scheme. November's defence pleads that the claim is time-barred and denies all allegations. Mike says he discovered the fraud only in 2024 because November concealed it. His junior wants to file a reply "to deny everything in the defence and plead the concealment". Advise.
-
-**Answer.**
-
-The issue is whether Mike may file a reply. Mike needs no reply merely to deny the defence, but he should seek the Court's approval at the case conference to file a reply pleading concealment, because that is a material matter in answer to the limitation defence.
-
-"Parties must seek the approval of the Court at the case conference to file any further pleadings beyond the defence or defence to counterclaim, in cases where it is necessary for certain matters to be pleaded" (O 6 r 10(1)), and "no further pleadings may be filed unless the Court otherwise orders" (O 6 r 10(2)). The Court "must not order further pleadings to be filed if they merely deny or repeat assertions in earlier pleadings without adding anything material" (O 9 r 15(2)). A claimant "need not file a reply to the defence if the claimant merely wishes to deny assertions without adding anything material" (O 6 r 9(1)).
-
-The plan to "deny everything" adds nothing material and will not be allowed. But November's limitation plea raises a new issue to which Mike has a positive answer: that the right of action was concealed by fraud, so time did not run until he discovered it or could with reasonable diligence have discovered it (s 29(1)(b) Limitation Act 1959; *Chua Teck Chew Robert v Goh Eng Wah* [2009] 4 SLR(R) 716 at [25]–[33]). That is a material matter November must know before trial. Mike should raise it at the case conference (filing further pleadings is also a SAPT matter: O 9 r 9(4)(g)), explaining the matter to be pleaded.
-
-Therefore Mike should not file a bare denial, but should ask the Court at the case conference for approval to file a reply pleading concealment under s 29(1)(b), with particulars of when and how he discovered the fraud.
-
-### 0.V.8 — Originating application: defendant's affidavit, no further affidavits, counterclaim
-
-**Qdrill-10** · `0.V.8` `0.III.4` · drill-10 · `drp-w-0-27`
-
-Oscar Pte Ltd was served in Singapore on 1 October 2026 with Papa Pte Ltd's originating application (and affidavit) seeking a declaration on the construction of a shareholders' agreement. Oscar wants to resist and to counterclaim for a declaration on a related clause. After Oscar files, Papa wants to file an affidavit "to strengthen its evidence". Advise both sides.
-
-**Answer.**
-
-The issues are Oscar's deadline and what its affidavit must contain, and whether Papa may file a further affidavit. Oscar must file and serve one affidavit containing all its evidence, including its counterclaim, within 21 days after service; Papa may file a further affidavit only in a special case, which a wish to strengthen its evidence is not.
-
-A defendant served in Singapore "must file and serve the defendant's affidavit within 21 days after being served with the claimant's originating application and affidavit, if the defendant wishes to introduce evidence" (O 6 r 12(1)). The affidavit must contain all the evidence necessary or material to the defence (O 6 r 13), and a defendant who intends to counterclaim "must include it in the defendant's affidavit together with all the evidence necessary for the counterclaim" (O 6 r 14). "Except in a special case, no further affidavits may be filed after the defendant files the defendant's affidavit on the merits" (O 6 r 12(6)). The parallel rule for applications intends "only one round of affidavits from each party, except in a 'special case'"; new issues in an opponent's affidavit may be a special case if they could not reasonably have been within the applicant's contemplation, but a wait-and-see approach is not (*CZD v CZE* [2023] 5 SLR 806 at [19]–[21]).
-
-Oscar's 21 days begin on 2 October and end on 22 October 2026 (O 3 r 3(3)). Its affidavit must set out its whole case on the clause and its counterclaim on the related clause, with all supporting evidence. Papa's wish "to strengthen its evidence" is not a special case; Papa could respond only if Oscar's affidavit raised matters Papa could not reasonably have foreseen, such as a new allegation about the parties' negotiations, and even then only on those matters.
-
-Therefore Oscar must file one affidavit with all its evidence and its counterclaim by 22 October 2026, and Papa may not file a further affidavit unless it shows a special case under O 6 r 12(6).
-
-### 0.VI Case conferences, jurisdiction challenges and AEICs before documents — drills
-
-Drills 11–12 cover 0.VI.2 and 0.VI.4.
-
-### 0.VI.2 — Absence of parties at a case conference; no defence by the first case conference
-
-**Qdrill-11** · `0.VI.2` `0.VI.1` · drill-11 · `drp-w-0-29` `drp-w-0-28`
-
-(a) Quebec's solicitor missed the first case conference in Quebec's originating claim against Romeo because of a diary error; the Court dismissed the action. (b) In Sierra's action against Tango, both attended the first case conference, but Tango had filed no defence and its time had expired. What happens in each case?
-
-**Answer.**
-
-The issues are the consequences of a claimant's absence, and of a defendant's failure to file a defence, by the first case conference. (a) Quebec should apply promptly to set aside the dismissal, showing a valid reason for its absence. (b) The Court may enter judgment in default of defence against Tango, though it may in a special case extend Tango's time.
-
-"If no party attends the case conference or if the claimant is absent, the Court may dismiss the action" (O 9 r 4(1)); "if the claimant attends but the defendant is absent, the Court may give judgment for the claimant upon proof of service" (O 9 r 4(2)); and the Court "may set aside or vary the dismissal or default judgment on proof that there were valid reasons for the absence" (O 9 r 4(3)). If both parties attend and no defence has been served by the first case conference although the time has expired, "the Court may enter judgment against the defendant in default of a defence" (O 9 r 6(1)); it may set aside or vary that judgment (O 9 r 6(2)) and may, in a special case, extend time for the defence, failing which the defendant is deemed not to have served one (O 9 r 6(3)). A case conference is held 8 weeks after issue where the defendant is served in Singapore (O 9 r 1(1)(a)).
-
-(a) A diary error is a genuine, if unimpressive, reason; Quebec should apply at once under O 9 r 4(3), with an affidavit from the solicitor explaining the error, and offer to bear the costs of the application and the wasted conference. (b) Sierra should ask for judgment under O 9 r 6(1). Tango's only hope is to show a special case for an extension under O 9 r 6(3), for example a defence ready for filing that raises a real issue, with a good explanation for the delay.
-
-Therefore Quebec should apply to set aside the dismissal for valid reasons under O 9 r 4(3), and Sierra may obtain default judgment against Tango under O 9 r 6(1) unless Tango shows a special case.
-
-### 0.VI.4 — AEICs before documents (AB4D)
-
-**Qdrill-12** · `0.VI.4` `0.IX.3` · drill-12 · `drp-w-0-31`
-
-Uniform Pte Ltd sues Victor Pte Ltd, alleging an oral agreement made at two meetings to extend a distribution term. Victor's internal board papers about the meetings are held only by Victor. At the case conference the Registrar proposes that the parties exchange witness lists and AEICs before any exchange of documents. Uniform asks whether to object.
-
-**Answer.**
-
-The issue is whether the Court should order AEICs before documents, and what that means for Uniform. The Court has power to make the order and treats it as the default, but Uniform has a recognised ground to resist it: highly relevant documents it needs to prepare its witnesses' evidence are held only by Victor.
-
-O 9 r 8(1) provides that, after pleadings and before any exchange of documents, "the Court may, in any particular case, order the parties to file and serve their lists of witnesses and the affidavits of evidence-in-chief of all or some of the witnesses simultaneously or in any sequence". The Courts' Digest 4 (para 12) states that "an order for AB4D will be the default and is not confined only to exceptional circumstances", but that it may not be appropriate where highly relevant documents necessary for a party to prepare its evidence are in the possession or control of the other party only. Once AB4D is ordered, production of requested documents may not be ordered before the parties comply with it, except in a special case (O 11 r 3(3)). Parties state their position in the Pre-Case Conference Questionnaire (Form B6, question 5a; PD 56(10)–(11)).
-
-AB4D suits a dispute about what was said at meetings, because witnesses' independent recollections are captured before documents can shape them. But Uniform's witnesses need Victor's board papers, which record Victor's own account of the meetings and are available only from Victor; without them, Uniform's AEICs would be incomplete, which is the Digest's exception. Uniform should object on that ground, or ask that, if AB4D is ordered, Victor first produce the board papers as a specific category, since after the order it will need a special case to get them.
-
-Therefore Uniform should object to AB4D, or at least seek production of Victor's board papers first, because O 11 r 3(3) will otherwise bar requested-document production until AEICs are exchanged.
-
-### 0.VII The SAPT and pre-trial applications — drills
-
-Drill 13 covers 0.VII.8.
-
-### 0.VII.8 — Amendment after the limitation period has expired
-
-**Qdrill-13** · `0.VII.8` `0.VII.7` · drill-13 · `drp-w-0-39` `drp-w-0-38`
-
-In 2025 Whiskey sued "Xray Pte Ltd" for breach of warranty over a machine sold in May 2019. It is now November 2026 and the 6-year limitation period has expired. Whiskey wants to amend to: (a) correct the defendant's name to "Xray Holdings Pte Ltd", the company that actually sold the machine and has defended throughout; (b) add a claim in misrepresentation based on the same sales statements; (c) add a claim based on statements made at a different meeting in 2020 about a second machine. Advise.
-
-**Answer.**
-
-The issue is which amendments the Court may allow after the limitation period has expired. Amendments (a) and (b) fall within O 9 r 14(4) ROC and may be allowed; (c) relies on new facts and should be refused.
-
-O 9 r 14(4) provides that where permission to amend is sought after the relevant limitation period has expired, the Court may allow "(a) an amendment to correct the name of a party even if its alleged effect will be to substitute a new party, if it was a genuine mistake and was not misleading as to the identity of the party in question"; "(b) an amendment to alter the capacity in which a party sues …"; and "(c) an amendment to add or substitute a new cause of action, if the new cause of action arises out of the same or substantially the same facts as an existing cause of action for which relief has already been claimed in the same action". A new cause of action relying on new factual material is not allowed (*Management Corporation Strata Title Plan No 3322 v Mer Vue Developments Pte Ltd* [2016] 4 SLR 351 at [48]; *Multistar Holdings Ltd v Geocon Piling & Engineering Pte Ltd* [2016] 2 SLR 1). Even within r 14(4), the general discretion applies (*Wang Piao v Lee Wee Ching* [2024] 4 SLR 540 at [16]–[19]).
-
-(a) The mistake was genuine and misled no one: Xray Holdings sold the machine and has defended throughout, so it knew it was the intended defendant. (b) The misrepresentation claim relies on the very sales statements already pleaded as warranties, so it arises out of substantially the same facts. (c) Statements at a different 2020 meeting about a different machine are new factual material; the claim is time-barred and r 14(4)(c) does not save it. Whiskey will also bear the costs occasioned by the amendments.
-
-Therefore the Court may allow amendments (a) under O 9 r 14(4)(a) and (b) under r 14(4)(c), but should refuse (c).
-
-### 0.VIII Striking out, summary judgment, questions of law — drills
-
-Drill 14 covers 0.VIII.5.
-
-### 0.VIII.5 — Determining a question of law or construction without a trial
-
-**Qdrill-14** · `0.VIII.5` `0.VII.1` · drill-14 · `drp-w-0-44` `drp-w-0-32`
-
-Yankee Pte Ltd sues Zulu Logistics Pte Ltd for $900,000 for goods damaged in storage. Zulu relies on cl 14 of the storage contract, which excludes liability "for any loss howsoever caused"; Yankee says cl 14 does not cover Zulu's own negligence. The facts of the storage and the damage are agreed. Can the cl 14 issue be decided before trial?
-
-**Answer.**
-
-The issue is whether the Court can decide the construction of cl 14 without a trial. Yes: it may do so under O 9 r 19 ROC, because the question is one of construction on agreed facts, and deciding it would dispose of the claim or a major issue.
-
-O 9 r 19(1) provides that, "upon a party's application or on the Court's own accord, the Court may decide any question of law or the construction of any document arising in any action without a trial or hearing on the facts, whether or not such decision will fully determine the action"; where it fully determines the matter or a claim or issue, the Court may give judgment or dismiss the action (O 9 r 19(2)). Two conjunctive requirements apply: the issue must be suitable for determination without a full trial, and resolving it must fully determine the whole matter or at least one claim or issue (*Hyflux Ltd v SM Investments Pte Ltd* [2020] 4 SLR 1265 at [34]). A suitable question is one based on facts that are agreed or undisputed and duly pleaded (*United Overseas Bank Ltd v Lippo Marina Collection Pte Ltd* [2016] 2 SLR 597 at [15]), and the Court will decline where the meaning turns on disputed facts (*Babbobox Pte Ltd v Epiq Singapore Pte Ltd* [2026] SGHC 66 at [50]–[52]).
-
-The meaning of cl 14 is a question of construction; the material facts are agreed; and if cl 14 excludes liability for negligence, Yankee's claim fails, while if it does not, the exclusion defence falls away and only quantum may remain. Either way the determination saves the cost of a trial on the clause. If Zulu relied on disputed background (for example, negotiations about insurance), the question would become unsuitable. Procedure: determination of questions of law or construction is a SAPT matter (O 9 r 9(4)(j)), or the Court may raise it of its own accord at a case conference.
-
-Therefore either party may apply in its SAPT for the Court to construe cl 14 under O 9 r 19, and if the answer disposes of the claim the Court may give judgment or dismiss the action under r 19(2).
-
-### 0.IX Production of documents — drills
-
-Drills 15–16 cover 0.IX.1 and 0.IX.5.
-
-### 0.IX.1 — What a document is; Order 11's principles; broader discovery
-
-**Qdrill-15** · `0.IX.1` `0.IX.3` · drill-15 · `drp-w-0-45`
-
-Alpha Pte Ltd sues its former CTO for breach of confidence. It wants (a) the CTO's WhatsApp messages with a competitor and (b) "all of the CTO's personal emails from 2023 to 2025, in case they show something". The CTO says chat messages are not "documents" and that Alpha is fishing. Advise.
-
-**Answer.**
-
-The issues are whether chat messages are documents for production, and whether Alpha can obtain a wide trawl of personal emails. The messages are documents; the trawl is unlikely to be ordered unless the CTO agrees or the Court allows broader discovery, which Alpha would have to justify as aiding a fair disposal.
-
-Electronically stored information is a "document" for production (*Sanae Achar v Sci-Gen Ltd* [2011] 3 SLR 967 at [10]; Evidence Act 1893 s 3(1)). In exercising its powers under Order 11 the Court bears in mind the Ideals and "(a) that a claimant is to sue and proceed on the strength of the claimant's case and not on the weakness of the defendant's case; (b) that a party who sues or is sued in court does not thereby give up the party's right to privacy and confidentiality" (O 11 r 1(2)). Order 11 does not affect an agreement to broaden production, or the Court's power to allow broader discovery in the interests of justice (O 11 r 1(1), (3)), which exists "where broader discovery could aid in disposing fairly of the proceedings" (O 11 r 1(4)); on such an application r 1(2) does not apply (O 11 r 1(5)).
-
-(a) The WhatsApp messages are documents. If they are material to Alpha's pleaded case (that confidential information passed to the competitor), Alpha can request them under O 11 r 3 by identifying them properly (for example, messages with named persons at the competitor in a stated period). (b) A request for all personal emails "in case they show something" offends r 1(2)(a) and (b): Alpha must prove its case on its own strength and the CTO keeps his privacy. Unless the CTO agrees, Alpha must apply for broader discovery and show that it could aid a fair disposal, which a speculative trawl cannot; private correspondence is in any case protected unless it is a known adverse document or a special case (O 11 r 5(2)).
-
-Therefore the WhatsApp messages are documents that may be ordered produced if properly identified and material, but the request for all personal emails will be refused unless Alpha narrows it or justifies broader discovery under O 11 r 1(4).
-
-### 0.IX.5 — Limits on production: train of inquiry, internal correspondence, privilege, confidentiality
-
-**Qdrill-16** · `0.IX.5` `0.IX.2` · drill-16 · `drp-w-0-49`
-
-In Bravo Pte Ltd's claim against Charlie Pte Ltd over a price-adjustment clause, Charlie refuses to produce: (a) internal emails between its sales staff about the clause; (b) its in-house counsel's advice on the clause; (c) its confidential pricing spreadsheets, which Bravo says are material; and (d) "any documents that might lead to evidence of how the clause was negotiated". Bravo also received one of Charlie's privileged emails by mistake. Advise Bravo.
-
-**Answer.**
-
-The issue is which categories Charlie may withhold. Charlie may withhold the privileged advice and need not produce documents that merely lead to a train of inquiry; it need not produce internal emails unless they are known adverse documents or there is a special case, but it must itself say whether any are adverse; and it cannot withhold the spreadsheets for confidentiality. Bravo cannot rely on the misdirected privileged email.
-
-Except in a special case, the Court must not order production of a document "that merely leads a party on a train of inquiry to other documents" (O 11 r 5(1)), or of a party's "private or internal correspondence … (including email …) unless (a) it is a special case; or (b) such correspondence are known adverse documents" (O 11 r 5(2)); and it must not order production of privileged documents or where production would be contrary to the public interest (O 11 r 5(3)). A party "may not withhold or object to production on the ground that a document is confidential" (O 11 r 9(1)). A privileged document "must not be relied on unless the party entitled to the privilege consents or the Court approves", and does not lose its privilege if disclosed inadvertently (O 11 r 8). The requested party must deny the existence of known adverse documents (including internal ones), assert privilege, or disclose them; it is not for the requesting party to prove they exist (*Cachet Multi Strategy Fund SPC v Feng Shi* [2024] SGHC 327 at [24]).
-
-(a) Internal sales emails are protected by r 5(2), but Charlie must say whether any of them are known adverse documents and produce those (*Cachet*). (b) Legal advice is privileged (r 5(3)). (c) Material pricing spreadsheets must be produced; confidentiality can be managed by redaction of irrelevant parts or a confidentiality order, but is no ground to refuse (r 9). (d) A request for anything "that might lead to evidence" is a train of inquiry and fails absent a special case (r 5(1)). As to the misdirected email, Bravo must not rely on it without Charlie's consent or the Court's approval (r 8), and should tell Charlie's solicitors.
-
-Therefore Bravo can obtain the pricing spreadsheets and any internal emails that are known adverse documents, but not the privileged advice, the train-of-inquiry category or the misdirected privileged email.
-
-### 0.X Witnesses and evidence at trial — drills
-
-Drills 17–18 cover 0.X.1 and 0.X.5.
-
-### 0.X.1 — Fact witnesses: evidence by AEIC; oral evidence only in a special case
-
-**Qdrill-17** · `0.X.1` `0.X.3` · drill-17 · `drp-w-0-51` `drp-w-0-53`
-
-Delta Pte Ltd wants two witnesses to give oral evidence-in-chief at trial instead of filing AEICs: (a) its own operations manager, who "finds affidavits tedious"; (b) a former employee of the defendant who saw the key events but refuses to cooperate, and whom Delta will compel by an order to attend court. Delta's opponent says it will object to both at trial. Advise.
-
-**Answer.**
-
-The issue is whether either witness may give evidence-in-chief orally. Only in a special case, with the Court's permission: the cooperative manager must file an AEIC, but the hostile former employee is a proper special case; and the opponent must object when Delta applies, not at trial.
-
-"As a general rule, the trial in an originating claim … must be decided on the basis of the witnesses' AEICs, cross-examination, re-examination and oral or written submissions" (O 15 r 16(1)), and "in a special case, the Court may allow a witness' evidence-in-chief to be given orally instead of by AEIC" (O 15 r 16(2)). An AEIC must contain all material facts, which may not be departed from or supplemented in oral evidence unless they occurred after it was made (O 15 r 16(4)). An objection to a party's application to call a witness without an AEIC must be taken at that application, not collaterally at trial (*Basil Anthony Herman v Premier Security Cooperative Ltd* [2010] 3 SLR 110 at [78]).
-
-(a) Finding affidavits tedious is mere convenience; the AEIC system exists to save costs and prevent surprise, so the manager must file an AEIC with all material facts. (b) A non-party who refuses to cooperate cannot be made to sign an AEIC; Delta will serve an order to attend court (O 15 r 4) and should apply for permission for his evidence-in-chief to be given orally, which is a special case. The opponent must oppose that application when Delta makes it; if it stays silent, it cannot raise the point at trial (*Basil Anthony Herman*).
-
-Therefore the manager must give evidence by AEIC, while Delta should apply under O 15 r 16(2) for the former employee to give oral evidence-in-chief, and the opponent must object then or not at all.
-
-### 0.X.5 — Absence of a party at trial
-
-**Qdrill-18** · `0.X.5` `0.I.3` · drill-18 · `drp-w-0-55` `drp-w-0-2`
-
-On the first day of trial of Echo's claim against Foxtrot, neither Foxtrot nor its solicitors appear. The Judge proceeds and gives judgment for Echo. Foxtrot's director says the firm had "forgotten the date". Advise Echo on what the Court could do, and Foxtrot on how to respond.
-
-**Answer.**
-
-The issue is the consequence of a party's absence at the start of trial, and how the absent party may undo it. The Court may proceed with the trial and give judgment against Foxtrot; Foxtrot may apply to set the judgment aside within 14 days of learning of it, but must explain its absence and show a real defence.
-
-"If one of the parties does not attend when the trial begins, the Court may proceed with the trial or give judgment against or dismiss the claim of the absent party or make any other appropriate order" (O 15 r 8(4)); if none attends, the Court may dismiss the claim and any counterclaim (O 15 r 8(3)). Parties must attend in person, if unrepresented, or by a solicitor (O 15 r 3(1)); a party represented by counsel who attends is not absent (*Lam Hwa Engineering & Trading Pte Ltd v Yang Qiang* [2013] 2 SLR 524 at [19]). A judgment obtained in the absence of the party affected may be revoked or set aside if in the interests of justice, on an application made within 14 days after the party knows or should have known of the ground (O 3 r 2(8)(a), (9)–(10)).
-
-Echo was entitled to ask the Judge to proceed on its evidence, and the judgment stands unless set aside. Foxtrot must apply immediately, within 14 days of learning of the judgment, with an affidavit explaining the absence and showing that it has a real defence. A solicitor's diary error is an explanation the Court may accept if promptly raised and if Foxtrot shows a defence worth trying; Foxtrot will almost certainly be ordered to pay the costs thrown away, and its solicitors risk a personal costs order for costs incurred unreasonably (O 21 r 6).
-
-Therefore the Court may give judgment against the absent Foxtrot under O 15 r 8(4), and Foxtrot's only remedy is a prompt application under O 3 r 2(8)(a), on terms as to costs.
-
-### 0.XI Interim relief before trial — drills
-
-Drills 19–20 cover 0.XI.1 and 0.XI.5.
-
-### 0.XI.1 — Source of the power; interim and interlocutory injunctions; freestanding injunctions
-
-**Qdrill-19** · `0.XI.1` `0.XI.2` `0.XI.4` · drill-19 · `drp-w-0-56` `drp-w-0-57` `drp-w-0-59`
-
-Golf Pty Ltd has sued Hotel Ltd in the Federal Court of Australia for US$2 million. Hotel has no assets in Australia but holds money in a Singapore bank account, and Golf has evidence that Hotel is moving it. Golf has no claim to bring in Singapore. Can the Singapore court help, and how?
-
-**Answer.**
-
-The issue is whether a Singapore court can grant interim relief in aid of foreign proceedings where no Singapore action exists. Yes: the court may grant interim relief, including a Mareva injunction, in aid of proceedings commenced outside Singapore if it appears just or convenient (s 4(10A) Civil Law Act 1909), provided the Australian judgment would be enforceable here.
-
-A court may grant an injunction by interlocutory order "in all cases in which it appears to the court to be just or convenient" (s 4(10) CLA). Under s 4(10A), it "has power to grant interim relief in aid of proceedings in any civil or commercial matter … which have been or are to be commenced outside Singapore, if it appears just or convenient"; it may refuse if (a) its lack of jurisdiction apart from s 4(10A) makes the order inappropriate, or (b) the foreign proceedings cannot give rise to a judgment enforceable in Singapore (s 4(10C)); "interim relief" excludes arrest of property and obtaining evidence (s 4(10D)). Interim and interlocutory injunctions are the same thing, an injunction made pending final disposal (*Tay Long Kee Impex Pte Ltd v Tan Beng Huwah* [2000] SGCA 22). The Court has also recognised freestanding injunctions not tied to a substantive claim before it (*Sulzer Pumps Spain, SA v Hyflux Membrane Manufacturing (S) Pte Ltd* [2020] 5 SLR 634 at [75]–[81]); for Mareva relief in aid of foreign proceedings see *Bi Xiaoqiong v China Medical Technologies, Inc* [2019] 2 SLR 595 at [27]–[126], now read with s 4(10A).
-
-Golf's claim is a civil or commercial matter commenced in Australia. Golf must show that an Australian judgment would be enforceable in Singapore (s 4(10C)(b)), with Australian law evidence on the route to enforcement here. It then needs the Mareva requirements: a good arguable case in the Australian action, assets in Singapore, and a real risk of dissipation shown by solid evidence (*Farooq Ahmad Mann v Xia Zheng* [2024] SGHC 182 at [21]–[23]). Procedure: because no Singapore action exists, Golf applies by originating application without notice, supported by an affidavit stating the urgency, why Hotel should not be told and the merits (O 13 r 1(3)), using Form 24 (O 13 r 1(6)), with full and frank disclosure (O 13 r 1(5)) and an undertaking as to damages; if Hotel is outside Singapore, Golf needs the Court's approval to serve the OA and the order on it there (O 8 r 1).
-
-Therefore Golf may apply by originating application without notice for a Mareva injunction over Hotel's Singapore account under s 4(10A) CLA, showing that the Australian judgment would be enforceable here and a real risk of dissipation.
-
-### 0.XI.5 — Search orders
-
-**Qdrill-20** · `0.XI.5` `0.XI.2` · drill-20 · `drp-w-0-60` `drp-w-0-57`
-
-India Pte Ltd owns the registered mark "ZESTO" for sauces. Test purchases show Juliet Pte Ltd selling identical-looking "ZESTO" bottles from an unmarked warehouse; a former Juliet employee says Juliet's director keeps the supply records on one laptop and has twice before "cleared everything" when complaints arrived. India wants to seize the stock and records before Juliet is warned. Advise.
-
-**Answer.**
-
-The issue is whether India can obtain a search order. It can apply without notice to a Judge for a search order in Form 26, and on these facts has a good chance, if it frames the order narrowly and uses an independent supervising solicitor.
-
-A search order is an exceptional remedy, granted only if "(a) there is an extremely strong prima facie case; (b) the damage the claimant would suffer would be very serious; (c) there is a real possibility the defendant would destroy relevant documents; and (d) the effect of the order is proportionate to its legitimate object" (*Asian Corporate Services (SEA) Pte Ltd v Eastwest Management Ltd (Singapore Branch)* [2006] 1 SLR(R) 901 at [14], applied in *Arfat Pannir Selvam v Sharad Selvam Ramachandra* [2026] SGHC 56 at [34]). The risk of destruction may be inferred from the defendant's conduct and propensity ([41], [47]–[50] of *Arfat*); where goods are sold openly, there may be no real risk of destruction (*Bengawan Solo Pte Ltd v Season Confectionary Co Pte Ltd* [1994] 1 SLR(R) 448). The order must be in Form 26 (O 13 r 1(8)), is heard by a Judge (PD 72(1)), and must be served and carried out under an experienced independent supervising solicitor, not from the applicant's firm, identified in the affidavit (PD 72(5)). The application is made without notice with a PD 73 affidavit, full and frank disclosure (O 13 r 1(5)) and an undertaking as to damages, and needs no prior approval (O 9 r 9(7)(a)).
-
-(a) The test purchases of identical bottles bearing India's registered mark make a very strong prima facie case. (b) Counterfeit sauces threaten lost sales and harm to India's reputation, potentially to health. (c) The former employee's evidence that the director has twice "cleared everything" when warned shows propensity, and the records are on a single portable laptop; unlike *Bengawan Solo*, the stock is held in an unmarked warehouse, not sold openly from a shop. (d) To be proportionate, the order should cover only the warehouse and the laptop's supply records, not Juliet's whole business; India should consider whether a preservation order or Mareva would suffice and explain why not.
-
-Therefore India should apply without notice to a Judge for a narrowly framed Form 26 search order, supported by a PD 73 affidavit with full disclosure, an undertaking as to damages and an identified independent supervising solicitor.
-
-### 0.XII Further arguments and appeals — drills
-
-Drills 21 and 25 cover 0.XII.1 and 0.XII.8.
-
-### 0.XII.1 — Further arguments
-
-**Qdrill-21** · `0.XII.1` `0.XII.4` · drill-21 · `drp-w-0-62` `drp-w-0-65`
-
-On Monday 2 November 2026 a General Division Judge, in chambers, dismissed Kilo Pte Ltd's application to strike out Lima's claim. Kilo's counsel has since found a Court of Appeal decision the Judge was not referred to, and wants to put it to the Judge before deciding whether to appeal. The order has not been extracted. Advise.
-
-**Answer.**
-
-The issue is whether Kilo can ask the Judge to reconsider before appealing, and how that affects the time to appeal. Kilo may request further arguments under s 29B SCJA, by letter to the Registrar, before the order is extracted and by Tuesday 17 November 2026; no appeal or permission application may be filed until the Judge decides, and time runs from then.
-
-Section 29B applies to a decision of a General Division Judge "after any hearing other than a trial of an action" (s 29B(1)). Before any notice of appeal is filed, the Judge may hear further arguments if a party requests them before the earlier of "(a) the time the judgment or order is extracted" and "(b) the 15th day after the date of the decision" (s 29B(2)); the Judge may then affirm, vary or set aside the decision (s 29B(3)); no notice of appeal may be filed until the Judge does so or certifies that no further arguments are required, and time for appealing begins on that date (s 29B(4)). The request is a letter to the Registrar, served on all parties, setting out the arguments briefly with copies of authorities; if the Registrar does not respond within 14 days, the Judge is deemed not to require further arguments (O 18 r 28; PD 112). Where permission to appeal is needed, the request must be made before the permission application (O 18 r 29(2)). Further arguments are not available after a trial (*TG Master Pte Ltd v Tung Kee Development (Singapore) Pte Ltd* [2023] SGHC 64 at [21]–[50]), and further evidence may support new arguments but not strengthen old ones (*ARW v Comptroller of Income Tax* [2019] 1 SLR 499 at [85]–[92]).
-
-The decision was made in chambers on an application, not after a trial, so s 29B applies. The 15th day after 2 November 2026 is 17 November 2026; Kilo must file before then, and before the order is extracted. The new Court of Appeal authority is a proper new argument. Kilo should also note that an appeal against "an order refusing to strike out an action, pleading or part" needs permission (Fifth Schedule para 3(e) SCJA), which is why the further-arguments request must come first (O 18 r 29(2)).
-
-Therefore Kilo should file a Request for further arguments with the new authority before extraction and by 17 November 2026; its time to seek permission to appeal will run from the Judge's response (or 14 days of silence).
-
-### 0.XII.8 — Appeals from a District Court or Magistrate's Court to the General Division
-
-**Qdrill-25** · `0.XII.8` · drill-25 · `drp-w-0-84`
-
-Mike Pte Ltd sued November Pte Ltd in the District Court for $48,000. On Thursday 5 November 2026 the District Judge, in chambers, gave November unconditional permission to defend on Mike's summary judgment application. In a separate District Court action, Oscar Pte Ltd's $180,000 claim against Papa Pte Ltd was dismissed after trial on the same day. Advise Mike and Oscar on whether and how they can appeal.
-
-**Answer.**
-
-The issues are whether an appeal lies to the General Division in each case, whether permission is needed, and the steps and deadlines. Mike needs permission, both because the amount in dispute is $60,000 or less and because the order gave unconditional permission to defend, and must first ask the District Judge within 14 days; Oscar may appeal as of right and must file its notice of appeal within 14 days of the judgment.
-
-The appellate civil jurisdiction of the General Division includes "the hearing of appeals from District Courts and Magistrates' Courts" (s 20(b) SCJA). An appeal lies "only with the permission of that District Court or Magistrate's Court or the General Division" in "(a) any case where the amount in dispute, or the value of the subject matter … (excluding interest and costs) does not exceed $60,000 …; (b) any case specified in the Third Schedule" (s 21(1)), and the Third Schedule includes an order "giving unconditional permission to defend any proceedings" (para (a)). The General Division's order on permission is final (s 21(2A)). Decisions on applications are appealed under Order 18 Division 3: where permission is required, the party applies to the District Judge within 14 days after the decision, and, if refused, to the General Division within 14 days after the refusal; if granted, the Form 35 notice of appeal is due within 14 days after the grant (O 18 rr 17, 19). Judgments after the trial of an originating claim are appealed under Order 19 Division 2, with the Form 35 notice due within 14 days after the judgment (O 19 rr 13(1)(a), 14(1)). Security for the respondent's costs of $5,000 for a District Court action must be provided when the notice of appeal is filed (O 18 r 20(5)(b); O 19 r 16(5)(b)). The appeal is a rehearing, and further evidence needs permission and special grounds unless it concerns later events (s 22(1), (4)–(5)).
-
-Mike: the order on a summary judgment application is a decision on an application in the action, so Order 18 Division 3 applies. Permission is needed twice over: $48,000 does not exceed $60,000 (s 21(1)(a)), and the order is in the Third Schedule (para (a)). Mike must apply to the District Judge by Thursday 19 November 2026 (14 days after 5 November, O 3 r 3); if refused, it must apply to the General Division within 14 days of the refusal, and that decision is final. If permission is granted, it files Form 35 within 14 days with a $5,000 Form 36 certificate. Oscar: the dismissal after trial is a judgment in a trial of an originating claim, so Order 19 Division 2 applies; $180,000 exceeds $60,000 and a dismissal after trial is not a Third Schedule order, so no permission is needed. Oscar must file and serve Form 35 by Thursday 19 November 2026, with $5,000 security. Order 20 does not apply to either, because it does not apply to an appeal from a State Court (O 20 r 1(2)).
-
-Therefore Mike must seek the District Judge's permission to appeal by 19 November 2026 (then, if refused, the General Division's), and Oscar may appeal to the General Division as of right by filing its notice of appeal and $5,000 security by 19 November 2026.
-
-### 0.XIV Costs — drills
-
-Drills 22–24 cover 0.XIV.1, 0.XIV.3 and 0.XIV.4.
-
 ### 0.XIV.1 — Costs of contentious business; solicitor-and-client and party-and-party costs
 
 **Qdrill-22** · `0.XIV.1` `0.XIV.2` · drill-22 · `drp-w-0-71` `drp-w-0-72`
@@ -1655,7 +1575,13 @@ The $120,000 is Mike's solicitor-and-client bill. If he wins, the Court will fix
 
 Therefore Mike should expect to recover only part of his $120,000, as party-and-party costs fixed by the Court, including pre-action work, capped by what he owes his solicitors under s 112(2) LPA.
 
-### 0.XIV.3 — Departing from the usual order; unreasonable refusal of ADR
+### 0.XIV.2 — Entitlement under a court order; costs follow the event
+
+See the costs paragraphs in Q2021-1 (under 0.II.5), Q2021-4 (under 0.VII.5), Q2021-5a (under 0.XI.4), Q2021-8 (under 0.XII.7), Q2021-9 (under 0.XIII.3) and Q2021-7 below.
+
+### 0.XIV.3 — Departing from the usual order: O 21 r 4; unreasonable refusal of ADR
+
+See Q2021-7 under 0.XIV.6 (a successful party who rejected a better offer: O 21 r 4(b)–(c)).
 
 **Qdrill-23** · `0.XIV.3` `0.II.3` · drill-23 · `drp-w-0-73` `drp-w-0-7`
 
@@ -1686,3 +1612,21 @@ The issue is whether Quebec's solicitors may be ordered to pay Papa's wasted cos
 Citing non-existent cases generated by an AI tool without checking them is unreasonable conduct for which the solicitor is responsible, personally and through the associate. It caused Papa a day of wasted counsel time. The solicitor on record cannot shift the blame to the associate, since the duty to verify is non-delegable. Papa should ask the Court for an order under r 6(1)(c) that Quebec's solicitor (and, following *Tan Hai Peng Micheal*, the drafting lawyer) indemnify Papa for the wasted costs; the Court must first hear them. Disciplinary consequences are a separate matter for the Ethics paper.
 
 Therefore the Court may order Quebec's solicitors personally to pay Papa's wasted costs under O 21 r 6(1)(c), after hearing them.
+
+### 0.XIV.6 — Offers to settle and their costs consequences
+
+**PYP 2021 facts.** See Q2021-1 under 0.II.5. After trial, the Judge found D1 in breach of contract but awarded P less than she claimed: judgment for US$350,000. Three months before trial, D1 had served on P an offer to settle in Form 33 [ROC 2014] offering to pay US$400,000; the offer had not expired when judgment was entered.
+
+**Q2021-7** · `0.XIV.6` `0.XIV.2` `0.XIV.3` · PYP 2021 Q7 · not mark-weighted · `drp-w-0-75` `drp-w-0-72` `drp-w-0-73`
+
+Advise P on the costs implications of the offer to settle.
+
+**Answer.**
+
+The issue is whether P, who won but recovered less than D1's unaccepted offer, will be penalised in costs. Under ROC 2021 there is no fixed offer-to-settle costs regime; D1's offer is an offer of amicable resolution that the Court weighs when deciding costs, and because P did worse at trial than the offer, the Court is likely to reduce her costs, or order her to pay D1's costs, for the period after the offer unless she had reasonable grounds to reject it.
+
+**Rule.** An offer of amicable resolution includes an offer to settle the action (O 5 r 1(3)); it must be in writing and open for at least 14 days, and its terms must not be revealed to the Court "until after the Court has determined the merits … and is dealing with costs" (O 5 r 2(1)–(3)). A party "must not reject an offer of amicable resolution unless the party has reasonable grounds to do so" (O 5 r 1(4)). In fixing costs, the Court must have regard to "(a) efforts made by the parties at amicable resolution" (O 21 r 2(2)), and it may disallow or reduce a successful party's costs, or order it to pay costs, if it "(b) has done or omitted to do anything unreasonably" or "(c) has not discharged [its] duty to consider amicable resolution" (O 21 r 4). The ROC 2021 contain no rule fixing costs consequences for failing to beat an offer; the old Form 33 regime in ROC 2014 O 22A, under which this paper was set, has no counterpart.
+
+**Application.** P is the successful party, so the starting point is that she gets her costs (O 21 r 3(2)). But D1 offered US$400,000, US$50,000 more than the judgment, three months before trial. At the costs stage D1 will disclose the offer and argue that P rejected it without reasonable grounds (O 5 r 1(4)), so that her costs after the offer should be disallowed or she should pay D1's post-offer costs (O 21 r 4(b)–(c)). P's answers depend on the facts: whether the offer covered interest and costs (if it excluded costs already incurred, its true value may have been lower than the judgment plus costs); whether, when it was made, she reasonably expected to recover her US$22,000 expenses claim and the full prize; and whether D1's cheating allegation, still live then, made the offer look like a tactical discount. Departures from the usual order are exceptional (*Tullio Planeta v Maoro Andrew G* [1994] 2 SLR(R) 501 at [21]–[24]), but rejecting an offer better than the eventual result is the kind of conduct O 21 r 4 targets. The Court has a discretion, not a formula.
+
+Therefore P will probably receive her costs up to the date of the offer, but the Court is likely to reduce or disallow her costs after it, or order her to pay some of D1's costs from then, unless she shows reasonable grounds for rejecting it; she should gather the facts that made the rejection reasonable before the costs hearing.
