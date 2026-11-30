@@ -15,6 +15,7 @@ then:
 | opinion; advice to the client; research memorandum for the partner | [1-30](#drp-w-1-30) |
 | statement of claim; plead the claim | 1.IV: Cheatsheet, then [1-18](#drp-w-1-18) |
 | defence; defence and counterclaim; reply | [1-22](#drp-w-1-22), [1-23](#drp-w-1-23) |
+| challenge jurisdiction; Defence (Jurisdiction); set aside service or approval to serve out | [1-31](#drp-w-1-31) (no arbitration clause); [1-16](#drp-w-1-16), [1-27](#drp-w-1-27) (arbitration) |
 | written submissions; skeletal arguments | 1.V: Cheatsheet, then [1-24](#drp-w-1-24) |
 
 **How to use a Template.** Each document has a **skeleton** in a grey box: retype it in
@@ -636,7 +637,8 @@ cc. client
   - Summary judgment (claimant; bare defence or non-admissions) → [1-13](#drp-w-1-13)
   - Approval to serve out of Singapore (defendant abroad) → [1-14](#drp-w-1-14)
   - Injunction or freezing order, often without notice (assets moving, urgency) → [1-15](#drp-w-1-15)
-  - Jurisdiction challenge or stay for arbitration (arbitration or jurisdiction clause) → [1-16](#drp-w-1-16)
+  - Stay for arbitration (arbitration clause) → [1-16](#drp-w-1-16)
+  - Jurisdiction challenge without an arbitration clause (irregular service out, non-disclosure on the approval, Singapore not the appropriate court): Defence (Jurisdiction) and affidavit → [1-31](#drp-w-1-31)
   - Anything else (extension of time, amendment, security for costs …): build the checklist from the rule → [1-17](#drp-w-1-17)
 
 ### drp-w-1-9 — Affidavit: skeleton and form (Form 31; O 15 r 19; SCPD 78; StCPD 60)
@@ -938,14 +940,177 @@ the Court's attention to them rather than bury them in an exhibit.
 | The claim and the procedural history | The originating claim; the defence raising the challenge (O 6 r 7(4)); the case conference direction to file within 14 days (O 9 r 7(2)(a)) | The defence |
 | The clause | The agreement and the arbitration (or jurisdiction) clause, quoted in full | The agreement |
 | The dispute falls within the clause | What the claim is about, and how it arises out of or relates to the agreement | — |
-| International or domestic | Where the parties are incorporated or have their place of business, and the seat, which decide whether the IAA or the AA applies (SN4 ¶24) | Company searches |
+| International or domestic (arbitration only) | Where the parties are incorporated or have their place of business, and the seat, which decide whether the IAA or the AA applies (SN4 ¶24) | Company searches |
 | No step in the proceedings beyond the challenge | What the defendant has (and has not) filed | — |
-| Readiness to arbitrate | The defendant was, when the proceedings began, and still is, ready and willing to arbitrate (needed for a stay under the AA: 1-27) | — |
+| Readiness to arbitrate (arbitration only) | The defendant was, when the proceedings began, and still is, ready and willing to arbitrate (needed for a stay under the AA: 1-27) | — |
+
+**No arbitration clause?** The first three rows apply to any jurisdiction challenge; the rows
+marked "arbitration only" don't. For irregular service out, non-disclosure on the approval to
+serve out, or Singapore not being the appropriate court, use the fuller checklist, the
+worded Defence (Jurisdiction) and the affidavit skeleton in 1-31.
 
 **Common mistake:** arguing the law of stays in the affidavit. That goes in the submissions
 (1-27).
 
 *Source note: SN4 ¶23–24 (exercise: stay under O 9 r 7(2) with an arbitration clause; Annex 3 supporting affidavit); O 9 r 7(2) ROC p85–86 (drp-w-0-30); O 6 r 7(4) (drp-w-0-24). The stay requirements behind each row are in 1-27 (Tomolugen [2015] SGCA 57 at [63]; Carona [2008] SGCA 34 at [55]).*
+
+### drp-w-1-31 — Jurisdiction challenge without an arbitration clause: Defence (Jurisdiction) and affidavit (O 6 r 7(4)–(6); O 9 r 7(2))
+*Keywords: jurisdiction challenge, Defence (Jurisdiction), no jurisdiction, should not exercise jurisdiction, not the appropriate court, forum conveniens, irregular service, service out, set aside service, set aside approval, set aside order of court, full and frank disclosure, non-disclosure, Manharlal, CZD v CZE, O 6 r 7(5), O 8 r 1, O 8 r 2, SCPD 63(2), SCJA s 16(1)(a)(ii), Beltran, foreign law, front door, merits withheld*
+
+**Use it when** the defendant (usually served abroad) objects to the forum and there is no
+arbitration clause: for a stay for arbitration, use 1-16 and 1-27. The model answer is Q1-12
+(2023-S sample facts).
+
+**The grounds, and what the 2026 course materials give you for each:**
+
+| Ground (O 6 r 7(5)) | Basis | Course-material rule |
+|---|---|---|
+| (a) No jurisdiction: irregular service out | Not served "in the circumstances authorised by and in the manner prescribed by Rules of Court" | SCJA s 16(1)(a)(ii); O 8 r 2(1), (6) (drp-w-0-19); front-door service is proper only if contractually agreed or provided by the foreign law (SQ p117 rubric) |
+| (a) No jurisdiction: approval to serve out obtained without full and frank disclosure | The approval is the "circumstances authorised"; ask for it to be set aside | O 8 r 1(1)–(2); SCPD 63(2); SYL [42(e)] (*Manharlal* at [78]–[84]; *CZD v CZE* at [46]: disclose "all matters within his knowledge which might be material even if they are prejudicial"). The consequence of a breach is not stated in the materials: `TODO: verify` (*Manharlal* at [78]–[84] not read) |
+| (b) Should not exercise jurisdiction: Singapore is not the appropriate court | Connecting facts pointing abroad | Only the words: O 6 r 7(5)(b); O 6 r 12(4)(b) ("not the appropriate Court"); O 8 r 1(1); SCPD 63(2)(b) ("Singapore is the forum conveniens"). No test is stated: plead and prove the facts; don't import case law |
+
+**Facts to depose (supporting affidavit, O 9 r 7(2)(a)):**
+
+| Limb | Fact to depose | Exhibit |
+|---|---|---|
+| The claim and the procedural history | The originating claim; any approval to serve out (summons, ORC); the notice of intention; the Defence (Jurisdiction); the case conference direction to file within 14 days (O 9 r 7(2)(a)) | The Defence (Jurisdiction) |
+| No step on the merits | What the defendant has (and has not) filed; the merits are withheld (SN4 Annex 3 ¶6) | — |
+| The parties and the contract | Where each party is incorporated and does business; the governing law clause; that there is no jurisdiction clause and no agreed method or address for service | Company extract; the contract |
+| How the documents arrived (irregular service) | Who found them, where, when; that no officer received them and nothing went to the registered office; no agreed method; foreign lawyers' advice that the method is not provided by the foreign law (information and belief, with the source); no government, court or consul route | The envelope; the foreign lawyers' letter |
+| What the approval affidavit left out (non-disclosure) | The sentence in the claimant's affidavit, quoted; the documents it didn't mention, and that the claimant had them when it applied | The claimant's affidavit; the omitted documents |
+| Where the dispute is centred (forum) | Where the contract was performed, the goods or works are, the witnesses live and the documents are kept | — |
+| Arbitration only (not for this block) | International or domestic; readiness to arbitrate | See 1-16 |
+
+**The Defence (Jurisdiction): worded paragraphs (Form 13 ¶2–4):**
+
+```text
+                        DEFENCE (JURISDICTION)                         [1]
+
+The Defendant files this Defence only to state the grounds on which it
+challenges the jurisdiction of the Court. It does not plead to the merits
+of the Statement of Claim, and does not submit to the jurisdiction of the
+Court.
+
+THE COURT HAS NO JURISDICTION                                          [2]
+1.  The Defendant contends that the Court has no jurisdiction over the
+    case, because the Originating Claim and Statement of Claim have not
+    been served on the Defendant in the circumstances authorised by, and
+    in the manner prescribed by, the Rules of Court.
+2.  [The documents were not served in a manner prescribed by the Rules of
+    Court.] Particulars: (a) [HOW THEY ARRIVED]; (b) the parties did not
+    agree any manner of service; (c) [THE METHOD] is not a manner of
+    serving a company provided by the law of [COUNTRY]; (d) they were not
+    served through the government, a judicial authority or a Singapore
+    consular authority in [COUNTRY], or under any Civil Procedure
+    Convention.
+3.  Further, the Order of Court [HC/ORC NO.] granting the Claimant approval  [3]
+    to serve the Originating Claim out of Singapore was obtained without
+    full and frank disclosure of material facts within the Claimant's
+    knowledge, and should be set aside. Particulars: [WHAT THE AFFIDAVIT
+    SAID; WHAT IT DID NOT DISCLOSE].
+
+THE COURT SHOULD NOT EXERCISE JURISDICTION                             [4]
+4.  Further or alternatively, the Defendant contends that the Court should
+    not exercise jurisdiction over the case, because Singapore is not the
+    appropriate court to hear it. Particulars: [WHERE THE CONTRACT WAS
+    PERFORMED; WHERE THE GOODS, WITNESSES AND DOCUMENTS ARE].
+
+RELIEF                                                                 [5]
+5.  The Defendant contends that (a) the Order of Court [NO.] should be set
+    aside; (b) the service of the Originating Claim and Statement of Claim
+    on [DATE] should be set aside; and (c) further or alternatively, the
+    proceedings should be stayed, with costs to the Defendant.
+6.  If its challenge to the jurisdiction of the Court fails, the Defendant  [6]
+    will file a defence on the merits as the Court directs. Nothing in
+    this Defence admits any paragraph of the Statement of Claim.
+
+[Form 13 certification, as in 1-22 [6]; dated; solicitors' name and address]
+```
+
+**Part notes (Defence):**
+
+- [1] Court heading and parties above the title (1-22). Title "Defence (Jurisdiction)": the
+  defendant files only this, not a defence on the merits as well (*Beltran* [2023] SGHC 340 at
+  [52]–[54]; drp-w-0-24). Due within 21 days of service of the SOC, or 5 weeks if served out
+  (O 6 r 7(1)–(2)); not a submission (O 6 r 7(6)).
+- [2] Form 13 ¶2: "State whether defendant is contending that the Court has no jurisdiction
+  over the case." Give particulars, as facts, not law.
+- [3] Use only if the facts show a material omission from the approval affidavit.
+- [4] Form 13 ¶3: "… should not exercise jurisdiction over the case". Plead it "further or
+  alternatively", with the facts only.
+- [5] Form 13 ¶4: "State whether the proceedings should be stayed or struck out or that the
+  Court should grant some other relief."
+- [6] Don't answer the SOC's paragraphs (Form 13 ¶1, ¶5–8 are for a defence on the merits), and
+  don't counterclaim: that invokes the Court's jurisdiction (drp-w-0-25).
+
+**The supporting affidavit: worded skeleton (Form 31; facts per the table above):**
+
+```text
+[HC/SUM NO.]                     Df; [MAKER]; 1st; [DD.MM.YYYY]
+
+IN THE GENERAL DIVISION OF THE HIGH COURT OF THE REPUBLIC OF SINGAPORE
+[HC/OC NO.]                                Between
+[HC/SUM NO.]                     [CLAIMANT] ([UEN])          ... Claimant
+                                           And
+                                 [DEFENDANT] ([REG. NO.])    ... Defendant
+
+                               AFFIDAVIT
+
+Name of maker:  [NAME] ([ID])
+Address:        [OFFICE ADDRESS] (office address)
+Occupation:     [OCCUPATION]
+Description:    [Director / Operations Director] of the Defendant
+
+INTRODUCTION
+1.  I am the [POSITION] of the Defendant ("[D]") and I am duly authorised
+    to make this affidavit on its behalf.
+2.  Insofar as the matters in this affidavit are within my knowledge, they
+    are true. Insofar as they are not within my knowledge, they are true to
+    the best of my information and belief, and I state the source.
+3.  I make this affidavit in support of [D]'s application in [SUM NO.],
+    filed as directed by the Court at the case conference on [DATE], for
+    orders that [THE ORDERS SOUGHT, matching the Defence's relief].
+4.  This affidavit is made only to challenge the jurisdiction of the
+    Court. While [D] has a substantive defence to the claim on the merits,
+    it respectfully chooses not to set it out here, as [D] has been advised
+    that doing so may amount to a submission to the jurisdiction of the
+    Court.
+
+THE PARTIES AND THE CONTRACT        [incorporation; contract; no clause]
+THE PROCEEDINGS                     [OC; approval; notice; Defence
+                                     (Jurisdiction); direction; no other step]
+HOW THE DOCUMENTS REACHED [D]       [facts; foreign lawyers' advice:
+                                     "[FIRM] have advised [D] by a letter
+                                     dated [DATE] that [ ]. I verily believe
+                                     that advice to be true."]
+WHAT [C]'S AFFIDAVIT DID NOT SAY    [quote it; the omitted documents]
+WHERE THE DISPUTE IS CENTRED        [performance, goods, witnesses, records]
+
+CONCLUSION
+[N]. I have been advised and verily believe that, for the reasons in
+    paragraphs [ ] to [ ], the Court has no jurisdiction over [D] in these
+    proceedings, or alternatively should not exercise it. I leave the legal
+    arguments to [D]'s solicitors, and respectfully ask that the Court
+    grant the orders sought in [SUM NO.].
+
+AFFIRMED by [NAME]               )
+at Singapore                     )
+this [DAY] day of [MONTH] [YEAR] )        [Signature]
+
+Before me,
+A COMMISSIONER FOR OATHS
+```
+
+**Common mistakes:**
+
+- arguing in the affidavit that the claimant "misled the Court": state what its affidavit
+  said and what it left out, and leave materiality to the submissions (O 15 r 25(1); 1-10);
+- stating foreign law as fact: give the foreign lawyers' advice as information and belief,
+  with the letter exhibited;
+- pleading or deposing to the merits, or counterclaiming;
+- importing a forum conveniens test that the 2026 course materials don't state.
+
+*Source note: O 6 r 7(1)–(2), (4)–(6) ROC p71–72 and O 6 r 12(4)(b) ROC p73–74 (drp-w-0-24); O 8 r 1(1)–(2) ROC p78 and SCPD 63(2)–(3) (drp-w-0-18); O 8 r 2(1), (6) (drp-w-0-19); O 9 r 7(2) ROC p85–86 (drp-w-0-30); SCJA s 16(1)(a)(ii) (2020 Rev Ed, informal consolidation in force from 1 Dec 2023, `study/drp-w-cl/authorities/`); Form 13 Defence ¶1–8 and certification; Form 31; SYL p6 [42(c)], [42(e)], p8 [54]; SQ p117–118 (2023-S Q1.4–1.6 rubric); Beltran [2023] SGHC 340 at [51]–[54]; SN4 Annex 3 ¶6. Searched 30 Nov 2026 for a stated test of "not the appropriate court" / forum non conveniens in the 2026 Detailed Syllabus, Civil Litigation lecture slides, Written Advocacy Study Notes and Arbitration Study Notes: none (the Arbitration notes mention "forum non conveniens principles" only for enforcing interim measures, ¶193).*
 
 ### drp-w-1-17 — Any other application: building the facts checklist from the rule
 *Keywords: any application, extension of time, O 3 r 4, amendment, security for costs, striking out, production of documents, building a checklist, limbs, grounds, supporting affidavit, summons*
@@ -1238,7 +1403,9 @@ Defendant [Name]                    Solicitor for the defendant [Name]
   r 7(1)–(2)). Form 13 is mandatory (O 6 r 7(3)).
 - [2] Form 13 Defence ¶2–4: say whether it is contended that the Court has no jurisdiction or
   should not exercise it, and whether the proceedings should be stayed, struck out or other
-  relief given (see also O 6 r 7(4); 1-16).
+  relief given (see also O 6 r 7(4); 1-16). For a challenge that is not a stay for arbitration
+  (irregular service out, non-disclosure, Singapore not the appropriate court), file only a
+  Defence (Jurisdiction) with no DEF (n) answers: worded paragraphs in 1-31.
 - [3] Form 13 Defence ¶1 and ¶7:
   - answer every SOC paragraph (grouping is allowed);
   - **admit:** the fact is agreed and needs no evidence;

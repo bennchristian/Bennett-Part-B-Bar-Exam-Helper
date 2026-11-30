@@ -93,7 +93,7 @@ Every cite is `ALIAS pN` (PDF page) or `ALIAS ¶N` (paragraph). Paths are under 
 | 1.III.5 | Affidavit for summary judgment (O 9 r 17(2)) | — | drp-w-1-13 |
 | 1.III.6 | Affidavit for approval to serve out of Singapore (O 8 r 1(2); SCPD 63) | — | drp-w-1-14 |
 | 1.III.7 | Affidavit for an injunction or freezing order, with or without notice (O 13 r 1; SCPD 73) | — | drp-w-1-15 |
-| 1.III.8 | Affidavit for a jurisdiction challenge or a stay for arbitration (O 9 r 7(2)) | — | drp-w-1-16 |
+| 1.III.8 | Affidavit for a jurisdiction challenge or a stay for arbitration (O 9 r 7(2)) | — | drp-w-1-16, drp-w-1-31 |
 | 1.III.9 | Any other application: building the facts checklist from the rule (e.g. extension of time, O 3 r 4) | — | drp-w-1-17 |
 
 ### 1.IV Pleadings
