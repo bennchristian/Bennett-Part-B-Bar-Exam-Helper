@@ -484,7 +484,8 @@ def main():
               + "; ".join(f"{t} ({len(i)})" for t, i in groups)
               + f"; {len(drills)} drills ({sum(len(s['qs']) for s in drills)} Qs)")
         for q in qs:
-            if kind_of(q["source"])[0] == "real" and written and not q["facts"] and not (q["section"] and not q["section"]["coded"]):
+            facts_in_stem = any(FACTS_BOLD.match(l) for l in q["stem"])  # e.g. WA: '**Facts (…):**' under the tag
+            if kind_of(q["source"])[0] == "real" and written and not q["facts"] and not facts_in_stem and not (q["section"] and not q["section"]["coded"]):
                 WARN.append(f"{q['id']}: past-paper question with no fact paragraph found ({q['source']})")
         for w in WARN:
             print(f"warning: {w}")

@@ -59,8 +59,8 @@ PYP25 p8 ¶9.1).
 Model answers are this pack's own drafting. Only the 2024 sample has a SILE guide answer (SQ
 p119–121), and only the Worked Examples have SILE worked answers (WE). Where those exist, the
 notes say how this answer differs. A `TODO: verify` tag marks any point of law the sources do
-not settle; one is open: Q1-12, on the consequence of non-disclosure when approval to
-serve out was obtained (checked 30 Nov 2026).
+not settle; none is open (Q1-12's, on non-disclosure, was resolved from *Manharlal* [2014]
+SGHC 123, read on eLitigation 30 Nov 2026).
 
 **Practice Paper warning:** if you mean to sit a past paper unseen, don't read its Written
 Advocacy question first: 2025 is Q1-6 (in 1.III), 2023 is Q1-14 (in 1.IV) and the 2024 sample
@@ -2241,10 +2241,14 @@ Marker's notes:
     - **non-disclosure.** The applicant for approval without notice must disclose all material
       matters, even if prejudicial (SYL [42(e)]). Mr Tan's "accepted without complaint" left
       out a written rejection and an engineer's report that go both to "a serious question to
-      be tried" and to where the dispute is centred (SCPD 63(2)(b)–(c)): Aff ¶16–20. `TODO:
-      verify` that material non-disclosure entitles the Court to set the approval aside, and
-      whether it keeps a discretion to let it stand: the 2026 materials state only the duty
-      (SYL [42(e)], citing *Manharlal* at [78]–[84], which was not read for this pack).
+      be tried" and to where the dispute is centred (SCPD 63(2)(b)–(c)): Aff ¶16–20. The
+      consequence: an order obtained without full and frank disclosure is "liable to be set
+      aside", even if the non-disclosure was innocent, and this applies to leave to serve out
+      as to injunctions (*Manharlal Trikamdas Mody v Sumikin Bussan International (HK) Ltd*
+      [2014] SGHC 123 at [78]–[79], [83], cited at SYL [42(e)]). A cannot answer that the
+      Court would have granted approval anyway (at [91]); in *Manharlal* leave was set aside
+      on this ground (at [92]). Mention of the documents in an exhibit alone is not enough:
+      the facts must be fairly stated in the affidavit (at [82]).
   - *Should not exercise jurisdiction* (O 6 r 7(5)(b)): Singapore is "not the appropriate
     court". The 2026 course materials state no test for this beyond the words of O 8 r 1(1),
     O 6 r 12(4)(b) and SCPD 63(2)(b) ("Singapore is the forum conveniens"). So the Defence and
