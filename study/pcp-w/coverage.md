@@ -125,8 +125,8 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.II.1 | Agency and court bail; bailable offences — bail as of right, refusal on prescribed grounds (s 92 CPC; First Schedule col 5; r 5 CPR) — CL1 s19–22 | — | pcp-w-0-5 |
-| 0.II.2 | Non-bailable offences: discretion, onus, *Yang Yin* factors; must-release cases (s 93 CPC) — CL1 s23–24 · PYP 2025, SQ | — | pcp-w-0-6 |
+| 0.II.1 | Agency and court bail; bailable offences — bail as of right, refusal on prescribed grounds (s 92 CPC; First Schedule col 5; r 5 CPR) — CL1 s19–22 · PYP 2025 | — | pcp-w-0-5 |
+| 0.II.2 | Non-bailable offences: discretion, onus, *Yang Yin* factors; must-release cases (s 93 CPC) — CL1 s23–24 · SQ | — | pcp-w-0-6 |
 | 0.II.3 | Exceptions to bail: death or life imprisonment, will not attend; carve-outs (s 95 CPC) — CL1 s25 · PYP 2025 | — | pcp-w-0-6 |
 | 0.II.4 | Bail conditions (s 94), breach and absconding (s 103), quantum (s 96; *Ewe Pang Kooi*; $15,000 rule), who may be bailor, surety's duties; lawyer may not stand bail (r 14(3)(a)) — CL1 s7, s26–29 · PYP 2021 | — | pcp-w-0-7 |
 
