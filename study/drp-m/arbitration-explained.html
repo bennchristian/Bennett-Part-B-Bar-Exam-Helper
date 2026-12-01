@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbitration Made Simple</title>
+<style>
+@page{size:A4;margin:15mm 14mm}
+body{font:10.5pt/1.5 Georgia,serif;color:#1a1a1a;background:#fff;max-width:820px;margin:0 auto;padding:16px}
+h1{font-size:20pt;margin:0 0 4px} .sub{color:#555;font-size:9.5pt;margin:0 0 14px}
+h2{font-size:13.5pt;border-bottom:2px solid #333;margin:22px 0 6px;break-after:avoid}
+h3{font-size:11pt;margin:12px 0 3px;break-after:avoid}
+p{margin:0 0 6px} ul{margin:0 0 6px;padding-left:20px} li{margin:0 0 2px}
+.an{background:#eef5ff;border-left:4px solid #2f6fd6;padding:5px 9px;margin:5px 0 7px;break-inside:avoid}
+.an b:first-child{color:#2f6fd6}
+.trap{background:#fff4e5;border-left:4px solid #d98a00;padding:5px 9px;margin:5px 0 7px;break-inside:avoid}
+.trap b:first-child{color:#a86a00}
+table{border-collapse:collapse;width:100%;font-size:9.5pt;margin:5px 0 8px;break-inside:avoid}
+td,th{border:1px solid #bbb;padding:3px 6px;vertical-align:top;text-align:left} th{background:#eee}
+.flow{font:9.5pt Helvetica,Arial,sans-serif;background:#f4f4f4;padding:8px;border-radius:4px;text-align:center}
+.small{font-size:9pt;color:#555}
+section{break-inside:auto}
+</style>
+</head>
+<body>
+
+<h1>Arbitration Made Simple</h1>
+<p class="sub">A plain-language companion to the drp-m Reference Pack (Subject 0, Topics 0.I–0.XIX). It explains ideas and gives no new law. Every rule here comes from <code>study/drp-m/cheatsheets.md</code>, so for authorities and pinpoints follow the end point IDs (e.g. 0-47) into the pack.</p>
+
+<h2>The big picture in one minute</h2>
+<p><b>Arbitration = a private court that the parties build by contract.</b> They agree in advance to have a private judge (the <i>arbitrator</i> or <i>tribunal</i>) decide their dispute instead of a public court. The decision (the <i>award</i>) is final and binding, and the New York Convention lets it be enforced in about 170 countries.</p>
+<div class="an"><b>Analogy:</b> A court case is like a public football match with an official league referee. In arbitration the two teams hire their own referee, pick the rulebook and choose the stadium. Once the referee blows the final whistle you can't replay the match. You can only complain that the referee broke the basic rules of fair play.</div>
+
+<p>The syllabus follows the <b>life of a dispute</b>, and the Learning Plan's four objectives line up with it:</p>
+<div class="flow">① The agreement (clause, laws, validity) → ② Jurisdiction (is this the right tribunal?) → ③ Proceedings (tribunal, procedure, interim relief) → ④ The award (setting aside, enforcement)</div>
+
+<p>When you meet a question, ask yourself <b>"Where on this timeline are we?"</b> That tells you which Topic to turn to.</p>
+
+<table>
+<tr><th>Stage</th><th>Topics in the pack</th></tr>
+<tr><td>① Before any dispute: the deal and its laws</td><td>0.I Laws · 0.II Domestic (AA) · 0.III Soft law · 0.IV Agreement · 0.V Arbitrability · 0.VI Bad clauses</td></tr>
+<tr><td>② Someone says "wrong forum!"</td><td>0.VII Stay of court case · 0.VIII Jurisdiction · 0.IX Respondent's options · 0.XVI Anti-suit injunctions</td></tr>
+<tr><td>③ Running the arbitration</td><td>0.X Picking the tribunal · 0.XI Challenging an arbitrator · 0.XII Arb-Med · 0.XIII Procedure · 0.XIV Starting · 0.XV Interim measures</td></tr>
+<tr><td>④ After the decision</td><td>0.XVII Award · 0.XVIII Setting aside · 0.XIX Enforcement</td></tr>
+</table>
+
+<!-- ===================== STAGE 1 ===================== -->
+<h2>Stage ① — The deal and the laws behind it</h2>
+
+<h3>0.I Which laws apply?</h3>
+<p>One arbitration can involve <b>several different laws at once</b>, and each one does a different job:</p>
+<ul>
+<li><b>Law of the contract</b>: who owes what (e.g. English law).</li>
+<li><b>Law of the arbitration agreement</b>: whether the clause itself is valid.</li>
+<li><b>Lex arbitri (law of the seat)</b>: the procedural "home law" of the arbitration, and which courts supervise it.</li>
+<li><b>Arbitration rules</b> (e.g. SIAC Rules): the agreed procedure.</li>
+<li><b>Capacity law</b>: whether a party could sign at all (law of its nationality or incorporation).</li>
+</ul>
+<div class="an"><b>Analogy:</b> The lex arbitri is the computer's <b>operating system</b>. The SIAC Rules are an <b>app</b> running on it. The app can set most things (s 15A: gaps and defaults are not a clash), but it cannot override the OS's core settings, the <b>non-derogable</b> provisions.</div>
+
+<p><b>Seat vs venue.</b> The <b>seat</b> is the arbitration's legal home, its "passport". It fixes which country's courts supervise and where the award is "made". The <b>venue</b> is simply where the hearings happen, which can be anywhere, even online. The seat changes only by agreement, and an institution doesn't fix it: SIAC can run a London-seated case.</p>
+<div class="an"><b>Analogy:</b> A company registered in Singapore can hold its board meeting in Tokyo and still be a Singapore company. Seat = registration, venue = meeting room.</div>
+
+<p><b>IAA or AA?</b> Singapore has two tracks:</p>
+<ul>
+<li><b>IAA (International Arbitration Act)</b> applies if the case is "international" (s 5(2), e.g. a party's place of business is outside Singapore), or if the parties opt in in writing (s 5(1)).</li>
+<li><b>AA (Arbitration Act 2001)</b> applies to Singapore-seated cases that are not international (see 0.II).</li>
+</ul>
+<p><b>Model Law:</b> the UN's template arbitration law. Singapore gave it the force of law through the IAA, <b>except Chapter VIII</b> (Arts 35–36, enforcement). The 2006 amendments were <b>not</b> enacted. "Commercial" is read widely.</p>
+<p><b>Model Law vs UNCITRAL Rules:</b> the Model Law is <i>legislation</i>. The UNCITRAL Rules are <i>procedural rules parties pick by contract</i>, usually for ad hoc cases. Don't mix them up.</p>
+<p><b>Which version of the rules?</b> The presumption is the rules in force when the arbitration starts, not when the contract was signed.</p>
+<p><b>Law of the arbitration agreement when the clause is silent:</b> it is presumed to follow the main contract's law, unless that would defeat the clear intention to arbitrate (<i>Anupam Mittal</i>). If there's no chosen law at all, it's the law with the closest connection, usually the seat (<i>BNA v BNB</i>).</p>
+<p><b>Law of the substance:</b> whatever the parties chose, and it needn't be connected to the dispute. With no choice, the Model Law uses conflict rules (Art 28(2)), while SIAC r 35.1 lets the tribunal go straight to the "appropriate" law.</p>
+<p><b>New York Convention reciprocity:</b> Singapore enforces under the NYC only awards from other Convention countries. <i>Analogy:</i> a members-only club that honours only members' awards.</p>
+
+<h3>0.II Domestic arbitration (the AA): the "hands-on court" track</h3>
+<p>The AA court is <b>more involved</b> than the IAA court. Learn the contrasts:</p>
+<table>
+<tr><th></th><th>IAA (international)</th><th>AA (domestic)</th></tr>
+<tr><td>Stay of a court case</td><td><b>Must</b> stay (s 6 IAA)</td><td><b>May</b> stay, a discretion (s 6(2) AA; <i>CSY v CSZ</i>)</td></tr>
+<tr><td>Court decides a point of law mid-arbitration</td><td>No</td><td>Yes, by agreement, or with the tribunal's permission plus savings and no delay (s 45)</td></tr>
+<tr><td>Appeal on a question of law</td><td>No, setting aside only</td><td>Yes, by agreement or with permission, within 28 days (ss 49–50). Can be excluded, and agreeing to no reasons counts as exclusion</td></tr>
+<tr><td>Default number of arbitrators</td><td>1 (s 9)</td><td>1 (s 12)</td></tr>
+</table>
+<div class="an"><b>Analogy:</b> IAA = the express lane with the courts standing back. AA = the local lane, where the court can still step in and correct a legal error.</div>
+
+<h3>0.III Soft law and institutions</h3>
+<p><b>Soft law</b> (IBA Rules on Evidence, IBA Conflicts Guidelines, IBA Party Representation Guidelines, CIArb Expert Protocol, Prague Rules) <b>binds only if the parties adopt it or the tribunal decides to apply it</b>. Otherwise it's guidance.</p>
+<div class="an"><b>Analogy:</b> A style guide or house rules. Nobody has to follow them unless the house adopts them.</div>
+<ul>
+<li><b>IBA Rules on Evidence</b>: document production requests, privilege objections, adverse inferences.</li>
+<li><b>IBA Conflicts Guidelines</b>: the Red/Orange/Green "traffic light" lists (see 0.XI).</li>
+<li><b>IBA Party Representation</b>: what a tribunal can do about counsel misconduct (admonish, adverse inferences, costs).</li>
+<li><b>CIArb Protocol</b>: party-appointed experts must be impartial and assist the tribunal.</li>
+<li><b>Prague Rules</b>: a civil-law style with a proactive tribunal and little document production.</li>
+</ul>
+<p><b>Institutions:</b> SIAC, ICC, HKIAC, LCIA. In Singapore the <b>President of the SIAC Court</b> is the default appointing authority (IAA s 8(2)).</p>
+
+<h3>0.IV The arbitration agreement: form and who is bound</h3>
+<ul>
+<li>It is an agreement to send present or future disputes to arbitration. It can be a <b>clause</b> in the contract or a <b>separate agreement</b>.</li>
+<li><b>Writing:</b> it must be in writing, but "writing" just means the content is <b>recorded in any form</b>, even if the deal was made orally or by conduct. Email counts.</li>
+<li><b>Deemed agreement (s 2A(6)):</b> if the claimant pleads an arbitration agreement and the respondent doesn't deny it, there is one.</li>
+<li><b>Incorporation by reference (s 2A(7)):</b> "Standard Terms X apply" can bring in the clause inside X without naming the clause.</li>
+</ul>
+<div class="an"><b>Analogy:</b> Incorporation works like the "Terms and Conditions apply" link at checkout. You're bound by what's behind the link even if you never clicked it.</div>
+<p><b>Non-signatories</b> (people who didn't sign) can be bound through implied consent, agency or assignment. The "group of companies" doctrine is doubted, and estoppel is very narrow.</p>
+<p><b>SIAC joinder</b> (adding a party) needs everyone's agreement, or the new party must be prima facie bound (r 18.1). <b>Consolidation</b> (merging arbitrations) and <b>coordinated proceedings</b> are under rr 16–17.</p>
+<div class="an"><b>Analogy:</b> Joinder = adding a player to a game already running. Consolidation = merging two games into one.</div>
+
+<h3>0.V Arbitrability: can a private referee decide this at all?</h3>
+<p>A dispute is arbitrable <b>unless that is contrary to public policy</b> (s 11). Some matters belong to the state alone.</p>
+<div class="an"><b>Analogy:</b> You can hire a private referee for your contract fight, but not to decide who is a citizen, whether you're married, or to wind up a company. Those affect the whole public, not just the two of you.</div>
+<ul>
+<li><b>Not arbitrable:</b> citizenship, marriage, statutory licences, winding up, insolvency avoidance claims.</li>
+<li><b>Arbitrable:</b> minority oppression claims (<i>Tomolugen</i>) and IP disputes (s 26B).</li>
+<li>A statute giving courts jurisdiction does <b>not</b>, by itself, make something non-arbitrable.</li>
+<li><b>Scope is read widely:</b> the clause covers all claims about the contract, including tort, unless there's good reason not to (<i>Larsen</i>; <i>Premium Nafta</i>).</li>
+<li><b>Which law decides before the award?</b> Both the law of the arbitration agreement <i>and</i> Singapore as the seat (<i>Anupam Mittal</i>).</li>
+<li>A foreign court's exclusive jurisdiction or an allegation of illegality is <b>no bar</b>.</li>
+<li><b>After the award</b>, non-arbitrability means setting aside or refusal of enforcement, and the court can raise it itself.</li>
+</ul>
+
+<h3>0.VI Bad ("pathological") clauses and good drafting</h3>
+<p>"Pathological" just <b>describes</b> a defective clause. It doesn't mean the clause is void. Courts use <b>effective interpretation</b> to save it if a coherent intention to arbitrate can be found (<i>Insigma</i>).</p>
+<div class="an"><b>Analogy:</b> Like autocorrect. If you typed "Singpore Internatonal Arbitraton Centre", the court works out what you meant rather than throwing your message away.</div>
+<ul>
+<li><b>Wrong or non-existent institution named:</b> upheld if the intended one can be identified.</li>
+<li><b>Bare clause</b> (no seat, no appointment method): upheld, and the SIAC President appoints (<i>KVC Rice</i>).</li>
+<li><b>Hybrid clause</b> (SIAC running ICC Rules): valid in principle, but it carries enforcement risk, so avoid it.</li>
+<li><b>"May" refer to arbitration:</b> arguably still obligatory. Draft "shall".</li>
+<li><b>Later contract with a court clause</b> displaces arbitration only if it is explicit (<i>CNA v CNB</i>).</li>
+<li><b>A good clause covers:</b> parties, exclusivity, scope, seat, institution and rules, number of arbitrators (never two, because they can deadlock), language, governing law of the clause, and an expedited option.</li>
+</ul>
+
+<!-- ===================== STAGE 2 ===================== -->
+<h2>Stage ② — "Wrong forum!": jurisdiction fights</h2>
+
+<h3>0.VII Stay: someone sued in court despite the clause</h3>
+<p>The defendant asks the Singapore court to <b>press pause</b> (a stay) and send the dispute to arbitration.</p>
+<ul>
+<li><b>When:</b> after filing the notice of intention to contest (or not), and <b>before any pleading or other step</b> in the case. Taking a step first can lose the right.</li>
+<li><b>IAA = mandatory:</b> the court "is to" stay unless the agreement is null and void, inoperative or incapable of being performed (s 6(2)).</li>
+<li><b>Prima facie only</b> (<i>Tomolugen</i>): the court takes a <i>quick look</i>. Is there a valid agreement, is the dispute within it, and is it not void or inoperative? If yes, it stays and leaves the details to the tribunal.</li>
+<li><b>"Dispute" is easy to show:</b> simply denying the claim is enough, even with a weak defence. Only a clear and unequivocal admission means no dispute.</li>
+<li>The court can impose terms or keep an arrested ship as security (ss 6–7). The arbitration can start while the stay application is pending, and the court may discontinue after 2 years of inactivity.</li>
+</ul>
+<div class="an"><b>Analogy:</b> The court is a receptionist who checks you have a booking (a prima facie agreement) and sends you to the right room. It doesn't hold the meeting itself.</div>
+<div class="trap"><b>Exam trap:</b> IAA <b>must</b> stay, AA <b>may</b> stay. Check which Act applies first.</div>
+
+<h3>0.VIII Jurisdiction of the tribunal</h3>
+<p><b>Competence-competence (Art 16(1)):</b> the tribunal can decide whether it has jurisdiction.</p>
+<div class="an"><b>Analogy:</b> The referee can decide whether they're the right referee for this match. The court can still check later.</div>
+<p><b>Separability:</b> the arbitration clause is treated as a <b>separate contract</b>. If the main contract is void for fraud or illegality, the clause survives, so you must attack the clause <i>itself</i>.</p>
+<div class="an"><b>Analogy:</b> The clause is the plane's <b>black box</b>, built to survive the crash of the main contract. <b>But</b> if the plane never existed (no contract was ever formed), there is no black box either. Separability doesn't apply to formation (<i>COT v COU</i>).</div>
+<p><b>Jurisdiction vs admissibility.</b> Jurisdiction asks whether this tribunal has power at all. Admissibility asks whether the claim can be heard <i>now</i>. Whether skipping an agreed negotiation or mediation step goes to jurisdiction or admissibility is <b>unsettled</b>: <i>Lufthansa</i> treats it as jurisdiction, while <i>DRO</i> and <i>DSQ</i> generally treat it as admissibility.</p>
+<p><b>When to object:</b></p>
+<ul>
+<li>"No jurisdiction at all": <b>no later than the statement of defence</b>. Appointing an arbitrator doesn't stop you objecting.</li>
+<li>"Tribunal is exceeding its jurisdiction": <b>as soon as the matter arises</b> (15 days under SIAC).</li>
+<li>Stay silent and you <b>waive</b> the objection (Art 4; SIAC r 64).</li>
+</ul>
+<p><b>Ruling timing:</b> the tribunal can rule as a preliminary question or together with the merits. It splits the issues off (bifurcation) if the jurisdiction point is separable and not frivolous.</p>
+<p><b>Going to court: s 10(3) IAA</b></p>
+<ul>
+<li>Applies to a <b>positive ruling made as a preliminary question</b>, or a <b>negative ruling at any stage</b>.</li>
+<li>Apply to the High Court <b>within 30 days</b>. Appeal only with permission. The arbitration can carry on meanwhile.</li>
+<li>The court looks <b>de novo</b> (afresh, with no deference) and can admit further evidence.</li>
+<li>Compare Model Law Art 16(3), which covers only a positive preliminary ruling. A negative ruling is <b>not an award</b>.</li>
+</ul>
+<div class="an"><b>Analogy:</b> s 10(3) is a 30-day <b>"second opinion" window</b>. The court is a fresh doctor who re-examines you, not one who just reads the first doctor's notes.</div>
+<p><b>SIAC Court prima facie review (r 8):</b> if the respondent says there's no agreement, the Registrar may refer it to the SIAC Court for a quick filter. Otherwise the tribunal decides.</p>
+
+<h3>0.IX The respondent's options ("my client never agreed to arbitrate")</h3>
+<p>Think of it as a decision tree, from safest to riskiest:</p>
+<ol>
+<li><b>Participate, object and ask for a preliminary ruling.</b> If you lose, go to court under s 10(3) within 30 days. This is the safest route.</li>
+<li><b>Skip s 10(3)</b>: you probably can't later set aside on the same ground, but you can still resist enforcement (<i>First Media</i>, obiter).</li>
+<li><b>Tribunal decides jurisdiction with the merits</b>: s 10(3) isn't available, so set aside (Art 34) or resist enforcement later.</li>
+<li><b>Don't participate at all</b>: you can still set aside or resist on jurisdiction (<i>Rakna</i>), but you lose your chance to argue the merits. Risky.</li>
+<li><b>Boycott after losing the preliminary ruling</b>: your recourse is unclear. Risky.</li>
+<li><b>Sue in court instead</b>: the other side may apply for a stay, or waive arbitration by defending.</li>
+</ol>
+<p>A non-participant can't later complain that the tribunal ignored a point (infra petita) (<i>DEM v DEL</i>). You can't fault the referee for not hearing an argument you never made.</p>
+
+<h3>0.XVI Anti-suit injunctions (ASIs)</h3>
+<p>If the other side sues <b>abroad</b> in breach of the clause, the Singapore court can order it to <b>stop</b>. It needs a valid agreement, a breach or threatened breach, and no strong reason to refuse (<i>Sun Travels</i>). The power comes from Civil Law Act s 4(10), and the court shows no hesitation.</p>
+<div class="an"><b>Analogy:</b> The court can't stop the foreign court, but it can order <i>the party</i> to walk off the wrong pitch. Whether the foreign court respects that depends on its own law.</div>
+<p>A tribunal can also order anti-suit relief as an interim order (s 12(1)(i)). That is not an award, so it can't be set aside.</p>
+
+<!-- ===================== STAGE 3 ===================== -->
+<h2>Stage ③ — Running the arbitration</h2>
+
+<h3>0.X Building the tribunal</h3>
+<table>
+<tr><th>Clause silent on number?</th><th>Default</th></tr>
+<tr><td>Model Law (Art 10(2))</td><td>3</td></tr>
+<tr><td>IAA (s 9)</td><td><b>1</b>, which overrides the Model Law</td></tr>
+<tr><td>AA (s 12)</td><td>1</td></tr>
+<tr><td>SIAC (r 19.1)</td><td>1, unless the Registrar decides 3</td></tr>
+</table>
+<ul>
+<li><b>Clause says 3, but the SIAC rules lead to a sole arbitrator</b> (expedited or emergency): valid, because the parties agreed to the rules (<i>AQZ v ARA</i>).</li>
+<li><b>No agreed method, three arbitrators:</b> each side appoints one, the two agree the third within 30 days, otherwise the appointing authority steps in (s 9A).</li>
+<li><b>Appointing authority</b> = SIAC Court President. Other court functions go to the High Court (s 8).</li>
+<li><b>SIAC timelines:</b> sole arbitrator, joint nomination within 21 days. Three arbitrators, the claimant nominates in 14 days and the respondent 14 days after. The President confirms all nominations.</li>
+<li>Arbitrators have a <b>continuing duty to disclose</b> anything likely to raise justifiable doubts.</li>
+<li><b>Immunity:</b> arbitrators can't be sued for negligence or mistakes (s 25). Institutions are immune unless they act in bad faith (s 25A).</li>
+</ul>
+
+<h3>0.XI Challenging an arbitrator</h3>
+<p><b>Grounds:</b> justifiable doubts about impartiality or independence, or lack of agreed qualifications. You can challenge your own appointee only for reasons you learnt later.</p>
+<p><b>Test:</b> would a fair-minded, informed observer <b>reasonably suspect</b> bias? It's about a <i>possibility</i>, not a probability. There are three kinds of bias: <b>actual</b>, <b>imputed</b> (own cause or money interest, which disqualifies automatically) and <b>apparent</b> (reasonable suspicion).</p>
+<p><b>The IBA "traffic lights":</b></p>
+<table>
+<tr><th>List</th><th>Meaning</th><th>Examples</th></tr>
+<tr><td>🔴 Non-Waivable Red</td><td>Stop. Even consent can't fix it</td><td>Arbitrator <i>is</i> the party or its director, has a significant interest, or regularly advises it for significant income</td></tr>
+<tr><td>🔴 Waivable Red</td><td>Stop, unless the parties expressly waive</td><td>Advised on this dispute; shares in a private party; same firm as counsel; close family interest</td></tr>
+<tr><td>🟠 Orange</td><td>Caution: disclose it</td><td>Acted for or against a party within the last 3 years; repeat appointments; same chambers; close friend or enemy of counsel</td></tr>
+<tr><td>🟢 Green</td><td>Go. No disclosure needed</td><td>Earlier general legal opinion; same professional association; former co-arbitrators; trivial listed shares</td></tr>
+</table>
+<p><b>Procedure:</b></p>
+<ul>
+<li><b>Model Law (Art 13):</b> written reasons to the tribunal within <b>15 days</b>. The tribunal decides. If you lose, go to court within <b>30 days</b>, with no appeal. The tribunal may carry on meanwhile.</li>
+<li><b>SIAC:</b> notice to the Registrar within <b>15 days</b>. The SIAC Court decides, and its decision is final.</li>
+<li><b>Arbitrator ill or not acting:</b> Art 14 (no time limit), with a substitute under Art 15.</li>
+<li><b>Bias discovered after the award:</b> set aside within 3 months or resist enforcement. Raise it promptly or you waive it.</li>
+</ul>
+<p>Private contact with one party is allowed only in very exceptional circumstances.</p>
+
+<h3>0.XII Arb-Med, Arb-Med-Arb and multi-tier clauses</h3>
+<div class="an"><b>Analogy:</b> Arb-Med-Arb is a <b>sandwich</b>: arbitration bread, a mediation filling, then arbitration bread again. Why have the bread? Any settlement becomes a <b>consent award</b>, which can travel worldwide under the New York Convention. A plain settlement agreement can't.</div>
+<ul>
+<li><b>Arbitrator as mediator (s 17 IAA):</b> needs all parties' written consent. Before resuming as arbitrator, they must disclose material confidential information learnt in mediation. You can't later object on that ground alone.</li>
+<li><b>SIAC-SIMC Protocol:</b> Notice and Response, then a stay, then SIMC mediation with a <i>separate</i> mediator within 8 weeks. A settlement becomes a consent award. Otherwise the arbitration resumes.</li>
+<li><b>Settlement mid-arbitration:</b> recorded as a consent award (Art 30; s 18).</li>
+<li><b>"Unless settled amicably…"</b> is too vague to be a condition you must satisfy first (<i>CZQ v CZS</i>).</li>
+<li><b>"Shall refer to mediation at SMC"</b>: enforceable by specific performance (<i>Maxx Engineering</i>).</li>
+<li><b>A party who refuses the mediation tier</b> and then asks for a stay may be refused, because its repudiation made the clause inoperative (<i>Heartronics</i>).</li>
+</ul>
+
+<h3>0.XIII Conduct of proceedings and evidence</h3>
+<ul>
+<li><b>Party autonomy:</b> the parties set the procedure. Otherwise the tribunal is master of it, including evidence (Art 19). The Evidence Act does <b>not</b> bind unless agreed.</li>
+<li><b>The two golden rules (Art 18):</b> treat the parties <b>equally</b> and give each a <b>full opportunity</b> to present its case. A party can request an oral hearing, and everything is shared (Art 24).</li>
+<li><b>Default (Art 25):</b> no claim filed, so the case is terminated. No defence filed, so the case continues, and silence is <i>not</i> an admission. A no-show means the award is made on the evidence.</li>
+<li><b>Documents:</b> the tribunal can order discovery (s 12(1)(b)).</li>
+<li><b>Reluctant witness in Singapore:</b> the High Court can order attendance (s 13). Ask the tribunal first (<i>ALC v ALF</i>).</li>
+<li><b>Confidential by default</b>, with exceptions. Related court hearings are held in private (ss 22–23).</li>
+<li><b>Foreign lawyers</b> may act in Singapore-seated arbitrations.</li>
+<li><b>Termination (Art 32):</b> by final award, or by order on withdrawal, agreement, or when continuing becomes unnecessary or impossible.</li>
+<li><b>SIAC tools:</b> early dismissal of a hopeless claim (r 47, 45 days); preliminary determination of an issue (r 46, 90 days); disclosure of third-party funding (r 38).</li>
+<li><b>Security for costs:</b> can be ordered, but <b>not merely because the claimant is foreign</b> (s 12(4)).</li>
+</ul>
+
+<h3>0.XIV Starting the arbitration</h3>
+<div class="an"><b>Analogy:</b> The Notice of Arbitration is the <b>starting gun</b>. Under SIAC the race starts when the <b>Registrar receives</b> it. Ad hoc (Model Law Art 21), it starts when the <b>respondent receives</b> the request. The Limitation Act applies (s 8A), so the timing of the gun matters.</div>
+<ul>
+<li><b>SIAC Notice (r 6):</b> demand to arbitrate, parties, the agreement, the contract, the dispute and relief with an estimate, proposals on seat, language, number and constitution, third-party funding, and the filing fee.</li>
+<li><b>Response (r 7):</b> within <b>14 days</b> of commencement or receipt, whichever is later. It includes jurisdiction objections and counterclaims.</li>
+<li><b>Streamlined Procedure:</b> claims up to S$1m by default. Sole arbitrator, award in 3 months, no early dismissal.</li>
+<li><b>Expedited Procedure:</b> S$1m–10m, or by agreement. Sole arbitrator unless the President decides otherwise, documents-only is possible, and the award comes in 6 months.</li>
+</ul>
+
+<h3>0.XV Interim measures: first aid before the final decision</h3>
+<div class="an"><b>Analogy:</b> The <b>tribunal</b> is the surgeon. The <b>emergency arbitrator</b> is the A&amp;E doctor who treats you before the surgeon arrives. The <b>court</b> is the backup that steps in only when the doctors can't act effectively (e.g. against outsiders, or with powers abroad).</div>
+<ul>
+<li><b>Tribunal's powers (s 12(1)(a)–(j)):</b> security for costs, discovery, preserving or selling property, preserving evidence, securing the amount in dispute, stopping dissipation of assets, interim injunctions, enforcing confidentiality.</li>
+<li>These orders are <b>not awards</b>, so they can't be set aside. They <b>can</b> be enforced with the High Court's permission like a court order (s 12(6)).</li>
+<li>The 1985 Model Law Art 17 applies. The 2006 interim-measures regime is <b>not</b> in force.</li>
+<li><b>SIAC emergency arbitrator:</b> appointed within <b>24 hours</b>, decides within <b>14 days</b>, binding, and lapses if no tribunal is formed within <b>90 days</b>.</li>
+<li><b>Court (s 12A):</b>
+  <ul>
+  <li>If urgent, it can preserve evidence or assets, even for a <i>proposed</i> party.</li>
+  <li>If not urgent, only with the tribunal's permission or the other parties' written agreement.</li>
+  <li>In every case, only to the extent the tribunal or institution can't act effectively. So try the emergency arbitrator first.</li>
+  <li>It can help foreign-seated arbitrations too, but may refuse if inappropriate.</li>
+  </ul></li>
+<li><b>Choose the court</b> when there's no tribunal yet, you need relief against third parties or bank accounts, or relief abroad. The downside is possible loss of confidentiality.</li>
+<li>Going to court for interim relief does <b>not</b> waive the arbitration clause (Art 9).</li>
+<li>Foreign interim orders and emergency awards are enforced like foreign awards (s 27(1)).</li>
+</ul>
+
+<!-- ===================== STAGE 4 ===================== -->
+<h2>Stage ④ — The award and what happens after</h2>
+
+<h3>0.XVII The award</h3>
+<ul>
+<li><b>No delegation:</b> the arbitrators must use their <i>own</i> judgment.</li>
+<li><b>Remedies:</b> anything the High Court could give, plus simple or compound interest.</li>
+<li><b>What is an "award"?</b> A decision on the <b>substance</b>, whatever its label: final, interim, partial, consent, default or additional. s 12 procedural orders are <b>not</b> awards. This matters because only awards can be set aside.</li>
+<li><b>Form (Art 31):</b> in writing, signed (by a majority, with the reason for any missing signature), reasoned (unless agreed otherwise or a consent award), dated, and stating the seat.</li>
+<li><b>Disagreement:</b> majority decides. Under SIAC, if there's no majority the presiding arbitrator decides alone.</li>
+<li><b>Final and binding; functus officio:</b> once the award is made, the tribunal's job is done.</li>
+</ul>
+<div class="an"><b>Analogy:</b> <i>Functus officio</i> = the referee has blown the final whistle and gone home. Only two doors reopen the match: Art 33 (fixes) and Art 34(4) (the court sends it back).</div>
+<p><b>Art 33 fixes (the "30-day repair shop"):</b></p>
+<table>
+<tr><th>Fix</th><th>Ask within</th><th>Tribunal acts within</th></tr>
+<tr><td>Correct a typo or arithmetic error</td><td>30 days (or the tribunal acts on its own within 30)</td><td>30 days</td></tr>
+<tr><td>Interpret an unclear award (<b>only if the parties agree</b>)</td><td>30 days</td><td>30 days</td></tr>
+<tr><td>Additional award for a claim it missed</td><td>30 days</td><td><b>60</b> days (extendable)</td></tr>
+</table>
+<div class="trap"><b>Exam trap:</b> a correction the tribunal makes <i>on its own initiative</i> does <b>not</b> extend the 3-month setting-aside deadline (<i>DBX v DBZ</i>).</div>
+
+<h3>0.XVIII Setting aside: attacking the award at home</h3>
+<p><b>There is no appeal</b> on law or fact under the IAA. You can only ask the court at the <b>seat</b> to set the award aside, on <b>exhaustive grounds</b>.</p>
+<div class="an"><b>Analogy:</b> Setting aside is a <b>process audit, not a re-mark</b>. The court checks whether the referee followed fair-play rules, not whether the referee made the right call. A wrong answer, even an obvious legal error, isn't enough.</div>
+<p><b>The grounds (learn them as two groups plus two extras):</b></p>
+<ul>
+<li><b>Applicant must prove (Art 34(2)(a)):</b> (i) incapacity or invalid agreement; (ii) no proper notice, or unable to present its case; (iii) decided matters beyond what was submitted (severable); (iv) tribunal or procedure not as agreed.</li>
+<li><b>Court can raise itself (Art 34(2)(b)):</b> (i) not arbitrable under Singapore law; (ii) conflicts with Singapore public policy.</li>
+<li><b>IAA s 24 extras:</b> (a) fraud or corruption; (b) breach of natural justice that prejudiced rights.</li>
+</ul>
+<p><b>Natural justice:</b> show which rule was breached, how, its link to the award, and the prejudice (<i>John Holland</i>). Read the award generously. Ignoring evidence that could have changed the outcome can succeed.</p>
+<p><b>Ultra vs infra petita:</b></p>
+<ul>
+<li><b>Ultra petita</b> ("beyond the ask"): the tribunal decided something nobody pleaded. This falls under Art 34(2)(a)(iii) and <b>no prejudice is needed</b>.</li>
+<li><b>Infra petita</b> ("short of the ask"): the tribunal ignored a pleaded point. This is a natural justice complaint, so <b>prejudice is needed</b>.</li>
+</ul>
+<div class="an"><b>Memory hook:</b> <i>Ultra</i> = went too far, which is a jurisdiction problem. <i>Infra</i> = didn't go far enough, which is a fair-hearing problem.</div>
+<p><b>Other points:</b></p>
+<ul>
+<li><b>Don't sit on a complaint:</b> raise the breach at the time. You can't "reserve your position" and spring it after you lose (<i>China Machine</i>).</li>
+<li><b>Copied awards:</b> not fatal in themselves. The court asks whether the tribunal prejudged the case.</li>
+<li><b>Thin reasons:</b> not a ground. That's an error of law.</li>
+<li><b>No running to court mid-arbitration</b> over procedural decisions (Art 5).</li>
+<li><b>Deadline:</b> <b>3 months</b> from receipt of the award (or from the disposal of an Art 33 request). <b>No extension, even for fraud discovered later</b> (<i>Bloomberry</i>).</li>
+<li>Even if a ground is proved, the court <b>may</b> still refuse. It has a discretion.</li>
+<li><b>Outcomes:</b> set aside wholly or partly, or suspend and <b>remit</b> to the tribunal to fix.</li>
+<li>A <b>foreign-seated</b> award can't be set aside in Singapore. Resist enforcement instead.</li>
+</ul>
+
+<h3>0.XIX Enforcement: turning paper into money</h3>
+<div class="an"><b>Analogy:</b> The <b>sword and shield</b>. Setting aside is the <b>sword</b>: you attack the award at the seat, once, within 3 months. Resisting enforcement is the <b>shield</b>: you defend wherever and whenever the winner tries to cash it. Under Singapore's "choice of remedies" (<i>First Media</i>) you can use <b>both</b>, and missing the 3-month window still leaves you the shield.</div>
+<ul>
+<li><b>Singapore-seated award:</b> enforced under s 19 with permission. The Art 36 grounds are available to resist, despite the exclusion of Chapter VIII.</li>
+<li><b>Foreign award:</b> one made in another NYC country (s 27(1)), recognised as binding (s 29).</li>
+<li><b>Creditor files:</b> the authenticated award, the arbitration agreement, and a certified translation (s 30; Art IV).</li>
+<li><b>Procedure (ROC O 48):</b> apply without notice for permission, serve the order, and the debtor has <b>14 days</b> (longer if served abroad) to apply to set it aside. Otherwise judgment and execution follow.</li>
+</ul>
+<p><b>Grounds to refuse</b> mirror setting aside:</p>
+<ul>
+<li><b>Debtor must prove (s 31(2) / Art V(1)):</b> incapacity or invalid agreement; no notice or unable to present its case; beyond the submission; composition or procedure wrong; award not yet binding, or set aside or suspended at the seat.</li>
+<li><b>Court can raise itself (s 31(4) / Art V(2)):</b> not arbitrable; contrary to Singapore public policy.</li>
+</ul>
+<p><b>Other points:</b></p>
+<ul>
+<li><b>"May" refuse:</b> the court has a residual discretion to enforce anyway.</li>
+<li><b>Fresh look at the ground, but no review of the merits.</b></li>
+<li><b>Public policy is narrow:</b> the award must <b>shock the conscience</b> or violate the most basic notions of morality and justice. Illegality is analysed under <i>AJU v AJT</i>.</li>
+<li><b>Award already set aside at the seat:</b> Singapore would likely refuse to enforce (<i>First Media</i> dicta), though France and the US have enforced such awards.</li>
+<li><b>Transnational issue estoppel:</b> the seat court's decision on an issue is given weight (<i>Deutsche Telekom</i>).</li>
+<li><b>Set-aside pending at the seat:</b> the court may adjourn enforcement and order security (s 31(5)).</li>
+<li><b>More favourable domestic law</b> still applies (Art VII(1)).</li>
+</ul>
+
+<!-- ===================== NUMBERS ===================== -->
+<h2>The numbers card (MCQs love these)</h2>
+<table>
+<tr><th>What</th><th>Number</th><th>Where</th></tr>
+<tr><td>Court review of a jurisdiction ruling</td><td>30 days</td><td>IAA s 10(3)</td></tr>
+<tr><td>Challenge an arbitrator (to tribunal / SIAC)</td><td>15 days</td><td>Art 13(2); SIAC</td></tr>
+<tr><td>Then to court after a failed Model Law challenge</td><td>30 days, no appeal</td><td>Art 13(3)</td></tr>
+<tr><td>Object that the tribunal is exceeding jurisdiction (SIAC) / waiver</td><td>15 days</td><td>SIAC rr 31.2, 64.1</td></tr>
+<tr><td>Third arbitrator agreed by the two party-appointees</td><td>30 days</td><td>IAA s 9A</td></tr>
+<tr><td>SIAC sole arbitrator joint nomination</td><td>21 days</td><td>SIAC</td></tr>
+<tr><td>SIAC Response to Notice</td><td>14 days</td><td>SIAC r 7</td></tr>
+<tr><td>Emergency arbitrator: appointed / decides / lapses</td><td>24 hours / 14 days / 90 days</td><td>SIAC Sch 1</td></tr>
+<tr><td>Early dismissal / preliminary determination</td><td>45 days / 90 days</td><td>SIAC rr 47, 46</td></tr>
+<tr><td>Streamlined / Expedited award</td><td>3 months (≤ S$1m) / 6 months</td><td>SIAC rr 13–14</td></tr>
+<tr><td>Correction / interpretation / additional award</td><td>30+30 / 30+30 / 30+60</td><td>Art 33</td></tr>
+<tr><td>Setting aside</td><td>3 months, no extension</td><td>Art 34(3)</td></tr>
+<tr><td>AA appeal on a question of law</td><td>28 days</td><td>AA s 50(3)</td></tr>
+<tr><td>Debtor's window after an enforcement order</td><td>14 days</td><td>ROC O 48</td></tr>
+<tr><td>Court may discontinue a stayed case after inactivity</td><td>2 years</td><td>IAA s 6(4)</td></tr>
+<tr><td>Default number of arbitrators: Model Law / IAA / AA / SIAC</td><td>3 / 1 / 1 / 1</td><td></td></tr>
+</table>
+
+<h2>Jargon decoder</h2>
+<table>
+<tr><td><b>Lex arbitri</b></td><td>The law of the seat that governs the arbitration process</td></tr>
+<tr><td><b>Seat</b></td><td>The arbitration's legal home (its "passport")</td></tr>
+<tr><td><b>Competence-competence</b></td><td>The tribunal can rule on its own jurisdiction</td></tr>
+<tr><td><b>Separability</b></td><td>The clause survives the death of the main contract</td></tr>
+<tr><td><b>Ad hoc</b></td><td>No institution runs the case; the parties and tribunal run it themselves</td></tr>
+<tr><td><b>Functus officio</b></td><td>The tribunal's job is finished once the award is made</td></tr>
+<tr><td><b>Ultra / infra petita</b></td><td>Decided more than / less than what was asked</td></tr>
+<tr><td><b>De novo</b></td><td>The court looks at it fresh, with no deference</td></tr>
+<tr><td><b>Prima facie</b></td><td>At first glance; a quick look only</td></tr>
+<tr><td><b>Bifurcation</b></td><td>Splitting the case: deciding jurisdiction first, then the merits</td></tr>
+<tr><td><b>Consent award</b></td><td>A settlement dressed as an award so it can be enforced abroad</td></tr>
+<tr><td><b>ASI</b></td><td>Anti-suit injunction: an order to a party to stop foreign proceedings</td></tr>
+<tr><td><b>NYC</b></td><td>New York Convention, the treaty for enforcing awards across borders</td></tr>
+</table>
+
+<p class="small">Source: drp-m Reference Pack (`study/drp-m/cheatsheets.md`), built from the 2026 Arbitration Study Notes and Contact Session Handouts. Where this guide simplifies, the pack and the Study Notes win.</p>
+</body>
+</html>
