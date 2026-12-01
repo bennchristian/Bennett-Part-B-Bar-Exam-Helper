@@ -10,27 +10,27 @@ they taught are now in the marker's notes of the full drafts that need them. Que
 sorted by Topic → Sub-point (the Keys and Topic headings in `coverage.md`). Part 2 turns them
 into timed 36-minute Drills.
 
-**What's in it (25 questions, one or more for every core draft type):**
+**What's in it (26 questions, one or more for every core draft type):**
 
 | Source | Questions |
 |---|---|
-| Past papers and the 2026 sample | Q1-3 (2024 sample: letter of demand and Order 5 offer); Q1-6 (2025 Q5: substituted service affidavit); Q1-14 (2023 Q5: statement of claim) |
-| Course exercises set by SILE | Q1-4 (SN3 letter of demand); Q1-5 (SN3 reply to opposing counsel); Q1-7 (SN3 setting-aside affidavit); Q1-11 (SN4 stay affidavit); Q1-20 (SN4 Defence); Q1-24 (SN4 stay submissions) |
-| SILE Worked Examples (WE) | Q1-8 (summary judgment affidavit); Q1-15 (loan statement of claim); Q1-23 (summary judgment submissions) |
-| New hypos on facts from the course materials, the past papers or the Civil Litigation half | Q1-1 (advice to client); Q1-2 (research memo for a partner); Q1-9 (serve-out affidavit); Q1-10 (freezing order affidavit); Q1-12 (jurisdiction challenge: Defence (Jurisdiction) and affidavit, on the 2023-S sample's facts); Q1-13 (extension of time affidavit); Q1-16 (statement of claim: goods sold); Q1-17 (statement of claim: deposit); Q1-18 (statement of claim: misrepresentation); Q1-19 (statement of claim: negligence); Q1-21 (Defence and Counterclaim); Q1-22 (Reply and Defence to Counterclaim); Q1-25 (setting-aside submissions) |
+| Past papers and the 2026 sample | Q1-3 (2024 sample: letter of demand and Order 5 offer); Q1-6 (2025 Q5: substituted service affidavit); Q1-15 (2023 Q5: statement of claim) |
+| Course exercises set by SILE | Q1-4 (SN3 letter of demand); Q1-5 (SN3 reply to opposing counsel); Q1-7 (SN3 setting-aside affidavit); Q1-11 (SN4 stay affidavit); Q1-21 (SN4 Defence); Q1-25 (SN4 stay submissions) |
+| SILE Worked Examples (WE) | Q1-8 (summary judgment affidavit); Q1-16 (loan statement of claim); Q1-24 (summary judgment submissions) |
+| New hypos on facts from the course materials, the past papers or the Civil Litigation half | Q1-1 (advice to client); Q1-2 (research memo for a partner); Q1-9 (serve-out affidavit); Q1-10 (freezing order affidavit); Q1-12 (jurisdiction challenge: Defence (Jurisdiction) and affidavit, on the 2023-S sample's facts); Q1-13 (the claimant's affidavit in reply to that challenge); Q1-14 (extension of time affidavit); Q1-17 (statement of claim: goods sold); Q1-18 (statement of claim: deposit); Q1-19 (statement of claim: misrepresentation); Q1-20 (statement of claim: negligence); Q1-22 (Defence and Counterclaim); Q1-23 (Reply and Defence to Counterclaim); Q1-26 (setting-aside submissions) |
 
 **Draft types and where they are:**
 
 | Draft type | Questions |
 |---|---|
-| Statement of claim | Q1-14 (confidentiality and employment), Q1-15 (loan), Q1-16 (goods sold and delivered), Q1-17 (security deposit), Q1-18 (fraudulent misrepresentation), Q1-19 (negligence); Q1-21's facts set out a sixth (price of services) |
-| Defence | Q1-20, Q1-21; Defence (Jurisdiction) Q1-12 |
-| Affidavit, by application | substituted service Q1-6; setting aside a default judgment Q1-7; summary judgment Q1-8; service out Q1-9; freezing order Q1-10; stay for arbitration Q1-11; jurisdiction challenge without an arbitration clause (irregular service, non-disclosure, forum) Q1-12; extension of time (any other application) Q1-13 |
-| Written submissions | summary judgment Q1-23; stay for arbitration Q1-24; setting aside a default judgment Q1-25 |
+| Statement of claim | Q1-15 (confidentiality and employment), Q1-16 (loan), Q1-17 (goods sold and delivered), Q1-18 (security deposit), Q1-19 (fraudulent misrepresentation), Q1-20 (negligence); Q1-22's facts set out a sixth (price of services) |
+| Defence | Q1-21, Q1-22; Defence (Jurisdiction) Q1-12 |
+| Affidavit, by application | substituted service Q1-6; setting aside a default judgment Q1-7; summary judgment Q1-8; service out Q1-9; freezing order Q1-10; stay for arbitration Q1-11; jurisdiction challenge without an arbitration clause (irregular service, non-disclosure, forum) Q1-12, and the claimant's affidavit in reply Q1-13; extension of time (any other application) Q1-14 |
+| Written submissions | summary judgment Q1-24; stay for arbitration Q1-25; setting aside a default judgment Q1-26 |
 | Letter of demand | Q1-3, Q1-4 |
 | Letter of reply to opposing counsel | Q1-5 |
 | Written offer of amicable resolution (Order 5) | Q1-3 |
-| Counterclaim, defence to counterclaim, reply | Q1-21 (counterclaim), Q1-22 (reply and defence to counterclaim) |
+| Counterclaim, defence to counterclaim, reply | Q1-22 (counterclaim), Q1-23 (reply and defence to counterclaim) |
 | Advice to a client; research memo for a partner | Q1-1; Q1-2 |
 
 Every type is core: the 2026 Learning Plan and the Written Advocacy Study Notes mark nothing
@@ -59,11 +59,12 @@ PYP25 p8 ¶9.1).
 Model answers are this pack's own drafting. Only the 2024 sample has a SILE guide answer (SQ
 p119–121), and only the Worked Examples have SILE worked answers (WE). Where those exist, the
 notes say how this answer differs. A `TODO: verify` tag marks any point of law the sources do
-not settle; none is open (Q1-12's, on non-disclosure, was resolved from *Manharlal* [2014]
-SGHC 123, read on eLitigation 30 Nov 2026).
+not settle; none is open. Q1-12's, on non-disclosure, was resolved from *Manharlal* [2014]
+SGHC 123 (read 30 Nov 2026); Q1-13's, on the Court's discretion to keep an approval, from *The
+"Vasiliy Golovnin"* [2008] SGCA 39 at [84]–[110] (read 1 Dec 2026).
 
 **Practice Paper warning:** if you mean to sit a past paper unseen, don't read its Written
-Advocacy question first: 2025 is Q1-6 (in 1.III), 2023 is Q1-14 (in 1.IV) and the 2024 sample
+Advocacy question first: 2025 is Q1-6 (in 1.III), 2023 is Q1-15 (in 1.IV) and the 2024 sample
 is Q1-3 (in 1.II).
 
 Self-study only. Never use this file with a live quiz, the Mock Exam or another assessment
@@ -686,7 +687,7 @@ Marker's notes:
   have been cheated" is conjecture, not a fact the letter can assert (SN2 ¶22(d)).
 - **The order is the contract** (3 June, online form). Don't assert that the invoice terms bind
   PPPL unless the order form incorporated them (Cyril-WAN). ¶3 states the due date as a fact the
-  client gives; Q1-16 shows how to plead it once the form's terms are known.
+  client gives; Q1-17 shows how to plead it once the form's terms are known.
 - **The reminders in one dated sentence** (¶3), as SILE's worked letter does (WE Annex 2(1A)
   ¶4–5). Don't narrate each call or quote "still processing" (drp-w-1-4 [4]).
 - **No bank details are given in the facts**, so the demand says "to our client"; add them if
@@ -1138,7 +1139,7 @@ Marker's notes:
   14 days of learning (O 3 r 2(10)) and 17 days after the judgment. The shorter the delay, the
   less cogent the merits need be (*Mercurine* at [97]).
 - **Regular judgment.** Service at the registered office is not disputed, so the affidavit
-  doesn't attack it. That points the submissions at *Mercurine* at [60] (Q1-25).
+  doesn't attack it. That points the submissions at *Mercurine* at [60] (Q1-26).
 - **Clauses, not argument.** Depose to the clauses and the facts. Whether cl 8.3 excludes
   liability in negligence is for the submissions (Cyril-Aff ¶6; drp-w-1-10).
 - **Never invent facts:** whether KP approved the campaign under cl 6.2 is not in the
@@ -1292,7 +1293,7 @@ Marker's notes:
 - **Quote the admissions**, with dates and times (¶8–11). They are the answer to any defence.
 - **Meet the Bad Facts** (SN2 ¶24): "maybe by end August?" is met by "Of course, my friend" and
   "Ya" (¶6, ¶9); the misspelt name on the transfer record is explained (¶7).
-- **No law:** no *M2B* or *Ritzland*. They belong in the submissions (Q1-23). ¶4 is a belief on
+- **No law:** no *M2B* or *Ritzland*. They belong in the submissions (Q1-24). ¶4 is a belief on
   the conclusion, in SILE's own words (WE Annex 2(3) ¶4), and the facts follow it.
 - **No WP offer.** The O 5 offer of 30 September 2025 is not mentioned; only the open letter of
   demand is exhibited (drp-w-1-10).
@@ -1859,7 +1860,7 @@ Marker's notes:
   - her ¶6 (merits withheld to avoid submitting to jurisdiction) is kept, in SILE's words: it is
     SN4 Annex 3 ¶6 and O 6 r 7(6).
 - **Quote the clause in full** (¶8): the mandatory words "shall be referred to and finally
-  resolved by arbitration" answer DEF's "optional" point before it is made (Q1-24).
+  resolved by arbitration" answer DEF's "optional" point before it is made (Q1-25).
 - **No law** on stays in the affidavit (drp-w-1-16): *Tomolugen* and *Carona* go in the
   submissions.
 
@@ -2248,7 +2249,10 @@ Marker's notes:
       [2014] SGHC 123 at [78]–[79], [83], cited at SYL [42(e)]). A cannot answer that the
       Court would have granted approval anyway (at [91]); in *Manharlal* leave was set aside
       on this ground (at [92]). Mention of the documents in an exhibit alone is not enough:
-      the facts must be fairly stated in the affidavit (at [82]).
+      the facts must be fairly stated in the affidavit (at [82]). The Court keeps an
+      overriding discretion whether to set aside, applying proportionality (*The "Vasiliy
+      Golovnin"* [2008] SGCA 39 at [84], [108]–[110]; SYL p23 [150(b)]), so Z's case is
+      stronger the more obvious the omission was: A had the letter for a year (Aff ¶20).
   - *Should not exercise jurisdiction* (O 6 r 7(5)(b)): Singapore is "not the appropriate
     court". The 2026 course materials state no test for this beyond the words of O 8 r 1(1),
     O 6 r 12(4)(b) and SCPD 63(2)(b) ("Singapore is the forum conveniens"). So the Defence and
@@ -2287,7 +2291,300 @@ Marker's notes:
 
 *Cite: SQ p117–118 (2023-S Q1, rubric); O 6 r 6(2), (4), r 7(2), (4)–(6) ROC p70–72; O 6 r 12(4)(b) ROC p73–74; O 8 r 1(1) ROC p78; O 8 r 2(1), (6); O 9 r 7(2) ROC p85–86; O 15 r 25(1); SCPD 63(2)–(3); SCJA s 16(1)(a)(ii); Form 13 (Defence ¶2–4, certification); Form 31; SYL p6 [42(c)], [42(e)], p8 [54]; Beltran [2023] SGHC 340 at [51]–[54]; SN4 Annex 3 ¶6; drp-w-1-31, drp-w-1-16, drp-w-1-22, drp-w-1-9, drp-w-1-10; drp-w-0-18, drp-w-0-19, drp-w-0-24.*
 
-**Q1-13** · `1.III.9`, `1.III.1`, `1.III.2` · New (facts from SN4 ¶21 and Annex 2) · 36 minutes · `drp-w-1-17`, `drp-w-1-9`
+**Q1-13** · `1.III.8`, `1.III.1`, `1.III.2` · New (facts from SQ 2023-S Q1, Civil Litigation; follows Q1-12) · 36 minutes · `drp-w-1-31`, `drp-w-1-9`, `drp-w-1-10`
+
+*Sub-point 1.III.8, the claimant's side: the affidavit in reply resisting a jurisdiction
+challenge (O 9 r 7(2)(b)).*
+
+**Facts (SQ p117–118, 2023-S Q1, and Q1-12's facts; everything else added for this drill):**
+
+- Q1-12's facts apply. In short: A Pte Ltd (A) sued Z Pty Ltd (Z), an Australian company, in
+  HC/OC 512/2026 (issued 1 September 2026) for S$386,400 under three unpaid invoices for "AquaPure
+  500" water purifiers. The Court approved service out of Singapore by HC/ORC 4410/2026 (15
+  September 2026) on Mr Tan Wei Ming's 1st affidavit of 8 September 2026. The documents were left
+  at the front door of Z's Sydney office on 2 October 2026. Z filed a Defence (Jurisdiction) and,
+  on 4 December 2026, served its application HC/SUM 3105/2026 with Mr Liam Ortega's affidavit
+  (Q1-12's answer, exhibits LO-1 to LO-9).
+- A's solicitors are Cobalt Law LLC (10 Collyer Quay #15-01, Singapore 049315; partner Mr Daniel
+  Koh). At the case conference on 24 November 2026 the Court directed A to file and serve any
+  affidavit in reply within 14 days after Z's affidavit.
+- The Contract: Z emailed its purchase order PO-7781 to A's office at 21 Tuas Avenue 5,
+  Singapore 639342 on 10 March 2025. Mr Tan accepted it by an email sent from that office on 12
+  March 2025. Clause 6: Z pays each invoice in Singapore dollars into A's bank account in
+  Singapore within 30 days of the invoice. All 120 units were made and tested at A's Tuas
+  factory and shipped from Singapore; each has a pre-shipment test certificate. A's quality
+  control manager, Ms Siti Rahman, and A's records are in Singapore.
+- A invoiced the 120 units at S$4,830 each in four invoices: INV-061 (20 June 2025, 40 units,
+  S$193,200), INV-062 and INV-063 (both 27 June 2025, 20 units each, S$96,600 each) and INV-064
+  (30 June 2025, 40 units, S$193,200). The claim is for INV-061 to INV-063 only (80 units). Z's
+  letter of 5 September 2025 (LO-8) rejected 40 units by serial number, all under INV-064, and
+  said Z would withhold payment of all A's invoices until A replaced them. A has not sued on
+  INV-064 and reserves its rights. Z has never complained about the other 80 units, and has paid
+  nothing.
+- Mr Tan says he meant ¶9 of his 1st affidavit ("the goods were delivered and accepted without
+  complaint") to refer to the 80 units in the claim. He left out Z's letter, the HydroTest report
+  and A's reply because the 40 units were not in the claim. He now accepts he should have
+  disclosed them.
+- A's lawyers in New South Wales, Harbour & Finch, advised A by letter dated 9 December 2026
+  that NSW law provides for a document to be served on a company by leaving it at the company's
+  registered office. They do not dispute Bligh & Co's advice on front-door service. (For this
+  drill, take both pieces of advice as correct.)
+- On 11 December 2026 Mr Owen Hale, a process server engaged by Harbour & Finch, left the
+  Originating Claim, the Statement of Claim and HC/ORC 4410/2026 at
+  Z's registered office, c/o Pell Accountants, 2 Church Street, Parramatta NSW 2150. He swore an
+  affidavit of service on 14 December 2026.
+- A has told Cobalt Law it will bear Z's costs thrown away by the service of 2 October 2026.
+  Mr Tan will affirm in Singapore on 17 December 2026. His NRIC number is S7712345A.
+
+You are Mr Koh. Draft in full, for filing, Mr Tan's affidavit in reply in HC/SUM 3105/2026.
+
+**Answer.**
+
+*Plan: limbs.*
+
+| Limb or requirement, in full | Source | Met at |
+|---|---|---|
+| The Court must "direct the claimant to file and serve any affidavit in reply within 14 days thereafter, with no further affidavits to be filed without the Court's approval" | O 9 r 7(2)(b) ROC p86; SQ p118 (rubric, 2023-S Q1.6) | Aff ¶3; filed by 18 December 2026; every point answered now |
+| Approval to serve out if "the Court has the jurisdiction or is the appropriate court to hear the action" | O 8 r 1(1) ROC p78 | Aff ¶20 |
+| Information showing "(a) there is a good arguable case that there is sufficient nexus to Singapore; (b) Singapore is the forum conveniens; and (c) there is a serious question to be tried on the merits of the claim" | SCPD 63(2) (drp-w-0-18; SYL [42(c)]) | Aff ¶5–9, ¶18–19 |
+| Nexus factors: a contract "made in Singapore, or … made as a result of an essential step being taken in Singapore"; "by its terms, or by implication, governed by the law of Singapore"; "a breach committed in Singapore" | SCPD 63(3)(d)(i), (iii), (e); SQ p118 rubric (governing law "is a relevant factor") | Aff ¶5–6 |
+| With approval, service may be effected "(f) according to the manner provided by the law of that foreign country"; nothing "contrary to the laws of the foreign country" | O 8 r 2(1)(f), (6) (drp-w-0-19) | Aff ¶11–13 |
+| An originating claim to be served out of Singapore with the Court's approval is valid for service for 6 months beginning with the date of its issue (3 months for service in Singapore) | O 6 r 3(1)(a)–(b), current text in force from 1 Dec 2023 (drp-w-0-12) | Aff ¶12 |
+| On an application without notice "the applicant must disclose to the court all matters within his knowledge which might be material even if they are prejudicial to the applicant's claim"; an order obtained in breach is liable to be set aside even if the non-disclosure was innocent; the applicant cannot argue the Court would have decided the same way; the facts must be fairly stated in the affidavit, not left in exhibits; the Court keeps "an overriding discretion" whether to set aside, and "the nature and the reasons for the disclosure are crucial" | SYL [42(e)], p23 [150(b)]; *Manharlal* [2014] SGHC 123 at [78]–[79], [82]–[83], [91]–[92]; *The "Vasiliy Golovnin"* [2008] SGCA 39 at [84]–[87], [108]–[110] (drp-w-1-31) | Aff ¶15–17 |
+| The affidavit contains "only relevant facts"; facts not within the maker's knowledge give their source | O 15 r 25(1); Form 31 Notes 1–2 (drp-w-1-9, drp-w-1-10) | Aff ¶2, ¶11, ¶20 |
+
+**The affidavit in reply**
+
+```text
+HC/SUM 3105/2026                 Cl; Tan Wei Ming; 2nd; 17.12.2026
+
+IN THE GENERAL DIVISION OF THE HIGH COURT OF THE REPUBLIC OF SINGAPORE
+
+HC/OC 512/2026                             Between
+
+HC/SUM 3105/2026                 A PTE LTD (UEN 201912345K)
+                                                         ... Claimant
+                                           And
+
+                                 Z PTY LTD (ACN 123 456 789)
+                                                         ... Defendant
+
+                               AFFIDAVIT
+
+Name of maker:  Tan Wei Ming (NRIC No. S7712345A)
+Address:        21 Tuas Avenue 5, Singapore 639342 (office address)
+Occupation:     Director
+Description:    Director of the Claimant
+
+I, Tan Wei Ming, of the above address, affirm and say as follows:
+
+INTRODUCTION
+
+1.  I am a director of the Claimant, A Pte Ltd ("A"), and I am duly
+    authorised to make this affidavit on its behalf. I made A's affidavit
+    affirmed on 8 September 2026 in HC/SUM 2210/2026 (my "1st
+    Affidavit").
+
+2.  Insofar as the matters in this affidavit are within my knowledge, they
+    are true. Insofar as they are not within my knowledge, they are true to
+    the best of my information and belief, and I state the source.
+
+3.  I make this affidavit in reply to the affidavit of Mr Liam Ortega
+    affirmed on 4 December 2026 ("Mr Ortega's Affidavit") in support of
+    the application of the Defendant, Z Pty Ltd ("Z"), in HC/SUM
+    3105/2026, as directed by the Court at the case conference on 24
+    November 2026. I refer to the exhibits to Mr Ortega's Affidavit by
+    their marks (for example, "LO-2").
+
+4.  Where I do not respond to any paragraph of Mr Ortega's Affidavit, it
+    should not be taken that I admit it.
+
+THE CONTRACT AND A'S CLAIM
+
+5.  Z sent its purchase order PO-7781 by email to A's office in Singapore
+    on 10 March 2025. I accepted it by an email sent from A's office in
+    Singapore on 12 March 2025. These emails are at LO-2. Clause 14 of the
+    supply contract (the "Contract") provides that it is governed by
+    Singapore law.
+
+6.  Under clause 6 of the Contract, Z was to pay each of A's invoices in
+    Singapore dollars into A's bank account in Singapore within 30 days of
+    the invoice. Z has paid nothing.
+
+7.  A invoiced the 120 units at S$4,830 each, in four invoices:
+
+    (a) INV-061 dated 20 June 2025, for 40 units: S$193,200;
+    (b) INV-062 dated 27 June 2025, for 20 units: S$96,600;
+    (c) INV-063 dated 27 June 2025, for 20 units: S$96,600; and
+    (d) INV-064 dated 30 June 2025, for 40 units: S$193,200.
+
+    Copies of the four invoices are annexed and marked "TWM-1".
+
+8.  A's claim in HC/OC 512/2026 is for S$386,400 under INV-061, INV-062
+    and INV-063, for 80 units. Z's letter of 5 September 2025 (LO-8)
+    rejected 40 units, which it identified by serial number. All 40 were
+    invoiced under INV-064. A has not sued on INV-064 and reserves its
+    rights on it.
+
+9.  Z has not, in its letter of 5 September 2025 or since, complained
+    about any of the 80 units in A's claim. The HydroTest report (LO-7)
+    concerns only the 40 rejected units.
+
+SERVICE ON Z
+
+10. I do not dispute Ms Pike's account, at paragraph 11 of Mr Ortega's
+    Affidavit, of how the documents reached Z between 2 and 5 October
+    2026.
+
+11. A's lawyers in New South Wales, Harbour & Finch, have advised A by a
+    letter dated 9 December 2026 that the law of New South Wales provides
+    for a document to be served on a company by leaving it at the
+    company's registered office. I verily believe that advice to be true.
+    A copy of the letter is annexed and marked "TWM-2".
+
+12. The Originating Claim was issued on 1 September 2026 to be served out
+    of Singapore with the Court's approval, which HC/ORC 4410/2026 gave. A
+    copy of HC/ORC 4410/2026 is annexed and marked "TWM-3". The
+    Originating Claim remains valid for service until 28 February 2027.
+
+13. On 11 December 2026 Mr Owen Hale, a process server engaged by Harbour
+    & Finch, left the endorsed Originating Claim, the Statement of Claim
+    and HC/ORC 4410/2026 at Z's registered office, c/o Pell Accountants,
+    2 Church Street, Parramatta NSW 2150. A copy of Mr Hale's affidavit of
+    service sworn on 14 December 2026 is annexed and marked "TWM-4".
+
+14. A has instructed its solicitors to tell the Court at the hearing of
+    this application that A will bear Z's costs thrown away by the service
+    of 2 October 2026.
+
+MY 1ST AFFIDAVIT
+
+15. At paragraph 9 of my 1st Affidavit I said that "the goods were
+    delivered and accepted without complaint". I meant the 80 units for
+    which A claims. I accept that, as written, the sentence refers to all
+    120 units, and that it is not correct as to the 40 units that Z
+    rejected.
+
+16. I did not mention in my 1st Affidavit three documents, which I should
+    have put before the Court. I do so now:
+
+    (a) by its report dated 30 August 2025 (LO-7), HydroTest Pty Ltd found
+        that the filter cartridges of 40 units did not meet the
+        specification in clause 4 of the Contract;
+    (b) by its letter dated 5 September 2025 (LO-8), Z rejected those 40
+        units and said that it would withhold payment of all A's invoices
+        until A replaced them; and
+    (c) by its letter dated 19 September 2025 (LO-9), A disputed the
+        HydroTest report. A's position remains that the 40 units met the
+        specification.
+
+17. I left these documents out because the 40 units were not part of A's
+    claim. I did not then appreciate that Z's letter, which said that Z
+    would withhold payment of all A's invoices, should also have been
+    disclosed. I apologise to the Court for the omission.
+
+WHERE THE EVIDENCE IS
+
+18. All 120 units were made and tested at A's factory at 21 Tuas Avenue
+    5, Singapore, and shipped from Singapore. Each unit passed a
+    pre-shipment test, and the test certificates for the 80 units in A's
+    claim are annexed and marked "TWM-5".
+
+19. The persons who can give evidence of the Contract, the manufacture
+    and testing of the units, the invoices and Z's non-payment are in
+    Singapore: myself and A's quality control manager, Ms Siti Rahman.
+    A's records of these matters are kept in Singapore.
+
+CONCLUSION
+
+20. I have been advised and verily believe that, for the reasons in
+    paragraphs 5 to 19, the Court has jurisdiction over Z in these
+    proceedings and is the appropriate court to hear A's claim. I leave
+    the legal arguments to A's solicitors, and respectfully ask that the
+    Court dismiss HC/SUM 3105/2026 with costs.
+
+AFFIRMED by Tan Wei Ming         )
+at Singapore                     )
+this 17th day of December 2026   )        [Signature of Tan Wei Ming]
+
+Before me,
+
+A COMMISSIONER FOR OATHS
+```
+
+Marker's notes:
+
+- **One document, one chance.** The claimant's only filing in a jurisdiction challenge is the
+  affidavit in reply, within 14 days after the defendant's affidavit (here by 18 December 2026),
+  and no further affidavit may be filed without the Court's approval (O 9 r 7(2)(b); the 2023-S
+  rubric gives a mark for it). So answer every ground now, in the order of Z's affidavit:
+  service, the 1st Affidavit, where the evidence is.
+- **The top line counts affidavits by maker:** this is Mr Tan's 2nd ("Cl; Tan Wei Ming; 2nd"),
+  because his 8 September affidavit was his 1st. Refer to Z's exhibits by their marks rather than
+  exhibiting them again (¶3).
+- **Irregular service: cure it; don't argue it.** A has no answer to Bligh & Co's advice, so the
+  affidavit doesn't contest it (¶10). A serves again by a method in the Rules: under the existing
+  approval, "according to the manner provided by the law of that foreign country" (O 8 r 2(1)(f);
+  ¶11–13). Two checks before re-serving:
+  - **Validity.** An originating claim to be served out of Singapore with the Court's approval
+    is valid for service for 6 months from issue (O 6 r 3(1)(a), in force from 1 Dec 2023;
+    3 months for service in Singapore). Issued 1 September 2026, it is valid until 28 February
+    2027, so A can re-serve in December without an extension (¶12). Past the 6 months, A would
+    first apply to extend it (O 6 r 3(2)–(4)) and endorse the renewal before serving (O 6 r 3(5)).
+  - **Foreign law** comes in as the NSW lawyers' advice, on information and belief, with the
+    letter exhibited (¶11), as Z did with Bligh & Co.
+  - Offering Z's costs thrown away (¶14) is A's decision on instructions; it is deposed as a fact.
+  - **What re-service does, and doesn't.** It doesn't make the 2 October service good. It is a
+    fresh service in a manner the Rules prescribe (O 8 r 2(1)(f)), within the claim's validity,
+    so from 11 December Z is served "in the manner prescribed by Rules of Court" (SCJA
+    s 16(1)(a)(ii)). That is why A offers the costs thrown away by the first attempt (¶14). Z has
+    already filed its notice of intention and Defence (Jurisdiction), and neither is a submission
+    (O 6 r 6(4), r 7(6)); the Court deals with jurisdiction first (O 9 r 7(1)). The course
+    materials say nothing more on re-service, so argue no further than these rules.
+  - Re-service does not answer the non-disclosure ground. Service out depends on the approval
+    ("Where the Court's approval has been obtained", O 8 r 2(1)). If the approval is set aside,
+    service under it goes too.
+- **Non-disclosure: correct it in full, in the affidavit itself.** The duty is to disclose all
+  matters that "might be material even if they are prejudicial" (SYL [42(e)]). *Manharlal* (as
+  summarised in drp-w-1-31) closes three escape routes:
+  - innocence alone does not save the order (at [78]–[79]);
+  - A cannot say the Court would have granted approval anyway (at [91]);
+  - pointing to an exhibit is not enough, because the facts must be fairly stated in the
+    affidavit (at [82]).
+
+  So ¶15–17 set out each omitted document and what it says, including the fact against A (Z's
+  refusal to pay *all* invoices, which goes to "a serious question to be tried", SCPD 63(2)(c)).
+  They give the honest reason, with no argument and no "Z is wrong".
+  - **The Court keeps a discretion.** Material non-disclosure is a ground to set the order
+    aside, but "the courts always retain an overriding discretion whether or not to do so",
+    applying proportionality to weigh the omission against its impact (*The "Vasiliy Golovnin"*
+    [2008] SGCA 39 at [84], cited at SYL p23 [150(b)] for all applications without notice;
+    *Manharlal* at [79]). "The nature and the reasons for the disclosure are crucial": deliberate
+    suppression, unlike an innocent omission, needs a special case before the Court keeps the
+    order (*Vasiliy Golovnin* at [108]–[109]). An obvious omission made with time to check
+    counts against the applicant; a pardonable mistake in haste or in a complex case less so
+    (at [110]).
+  - **Materiality is objective and wide.** A fact is material if the judge should take it into
+    account, even if it would not have changed the decision (*Vasiliy Golovnin* at [85]–[87]).
+    So A should not argue that Z's letter was immaterial: its refusal to pay *all* invoices
+    plainly was. A's submission goes to the discretion: an innocent omission, about units not in
+    the claim (¶7–9), corrected in full at the first chance (¶15–17), with the other approval
+    requirements still met.
+  - **A fresh application for approval**, if this one is set aside, is not covered by the
+    course materials, and the answer doesn't need it: A asks the Court to keep the approval.
+- **Forum: facts only, as in Q1-12.** Depose the Singapore connections under the SCPD 63(3)
+  factors (contract made through a step in Singapore, Singapore law, payment due in Singapore:
+  ¶5–6), and where A's evidence is (¶18–19). No test for "the appropriate court" is stated in the
+  2026 course materials, so no case law is imported and **no written submissions are set** (see
+  Q1-12's notes).
+- **Facts, not argument** (O 15 r 25(1); drp-w-1-10). The only conclusion is the advised belief
+  at ¶20. "Not an admission" (¶4) is a common practice line, not a rule; keep it short.
+- Everything beyond SQ 2023-S Q1 and Q1-12's facts (the invoices, the re-service, the NSW advice,
+  names and dates) was added for this drill.
+
+*Cite: SQ p117–118 (2023-S Q1, rubric Q1.4–1.6); O 6 r 3(1)(a) (current text; drp-w-0-12); O 8 r 1(1)–(2) ROC p78–79; O 8 r 2(1)(f), (6); O 9 r 7(2)(b) ROC p86; O 15 r 25(1); SCPD 63(2)–(3); Form 31; SYL p6 [42(c)], [42(e)]; Manharlal [2014] SGHC 123 at [78]–[79], [82]–[83], [91]–[92]; The "Vasiliy Golovnin" [2008] SGCA 39 at [84]–[87], [108]–[110] (SYL p23 [150(b)]; read on eLitigation 1 Dec 2026); SCJA s 16(1)(a)(ii); O 6 r 6(4), r 7(6); O 9 r 7(1); drp-w-1-31, drp-w-1-9, drp-w-1-10; drp-w-0-18, drp-w-0-19.*
+
+**Q1-14** · `1.III.9`, `1.III.1`, `1.III.2` · New (facts from SN4 ¶21 and Annex 2) · 36 minutes · `drp-w-1-17`, `drp-w-1-9`
 
 *Sub-point 1.III.9: affidavit for any other application (extension of time).*
 
@@ -2459,7 +2756,7 @@ Marker's notes:
 
 ### 1.IV Pleadings
 
-**Q1-14** · `1.IV.1`, `1.IV.2`, `1.IV.3`, `1.IV.4`, `1.I.1` · PYP 2023 Q5 · 30 marks · `drp-w-1-18`, `drp-w-1-19`, `drp-w-1-20`, `drp-w-1-21`, `drp-w-1-1`
+**Q1-15** · `1.IV.1`, `1.IV.2`, `1.IV.3`, `1.IV.4`, `1.I.1` · PYP 2023 Q5 · 30 marks · `drp-w-1-18`, `drp-w-1-19`, `drp-w-1-20`, `drp-w-1-21`, `drp-w-1-1`
 
 *Sub-point 1.IV.1: statement of claim (Form 9). (pyp-2023's Written Advocacy question: skip if sitting it unseen.)*
 
@@ -2656,7 +2953,7 @@ Marker's notes:
 
 *Cite: PYP23 p6–13; Form9 ¶1–5; O 5 r 2(3) ROC p67; O 6 r 5 ROC p70; CLA p23 (s 12(1)); I-Admin [2020] SGCA 32 at [61]; WE [11]; drp-w-1-1, drp-w-1-18 to drp-w-1-21.*
 
-**Q1-15** · `1.IV.1`, `1.IV.3`, `1.IV.4` · WE ¶10–11 (SILE worked example) · 36 minutes · `drp-w-1-18`, `drp-w-1-20`, `drp-w-1-21`
+**Q1-16** · `1.IV.1`, `1.IV.3`, `1.IV.4` · WE ¶10–11 (SILE worked example) · 36 minutes · `drp-w-1-18`, `drp-w-1-20`, `drp-w-1-21`
 
 *Sub-point 1.IV.1: statement of claim (loan).*
 
@@ -2758,7 +3055,7 @@ Marker's notes:
 
 *Cite: WE [2]–[11]; Form9 ¶1–6; O 5 r 2(3) ROC p67; CLA p23 (s 12(1)); drp-w-1-18, drp-w-1-20, drp-w-1-21.*
 
-**Q1-16** · `1.IV.1`, `1.IV.3`, `1.IV.4` · New (facts from SN3 ¶12–15) · 36 minutes · `drp-w-1-18`, `drp-w-1-20`, `drp-w-1-21`
+**Q1-17** · `1.IV.1`, `1.IV.3`, `1.IV.4` · New (facts from SN3 ¶12–15) · 36 minutes · `drp-w-1-18`, `drp-w-1-20`, `drp-w-1-21`
 
 *Sub-point 1.IV.4: statement of claim for the price of goods sold and delivered.*
 
@@ -2868,7 +3165,7 @@ Marker's notes:
 
 *Cite: SN3 ¶12–15, Annexes A1–A2; Form9 ¶1–6; CLA p23 (s 12(1)); Cyril-WAN ("Letter of demand"); drp-w-1-18, drp-w-1-20, drp-w-1-21; drp-w-0-1.*
 
-**Q1-17** · `1.IV.1`, `1.IV.3`, `1.IV.4` · New (2024 facts) · 36 minutes · `drp-w-1-18`, `drp-w-1-20`, `drp-w-1-21`
+**Q1-18** · `1.IV.1`, `1.IV.3`, `1.IV.4` · New (2024 facts) · 36 minutes · `drp-w-1-18`, `drp-w-1-20`, `drp-w-1-21`
 
 *Sub-point 1.IV.4: statement of claim for the return of a security deposit.*
 
@@ -2989,7 +3286,7 @@ Marker's notes:
 
 *Cite: SQ p49–55, p119–120; Form9 ¶1–6; CLA p23 (s 12(1)); drp-w-1-18, drp-w-1-20, drp-w-1-21; drp-w-0-1, drp-w-0-72.*
 
-**Q1-18** · `1.IV.4`, `1.IV.1`, `1.IV.2`, `1.IV.3` · New (facts from PYP 2025 Q2, Civil Litigation) · 36 minutes · `drp-w-1-21`, `drp-w-1-19`, `drp-w-1-18`
+**Q1-19** · `1.IV.4`, `1.IV.1`, `1.IV.2`, `1.IV.3` · New (facts from PYP 2025 Q2, Civil Litigation) · 36 minutes · `drp-w-1-21`, `drp-w-1-19`, `drp-w-1-18`
 
 *Sub-point 1.IV.4: statement of claim for fraudulent misrepresentation.*
 
@@ -3141,7 +3438,7 @@ Marker's notes:
 
 *Cite: PYP25 p3; Form9 ¶1–6; Panatron [2001] SGCA 49 at [14]; PCR r 9(2)(h) (SN3 ¶7); O 9 r 14(6) (drp-w-0-37); CLA p23 (s 12(1)); drp-w-1-18 to drp-w-1-21; drp-w-0-1.*
 
-**Q1-19** · `1.IV.4`, `1.IV.1`, `1.IV.3` · New (facts from SN3 ¶16–22) · 36 minutes · `drp-w-1-21`, `drp-w-1-18`, `drp-w-1-20`
+**Q1-20** · `1.IV.4`, `1.IV.1`, `1.IV.3` · New (facts from SN3 ¶16–22) · 36 minutes · `drp-w-1-21`, `drp-w-1-18`, `drp-w-1-20`
 
 *Sub-point 1.IV.4: statement of claim in negligence.*
 
@@ -3287,7 +3584,7 @@ Marker's notes:
 
 *Cite: SN3 ¶16–22; Form9 ¶1–6; Spandeck [2007] SGCA 37 at [115]; PCR r 9(2)(h) (SN3 ¶7); CLA p23 (s 12(1)); drp-w-1-18, drp-w-1-20, drp-w-1-21.*
 
-**Q1-20** · `1.IV.5`, `1.IV.2` · SN4 ¶21–22, Annexes 1–2 (course exercise) · 36 minutes · `drp-w-1-22`, `drp-w-1-19`
+**Q1-21** · `1.IV.5`, `1.IV.2` · SN4 ¶21–22, Annexes 1–2 (course exercise) · 36 minutes · `drp-w-1-22`, `drp-w-1-19`
 
 *Sub-point 1.IV.5: Defence (Form 13, current format).*
 
@@ -3512,7 +3809,7 @@ Marker's notes:
   ceiling, not an admission that anything is due.
 - **DEF (9)–(10) pleads the payment condition generally** ("those conditions have not been
   met"), because that is the instruction. Before filing, confirm the completion and payment
-  status of each project with Mr On before he flies on 22 September (Annex 2 ¶17); Q1-13 is the
+  status of each project with Mr On before he flies on 22 September (Annex 2 ¶17); Q1-14 is the
   extension-of-time affidavit if that can't be done in time.
 - **The police report:** not in any pleading or letter. A threat of criminal proceedings over a
   civil claim is improper (PCR r 8(5)). Advise him separately.
@@ -3521,7 +3818,7 @@ Marker's notes:
 
 *Cite: SN4 ¶21–22, Annexes 1–2; Form13 (current, 14 Jul 2026: General Points 1–3, Defence ¶1–8, certification); O 6 r 7 ROC p71; PCR r 8(5); drp-w-1-19, drp-w-1-22.*
 
-**Q1-21** · `1.IV.5`, `1.IV.6`, `1.IV.2` · New (facts from PYP 2025 Q3, Civil Litigation) · 36 minutes · `drp-w-1-22`, `drp-w-1-23`, `drp-w-1-19`
+**Q1-22** · `1.IV.5`, `1.IV.6`, `1.IV.2` · New (facts from PYP 2025 Q3, Civil Litigation) · 36 minutes · `drp-w-1-22`, `drp-w-1-23`, `drp-w-1-19`
 
 *Sub-point 1.IV.6: Defence and Counterclaim.*
 
@@ -3713,7 +4010,7 @@ Marker's notes:
 
 - **One document, two parts:** the counterclaim is filed and served with the defence (O 6
   r 8(1)), headed "DEFENCE AND COUNTERCLAIM", in Form 13 (r 8(2)). The claimant must answer it
-  in a defence to counterclaim within 14 days (O 6 r 9(1)): Q1-22.
+  in a defence to counterclaim within 14 days (O 6 r 9(1)): Q1-23.
 - **DEF (3) is where the case is won or lost.** Clause 2.1 is pleaded specifically (Form 13
   General Point 1), and the pitch deck is pleaded as factual matrix the way SCPD 61(2) demands:
   the fact, how both parties knew it, and its effect on the meaning of "A-list".
@@ -3733,13 +4030,13 @@ Marker's notes:
 
 *Cite: PYP25 p3–4; O 6 rr 8–9 ROC p72; Form13 (current, 14 Jul 2026: General Points 1–3, Defence ¶1–8, (a) Counterclaim); SCPD 61(2); Sembcorp Marine [2013] 4 SLR 193 at [73]; CLA p23 (s 12(1)); drp-w-1-19, drp-w-1-21, drp-w-1-22, drp-w-1-23; drp-w-0-25.*
 
-**Q1-22** · `1.IV.6` · New (facts from PYP 2025 Q3, Civil Litigation) · 36 minutes · `drp-w-1-23`, `drp-w-1-22`
+**Q1-23** · `1.IV.6` · New (facts from PYP 2025 Q3, Civil Litigation) · 36 minutes · `drp-w-1-23`, `drp-w-1-22`
 
 *Sub-point 1.IV.6: Reply and Defence to Counterclaim.*
 
-**Facts (as Q1-21; particulars added for this drill):**
+**Facts (as Q1-22; particulars added for this drill):**
 
-- You act for P in HC/OC 750/2025. M's Defence and Counterclaim (Q1-21's answer) was served on
+- You act for P in HC/OC 750/2025. M's Defence and Counterclaim (Q1-22's answer) was served on
   7 April 2025.
 - P's instructions, from Mr Kevin Ong:
   - The pitch deck slide headed "Our A-list influencers" said "more than 500,000 followers
@@ -3922,7 +4219,7 @@ Marker's notes:
 
 ### 1.V Written submissions
 
-**Q1-23** · `1.V.1`, `1.V.2`, `1.V.3` · WE ¶15–19 (SILE worked example) · 36 minutes · `drp-w-1-24`, `drp-w-1-25`, `drp-w-1-26`
+**Q1-24** · `1.V.1`, `1.V.2`, `1.V.3` · WE ¶15–19 (SILE worked example) · 36 minutes · `drp-w-1-24`, `drp-w-1-25`, `drp-w-1-26`
 
 *Sub-points 1.V.1 and 1.V.3: written submissions for summary judgment.*
 
@@ -4091,7 +4388,7 @@ Marker's notes:
 - **Pinpoint every fact** to the affidavit paragraph and exhibit. Nothing is argued that no
   affidavit proves (PCR r 9(2)(b)).
 - **Opening** (SN4 ¶18): this is the "plain and clear" style, what was proved and what is
-  sought. A "start strong" opening leads with the wrong done instead (Q1-24). Either is
+  sought. A "start strong" opening leads with the wrong done instead (Q1-25). Either is
   acceptable; avoid flowery language (SN4 ¶19).
 - **Deal with the other side's best point** (drp-w-1-25): ¶11 meets "maybe by end August?" and
   ¶12 the misspelt name, before the Defendant raises them.
@@ -4105,7 +4402,7 @@ Marker's notes:
 
 *Cite: WE [3] ¶15–19, [17]–[22]; O 9 r 17 ROC p92–94; Horizon Capital [2023] SGHC 164 at [58]–[59]; Ritzland [2014] SGHC 62 at [43]–[45]; M2B [2015] 1 SLR 325 at [19]; Progress ABMS [2024] SGHC 20 at [7]–[8]; CLA p23 (s 12(1)); SN4 ¶13–19; drp-w-1-24, drp-w-1-25, drp-w-1-26.*
 
-**Q1-24** · `1.V.1`, `1.V.2`, `1.V.4`, `1.I.3` · SN4 ¶23–25 (course exercise) · 36 minutes · `drp-w-1-24`, `drp-w-1-25`, `drp-w-1-27`, `drp-w-1-3`
+**Q1-25** · `1.V.1`, `1.V.2`, `1.V.4`, `1.I.3` · SN4 ¶23–25 (course exercise) · 36 minutes · `drp-w-1-24`, `drp-w-1-25`, `drp-w-1-27`, `drp-w-1-3`
 
 *Sub-point 1.V.4: written submissions for a stay for arbitration.*
 
@@ -4292,7 +4589,7 @@ Marker's notes:
   (iii) → limb (c).
 - **"Start strong" opening** (SN4 ¶18): the wrong done (DEF wants out of its bargain) and the
   consequence (a stay must follow). The "plain" alternative states the application and the
-  order sought (Q1-23).
+  order sought (Q1-24).
 - **Expose the fallacies without naming them or attacking DEF** (SN5 ¶2; drp-w-1-3): DEF's
   confidence in the courts is a red herring (SN5 ¶23–24); "it was forced on us" is answered by
   asking which s 6(2) ground it proves. Courteous throughout (PCR r 7(2)).
@@ -4308,7 +4605,7 @@ Marker's notes:
 
 *Cite: SN4 ¶18–19, ¶23–25, Annex 3; IAA ss 5(2)(a), 6(1)–(2) and Tomolugen [2015] SGCA 57 at [27], [63]–[64] (via drp-w-1-27); Carona [2008] SGCA 34 at [55]; O 6 r 7(4)–(6) ROC p71–72; SN5 ¶2, ¶23–24; PCR r 7(2), r 9(2)(b), (f); drp-w-1-3, drp-w-1-24, drp-w-1-25, drp-w-1-27.*
 
-**Q1-25** · `1.V.1`, `1.V.2`, `1.V.5` · New (SN3 facts) · 36 minutes · `drp-w-1-24`, `drp-w-1-28`
+**Q1-26** · `1.V.1`, `1.V.2`, `1.V.5` · New (SN3 facts) · 36 minutes · `drp-w-1-24`, `drp-w-1-28`
 
 *Sub-point 1.V.5: written submissions to set aside a default judgment.*
 
@@ -4503,26 +4800,27 @@ hypothetical, set for the real exam slot: **36 minutes**.
    table.
 6. Log every missed point in `weak-spots.md` under its Key.
 
-Order: Drills 1–3 are the 3 document types already examined. Drills 4–12 cover the types never
+Order: Drills 1–3 are the 3 document types already examined. Drills 4–13 cover the types never
 yet set (a Defence, submissions, other affidavits, a counterclaim, an opinion, a jurisdiction
-challenge), which are
+challenge from both sides), which are
 likely candidates. Sit at least one Defence (Drill 5 or 9) and one set of submissions (Drill 6
 or 10) before 1 December.
 
 | Drill | Document | Question | Time | Keys |
 |---|---|---|---|---|
 | 1 | Letter of demand + Order 5 offer (pyp-2024) | Q1-3 | 36 min | 1.II.1–1.II.3, 1.II.5 |
-| 2 | Statement of claim: confidentiality (pyp-2023) | Q1-14 | 36 min | 1.I.1, 1.IV.1–1.IV.4 |
+| 2 | Statement of claim: confidentiality (pyp-2023) | Q1-15 | 36 min | 1.I.1, 1.IV.1–1.IV.4 |
 | 3 | Affidavit: substituted service (pyp-2025) | Q1-6 | 36 min | 1.III.1–1.III.3 |
 | 4 | Affidavit: setting aside a default judgment | Q1-7 | 36 min | 1.III.1, 1.III.2, 1.III.4 |
-| 5 | Defence (current Form 13) | Q1-20 | 36 min | 1.IV.2, 1.IV.5 |
-| 6 | Written submissions: stay for arbitration | Q1-24 | 36 min | 1.V.1, 1.V.2, 1.V.4 |
+| 5 | Defence (current Form 13) | Q1-21 | 36 min | 1.IV.2, 1.IV.5 |
+| 6 | Written submissions: stay for arbitration | Q1-25 | 36 min | 1.V.1, 1.V.2, 1.V.4 |
 | 7 | Affidavit: summary judgment | Q1-8 | 36 min | 1.III.1, 1.III.2, 1.III.5 |
 | 8 | Letter of reply to opposing counsel | Q1-5 | 36 min | 1.II.4, 1.I.3 |
-| 9 | Defence and Counterclaim | Q1-21 | 36 min | 1.IV.5, 1.IV.6 |
-| 10 | Written submissions: summary judgment | Q1-23 | 36 min | 1.V.1–1.V.3 |
+| 9 | Defence and Counterclaim | Q1-22 | 36 min | 1.IV.5, 1.IV.6 |
+| 10 | Written submissions: summary judgment | Q1-24 | 36 min | 1.V.1–1.V.3 |
 | 11 | Advice letter to a client | Q1-1 | 36 min | 1.I.2, 1.I.4 |
 | 12 | Defence (Jurisdiction) + affidavit: jurisdiction challenge without an arbitration clause | Q1-12 | 36 min | 1.III.1, 1.III.2, 1.III.8, 1.IV.5 |
+| 13 | Affidavit in reply: the claimant resisting that challenge | Q1-13 | 36 min | 1.III.1, 1.III.2, 1.III.8 |
 
 **Spares** (36 minutes each, to re-drill a weak Key):
 
@@ -4533,14 +4831,14 @@ or 10) before 1 December.
 | Q1-9 | affidavit: approval to serve out |
 | Q1-10 | affidavit: freezing order |
 | Q1-11 | affidavit: stay for arbitration |
-| Q1-13 | affidavit: extension of time |
-| Q1-15 | statement of claim: loan |
-| Q1-16 | statement of claim: goods sold and delivered |
-| Q1-17 | statement of claim: security deposit |
-| Q1-18 | statement of claim: fraudulent misrepresentation |
-| Q1-19 | statement of claim: negligence |
-| Q1-22 | reply and defence to counterclaim |
-| Q1-25 | written submissions: setting aside a default judgment |
+| Q1-14 | affidavit: extension of time |
+| Q1-16 | statement of claim: loan |
+| Q1-17 | statement of claim: goods sold and delivered |
+| Q1-18 | statement of claim: security deposit |
+| Q1-19 | statement of claim: fraudulent misrepresentation |
+| Q1-20 | statement of claim: negligence |
+| Q1-23 | reply and defence to counterclaim |
+| Q1-26 | written submissions: setting aside a default judgment |
 
 ### Drill 1 — Letter of demand and Order 5 offer (36 min) — pyp-2024
 
@@ -4567,7 +4865,7 @@ Q1-3. Split: 4 min reading; 4 min plan; 20 min letter of demand; 6 min offer; 2 
 
 ### Drill 2 — Statement of Claim (36 min) — pyp-2023
 
-Q1-14. Split: 4 min reading; 6 min map; 22 min SOC; 4 min check.
+Q1-15. Split: 4 min reading; 6 min map; 22 min SOC; 4 min check.
 
 **Marking points:**
 
@@ -4635,7 +4933,7 @@ Q1-7. **Marking points:**
 
 ### Drill 5 — Defence (36 min)
 
-Q1-20. **Marking points:**
+Q1-21. **Marking points:**
 
 - [ ] Heading and "DEFENCE"; current Form 13 layout: SOC (n) reproduced in a box, answered as
   DEF (n), grouping allowed.
@@ -4654,7 +4952,7 @@ Q1-20. **Marking points:**
 
 ### Drill 6 — Submissions on a stay for arbitration (36 min)
 
-Q1-24. **Marking points:**
+Q1-25. **Marking points:**
 
 - [ ] Cover heading; introduction (start strong or plain) with the orders sought.
 - [ ] Background with pinpoint cites to How Aff.
@@ -4705,7 +5003,7 @@ Q1-5. **Marking points:**
 
 ### Drill 9 — Defence and Counterclaim (36 min)
 
-Q1-21. **Marking points:**
+Q1-22. **Marking points:**
 
 - [ ] Heading; "DEFENCE AND COUNTERCLAIM"; one document (O 6 r 8(1)–(2)).
 - [ ] SOC (n) reproduced, answered as DEF (n); ¶1–2 admitted.
@@ -4722,7 +5020,7 @@ Q1-21. **Marking points:**
 
 ### Drill 10 — Submissions on summary judgment (36 min)
 
-Q1-23. **Marking points:**
+Q1-24. **Marking points:**
 
 - [ ] Cover heading; introduction with the case theory and the orders (sum; 5.33% under CLA
   s 12 from 1 September 2025; costs).
@@ -4780,6 +5078,29 @@ affidavit. **Marking points:**
 - [ ] Affidavit: "not correct" plus the facts, not "A misled the Court"; the belief on the
   conclusion only; legal argument left to the solicitors.
 
+### Drill 13 — Jurisdiction challenge, the claimant's side: affidavit in reply (36 min)
+
+Q1-13 (sit Drill 12 first, or read Q1-12's answer: this replies to it). **Marking points:**
+
+- [ ] Form 31 top-right line as the maker's 2nd affidavit ("Cl; Tan Wei Ming; 2nd"); heading
+  with both case numbers; maker block; jurat at Singapore.
+- [ ] Purpose: in reply to Mr Ortega's affidavit, as directed (O 9 r 7(2)(b)); filed within 14
+  days (by 18 December 2026); Z's exhibits referred to by their marks, not exhibited again.
+- [ ] Every ground answered now (no further affidavits without approval), in Z's order.
+- [ ] The contract and the claim: acceptance sent from Singapore; Singapore law; payment in
+  Singapore; the four invoices; the claim is for the 80 units only (INV-061 to INV-063); the 40
+  rejected units are all under INV-064, which is not sued on.
+- [ ] Service: Ms Pike's account not disputed; NSW advice on information and belief, with the
+  letter exhibited; the claim still valid for service (6 months for service out, O 6 r 3(1)(a));
+  re-served at the registered office (O 8 r 2(1)(f)); affidavit of service
+  exhibited; costs thrown away offered.
+- [ ] Non-disclosure: ¶9 corrected, not defended; each omitted document stated in the affidavit
+  itself with what it says, including Z's refusal to pay all invoices; the reason given;
+  apology; no argument on materiality.
+- [ ] Where the evidence is: manufacture, testing and records in Singapore; witnesses named.
+- [ ] Conclusion: advised belief only; legal argument left to the solicitors; asks that the
+  application be dismissed with costs.
+
 ## Coverage check
 
 Every Sub-point in `coverage.md` and the questions that test it, by their tag lines.
@@ -4791,32 +5112,32 @@ stay in the drp-w-1-3 table in the Reference Pack.
 
 | Key | Sub-point | Questions |
 |---|---|---|
-| 1.I.1 | Reading the drafting task; limb-to-fact map | Q1-3, Q1-6, Q1-14 (and the Plan of every answer) |
+| 1.I.1 | Reading the drafting task; limb-to-fact map | Q1-3, Q1-6, Q1-15 (and the Plan of every answer) |
 | 1.I.2 | Principles of good and legal writing; usage | Q1-1 |
-| 1.I.3 | Logic and reasoning: fallacies | Q1-5, Q1-24 |
+| 1.I.3 | Logic and reasoning: fallacies | Q1-5, Q1-25 |
 | 1.I.4 | Opinion or advice to a client; research memo | Q1-1, Q1-2 |
 | 1.II.1 | Letter of demand | Q1-3, Q1-4 |
 | 1.II.2 | What a letter may not demand or threaten | Q1-3, Q1-4 |
 | 1.II.3 | Order 5 offer of amicable resolution | Q1-3 |
 | 1.II.4 | Reply to opposing counsel | Q1-5 |
 | 1.II.5 | Stock clauses for letters | Q1-3, Q1-4 |
-| 1.III.1 | Affidavit form | Q1-6 to Q1-13 |
-| 1.III.2 | Affidavit content | Q1-6 to Q1-13 |
+| 1.III.1 | Affidavit form | Q1-6 to Q1-14 |
+| 1.III.2 | Affidavit content | Q1-6 to Q1-14 |
 | 1.III.3 | Substituted service affidavit | Q1-6 |
 | 1.III.4 | Setting-aside affidavit | Q1-7 |
 | 1.III.5 | Summary judgment affidavit | Q1-8 |
 | 1.III.6 | Serve-out affidavit | Q1-9 |
 | 1.III.7 | Injunction / freezing order affidavit | Q1-10 |
-| 1.III.8 | Jurisdiction challenge or stay for arbitration affidavit | Q1-11 (arbitration), Q1-12 (irregular service, non-disclosure, forum) |
-| 1.III.9 | Any other application (extension of time) | Q1-13 |
-| 1.IV.1 | Statement of claim structure | Q1-14 to Q1-19 |
-| 1.IV.2 | Material facts, not evidence | Q1-14, Q1-18, Q1-20, Q1-21 |
-| 1.IV.3 | The prayer | Q1-14 to Q1-19 |
-| 1.IV.4 | Particulars by type of claim | Q1-14 to Q1-19 |
-| 1.IV.5 | Defence (Form 13) | Q1-12 (Defence (Jurisdiction)), Q1-20, Q1-21 |
-| 1.IV.6 | Counterclaim, defence to counterclaim, reply | Q1-21, Q1-22 |
-| 1.V.1 | Written submissions structure | Q1-23, Q1-24, Q1-25 |
-| 1.V.2 | Persuasion and ethics | Q1-23, Q1-24, Q1-25 |
-| 1.V.3 | Summary judgment law frame | Q1-2, Q1-23 |
-| 1.V.4 | Stay for arbitration law frame | Q1-24 |
-| 1.V.5 | Setting aside a default judgment law frame | Q1-25 |
+| 1.III.8 | Jurisdiction challenge or stay for arbitration affidavit | Q1-11 (arbitration), Q1-12 (irregular service, non-disclosure, forum), Q1-13 (the claimant's reply) |
+| 1.III.9 | Any other application (extension of time) | Q1-14 |
+| 1.IV.1 | Statement of claim structure | Q1-15 to Q1-20 |
+| 1.IV.2 | Material facts, not evidence | Q1-15, Q1-19, Q1-21, Q1-22 |
+| 1.IV.3 | The prayer | Q1-15 to Q1-20 |
+| 1.IV.4 | Particulars by type of claim | Q1-15 to Q1-20 |
+| 1.IV.5 | Defence (Form 13) | Q1-12 (Defence (Jurisdiction)), Q1-21, Q1-22 |
+| 1.IV.6 | Counterclaim, defence to counterclaim, reply | Q1-22, Q1-23 |
+| 1.V.1 | Written submissions structure | Q1-24, Q1-25, Q1-26 |
+| 1.V.2 | Persuasion and ethics | Q1-24, Q1-25, Q1-26 |
+| 1.V.3 | Summary judgment law frame | Q1-2, Q1-24 |
+| 1.V.4 | Stay for arbitration law frame | Q1-25 |
+| 1.V.5 | Setting aside a default judgment law frame | Q1-26 |

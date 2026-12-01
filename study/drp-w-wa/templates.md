@@ -15,7 +15,7 @@ then:
 | opinion; advice to the client; research memorandum for the partner | [1-30](#drp-w-1-30) |
 | statement of claim; plead the claim | 1.IV: Cheatsheet, then [1-18](#drp-w-1-18) |
 | defence; defence and counterclaim; reply | [1-22](#drp-w-1-22), [1-23](#drp-w-1-23) |
-| challenge jurisdiction; Defence (Jurisdiction); set aside service or approval to serve out | [1-31](#drp-w-1-31) (no arbitration clause); [1-16](#drp-w-1-16), [1-27](#drp-w-1-27) (arbitration) |
+| challenge jurisdiction, or resist a challenge (claimant's affidavit in reply); Defence (Jurisdiction); set aside service or approval to serve out | [1-31](#drp-w-1-31) (no arbitration clause); [1-16](#drp-w-1-16), [1-27](#drp-w-1-27) (arbitration) |
 | written submissions; skeletal arguments | 1.V: Cheatsheet, then [1-24](#drp-w-1-24) |
 
 **How to use a Template.** Each document has a **skeleton** in a grey box: retype it in
@@ -638,7 +638,7 @@ cc. client
   - Approval to serve out of Singapore (defendant abroad) → [1-14](#drp-w-1-14)
   - Injunction or freezing order, often without notice (assets moving, urgency) → [1-15](#drp-w-1-15)
   - Stay for arbitration (arbitration clause) → [1-16](#drp-w-1-16)
-  - Jurisdiction challenge without an arbitration clause (irregular service out, non-disclosure on the approval, Singapore not the appropriate court): Defence (Jurisdiction) and affidavit → [1-31](#drp-w-1-31)
+  - Jurisdiction challenge without an arbitration clause (irregular service out, non-disclosure on the approval, Singapore not the appropriate court): Defence (Jurisdiction) and affidavit; the claimant's affidavit in reply → [1-31](#drp-w-1-31)
   - Anything else (extension of time, amendment, security for costs …): build the checklist from the rule → [1-17](#drp-w-1-17)
 
 ### drp-w-1-9 — Affidavit: skeleton and form (Form 31; O 15 r 19; SCPD 78; StCPD 60)
@@ -955,18 +955,19 @@ worded Defence (Jurisdiction) and the affidavit skeleton in 1-31.
 *Source note: SN4 ¶23–24 (exercise: stay under O 9 r 7(2) with an arbitration clause; Annex 3 supporting affidavit); O 9 r 7(2) ROC p85–86 (drp-w-0-30); O 6 r 7(4) (drp-w-0-24). The stay requirements behind each row are in 1-27 (Tomolugen [2015] SGCA 57 at [63]; Carona [2008] SGCA 34 at [55]).*
 
 ### drp-w-1-31 — Jurisdiction challenge without an arbitration clause: Defence (Jurisdiction) and affidavit (O 6 r 7(4)–(6); O 9 r 7(2))
-*Keywords: jurisdiction challenge, Defence (Jurisdiction), no jurisdiction, should not exercise jurisdiction, not the appropriate court, forum conveniens, irregular service, service out, set aside service, set aside approval, set aside order of court, full and frank disclosure, non-disclosure, Manharlal, CZD v CZE, O 6 r 7(5), O 8 r 1, O 8 r 2, SCPD 63(2), SCJA s 16(1)(a)(ii), Beltran, foreign law, front door, merits withheld*
+*Keywords: jurisdiction challenge, Defence (Jurisdiction), affidavit in reply, resist jurisdiction challenge, re-serve, re-service, renewal, validity of originating claim, O 6 r 3, O 9 r 7(2)(b), correct an affidavit, no jurisdiction, should not exercise jurisdiction, not the appropriate court, forum conveniens, irregular service, service out, set aside service, set aside approval, set aside order of court, full and frank disclosure, non-disclosure, Manharlal, CZD v CZE, O 6 r 7(5), O 8 r 1, O 8 r 2, SCPD 63(2), SCJA s 16(1)(a)(ii), Beltran, foreign law, front door, merits withheld*
 
 **Use it when** the defendant (usually served abroad) objects to the forum and there is no
-arbitration clause: for a stay for arbitration, use 1-16 and 1-27. The model answer is Q1-12
-(2023-S sample facts).
+arbitration clause: for a stay for arbitration, use 1-16 and 1-27. The model answers are Q1-12
+(the defendant's Defence (Jurisdiction) and affidavit, 2023-S sample facts) and Q1-13 (the
+claimant's affidavit in reply).
 
 **The grounds, and what the 2026 course materials give you for each:**
 
 | Ground (O 6 r 7(5)) | Basis | Course-material rule |
 |---|---|---|
 | (a) No jurisdiction: irregular service out | Not served "in the circumstances authorised by and in the manner prescribed by Rules of Court" | SCJA s 16(1)(a)(ii); O 8 r 2(1), (6) (drp-w-0-19); front-door service is proper only if contractually agreed or provided by the foreign law (SQ p117 rubric) |
-| (a) No jurisdiction: approval to serve out obtained without full and frank disclosure | The approval is the "circumstances authorised"; ask for it to be set aside | O 8 r 1(1)–(2); SCPD 63(2); SYL [42(e)] (*Manharlal* at [78]–[84]; *CZD v CZE* at [46]: disclose "all matters within his knowledge which might be material even if they are prejudicial"). Consequence of a breach: the order is "liable to be set aside", even if the non-disclosure was innocent, and the same principles apply to leave to serve out as to injunctions (*Manharlal* [2014] SGHC 123 at [78], [79], [83]); the applicant cannot argue the court would have decided the same way with full disclosure (at [91]); leave was set aside there for non-disclosure (at [92]). Facts must be fairly stated in the affidavit itself, not left in exhibits (at [82]) |
+| (a) No jurisdiction: approval to serve out obtained without full and frank disclosure | The approval is the "circumstances authorised"; ask for it to be set aside | O 8 r 1(1)–(2); SCPD 63(2); SYL [42(e)] (*Manharlal* at [78]–[84]; *CZD v CZE* at [46]: disclose "all matters within his knowledge which might be material even if they are prejudicial"). Consequence of a breach: the order is "liable to be set aside", even if the non-disclosure was innocent, and the same principles apply to leave to serve out as to injunctions (*Manharlal* [2014] SGHC 123 at [78], [79], [83]); the applicant cannot argue the court would have decided the same way with full disclosure (at [91]); leave was set aside there for non-disclosure (at [92]). Facts must be fairly stated in the affidavit itself, not left in exhibits (at [82]). The Court still has an overriding discretion whether to set aside, applying proportionality (*The "Vasiliy Golovnin"* [2008] SGCA 39 at [84], [108]–[110], cited at SYL p23 [150(b)]) |
 | (b) Should not exercise jurisdiction: Singapore is not the appropriate court | Connecting facts pointing abroad | Only the words: O 6 r 7(5)(b); O 6 r 12(4)(b) ("not the appropriate Court"); O 8 r 1(1); SCPD 63(2)(b) ("Singapore is the forum conveniens"). No test is stated: plead and prove the facts; don't import case law |
 
 **Facts to depose (supporting affidavit, O 9 r 7(2)(a)):**
@@ -1101,6 +1102,25 @@ Before me,
 A COMMISSIONER FOR OATHS
 ```
 
+**The claimant's side: the affidavit in reply (O 9 r 7(2)(b)).** The claimant's only filing is
+"any affidavit in reply within 14 days" after the defendant's affidavit, "with no further
+affidavits to be filed without the Court's approval" (2023-S rubric, SQ p118): answer every
+ground now, in the defendant's order. The model answer is Q1-13.
+
+| Ground attacked | What to depose | Check / source |
+|---|---|---|
+| Irregular service | Don't contest a foreign-law point you can't answer; re-serve under the approval by a method in O 8 r 2(1) (e.g. (f): the foreign law, as the claimant's foreign lawyers advise, on information and belief, letter exhibited); exhibit the affidavit of service; costs thrown away, if instructed | Validity: 6 months from issue for service out with approval, 3 months in Singapore (O 6 r 3(1), current text; drp-w-0-12). Past it, extend (O 6 r 3(2)–(4)) and endorse the renewal before serving (O 6 r 3(5)). Re-service is a fresh service, not a cure of the first; the defendant's notice and Defence (Jurisdiction) are not a submission (O 6 r 6(4), r 7(6)) |
+| Non-disclosure on the approval | Quote the sentence and correct it; state each omitted document and what it says *in the affidavit*, including the facts against the claimant; give the reason; apologise. No argument on materiality | *Manharlal* at [78]–[79], [82], [91] (above): innocence alone doesn't save the order, nor "the Court would have granted it anyway". But the Court keeps an overriding discretion, applying proportionality; the nature of and reasons for the omission are crucial; deliberate suppression needs a special case (*The "Vasiliy Golovnin"* [2008] SGCA 39 at [84], [108]–[110]; SYL p23 [150(b)]). Materiality is objective: what the judge should consider, even if not decisive (at [85]–[87]) |
+| Not the appropriate court | The Singapore connections, as facts: where the contract was made (any essential step in Singapore), governing law, where payment is due, where the goods were made, where the claimant's witnesses and records are | SCPD 63(3)(d)(i), (iii), (e); SQ p118 rubric (governing law "is a relevant factor"). No test stated: no case law |
+
+Skeleton: Form 31 top-right line counts the maker's affidavits ("Cl; [MAKER]; 2nd; [DATE]" if
+the maker also swore the approval affidavit). INTRODUCTION (authority; in reply to [MAKER]'s
+affidavit of [DATE] as directed at the case conference; the defendant's exhibits referred to by
+their marks) → THE CONTRACT AND THE CLAIM → SERVICE ON [D] → MY 1ST AFFIDAVIT → WHERE THE
+EVIDENCE IS → CONCLUSION ("I have been advised and verily believe that … the Court has
+jurisdiction over [D] … and is the appropriate court …; I leave the legal arguments to [C]'s
+solicitors, and respectfully ask that the Court dismiss [SUM NO.] with costs") → jurat.
+
 **Common mistakes:**
 
 - arguing in the affidavit that the claimant "misled the Court": state what its affidavit
@@ -1108,9 +1128,13 @@ A COMMISSIONER FOR OATHS
 - stating foreign law as fact: give the foreign lawyers' advice as information and belief,
   with the letter exhibited;
 - pleading or deposing to the merits, or counterclaiming;
-- importing a forum conveniens test that the 2026 course materials don't state.
+- importing a forum conveniens test that the 2026 course materials don't state;
+- (claimant) defending a wrong sentence in the approval affidavit instead of correcting it, or
+  leaving the omitted facts in the exhibits;
+- (claimant) re-serving on an originating claim whose validity has expired (6 months for
+  service out) without first extending it and endorsing the renewal.
 
-*Source note: O 6 r 7(1)–(2), (4)–(6) ROC p71–72 and O 6 r 12(4)(b) ROC p73–74 (drp-w-0-24); O 8 r 1(1)–(2) ROC p78 and SCPD 63(2)–(3) (drp-w-0-18); O 8 r 2(1), (6) (drp-w-0-19); O 9 r 7(2) ROC p85–86 (drp-w-0-30); SCJA s 16(1)(a)(ii) (2020 Rev Ed, informal consolidation in force from 1 Dec 2023, `study/drp-w-cl/authorities/`); Form 13 Defence ¶1–8 and certification; Form 31; SYL p6 [42(c)], [42(e)], p8 [54]; SQ p117–118 (2023-S Q1.4–1.6 rubric); Beltran [2023] SGHC 340 at [51]–[54]; SN4 Annex 3 ¶6. Searched 30 Nov 2026 for a stated test of "not the appropriate court" / forum non conveniens in the 2026 Detailed Syllabus, Civil Litigation lecture slides, Written Advocacy Study Notes and Arbitration Study Notes: none (the Arbitration notes mention "forum non conveniens principles" only for enforcing interim measures, ¶193).*
+*Source note: O 6 r 7(1)–(2), (4)–(6) ROC p71–72 and O 6 r 12(4)(b) ROC p73–74 (drp-w-0-24); O 8 r 1(1)–(2) ROC p78 and SCPD 63(2)–(3) (drp-w-0-18); O 8 r 2(1), (6) (drp-w-0-19); O 9 r 7(2) ROC p85–86 (drp-w-0-30); SCJA s 16(1)(a)(ii) (2020 Rev Ed, informal consolidation in force from 1 Dec 2023, `study/drp-w-cl/authorities/`); Form 13 Defence ¶1–8 and certification; Form 31; SYL p6 [42(c)], [42(e)], p8 [54]; SQ p117–118 (2023-S Q1.4–1.6 rubric); Beltran [2023] SGHC 340 at [51]–[54]; SN4 Annex 3 ¶6. O 6 r 3(1)–(5), current text (drp-w-0-12; claimant's reply); Manharlal [2014] SGHC 123 at [78]–[79], [82]–[83], [91]–[92]; The "Vasiliy Golovnin" [2008] SGCA 39 at [84]–[87], [108]–[110] (read on eLitigation 1 Dec 2026). Searched 30 Nov 2026 for a stated test of "not the appropriate court" / forum non conveniens in the 2026 Detailed Syllabus, Civil Litigation lecture slides, Written Advocacy Study Notes and Arbitration Study Notes: none (the Arbitration notes mention "forum non conveniens principles" only for enforcing interim measures, ¶193).*
 
 ### drp-w-1-17 — Any other application: building the facts checklist from the rule
 *Keywords: any application, extension of time, O 3 r 4, amendment, security for costs, striking out, production of documents, building a checklist, limbs, grounds, supporting affidavit, summons*
