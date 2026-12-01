@@ -7,3 +7,5 @@ study/*/reference-pack.pdf
 study/*/.reference-pack.pdf.part
 study/*/model-questions.pdf
 study/*/.model-questions.pdf.part
+# Local snapshot of study/ (includes the git-ignored authorities PDFs); never push.
+study.zip
