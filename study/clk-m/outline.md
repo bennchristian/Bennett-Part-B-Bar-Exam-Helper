@@ -520,7 +520,9 @@ Statute page references are to the Go Pack copies: PDPA in force from 1/10/2022,
     including automated message systems;
   - carve-outs (wills, trusts, real property) are in s 4. Bills of lading and negotiable
     instruments are no longer carved out (removed in 2021; see clk-m-1-24) [SSO-ETA First
-    Sch].
+    Sch]. From 19 Nov 2026 (Act 20 of 2025, new Part 2B) land contracts and conveyances made
+    in a prescribed electronic transaction system are no longer carved out either; the slides
+    predate this (clk-m-1-24).
 - Its roots are the UN Model Law on E-Commerce (1996). Principles: non-discrimination,
   functional equivalence, technology neutrality. The Model Law on Electronic Transferable
   Records was adopted recently [LT-4 p9].

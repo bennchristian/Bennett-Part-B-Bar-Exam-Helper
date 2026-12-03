@@ -1118,7 +1118,7 @@ C. A direction under s 23 overrides legal privilege.
 D. Only the CII owner can be directed.
 
 **Answer: B.** Section 23(1) lets the Minister, by certificate, authorise or direct any specified person or organisation to take measures against a serious and imminent threat to an essential service or national security. The measures include providing information, including real-time information (s 23(2)), and non-compliance is an offence (s 23(4)). A and D: s 23 is not limited to CII or CII owners. C: s 23(3)(a) preserves legal privilege, although it overrides contract and professional confidentiality.
-*Cite: SSO-CYSA s 23; Cybersecurity Act 2018 (SSO current) p76-79*
+*Cite: SSO-CYSA s 23; Cybersecurity Act 2018 (SSO, in force from 30 Oct 2026) p76-79*
 
 **Q0-111** · `0.VII.14` · New (not from a past paper) · `clk-m-0-88`
 
@@ -1130,7 +1130,7 @@ C. Services relating to publication of newspapers.
 D. Online food delivery services.
 
 **Answer: D.** The First Schedule lists 46 services in 11 sectors; acute hospital care (healthcare), bunker supply (maritime) and newspaper publication (media) are all listed, but food delivery is not.
-*Cite: SSO-CYSA First Sch; Cybersecurity Act 2018 (SSO current) p118-121*
+*Cite: SSO-CYSA First Sch; Cybersecurity Act 2018 (SSO, in force from 30 Oct 2026) p118-121*
 
 **Q0-112** · `0.VII.15` · New (not from a past paper; outside the library) · `clk-m-0-89` · non-core
 
@@ -1950,11 +1950,11 @@ Which of the following falls within the matters to which the ETA's Part 2 rules 
 
 A. A bill of lading.
 B. A negotiable instrument.
-C. The sale or conveyance of immovable property.
+C. A contract for the sale of immovable property made by exchange of emails, outside any prescribed electronic transaction system.
 D. A lasting power of attorney.
 
-**Answer: C.** The excluded matters are the making of a will, indentures, declarations of trust and powers of attorney, and the sale or conveyance of immovable property. A and B: no longer excluded; since the 2021 amendments they can exist as electronic transferable records under Part 2A. D: the lasting power of attorney is carved out of the exclusion. Conflict: the Go Pack's 2011 text still lists negotiable instruments and documents of title; the block follows the 2021 amendments.
-*Cite: SSO-ETA s 4, First Sch, s 16A; LT-4 p4, p9; Nic-ETA p9, p32-33 (2011 Rev Ed)*
+**Answer: C.** The excluded matters are the making of a will, indentures, declarations of trust and powers of attorney, and the sale or conveyance of immovable property. Before 19 Nov 2026 every land sale contract and conveyance was excluded. From 19 Nov 2026 (Act 20 of 2025) a land contract concluded, or a conveyance executed, in a prescribed electronic transaction system under Part 2B (ss 16U-16W) is no longer excluded; an email exchange outside such a system still is, so C is right under both versions. A and B: no longer excluded; since the 2021 amendments they can exist as electronic transferable records under Part 2A. D: the lasting power of attorney is carved out of the exclusion. Conflict: the Go Pack's 2011 text still lists negotiable instruments and documents of title; the block follows the 2021 and 2025 amendments.
+*Cite: SSO-ETA s 4, First Sch, s 16A, ss 16T-16W (version in force from 19 Nov 2026); LT-4 p4, p9; Nic-ETA p9, p32-33 (2011 Rev Ed)*
 
 **Q1-34** · `1.IV.9` · New · `clk-m-1-25`
 

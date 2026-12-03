@@ -110,7 +110,11 @@ Kinds: `wrong law`, `missed issue` or `failed lookup`. Fix: the content ID, plus
 - PWA s 6 needs **all** limbs, and platform workers are **not** employees.
 - ETA First Schedule: **bills of lading and negotiable instruments are no longer excluded**
   (since 2021, Part 2A electronic transferable records). A **lasting power of attorney** is
-  outside the powers-of-attorney exclusion.
+  outside the powers-of-attorney exclusion. From **19 Nov 2026**, land contracts and
+  conveyances done in a **prescribed electronic transaction system** (Part 2B) are outside the
+  exclusion too; everything else about land is still excluded.
+- POFMA Regulations reg 3: **LinkedIn** is now a prescribed internet intermediary (2026 Revised
+  Edition); the 2023 version did not list it (clk-m-0-98, non-core).
 
 **Comparative**
 - Indonesia's code has 4 books; Thailand's CCC has 6, with torts inside Book 2.

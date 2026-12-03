@@ -863,7 +863,7 @@ The owner must also report any other incident the Commissioner specifies, and ke
 > - s 23(4)-(5): failure without reasonable excuse, or obstruction, is an offence: up to $50,000 and/or 10 years.
 > - s 23(6): no civil or criminal liability for acts done in good faith in compliance.
 
-*Source note: SSO-CYSA ss 21-23; `study/clk-m/authorities/0 Data Protection/Cybersecurity Act 2018 (SSO current).pdf` p76-79. Part 4 is core reading [DP-Plan p5]. Investigation powers in ss 19-20: clk-m-0-54.*
+*Source note: SSO-CYSA ss 21-23; `study/clk-m/authorities/0 Data Protection/Cybersecurity Act 2018 (SSO, in force from 30 Oct 2026).pdf` p76-79. Part 4 is core reading [DP-Plan p5]. Investigation powers in ss 19-20: clk-m-0-54.*
 
 ### clk-m-0-88 — Essential services (CYSA First Schedule)
 *Keywords: essential services, First Schedule, sectors, energy, electricity, gas, info-communications, telephony, broadband, domain name registry, water, healthcare, acute hospital, banking, payments, securities, currency issuance, civil defence, police, immigration, prison, aviation, air navigation, airport, land transport, MRT, bus, road traffic, maritime, port, bunker, pilotage, Government services, media, broadcasting, newspapers, security printing*
@@ -883,7 +883,7 @@ The owner must also report any other incident the Commissioner specifies, and ke
 > - Functioning of Government (42-43): electronic delivery of Government services; electronic processing of internal Government functions.
 > - Media (44-46): free-to-air broadcasting; newspaper publication; security printing.
 
-*Source note: SSO-CYSA First Sch; `study/clk-m/authorities/0 Data Protection/Cybersecurity Act 2018 (SSO current).pdf` p118-121. The First Schedule is core reading [DP-Plan p5].*
+*Source note: SSO-CYSA First Sch; `study/clk-m/authorities/0 Data Protection/Cybersecurity Act 2018 (SSO, in force from 30 Oct 2026).pdf` p118-121. The First Schedule is core reading [DP-Plan p5].*
 
 ### clk-m-0-89 — The Singapore Cybersecurity Strategy 2021 (non-core)
 *Keywords: Singapore Cybersecurity Strategy 2021, CSA, strategic pillars, foundational enablers, build resilient infrastructure, enable a safer cyberspace, enhance international cyber cooperation, vibrant cybersecurity ecosystem, robust cyber talent pipeline, beyond CII, voluntary non-binding norms*
@@ -1026,7 +1026,7 @@ Enhanced damages are separate from punitive and aggravated damages.
 > - (d) does not select who may perceive it; and
 > - (e) performs the service automatically (technical input only) without modifying the content.
 
-*Source note: POHA (Exempt Class of Persons) Order 2014 (S 751/2014, as amended by S 219/2020 wef 1 Apr 2020) para 2; `study/clk-m/authorities/0 Data Protection/POHA (Exempt Class of Persons) Order.pdf` p1-2. Non-core [DP-Plan p6].*
+*Source note: POHA (Exempt Class of Persons) Order 2014 (S 751/2014, as amended by S 219/2020 wef 1 Apr 2020) para 2; `study/clk-m/authorities/0 Data Protection/Protection from Harassment (Exempt Class of Persons) Order 2014 (SSO, in force from 1 Apr 2020).pdf` p1-2. Non-core [DP-Plan p6].*
 
 ## 0.IX False statements — POHA orders and POFMA
 
@@ -1167,7 +1167,7 @@ An administrator is whoever develops, maintains or manages the location, control
 >   - (3) telecommunications licensees: Singtel Mobile; StarHub Mobile; M1;
 >   - (4) internet intermediaries: Facebook and Instagram; Twitter; HardwareZone.com; Google Search; Baidu.
 
-*Source note: POHA (Prescribed Internet Intermediaries and Others) Regulations 2020 (S 217/2020) regs 2-4; `study/clk-m/authorities/0 Data Protection/POHA (Prescribed Internet Intermediary) Regulations.pdf` p1-3; checked against SSO (sso.agc.gov.sg/SL/PHA2014-S217-2020) on 19 Nov 2026, unchanged. Non-core [DP-Plan p6]. This explains the clk-m-0-66 conflict: WeChat and YouTube are prescribed only for regs 2-3.*
+*Source note: POHA (Prescribed Internet Intermediaries and Others) Regulations 2020 (S 217/2020) regs 2-4; `study/clk-m/authorities/0 Data Protection/Protection from Harassment (Prescribed Internet Intermediaries and Others) Regulations 2020 (SSO, in force from 1 Apr 2020).pdf` p1-3; checked against SSO (sso.agc.gov.sg/SL/PHA2014-S217-2020) on 19 Nov 2026, unchanged. Non-core [DP-Plan p6]. This explains the clk-m-0-66 conflict: WeChat and YouTube are prescribed only for regs 2-3.*
 
 ### clk-m-0-94 — POFMA offences and Part 3 directions (ss 7-16) (non-core)
 *Keywords: POFMA s 7, communication of false statement of fact, knowing or having reason to believe, public interest, security, public health, public tranquillity, friendly relations, election, enmity, public confidence in Government, bots s 8, services s 9, Part 3 Direction, Correction Direction, Stop Communication Direction, Minister, Competent Authority, amended or ceased, non-compliance offence, access blocking order, POFMA s 10, s 11, s 12, s 15, s 16*
@@ -1233,21 +1233,25 @@ An administrator is whoever develops, maintains or manages the location, control
 *Source note: POFMA p55 (s 48); POFMA Office, Code of Practice for Giving Prominence to Credible Online Sources of Information (2 Oct 2019) paras 2-6, `Seniors Notes/Nic_s Part B Package/4. Nic Exam Go Pack/5. CLK/PDPA/2. PDPA Statutes/POFMA_Office,_Code_of_Practice_for_Giving_Prominence_to_Credible.pdf` p1-2. Non-core [DP-Plan p6].*
 
 ### clk-m-0-98 — POFMA Regulations 2019, regs 3-8 (non-core)
-*Keywords: POFMA Regulations, prescribed internet intermediaries, Google Search, Facebook, Instagram, Messenger, WhatsApp, X, Twitter, HardwareZone, Baidu, TikTok, YouTube, WeChat, SPH Media, Mediacorp, StarHub, SingNet, Singtel Mobile, M1, digital advertising intermediaries, Google Ads, Audience Network, contents of a direction, public interest statement, basis of falsity, regs 3-8*
+*Keywords: POFMA Regulations, prescribed internet intermediaries, Google Search, Facebook, Instagram, Messenger, WhatsApp, X, Twitter, HardwareZone, Baidu, TikTok, LinkedIn, YouTube, WeChat, SPH Media, Mediacorp, StarHub, SingNet, Singtel Mobile, M1, digital advertising intermediaries, Google Ads, Audience Network, contents of a direction, public interest statement, basis of falsity, regs 3-8, 2026 Revised Edition*
 
-**End point:** The Regulations name the prescribed intermediaries and media for POFMA directions and set what a direction must contain. Targeted correction, disabling and general correction directions: Google Search, Facebook, Instagram, X, HardwareZone, Baidu and TikTok, plus YouTube and WeChat for ss 21-22 (reg 3(1)-(2)). Account restriction directions also cover Messenger and WhatsApp (reg 3(3)). Prescribed media for general correction directions are SPH Media, four broadcasters and three telcos (reg 4). Every Part 3 or 4 Direction must state the online location, the basis on which the statement is false, and that the Minister thinks it in the public interest (reg 6).
+**End point:** The Regulations name the prescribed intermediaries and media for POFMA directions and set what a direction must contain. Targeted correction, disabling and general correction directions: Google Search, Facebook, Instagram, X, HardwareZone, Baidu, TikTok and (now) **LinkedIn**, plus YouTube and WeChat for ss 21-22 (reg 3(1)-(2)). Account restriction directions also cover Messenger and WhatsApp, and (now) LinkedIn (reg 3(3)). Prescribed media for general correction directions are SPH Media, four broadcasters and three telcos (reg 4). Every Part 3 or 4 Direction must state the online location, the basis on which the statement is false, and that the Minister thinks it in the public interest (reg 6).
 
-> **POFMA Regulations 2019 (version in force from 24 Aug 2023)**
-> - reg 3(1) (ss 21(2), 22(2), 23(1)(a)): Google Search; Facebook and Instagram (Meta); X; HardwareZone.com (SPH Media); Baidu; TikTok.
+**What changed:** the current text (2026 Revised Edition, in force from 3 Jul 2026) adds **LinkedIn Corporation** to reg 3(1) (as (g)) and reg 3(3) (as (h)). The version in force from 24 Aug 2023 had no LinkedIn: reg 3(1) ended at TikTok and reg 3(3) at TikTok. Regs 4-8 are unchanged in substance (only statute citations were updated to their 2020 Revised Edition names). TODO: verify the amending instrument and the date LinkedIn was added; the 2026 Revised Edition carries no legislative history.
+
+> **POFMA Regulations 2019 (2026 Revised Edition, in force from 3 Jul 2026)**
+> - reg 3(1) (ss 21(2), 22(2), 23(1)(a)): Google Search; Facebook and Instagram (Meta); X; HardwareZone.com (SPH Media); Baidu; TikTok; **LinkedIn** (new).
 > - reg 3(2) (ss 21(2), 22(2) only): YouTube; WeChat.
-> - reg 3(3) (s 40, account restriction): YouTube; Facebook, Messenger and Instagram; WhatsApp; X; HardwareZone.com; WeChat; TikTok.
+> - reg 3(3) (s 40, account restriction): YouTube; Facebook, Messenger and Instagram; WhatsApp; X; HardwareZone.com; WeChat; TikTok; **LinkedIn** (new).
 > - reg 4: newspaper permit-holder SPH Media; broadcasters Mediacorp Pte Ltd, Mediacorp TV Singapore, StarHub Cable Vision, SingNet; telcos Singtel Mobile, StarHub Mobile, M1.
 > - reg 5: digital advertising intermediaries: Google Ads; Meta's Audience Network.
 > - reg 6: a Part 3 or Part 4 Direction must contain (a) the online location; (b) the basis on which the statement is false; (c) a statement that the Minister thinks it is in the public interest; (d)-(e) how and where to apply to the Minister to vary or cancel it.
 > - reg 7: a Declaration must state how to apply to suspend, vary or cancel it.
 > - reg 8: an Account Restriction Direction must give the account details, the basis of falsity or coordinated inauthentic behaviour, the basis for finding the account inauthentic or a bot, and the public interest statement.
+>
+> **Before (version in force from 24 Aug 2023):** the same, except reg 3(1) and reg 3(3) did not list LinkedIn.
 
-*Source note: POFMA Regulations 2019 (S 662/2019, version in force from 24/8/2023) regs 3-8; `study/clk-m/authorities/0 Data Protection/POFMA Regulations.pdf` p2-7. Non-core [DP-Plan p6].*
+*Source note: POFMA Regulations 2019 (S 662/2019), 2026 Revised Edition regs 3-8, `study/clk-m/authorities/0 Data Protection/Protection from Online Falsehoods and Manipulation Regulations 2019 (SSO, 2026 Rev Ed, in force from 3 Jul 2026).pdf` p2-7, read 3 Dec 2026; compared with the version in force from 24/8/2023 (library print, Nic's Go Pack). Non-core [DP-Plan p6].*
 
 ### clk-m-0-99 — Online Safety (Relief and Accountability) Act 2025 (non-core)
 *Keywords: Online Safety (Relief and Accountability) Act, OSRAA, Online Safety (Relief and Accountability) Bill 2025, Act 23 of 2025, Commissioner of Online Safety, Online Safety Commission, OSC, online harmful activity, online harassment, doxxing, online stalking, intimate image abuse, image-based child abuse, online impersonation, inauthentic material abuse, false material, statement harmful to reputation, incitement of enmity, incitement of violence, report, Part 5 direction, stop communication direction, access disabling direction, right-of-reply direction, labelling direction, account restriction direction, engagement reduction direction, access blocking order, app removal order, statutory torts, administrators, online service providers, online harm notice*
@@ -1586,7 +1590,7 @@ An administrator is whoever develops, maintains or manages the location, control
   - No human review is no bar (s 15); an input error can be withdrawn if notified promptly and no benefit received (s 16) → [1-22](#clk-m-1-22)
 - **Writing, signatures, exclusions and ISPs**
   - Electronic records and signatures count as writing and signatures (ss 6–8) → [1-23](#clk-m-1-23)
-  - Excluded: wills, trusts and powers of attorney, sale of immovable property (First Schedule) → [1-24](#clk-m-1-24)
+  - Excluded: wills, trusts and powers of attorney, sale of immovable property (First Schedule; from 19 Nov 2026 not if done in a prescribed electronic transaction system) → [1-24](#clk-m-1-24)
   - Network service providers are not liable for third-party material they merely give access to → [1-25](#clk-m-1-25)
 
 ### clk-m-1-17 — Why the ETA was passed
@@ -1639,16 +1643,27 @@ An administrator is whoever develops, maintains or manages the location, control
 *Source note: LT-4 p4, p6; Nic-ETA p10-11*
 
 ### clk-m-1-24 — Excluded matters
-*Keywords: wills, trusts, power of attorney, lasting power of attorney, immovable property, negotiable instruments, bills of lading, First Schedule, ETA s 4, electronic transferable records, Part 2A*
+*Keywords: wills, trusts, power of attorney, lasting power of attorney, immovable property, land, conveyance, sale of land, prescribed electronic transaction system, Part 2B, ss 16T-16Y, Act 20 of 2025, 19 Nov 2026, negotiable instruments, bills of lading, First Schedule, ETA s 4, electronic transferable records, Part 2A*
 
-**End point:** The ETA's Part 2 rules on electronic records and signatures do not apply to the First Schedule matters (s 4):
+**End point:** The ETA's Part 2 rules on electronic records and signatures do not apply to the First Schedule matters (s 4). From **19 Nov 2026** (Act 20 of 2025) the excluded matters are:
 - making a will;
-- indentures, declarations of trust and powers of attorney, but not implied, constructive or resulting trusts, or a lasting power of attorney;
-- the sale or conveyance of immovable property.
+- indentures, declarations of trust and powers of attorney, but not implied, constructive or resulting trusts, a lasting power of attorney, or a conveyancing deed executed in a prescribed electronic transaction system under s 16W;
+- a contract for the sale or other disposition of immovable property, **unless** concluded in a prescribed electronic transaction system (s 16U);
+- the conveyance or transfer of immovable property, **unless** executed in a prescribed electronic transaction system (s 16W); a disposition of an equitable interest in land made in such a system is also outside the exclusion (s 16V).
 
-The slides summarise this as wills, trusts and real property. Negotiable instruments and bills of lading are no longer excluded. Since the 2021 amendments that adopted the Model Law on Electronic Transferable Records, they can exist as electronic transferable records under Part 2A.
+New Part 2B (ss 16T-16Y) is what lets those land transactions be done electronically: a secure electronic record and a prescribed secure electronic signature in a prescribed electronic transaction system (Fifth Schedule) satisfy the writing and signing rules, including Civil Law Act s 6(d) and s 7(2), and the deed rules in the Conveyancing and Law of Property Act ss 24, 53.
 
-*Source note: SSO-ETA s 4, First Sch, s 16A; LT-4 p4, p9; Nic-ETA p9, p32-33 (2011 Rev Ed); Cyril-Exam LT §2.4. The Go Pack's 2011 text still lists negotiable instruments and documents of title. Act 5 of 2021 removed them, and Act 16 of 2021 added the lasting power of attorney exception from 14 Nov 2022.*
+**Before 19 Nov 2026** (the law the slides teach): the excluded matters were simply wills; indentures, declarations of trust and powers of attorney (except implied, constructive or resulting trusts and, from 14 Nov 2022, a lasting power of attorney); and **any** contract for the sale or other disposition of immovable property, and **any** conveyance or transfer of immovable property. The slides summarise this as wills, trusts and real property. If a question asks for "the excluded matters" without a prescribed electronic transaction system in the facts, real property is still excluded under both versions.
+
+Negotiable instruments and bills of lading are no longer excluded under either version. Since the 2021 amendments that adopted the Model Law on Electronic Transferable Records, they can exist as electronic transferable records under Part 2A.
+
+> **ETA First Schedule (version in force from 19 Nov 2026), Part 2 column**
+> 1. The creation or execution of a will.
+> 2. The creation, performance or enforcement of an indenture, declaration of trust or power of attorney, except (a) an implied, constructive or resulting trust; (b) a lasting power of attorney (Mental Capacity Act 2008 s 2(1)); (c) an indenture that is a document or instrument in s 16W(1) or (2) executed in a prescribed electronic transaction system.
+> 3. Any contract for the sale or other disposition of immovable property, or any interest in such property, except a contract concluded in a prescribed electronic transaction system mentioned in s 16U.
+> 4. The conveyance of immovable property or the transfer of any interest in immovable property, except a disposition of an equitable interest executed in a prescribed electronic transaction system (s 16V), and a conveyance or transfer executed in a prescribed electronic transaction system (s 16W).
+
+*Source note: SSO-ETA s 4, First Sch, s 16A, ss 16T-16W; `study/clk-m/authorities/1 Law & Tech/Electronic Transactions Act 2010 (SSO, in force from 19 Nov 2026).pdf` p10 (s 4), p28-30 (Part 2B), p49-50 (First Sch), read 3 Dec 2026; LT-4 p4, p9; Nic-ETA p9, p32-33 (2011 Rev Ed); Cyril-Exam LT §2.4. The Go Pack's 2011 text still lists negotiable instruments and documents of title. Act 5 of 2021 removed them, Act 16 of 2021 added the lasting power of attorney exception from 14 Nov 2022, and Act 20 of 2025 added Part 2B and the prescribed-system exceptions from 19 Nov 2026. The 2026 course slides predate the 2026 change.*
 
 ### clk-m-1-25 — Network service providers
 *Keywords: network service provider, third-party material, adopt, ETA s 26*
@@ -2797,7 +2812,7 @@ The slides summarise this as wills, trusts and real property. Negotiable instrum
 >   - refuse to the extent the damages, including exemplary or punitive damages, exceed compensation for actual loss (s 16).
 > - Judicial settlements are enforced like judgments, on the same refusal grounds (s 20). Where the Act does not apply, the common law rules continue (s 21).
 
-*Source note: CoL-3 p28 (slide: "not covered in this course, but good to know in practice"; deemed exclusive; chosen court must exercise jurisdiction; non-chosen court must not, "unless the clause is invalid"). Statute: Choice of Court Agreements Act 2016 (2020 Rev Ed, operative 31 Dec 2021), `study/clk-m/authorities/3 Conflicts/Choice of Court Agreements Act 2016 (SSO current).pdf`, ss 2-5, 8-16, 19-21, 24. CoL-3 p28 shortens the s 12(1) exceptions to "unless the clause is invalid"; the Act lists five. The library does not list the Contracting States; the pack states no list, so check the HCCH status table if a question turns on it.*
+*Source note: CoL-3 p28 (slide: "not covered in this course, but good to know in practice"; deemed exclusive; chosen court must exercise jurisdiction; non-chosen court must not, "unless the clause is invalid"). Statute: Choice of Court Agreements Act 2016 (2020 Rev Ed, operative 31 Dec 2021), `study/clk-m/authorities/3 Conflicts/Choice of Court Agreements Act 2016 (SSO, 2020 Rev Ed, in force from 31 Dec 2021).pdf`, ss 2-5, 8-16, 19-21, 24. CoL-3 p28 shortens the s 12(1) exceptions to "unless the clause is invalid"; the Act lists five. The library does not list the Contracting States; the pack states no list, so check the HCCH status table if a question turns on it.*
 
 ## 3.VII Submission by conduct
 

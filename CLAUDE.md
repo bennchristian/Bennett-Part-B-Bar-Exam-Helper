@@ -61,6 +61,13 @@ tracker** artifact (<https://claude.ai/artifact/QKBF5HvcsMUjirCfmZAMzK>), which 
   Borderline rule (Bennett, 28 Nov): core unless the 2026 materials explicitly mark it optional or non-core; see `audits/non-core-todos.md`.
 - **Recording progress:** only on Bennett's word; read the doc, update the `subj` / `full` /
   `tasks` fields, set `updated`, pin `if_version`.
+- **Authorities folders:** `study/<id>/authorities/` holds the statute/rule/case copies a pack
+  cites, for `clk-m`, `drp-m`, `drp-w-cl`, `drp-w-wa`, `pcp-w` (both PCP papers) and `ccp-1`
+  (both CCP papers); `eth-w` has none. Files are git-ignored by
+  the folder's own `.gitignore`; only `INDEX.md` (file, version, outdated flags, what's missing) is
+  tracked. PCP was refreshed to current SSO/judiciary/MOM versions on 3 Dec. SSO blocks curl
+  and WebFetch (403): find codes with the in-app browser, then download with Control_Chrome
+  `open_url` (new tab) on `…/Act/<CODE>?ViewType=Pdf` into ~/Downloads. Downloads need Bennett's OK.
 - **Finding sources** (in `RULES.md` source order): `Bar Exam/Modules/<module>/<n.
   subject>/` for course materials; Cyril's `Bar Exam/Seniors Notes/Cyril - Part B/` —
   `For exam/finalised muggers/<module>` and `For exam/Exam files/` (his 2025 exam-day
