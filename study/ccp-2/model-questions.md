@@ -1912,8 +1912,8 @@ B. I and II only
 C. I, II and III only
 D. I, II, III and IV
 
-**Answer: C.** I: a company with any of its directors is presumption (b). II: an individual with their close relatives is presumption (h), and "close relatives" include cousins. III: a company with a 25% corporate shareholder is presumption (a), since a 20–50% holding makes the company an associated company of that shareholder. IV: grandchildren are not in the Code's list of close relatives (immediate family, uncles and aunts and their children, nephews and nieces), so no presumption arises. The earlier candidate's selection (C) agrees.
-*Cite: Take-over Code, Definitions ('acting in concert' (a), (b), (h); 'close relatives'); `ccp-2-1-32`*
+**Answer: D under the Code in force from 16 Jul 2026; C under the 2019 Code** (the version the course materials and the 2023 paper used). I: a company with any of its directors is presumption (b). II: an individual with their close relatives is presumption (h), and "close relatives" include cousins under both versions. III: a company with a 25% corporate shareholder is presumption (a), since a 20–50% holding makes the company an associated company of that shareholder. IV is the one that changed. The 2026 Code adds grandparents and grandchildren to "close relatives", so a director and their grandchildren are presumed concert parties under (h), and the answer is **D**. Under the 2019 Code grandchildren were not listed (immediate family, uncles and aunts and their children, nephews and nieces only), so no presumption arose and the answer was **C**. The earlier candidate's selection (C) reflects the 2019 Code. In the exam, give D and note that C was the answer before 16 Jul 2026.
+*Cite: Take-over Code (2026 ed), Definitions ('acting in concert' (a), (b), (h); 'close relatives' para 5); 2019 Code, Definitions ('close relatives'); `ccp-2-1-32`*
 
 **QSQ-MA5** · `1.VII.2` `1.VII.1` · SQ p29 Q5 [Part B 2024], official key C · `ccp-2-1-32`
 
