@@ -21,7 +21,7 @@ in `prewrites.md` or Template ID(s) in `templates.md`.
 **Status (10 Nov 2026):** 88 Sub-points (Criminal 45, Family 43); every one has a Pre-write or
 Template (86 blocks: 84 Pre-writes, 2 Templates). Non-core items (blue font in FL-SYL or FL-LP; "will not be tested" or "not in syllabus" on the CL slides) print in blue: a block, Sub-point, bullet, paragraph or question labelled non-core (relabelled 28 Nov 2026); anything unlabelled is core. On
 18 Nov 2026 the Pre-writes with non-core material (1-18, 1-20 to 1-23, 1-26, 1-28 to 1-30, 1-35, 1-36) were brought up to core depth, with case
-ratios and pinpoints from the judgments (alias eLit). On 18 Nov 2026 the gaps in `audits/pcp-w-audit.md` were filled and every open verification point resolved. Topics follow the Learning Plans' order.
+ratios and pinpoints from the judgments (alias eLit). On 18 Nov 2026 the gaps in `audits/pcp-w-audit.md` were filled and every open verification point resolved. On 3 Dec 2026 the faculty's written Q&A (FL-QA) was folded into 1-6, 1-7, 1-12, 1-13 and 1-28 to 1-34. Topics follow the Learning Plans' order.
 
 ## Source key
 
@@ -52,6 +52,7 @@ Paths are under `Bar Exam/`.
 | FL7 | `…/Video Lecture & Slides/7.Family_Violence.pdf` (new Part 7 WC, in force 2 Jan 2025) |
 | FL8 | `…/Video Lecture & Slides/8.Family_Mediation,_Counselling_&_Family_Support_Programmes.pdf` |
 | FL9 | `…/Video Lecture & Slides/9.Introduction_to_Family_Procedure.pdf` (FJ(G)R 2024, in force 15 Oct 2024) |
+| FL-QA | `…/2. Family Law Practice/B26S2_Family_Law_Practice_Written_Responses_to_Additional_Q&A.pdf` — the faculty's written answers to candidates' additional questions (7 pp; added 3 Dec 2026) |
 | SQ | `Sample Questions/20260806_Part_B_Course_Session_2_Sample_Questions.pdf` (Crim Q p64, guide p123–125; Fam Q p66, guide p126–127) |
 
 ### Seniors' notes (secondary)
@@ -78,13 +79,15 @@ section the pack cites from these texts was compared with the SSO current versio
   current SSO text for those sections (alias SSO-CPC); for every other cited section the CPC-Text
   wording is unchanged. The most important change: the defence can no longer opt out of the CCDC
   (old s 159(2) deleted wef 14 Feb 2025).
-- Fourth Schedule (compoundable offences): unchanged for the items cited.
+- Fourth Schedule (compoundable offences): unchanged for the items cited. On 3 Dec 2026 the Second,
+  Third and Fourth Schedules were added to 0-19, 0-2 and 0-10 from the 15 Sep 2026 copy (CPC-26).
 
 
 | Alias | File |
 |---|---|
 | CPC-Text | `Seniors Notes/Nic_s Part B Package/4. Nic Exam Go Pack/2a. PCP 1/Crim Liti /2. Crim Liti Statutes/Criminal Procedure Code 2010.pdf` — SSO informal consolidation, version in force from 26 Jun 2023. It predates the 2025 amendments (no ss 221A–221D), so it is used only for sections the course materials do not show as amended |
 | SSO-CPC | Criminal Procedure Code 2010, current version on Singapore Statutes Online (sso.agc.gov.sg/Act/CPC2010), read 10 Nov 2026 |
+| CPC-26 | `study/pcp-w/authorities/pcp-w 0 Criminal Litigation/Criminal Procedure Code 2010 (SSO, in force from 15 Sep 2026).pdf` — SSO informal consolidation, version in force from 15 Sep 2026; cited by PDF page `pN` |
 | SSO-POA | Probation of Offenders Act 1951, current version on SSO (sso.agc.gov.sg/Act/POA1951), read 10 Nov 2026 |
 | eLit | Judgment text on eLitigation (`elitigation.sg/gd/s/<year>_<court>_<no>`), read 18 Nov 2026 — outside `Bar Exam/`; primary authority, used for the ratios and paragraph pinpoints of cases FL-SYL names but the course materials do not summarise. Three District/Family Court cases are not publicly available and are cited only as the sources allow: *BKJ v BKK* [2013] SGDC 261 (through its quotation in *APE v APF* [2015] SGHC 17 at [21]); *TIX v TIY* [2015] SGFC 146 and *JAC v JAD* [2014] SGDC 379 (FL-SYL headnote and seniors' notes only, no pinpoint) |
 | PD24 | Family Justice Courts Practice Directions 2024, `epd2024-familyjusticecourts.judiciary.gov.sg`, read 18 Nov 2026 — cited by paragraph |
@@ -213,8 +216,8 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 |---|---|---|---|
 | 1.II.1 | Mandatory Co-Parenting Programme (s 94A WC) — FL-SYL [2]–[3] · PYP 2023, 2025, SQ | — | pcp-w-1-4 |
 | 1.II.2 | Divorce and nullity jurisdiction: domicile (s 3(5) WC deemed; origin; choice) or 3 years' habitual residence (s 93 WC); forum non conveniens in cross-border family disputes (*BDA v BDB*; *AZS v AZR*; *TDX v TDY*) — FL-SYL [8]; FL-LP competency 4; FL3 s8–11 · PYP 2023, 2025, SQ | — | pcp-w-1-5 |
-| 1.II.3 | Divorce procedure under FJ(G)R 2024: originating application (Form 2), contested and uncontested tracks, ancillary matters, disclosure — FL9 s7–11; FL-CS1 s4, s15 | — | pcp-w-1-6 |
-| 1.II.4 | Relief without divorce: GIA (ss 3, 5), maintenance during marriage, property disputes (s 59 WC), judicial separation (s 101 WC) — FL4 s3; FL6 s43; FL-CS1 s7, s17 | — | pcp-w-1-7 |
+| 1.II.3 | Divorce procedure under FJ(G)R 2024: originating application (Form 2A), contested and uncontested tracks, ancillary matters, disclosure; scope: black-font FL-SYL items, and know the Rules and PDs exist — FL9 s7–11; FL-CS1 s4, s15; FL-QA p3, p7 | — | pcp-w-1-6 |
+| 1.II.4 | Relief without divorce: GIA (ss 3, 5), maintenance during marriage, property disputes (s 59 WC), judicial separation (s 101 WC); GIA s 5A enforcement not in syllabus — FL4 s3; FL6 s43; FL-CS1 s7, s17; FL-QA p6–7 | — | pcp-w-1-7 |
 | 1.II.5 | Drafting the divorce application: brief particulars / Statement of Particulars — PYP21-FAM, PYP22-FAM | — | pcp-w-1-42 |
 
 ### 1.III Nullity (FL3)
@@ -231,8 +234,8 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 |---|---|---|---|
 | 1.IV.1 | Three-year bar and its exceptions (s 94 WC; *Ng Kee Shee*; *Tan Chew Kwee Jenn*) — FL-SYL [9]–[10]; FL3 s12–13 · SQ | — | pcp-w-1-10 |
 | 1.IV.2 | Sole ground, irretrievable breakdown; just and reasonable (s 95 WC; *William Cheng*; *Cheong Kim Seah*) — FL-SYL [11]–[12]; FL3 s14, s24–26 | — | pcp-w-1-11 |
-| 1.IV.3 | Adultery and the 6-month rule (s 95A(1)(a), (2); *Tan Meng Hock*) — FL3 s16–17 · PYP 2021, 2022, 2023, 2025, SQ | — | pcp-w-1-12 |
-| 1.IV.4 | Unreasonable behaviour (s 95A(1)(b), (3); *Wong Siew Boey*) — FL-SYL [15]; FL3 s18–19 · PYP 2021, 2022, 2023, 2025 | — | pcp-w-1-13 |
+| 1.IV.3 | Adultery and the 6-month rule (s 95A(1)(a), (2); *Tan Meng Hock*); standard of proof (*WQX v WQW*) — FL3 s16–17; FL-QA p6–7 · PYP 2021, 2022, 2023, 2025, SQ | — | pcp-w-1-12 |
+| 1.IV.4 | Unreasonable behaviour (s 95A(1)(b), (3); *Wong Siew Boey*) — FL-SYL [15]; FL3 s18–19; FL-QA p5–6 · PYP 2021, 2022, 2023, 2025 | — | pcp-w-1-13 |
 | 1.IV.5 | Desertion for 2 years (s 95A(1)(c), (4); s 92) — FL3 s20 | — | pcp-w-1-14 |
 | 1.IV.6 | Separation for 3 years with consent or 4 years (s 95A(1)(d)–(e), (5), (7); *Leong Kwek Keong*; *Tan Lee Tiang*) — FL3 s21–22 · PYP 2023, 2025 | — | pcp-w-1-15 |
 | 1.IV.7 | Divorce by mutual agreement (s 95A(1)(f), (6)) — FL3 s23 · PYP 2025, SQ | — | pcp-w-1-16 |
@@ -262,13 +265,13 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 1.VII.1 | Power to divide, just and equitable, marriage as an equal partnership (s 112(1) WC; *NK v NL*; *Lock Yeng Fun*; *Lim Choon Lai*); after a foreign divorce (Chapter 4A; *UFN v UFM*) — FL-SYL [55], [85]; FL6 s3–8 · PYP 2021, 2022, 2023, 2025 | — | pcp-w-1-28 |
-| 1.VII.2 | Identifying matrimonial assets: s 112(10), pre-marital assets used by the family or substantially improved, the four categories (*USB v USA*); substantial improvement (*Chen Siew Hwee*; *Koh Kim Lan*; *BJS v BJT*); excluding an asset acquired during the marriage (*Ong Boon Huat*) — FL-SYL [57]–[58], [63]–[64]; FL6 s9, s12–15 · PYP 2021, 2022, 2025 | — | pcp-w-1-29 |
+| 1.VII.1 | Power to divide, just and equitable, marriage as an equal partnership (s 112(1) WC; *NK v NL*; *Lock Yeng Fun*; *Lim Choon Lai*); after a foreign divorce (Chapter 4A; *UFN v UFM*); property abroad and mirror orders — FL-SYL [55], [85]; FL6 s3–8; FL-QA p1–2, p4–5 · PYP 2021, 2022, 2023, 2025 | — | pcp-w-1-28 |
+| 1.VII.2 | Identifying matrimonial assets: s 112(10), pre-marital assets used by the family or substantially improved, the four categories (*USB v USA*); substantial improvement (*Chen Siew Hwee*; *Koh Kim Lan*; *BJS v BJT*); excluding an asset acquired during the marriage (*Ong Boon Huat*); "discounting" (*TND v TNC*); HDB flat and CPF — FL-SYL [57]–[58], [63]–[64]; FL6 s9, s12–15; FL-QA p1, p3 · PYP 2021, 2022, 2025 | — | pcp-w-1-29 |
 | 1.VII.3 | Gifts, inheritance, inter-spousal gifts and windfalls (*Chen Siew Hwee*; *CLC v CLB*; *Wan Lai Cheng*; *AYM v AYL*; *BOI v BOJ*) — FL-SYL [67]–[72]; FL6 s11, s14 · PYP 2021, 2022 | — | pcp-w-1-30 |
 | 1.VII.4 | Dates for identifying and valuing the pool (*ARY v ARX*; *BPC v BPB*) — FL-SYL [59]–[60]; FL6 s10 | — | pcp-w-1-31 |
-| 1.VII.5 | Global assessment and classification methodologies (*NK v NL*; *UTQ v UTR*) — FL-SYL [61]–[62]; FL6 s18 | — | pcp-w-1-32 |
-| 1.VII.6 | ANJ structured approach and the s 112(2) factors; applying it (*UYQ v UYP*; *UBM v UBN*; *Twiss v Twiss*) — FL-SYL [56], [73], [75]–[77]; FL6 s16, s19–20 · PYP 2023, 2025 | — | pcp-w-1-33 |
-| 1.VII.7 | Long single-income marriages and trends in proportions (*TNL v TNK*; *BOR v BOS*; *Yeo Chong Lin*; *UYP v UYQ*; *ATE v ATD*; *DBA v DBB*) — FL-SYL [74]–[78]; FL6 s21–26 · PYP 2022, 2025 | — | pcp-w-1-34 |
+| 1.VII.5 | Global assessment and classification methodologies (*NK v NL*; *UTQ v UTR*) — FL-SYL [61]–[62]; FL6 s18; FL-QA p1 | — | pcp-w-1-32 |
+| 1.VII.6 | ANJ structured approach and the s 112(2) factors; applying it (*UYQ v UYP*; *UBM v UBN*; *Twiss v Twiss*; *YKM v YKN*); conduct (*Chan Tin Sun*; *NK v NL*) — FL-SYL [56], [73], [75]–[77]; FL6 s16, s19–20; FL-QA p2–5 · PYP 2023, 2025 | — | pcp-w-1-33 |
+| 1.VII.7 | Long single-income marriages and trends in proportions (*TNL v TNK*; *BOR v BOS*; *Yeo Chong Lin*; *UYP v UYQ*; *ATE v ATD*; *DBA v DBB*) — FL-SYL [74]–[78]; FL6 s21–26; FL-QA p1–2 · PYP 2022, 2025 | — | pcp-w-1-34 |
 | 1.VII.8 | Pre- and post-nuptial agreements and consent orders (*TQ v TR*) — FL-SYL [65]–[66]; FL6 s36–38 | — | pcp-w-1-35 |
 | 1.VII.9 | Third-party interests in alleged matrimonial assets (*UDA v UDB*) (non-core) — FL-SYL [79]; FL6 s32–35 · PYP 2022 | — | pcp-w-1-36 |
 | 1.VII.10 | Full and frank disclosure and adverse inferences (*UZN v UZM*; *BPC v BPB*); concealing assets — FL-SYL [80]; FL6 s27–31 · PYP 2021, 2022 | — | pcp-w-1-37 |

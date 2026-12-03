@@ -33,8 +33,11 @@ Kinds: `wrong law`, `missed issue` or `failed lookup`. Fix: the content ID, plus
    it in blue (Non-Core Knowledge) and only "in brief" [DP-Plan p1, p4], and the library has no
    deck for it. Bennett first decided not to cover it; on 18 Nov he asked for it, and rows 0.X.1–3 now point to clk-m-0-73 to 0-75 (PDPC guidance, outside course materials). If the 2 Nov
    Contact Session II slides turn up, add one short block from them, not from memory.
-2. **Law & Tech Contact Session 2 deck** (15 Oct) is missing from the folder; only the CS2
-   lecture notes are there [LT-Plan p4].
+2. **Law & Tech Contact Session 2 deck** (15 Oct): **closed 3 Dec 2026.** Bennett supplied it and it is
+   now in the course library as `LT-CS2` (source key in `outline.md`). It mostly repeats the LT-5 to
+   LT-7 slides; it was folded into clk-m-1-34 to 1-61 on 3 Dec, with new Q1-77 to Q1-80. It also
+   corrected clk-m-1-36: "Grab lost half its drivers" is the lecturer's hypothetical, not an event
+   [LT-5 p6; LT-CS2 p4].
 3. **Statute currency.** The Go Pack copies (PDPA as at 1/10/2022, CYSA as at 11/4/2022, POHA
    as at 1/5/2023, ETA 2011 Rev Ed) may predate amendments. On 3 Nov 2026 the CYSA and the ETA
    were checked against Singapore Statutes Online (SSO-CYSA, SSO-ETA; approved by Bennett):

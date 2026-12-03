@@ -361,7 +361,12 @@ To send the share elsewhere, or to the dead child's issue, say so expressly.
 >
 > **Contrast:** ISA s 7 r 3 sends a predeceased child's share to his descendants per stirpes and never to his spouse. s 26 WA instead saves the gift into the child's estate. England changed its s 33 in 1983; Singapore's s 26 is unchanged.
 
-*Source note: PR1 s21–22, s32; PR-6a p28–30 (para 15.3, s 26 quoted, Re Loke Soh Lui [1997] 3 SLR(R) 956 at [20]–[28], [37]); Cyril-PR §1.6.3. Conflict: Cyril says under s 26 the gift "goes to the descendants"; the Course Materials (Re Loke Soh Lui) say it goes to the deceased child's estate, which is followed. WA current per SSO listing.*
+> **Exam pattern (PR-PP1 Q1(c), alternative clause 5: residue to named children, Mark predeceased leaving widow and son Martin)**
+> - **Kim Seng left a will:** s 26 saves Mark's share into **Mark's estate**, not to Martin. It then passes under Mark's will or, if none, on Mark's intestacy: widow 50%, Martin 50% (ISA s 7 r 2).
+> - **Kim Seng died intestate instead:** ISA r 3 sends Mark's share **straight to Martin**; Mark's widow takes nothing (proviso 1 to r 3).
+> - Faculty confirmed both points and corrected CS1 slide 14, which had said "to Martin" (PR-FAQ).
+
+*Source note: PR1 s21–22, s32; PR-6a p28–30 (para 15.3, s 26 quoted, Re Loke Soh Lui [1997] 3 SLR(R) 956 at [20]–[28], [37]); Cyril-PR §1.6.3; PR-FAQ = faculty written response on SILE Campus (Probate Practice Papers topic), quoted by Bennett 3 Dec 2026 (no copy in `Bar Exam/`). Conflict: Cyril says under s 26 the gift "goes to the descendants"; the Course Materials (Re Loke Soh Lui) say it goes to the deceased child's estate, which is followed. WA current per SSO listing.*
 
 ### pcp-m-0-23 — Commorientes: s 30 Civil Law Act (non-core)
 *Keywords: commorientes, simultaneous death, same accident, uncertain order of death, s 30 Civil Law Act, presumption of survivorship, younger deemed to survive elder, order of seniority, survivorship clause*

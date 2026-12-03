@@ -425,8 +425,8 @@ B. The other four children, because the share lapses.
 C. Mark's estate, so it is distributed on Mark's intestacy (to his widow and Martin).
 D. It passes on the testator's partial intestacy.
 
-**Answer: C.** Mark is the testator's issue and left issue alive at the testator's death, so s 26 WA saves the gift as if Mark had died immediately after the testator; it goes into Mark's estate, not straight to the grandchild (*Re Loke Soh Lui*). A is the ISA r 3 rule, not s 26. B is the class-gift result, but these are named children, not "such of my children as are living at my death". D: the gift does not lapse.
-*Cite: WA s 26; Re Loke Soh Lui [1997] 3 SLR(R) 956; PR-PP1 Q1(c); `pcp-m-0-22`*
+**Answer: C.** Mark is the testator's issue and left issue alive at the testator's death, so s 26 WA saves the gift as if Mark had died immediately after the testator; it goes into Mark's estate, not straight to the grandchild (*Re Loke Soh Lui*). A is the ISA r 3 rule, not s 26. B is the class-gift result, but these are named children, not "such of my children as are living at my death". D: the gift does not lapse. Faculty confirmed C, correcting CS1 slide 14 ("to Martin"); had the testator died intestate, r 3 would give Martin the share and the widow nothing.
+*Cite: WA s 26; Re Loke Soh Lui [1997] 3 SLR(R) 956; PR-PP1 Q1(c); PR-FAQ; `pcp-m-0-22`*
 
 ### 0.III.7 — Commorientes: s 30 Civil Law Act
 

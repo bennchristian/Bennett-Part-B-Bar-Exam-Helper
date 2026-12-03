@@ -60,6 +60,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | PR-6c | `…/Reference Materials/6c.Attendance_Notes_for_Wills_Preparation_and_Execution.pdf` |
 | PR-6d | `…/Reference Materials/6d.Glossary_of_common_terms_in_Wills,_Probate_&_Administration.pdf` |
 | PR-PP1, PR-PP2 | `…/Practice Papers/Probate_Succession_Planning_Practice_Paper_1.pdf`, `…_Practice_Paper_2.pdf` |
+| PR-FAQ | Faculty written response on SILE Campus ("B24 - Probate & Succession Planning Practice Papers" topic) correcting CS1 slide 14 on PP1 Q1(c); text quoted by Bennett, 3 Dec 2026; no copy in `Bar Exam/` |
 | Cyril-PR | `Seniors Notes/Cyril - Part B/For exam/finalised muggers/Private Client Practice (PCP)/PCP Paper 2 - Probate Master Notes.docx` (cited by section §) |
 | PR-PAA | `Seniors Notes/Nic_s Part B Package/4. Nic Exam Go Pack/2b. PCP 2/Probate Succession Planning/2. WPA Statutes/Probate and Administration Act 1934.pdf` (statute text) |
 | Judgments | Cases the syllabus lists but the Course Materials and seniors' notes do not summarise were read in full on eLitigation (`elitigation.sg/gd/gd/<year>_<court>_<no>/pdf`) on 18 Nov 2026; the Source note gives the neutral citation and paragraphs. FJC PD 2024 paragraphs were read on `epd2024-familyjusticecourts.judiciary.gov.sg` the same day |

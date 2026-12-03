@@ -13,7 +13,7 @@ is skipped.
 - Only DPCR divides its materials into **core** and **non-core** (blue font); candidates can pass on
   core knowledge [DP-Plan p1]. The Law & Tech, Comparative and Conflicts plans have no non-core tier.
 - **Conflict of Laws** is examined **only on the lectures and slides** [CoL-Plan p4].
-- **Law & Tech** does not test esoteric rote detail [LT-CS1 p73].
+- **Law & Tech** does not test esoteric rote detail [LT-CS1 p73; LT-CS2 p55].
 - The 40 official sample questions [SampleQs p89–106; key p130–131] form Part A of the
   Practice Paper in `drills.md`. The drills are new questions and don't repeat them.
 
@@ -64,6 +64,7 @@ number. Paths are under `Bar Exam/`.
 | LT-1 … LT-7 | `M/2. Law and Technology/Video Lecture & Slides/` `1._Introduction`, `2. Technology_Regulation`, `3. Automobiles`, `4.Electronic_Transactions`, `5.Digital_Platforms`, `6.The_Blockchain`, `7.Artificial_Intelligence` (.pdf) |
 | LT-CS1n / LT-CS2n | same folder, `Compiled_Lecture_Notes_CS 1_(B26S2).pdf` / `Compiled_Lecture_Notes_CS_2_(B26S2).pdf` |
 | LT-CS1 | `M/2. Law and Technology/Law_and_Technology_Contact Session 1.pdf` |
+| LT-CS2 | `M/2. Law and Technology/Law_&_Technology_Contact_Session_2.pdf` ("Selected Technologies", 15 Oct 2026; received 3 Dec) |
 | Nic-ETA | `G/Law and Tech/2. LNT Statutes/Electronic Transactions Act 2010.pdf` (2011 Rev Ed — predates the 2021 amendments) |
 | Nic-LT, Nic-LT Cases | `G/Law and Tech/1. Law & Tech Muggers v2.pdf`; `G/Law and Tech/5. LNT Cases Compiled.pdf` |
 
@@ -434,12 +435,12 @@ Statute page references are to the Go Pack copies: PDPA in force from 1/10/2022,
 **How it's examined:** two question types.
 - Knowledge retrieval: who argued what, what a concept means, how something was regulated
   historically.
-- Higher-order: tensions and issues clients would raise [LT-CS1n p3; LT-CS1 p73].
-- No esoteric rote detail (e.g. what "SHA" stands for) [LT-CS1 p73]. Focus on what was
+- Higher-order: tensions and issues clients would raise [LT-CS1n p3; LT-CS1 p73; LT-CS2 p55].
+- No esoteric rote detail (e.g. what "SHA" stands for) [LT-CS1 p73; LT-CS2 p55]. Focus on what was
   asterisked, explained in the videos, or covered in contact sessions [LT-CS1 p70].
 - **Not examined:** EU law, including the EU AI Act [LT-CS2n p4]; UK employment law as such
   [LT-5 p10]; defamation law per se [LT-5 p28]; the 2026 automated-vehicle coda [LT-CS1 p47].
-- The Contact Session 2 deck (15 Oct) is **not** in the folder.
+- The Contact Session 2 deck (15 Oct) highlights the second half (platforms, blockchain, AI), chosen "without reference to possible exam questions" [LT-CS2 p2]. Received 3 Dec and folded into blocks 1-34 to 1-61.
 
 ### 2.1 What is L&T? (Lecture 1)
 

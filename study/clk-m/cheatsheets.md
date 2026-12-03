@@ -1741,7 +1741,7 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 - **Which network effect?**
   - Cross-side: more on one side helps the other side → [1-34](#clk-m-1-34)
   - Same-side: users on the same side help or hurt each other (Tinder) → [1-35](#clk-m-1-35)
-  - Critical mass: must be reached and kept (Grab) → [1-36](#clk-m-1-36)
+  - Critical mass: must be reached and kept (imagine Grab losing half its drivers) → [1-36](#clk-m-1-36)
 - **How do platforms steer behaviour?**
   - Fees, terms, norms and code → [1-37](#clk-m-1-37)
 - **Is harm to non-users a network externality?**
@@ -1759,21 +1759,21 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** More participants on one side make the platform more valuable to the other side (more riders help drivers), raising its value for everyone.
 
-*Source note: LT-5 p5-6; SampleQs p93 Q2, key p130*
+*Source note: LT-5 p5-6; LT-CS2 p4; SampleQs p93 Q2, key p130*
 
 ### clk-m-1-35 — Same-side network effects
-*Keywords: same-side network effect, Tinder, negative network effect*
+*Keywords: same-side network effect, Tinder, negative network effect, more buyers better for other buyers*
 
-**End point:** Participants on the same side can help or hurt each other; Tinder shows positive cross-side but negative same-side effects.
+**End point:** Participants on the same side can help or hurt each other (more buyers can make the platform better for other buyers); Tinder shows positive cross-side but negative same-side effects.
 
-*Source note: LT-5 p8*
+*Source note: LT-5 p8; LT-CS2 p4*
 
 ### clk-m-1-36 — Critical mass
-*Keywords: critical mass, negative feedback loop, Grab*
+*Keywords: critical mass, negative feedback loop, Grab, market forces*
 
-**End point:** A new platform faces an initial negative loop (no drivers, so no riders, and vice versa); critical mass must be reached and kept — Grab lost half its drivers overnight.
+**End point:** A new platform faces an initial negative loop (no sellers, so no buyers, so no sellers); beyond critical mass each side attracts the other, and critical mass must then be kept — the lecturer asks you to imagine Grab losing 50% of its drivers overnight (a hypothetical, not an event). He asks how a platform "regulated" by these market forces would behave.
 
-*Source note: LT-5 p6*
+*Source note: LT-5 p6; LT-CS2 p4. Corrected 3 Dec: the block said Grab had lost half its drivers; both slides put it as "imagine if".*
 
 ### clk-m-1-37 — Platform levers
 *Keywords: membership fees, transaction fees, terms, norms, code*
@@ -1792,6 +1792,7 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ## 1.VII Platform workers
 
 - **UK: is a ride-hailing driver a worker? (Uber v Aslam)**
+  - Decided on who contracted with whom: Uber was not a mere booking agent → [1-39](#clk-m-1-39)
   - The written contract is not the starting point; control shows subordination → [1-39](#clk-m-1-39)
   - Five findings of control, so drivers were workers → [1-40](#clk-m-1-40)
 - **Singapore: what is the policy?**
@@ -1803,53 +1804,53 @@ Negotiable instruments and bills of lading are no longer excluded under either v
   - Escaping the Act: only by disproving a limb → [1-45](#clk-m-1-45)
 
 ### clk-m-1-39 — Uber v Aslam — how control is judged
-*Keywords: Uber v Aslam, worker, written contract, subordination, control, log on*
+*Keywords: Uber v Aslam, worker, written contract, subordination, control, log on, booking agent, independent contractor, logged into the app, wider importance*
 
-**End point:** Because the statute protects vulnerable workers, the written contract is not the starting point ([76]-[77]); control shows subordination and dependence ([87]); freedom to choose when to log on did not prevent worker status ([90]).
+**End point:** The case was decided on who the contracts were with: Uber was not a mere booking agent for drivers contracting with passengers, but contracted with the drivers to serve its users; the court then commented on control because of the case's "wider importance". Because the statute protects vulnerable workers, the written contract is not the starting point ([71], [76]-[77]); control shows subordination and dependence ([87]); freedom to choose when to log on did not prevent worker status ([90]).
 
-*Source note: LT-5 p13-18. UK law itself is not examined (LT-5 p10)*
+*Source note: LT-5 p13-18; LT-CS2 p5-9. UK law itself is not examined (LT-5 p10)*
 
 ### clk-m-1-40 — Uber v Aslam — the five findings
-*Keywords: Uber v Aslam, five findings, fixes pay, ratings, acceptance rate, workers not employees*
+*Keywords: Uber v Aslam, five findings, fixes pay, who sets the price, ratings, acceptance rate, workers not employees*
 
-**End point:** Uber fixed pay, dictated terms, constrained ride acceptance, controlled delivery (vetting, ratings) and restricted driver-passenger contact ([93]), so drivers were workers; employee status was left open. Platforms "always cry no control", but code-as-law reveals it.
+**End point:** With three parties, the focus stays on the driver–Uber relationship, and who sets the passenger's price is "particularly important" ([92]). Uber fixed pay, constrained ride acceptance, controlled delivery (vetting, ratings) and restricted driver-passenger contact ([93]), so drivers were workers; employee status was left open. Platforms "always cry no control", but code-as-law reveals it.
 
-*Source note: LT-5 p19-20; LT-CS2n p2*
+*Source note: LT-5 p19-20; LT-CS2 p10-11; LT-CS2n p2*
 
 ### clk-m-1-41 — The Singapore policy — not employees
-*Keywords: Tripartite Workgroup, Platform Workers Act 2024, not employees, work injury compensation, WICA*
+*Keywords: Tripartite Workgroup, Platform Workers Act 2024, not employees, work injury compensation, WICA, 20,000 platform workers consulted*
 
 **End point:** The Tripartite Workgroup recommended that platform workers not be classed as employees, but that platforms with management control give basic protections such as work-injury compensation; the government accepted all 12 recommendations and passed the PWA.
 
-*Source note: LT-5 p21; LT-CS2n p2*
+*Source note: LT-5 p21; LT-CS2 p12; LT-CS2n p2*
 
 ### clk-m-1-42 — Who is a platform worker (s 5)
-*Keywords: platform worker, platform operator, PWA s 5*
+*Keywords: platform worker, platform operator, PWA s 5, oral agreement, prescribed class*
 
-**End point:** A platform worker has an agreement with a platform operator, is subject to its management control, is paid or benefits, and is in Singapore.
+**End point:** A platform worker has an agreement (written or oral, express or implied) with a platform operator, is subject to its management control (the limb the deck highlights), is paid or benefits, and is in Singapore; prescribed classes are excluded.
 
-*Source note: LT-5 p22*
+*Source note: LT-5 p22; LT-CS2 p13*
 
 ### clk-m-1-43 — Management control — all three limbs (s 6(1))
 *Keywords: management control, specified purpose, human intervention, Second Schedule, PWA s 6(1)*
 
 **End point:** Management control needs all three: (a) data on users and non-employee workers used for a specified purpose (eligibility, task allocation, payment, or a prescribed purpose); (b) no regular or routine human intervention; (c) a Second Schedule requirement or restriction.
 
-*Source note: LT-5 p23. Conflict: Cyril-Exam LT §3.2 gives the pre-statute three factors; the PWA test is followed.*
+*Source note: LT-5 p23; LT-CS2 p14. Conflict: Cyril-Exam LT §3.2 gives the pre-statute three factors; the PWA test is followed.*
 
 ### clk-m-1-44 — Second Schedule and the presumption (s 6(3)–(4))
 *Keywords: Second Schedule, price negotiation, own clientele, incentives, penalties, presumption, app or website, PWA s 6(3), s 6(4)*
 
 **End point:** Second Schedule restrictions cover how, when or how well work is done, price negotiation, building one's own clientele, hours or number of tasks, and systematic incentives or penalties; requirements under written law don't count, and control is presumed from a platform work agreement plus tasks accessed through the operator's app or website.
 
-*Source note: LT-5 p24-25*
+*Source note: LT-5 p24-25; LT-CS2 p15-16*
 
 ### clk-m-1-45 — Escaping the Act
-*Keywords: rebut presumption, ride-hailing, delivery*
+*Keywords: rebut presumption, ride-hailing, delivery, why spell out management control, First Schedule, future entrants*
 
-**End point:** The Act mainly targets ride-hailing and delivery; a platform escapes only by showing no data use, regular human intervention, or no Second Schedule restriction — "surprising if it happens in practice".
+**End point:** The Act mainly targets ride-hailing and delivery; a platform escapes only by showing no data use, regular human intervention, or no Second Schedule restriction — "surprising if it happens in practice". Why define control at all rather than simply list operators (the First Schedule approach)? The PWA sets principles and precedents for future applications and entrants.
 
-*Source note: LT-5 p26*
+*Source note: LT-5 p26; LT-CS2 p17, p19*
 
 ## 1.VIII Platform defamation
 
@@ -1863,32 +1864,32 @@ Negotiable instruments and bills of lading are no longer excluded under either v
   - Published where downloaded and read, so in Victoria; Victoria not a clearly inappropriate forum; Gary Chan proposes tiered connecting factors → [1-63](#clk-m-1-63)
 
 ### clk-m-1-46 — Lee Hsien Loong v Leong Sze Hian
-*Keywords: Lee Hsien Loong v Leong Sze Hian, sharing a link, publication, Facebook*
+*Keywords: Lee Hsien Loong v Leong Sze Hian, LHL v LZH, [2021] SGHC 66, Aedit Abdullah J, sharing a link, publication, Facebook, Timeline, Public setting, platform's role*
 
-**End point:** Sharing a link to a defamatory article on Facebook, without comment, was publication of the article; platform liability was not in issue.
+**End point:** Sharing a link to a defamatory article on Facebook, without comment, was publication of the article (the post was on the "Public" setting and drew 22 reactions and 18 shares in four hours); platform liability was not in issue — the deck asks what the platform's role was.
 
-*Source note: LT-5 p29-30*
+*Source note: LT-5 p29-30; LT-CS2 p18 (the slide labels it "LHL v LZH")*
 
 ### clk-m-1-47 — Fairfax Media v Voller
-*Keywords: Fairfax v Voller, page owner, publisher, intentional participation, comments*
+*Keywords: Fairfax v Voller, page owner, publisher, intentional participation, intentional platforming, comments, 5:2, Webb v Bloch*
 
-**End point:** Fairfax, the page owner — not Facebook — published users' defamatory comments: intentional participation means voluntary and active, regardless of knowledge of the content ([62], [66]); publication occurred when comments were accessed ([98]).
+**End point:** By 5:2 the High Court of Australia held that Fairfax, the page owner — not Facebook — published users' defamatory comments: intentional participation (including intentional platforming) means voluntary and active, regardless of its degree or of knowledge of the content ([62], [66]); publication occurred when comments were accessed ([98]). The rule is strict: in *Webb v Bloch* committee members who ratified a circular were its publishers though some never knew its contents ([69]).
 
-*Source note: LT-5 p31-35. Conflict: Cyril-Exam LT §3.3 says "platforms (or business users)" can be liable; the slide says Fairfax, not Facebook.*
+*Source note: LT-5 p31-35; LT-CS2 p20-23. Conflict: Cyril-Exam LT §3.3 says "platforms (or business users)" can be liable; the slide says Fairfax, not Facebook.*
 
 ### clk-m-1-48 — Liability of business users
-*Keywords: business users, commercial purpose, page operators*
+*Keywords: business users, commercial purpose, page operators, air of unreality, advertising revenue*
 
-**End point:** Businesses that run pages on platforms for commercial readership can be liable for others' posts.
+**End point:** Businesses that run pages on platforms for commercial readership can be liable for others' posts: Fairfax ran its page to optimise readership and advertising revenue, so its claim to be a passive victim of Facebook's functionality had "an air of unreality" ([101]-[102]).
 
-*Source note: LT-5 p35-36*
+*Source note: LT-5 p35-36; LT-CS2 p24-25*
 
 ### clk-m-1-49 — Is the platform liable?
-*Keywords: platform liability, adoption, acquiescence, section 230, no Singapore case*
+*Keywords: platform liability, adoption, acquiescence, section 230, no Singapore case, should Singapore adopt Fairfax*
 
-**End point:** Open questions are adoption, acquiescence once notified, and how far the architecture facilitates the defamatory meaning; Singapore has no s 230 equivalent and no platform-defamation case.
+**End point:** Open questions are adoption, acquiescence once notified, and how far the architecture facilitates the defamatory meaning; Singapore has no s 230 equivalent and no platform-defamation case. The lecturer asks what *Fairfax* means for platform companies, directly and indirectly, and whether Singapore should adopt it.
 
-*Source note: LT-5 p30; LT-CS2n p2-3*
+*Source note: LT-5 p30; LT-CS2 p25; LT-CS2n p2-3*
 
 ### clk-m-1-63 — Dow Jones v Gutnick: where online defamation happens
 *Keywords: Dow Jones v Gutnick, Gutnick v Jones, Barron's Online, internet defamation, place of publication, downloaded, comprehended by the reader, server in New Jersey, single publication rule rejected, multiple publication, lex loci delicti, choice of law, forum non conveniens, Victoria, Gary Chan, habitual residence, connecting factors*
@@ -1901,47 +1902,51 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 - **What was blockchain designed for?**
   - To solve double-spending without a trusted third party ("trust in code") → [1-50](#clk-m-1-50)
+  - What "computational proof of transactions" means (not receipts) → [1-50](#clk-m-1-50)
 - **How does it work?**
   - Hash-chained blocks, proof of work, the longest chain wins; transactions are public → [1-51](#clk-m-1-51)
   - Is it tamper-proof? No, only probabilistically: a 51% attack can succeed → [1-52](#clk-m-1-52)
-  - Uses (tokens, NFTs, smart contracts) and proof of stake → [1-53](#clk-m-1-53)
+  - Uses (tokens, NFTs, smart contracts); public/private keys are a separate system → [1-53](#clk-m-1-53)
+  - (non-core) Other consensus methods: proof of stake, BFT, hashgraphs → [1-53](#clk-m-1-53)
 - **Are crypto assets property?**
   - Yes: a thing in action (*ByBit Fintech v Ho Kai Xin*) → [1-54](#clk-m-1-54)
 
 ### clk-m-1-50 — What blockchain was designed for
-*Keywords: blockchain, double-spending problem, peer-to-peer, timestamp server, trust in code, trusted third party*
+*Keywords: blockchain, double-spending problem, peer-to-peer, timestamp server, trust in code, trusted third party, computational proof of transactions, chronological order, written receipts*
 
-**End point:** Its original purpose was to solve double-spending with a peer-to-peer distributed timestamp server — storing data securely without trusted third parties, replacing trust in banks with "trust in code".
+**End point:** Its original purpose was to solve double-spending with a peer-to-peer distributed timestamp server that generates "computational proof of the chronological order of transactions" — storing data securely without trusted third parties, replacing trust in banks with "trust in code". Computational proof means the network's hash-chaining and consensus work (proof of work, proof of stake) fixes the agreed order of transactions; it is **not** the blockchain issuing written receipts as evidence (the lecturer's own wrong-answer example). Know highlighted terms at a high level, in plain words.
 
-*Source note: LT-6 p4, p9-10, p24; SampleQs p95 Q9, key p130*
+*Source note: LT-6 p4, p9-10, p24; LT-CS2 p27-28, p37; SampleQs p95 Q9, key p130*
 
 ### clk-m-1-51 — Hashing and proof of work
-*Keywords: hash, SHA-256, proof of work, consensus mechanism, longest chain*
+*Keywords: hash, SHA-256, proof of work, consensus mechanism, longest chain, previous block hash, leading zeros, guess and check, packets of data, public record*
 
-**End point:** Blocks are hash-chained and agreed by consensus; under proof of work miners find a hash meeting a target, altering a block means redoing it and all later blocks, and the longest chain wins. Transactions are public — hashing is not for secrecy.
+**End point:** Blocks are just packets of data, hash-chained and agreed by consensus; under proof of work miners find a hash meeting a target, altering a block means redoing it and all later blocks, and the longest chain wins. A block's "previous block #" is the hash of everything in the previous block, not just its last transaction. A hash turns readable input into gibberish that cannot be worked back, only guessed and checked. "Solving" a block is only presenting a number that, hashed with the block, gives the required leading zeros, so an attacker's solve cannot be told from an honest miner's. Transactions are public — hashing is not for secrecy (which is how we know North Korea got rich).
 
-*Source note: LT-6 p16-19*
+*Source note: LT-6 p16-19; LT-CS2 p29-34, p37, p39-40*
 
 ### clk-m-1-52 — Tamper-resistance is probabilistic
-*Keywords: tamper-proof, probabilistic, 51% attack, Ethereum Classic*
+*Keywords: tamper-proof, probabilistic, 51% attack, Ethereum Classic, longest chain race, majority of servers, Bitcoin not hacked*
 
-**End point:** Tamper-resistance is probabilistic, not absolute: 50%+ of computing power, an easy puzzle, few blocks or luck can let an attacker win (Ethereum Classic suffered a 51% attack).
+**End point:** Tamper-resistance is probabilistic, not absolute: the attacker must present the longest chain, a race whose odds fall exponentially as more blocks are added and as honest nodes out-compute it. 50%+ of computing power (a 51% attack — "bad"), an easy puzzle, few blocks or luck can let an attacker win. Bitcoin's chain has not been hacked; Ethereum Classic, a thin proof-of-work chain, suffered a 51% attack. Proof of work is a "horrendous waste", but good alternatives are elusive.
 
-*Source note: LT-6 p23*
+*Source note: LT-6 p23; LT-CS2 p34, p37, p39*
 
 ### clk-m-1-53 — Uses and other consensus methods
-*Keywords: tokens, NFTs, land registers, smart contracts, proof of stake, slashing*
+*Keywords: tokens, NFTs, land registers, smart contracts, proof of stake, slashing, BFT, hashgraph, public key, private key, digital signatures, private blockchain, public blockchain*
 
-**End point:** Uses include tokens, NFTs, land registers and smart contracts — Bitcoin is one "app"; other consensus methods include proof of stake (deposit and slashing).
+**End point:** Uses include tokens, NFTs, land registers and smart contracts — Bitcoin is one "app". Identification and authentication use public/private key cryptography, a separate system from proof of work that exists outside blockchain too (digital signatures are out of scope). Blockchains may be private or public.
 
-*Source note: LT-6 p21, p24-25*
+(non-core — both slides mark other consensus mechanisms "optional") Proof of stake: to mine you put up a deposit, more deposit counts as more "compute", and slashing forfeits it if you cheat. BFT and hashgraphs use rounds of broadcasts to find the right record and rely on attackers not controlling too many nodes.
+
+*Source note: LT-6 p21, p24-25; LT-CS2 p35-36, p40*
 
 ### clk-m-1-54 — ByBit Fintech v Ho Kai Xin
-*Keywords: ByBit v Ho Kai Xin, crypto asset, thing in action, property, Ainsworth*
+*Keywords: ByBit v Ho Kai Xin, [2023] SGHC 199, crypto asset, thing in action, thing in possession, property, Ainsworth, money, mutual faith*
 
-**End point:** Crypto assets satisfy the Ainsworth criteria and are a thing in action — an incorporeal right of property enforceable in court ([31]-[36]).
+**End point:** Crypto assets satisfy the Ainsworth criteria and are a thing in action — an incorporeal right of property enforceable in court ([31]-[36]). The court likened this to money, accepted "by virtue of a collective act of mutual faith" ([36]); the lecturer asks whether the court is recognising that faith in crypto or creating it.
 
-*Source note: LT-6 p25-26*
+*Source note: LT-6 p25-26; LT-CS2 p38*
 
 ## 1.X Artificial intelligence
 
@@ -1963,25 +1968,25 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: LT-7 p5-6*
 
 ### clk-m-1-56 — Symbolic versus statistical AI
-*Keywords: symbolic AI, statistical AI, rules-based, machine learning, expert system, Susskind*
+*Keywords: symbolic AI, statistical AI, rules-based, machine learning, expert system, Susskind, Divorce (Scotland) Act 1976, backward-chaining, inference engine*
 
-**End point:** Symbolic AI specifies explicit rules and knowledge bases (e.g. Susskind's divorce expert system); statistical AI (machine learning) finds implicit patterns in data, because writing every rule is too costly.
+**End point:** Symbolic AI specifies explicit rules and knowledge bases (e.g. Susskind's divorce expert system, whose inference engine backward-chains: it starts from the conclusion sought and works back through its rules for premises that justify it); statistical AI (machine learning) finds implicit patterns in data, because writing every rule is too costly.
 
-*Source note: LT-7 p7-12; SampleQs p93 Q3, key p130*
+*Source note: LT-7 p7-12; LT-CS2 p42-43; SampleQs p93 Q3, key p130*
 
 ### clk-m-1-57 — What learning means
-*Keywords: machine learning, learning, coefficients, weights, explainable, regression, Vasentha*
+*Keywords: machine learning, learning, coefficients, weights, parameters, explainable, regression, Vasentha, least squares, hypothesis, trained model, neural network, legal prediction*
 
-**End point:** "Learning" is adjusting numerical coefficients (weights) in a model until the fit stabilises; simple models are "very explainable" (e.g. a sentencing regression on Vasentha).
+**End point:** "Learning" is adjusting numerical coefficients (weights) in a model until the fit stabilises: raw data is structured into a dataset, a learning algorithm fits it (measuring fit, e.g. by least squares, and changing coefficients until stable), and the result is a trained model or "hypothesis". Most ML works this way; a neural network chains layers of such equations, each number a coefficient or "parameter". Simple models are "very explainable" (e.g. a sentencing regression on Vasentha).
 
-*Source note: LT-7 p13-19; SampleQs p96 Q10, key p130*
+*Source note: LT-7 p13-19; LT-CS2 p44-47; SampleQs p96 Q10, key p130*
 
 ### clk-m-1-58 — Language models and generative AI
 *Keywords: language model, large language model, LLM, parameters, generative AI, predictive AI, GPT*
 
 **End point:** A language model is trained to predict deleted words from a text corpus; "large" means a large number of parameters (GPT-3.5: 175 billion); generative AI is a subset of predictive AI and is not new.
 
-*Source note: LT-7 p22-25; SampleQs p94 Q4, key p130. Conflict: Cyril-Exam LT §5.2.3 gives a different timeline (GPT-3 in 2020, GPT-5); the slide's timeline is followed.*
+*Source note: LT-7 p22-25; LT-CS2 p48-49; SampleQs p94 Q4, key p130. Conflict: Cyril-Exam LT §5.2.3 gives a different timeline (GPT-3 in 2020, GPT-5); the slide's timeline is followed.*
 
 ### clk-m-1-59 — Legal dispositionism
 *Keywords: legal dispositionism, Soh, Fundamental Attribution Error, situation, missing person problem*
@@ -1995,14 +2000,14 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** Claims that the AI DABUS should be named inventor (and the related copyright claim in Thaler v Perlmutter) failed everywhere; words like "neurons" and "learning" are metaphors, and anthropomorphism misleads.
 
-*Source note: LT-7 p32-33*
+*Source note: LT-7 p32-33; LT-CS2 p50*
 
 ### clk-m-1-61 — It is just maths
-*Keywords: matrix multiplication, just maths*
+*Keywords: matrix multiplication, just maths, parameters reflect the data, Excel table, LLMs more than ChatGPT, legal tasks*
 
-**End point:** All of these systems are matrix maths, but "it is just maths" does not mean there is nothing to worry about.
+**End point:** All of these systems are matrix maths ("ChatGPT is an Excel table writ (very) large"); their parameters are computed from data, so they reflect what the data says and does not say. Next-word prediction covers a wide range of legal tasks, and LLMs are more than ChatGPT. "It is just maths" does not mean there is nothing to worry about.
 
-*Source note: LT-7 p26*
+*Source note: LT-7 p26; LT-CS2 p50*
 
 ## 2.I Civil law system and sources
 

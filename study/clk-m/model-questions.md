@@ -8,7 +8,8 @@ at a time. Built 4 Nov 2026.
 - the 40 official sample questions [SampleQs p89–106, key p130–131];
 - Drills 1–4 and mock-1 Part B (PP1–PP20) from `drills.md`, with their existing answer keys;
 - new questions, so that every Sub-point with an end-point ID has at least one question (rows
-  added on 19 Nov 2026 from the syllabus audit included).
+  added on 19 Nov 2026 from the syllabus audit included; Q1-77 to Q1-80 added on 3 Dec 2026 from the
+  Law & Tech Contact Session 2 deck).
   Extra new questions target the 4 Nov traps: specific / targeted / general correction
   orders, data intermediaries and who notifies the PDPC, legitimate interests vs consent for
   marketing, s 48O and *Reed v Bellingham*, the CII Code of Practice, the meaning of
@@ -31,10 +32,10 @@ sit mock-1 **before** reviewing those categories.
 | Subject | Existing | New | Total |
 |---|---|---|---|
 | 0 Data Protection & Cyber Regulation | 33 | 89 | 122 |
-| 1 Law & Technology | 33 | 43 | 76 |
+| 1 Law & Technology | 33 | 47 | 80 |
 | 2 Comparative Laws | 24 | 29 | 53 |
 | 3 Conflict of Laws | 28 | 21 | 49 |
-| **Total** | **118** | **182** | **300** |
+| **Total** | **118** | **186** | **304** |
 
 **Coverage check:** see the table at the end.
 
@@ -2154,6 +2155,18 @@ D. meant the written contract governed.
 **Answer: A.** Freedom to choose when to log on did not prevent worker status ([90]). B and C: freedom to log on was not decisive; the holding was "workers" and employee status was left open. D: the written contract is not the starting point ([76]-[77]).
 *Cite: LT-5 p13-18; LT-5 p10 (UK law itself is not examined)*
 
+**Q1-78** · `1.VII.1` · New · `clk-m-1-39`
+
+In Uber BV v Aslam, on what basis did the UK Supreme Court actually dispose of the appeal?
+
+A. The drivers were employees working under contracts of employment.
+B. On who the contracts were with: Uber was not a mere booking agent for drivers contracting with passengers, but contracted with the drivers to perform services for its users.
+C. The written Services Agreement was conclusive, because the drivers had accepted its terms.
+D. The drivers were independent contractors, because they were free to choose when and where to work.
+
+**Answer: B.** The case was decided on close analysis of who the contracts were with; the court then commented on control because of the case's "wider importance". A: the drivers were held workers; employee status was left open. C: the written contract is not even the starting point ([76]-[77]). D: freedom to choose when to log on did not prevent worker status ([90]).
+*Cite: LT-CS2 p5-8; LT-5 p13-18; LT-CS2n p2*
+
 **Q1-50** · `1.VII.2` · New · `clk-m-1-40`
 
 Which of the following was NOT one of the five findings on Uber's control in Uber v Aslam?
@@ -2314,6 +2327,18 @@ D. Double-spending of digital money without relying on a trusted third party.
 **Answer: D.** The "OG definition": a solution to double-spending, with trust in code instead of third parties. A: the sample's "anonymous, untraceable" distractor. C: transactions are public, not hidden. B: a later use.
 *Cite: LT-6 p4, p9-10, p16, p24*
 
+**Q1-77** · `1.IX.1` · New · `clk-m-1-50`
+
+The original definition calls blockchain a peer-to-peer distributed timestamp server that generates "computational proof of the chronological order of transactions". What is that computational proof?
+
+A. Written receipts the blockchain issues for every transaction, as evidence that the money was correctly sent.
+B. The network's hash-chaining and consensus work (such as proof of work), which fixes an agreed order of transactions without a trusted third party.
+C. A bank's certification that each transaction was authorised.
+D. Encryption that keeps each transaction secret from the public.
+
+**Answer: B.** Proof of work, proof of stake and the like are what make the "computational proof of transactions". A: the lecturer gave this as an example of a wrong description. C: the point is to do without a trusted third party. D: transactions are public; hashing is not for secrecy.
+*Cite: LT-CS2 p27-28, p37; LT-6 p4*
+
 **Q1-62** · `1.IX.2` · New · `clk-m-1-51`
 
 In a proof-of-work blockchain, which statement is MOST ACCURATE?
@@ -2325,6 +2350,18 @@ D. A central authority approves each new block.
 
 **Answer: B.** Blocks are hash-chained; miners find a hash meeting a target, and the longest chain wins. A: transactions are public; hashing is not for secrecy. C: the longest chain wins. D: there is no central authority.
 *Cite: LT-6 p16-19*
+
+**Q1-79** · `1.IX.2` · New · `clk-m-1-51`
+
+Which statement about a proof-of-work blockchain is MOST ACCURATE?
+
+A. A block's "previous block #" is a copy of the last transaction recorded in the previous block.
+B. A miner who solves a block can be identified as an attacker, because the solution reveals who found it.
+C. Solving a block means presenting a number that, hashed with the block, gives the required leading zeros, so an attacker's solve cannot be told apart from an honest miner's.
+D. Proof of work uses public/private key cryptography to chain the blocks together.
+
+**Answer: C.** Solving is only finding the right number, and it is hard to tell whether a solve came from an attacker or a legitimate miner. A: it is the hash of all the information in the previous block, not just the last transaction. B: as C explains, a solve does not show who is honest. D: proof of work does not use public/private key cryptography; that is a separate part of blockchain.
+*Cite: LT-CS2 p39-40; LT-6 p16-19*
 
 **Q1-63** · `1.IX.3` · Drill 2 LT13 · `clk-m-1-52`
 
@@ -2387,6 +2424,18 @@ D. Symbolic AI systems are premised on specifying explicit rules and knowledge b
 
 **Answer: D.** Symbolic AI specifies explicit rules and knowledge bases (e.g. Susskind's divorce expert system); statistical AI finds implicit patterns in data. A, B, C: none of these states the difference the course draws.
 *Cite: LT-7 p7-12; SampleQs p93 Q3, key p130*
+
+**Q1-80** · `1.X.2` · New · `clk-m-1-56`
+
+Susskind's expert system on the Divorce (Scotland) Act 1976 used "user-controlled backward-chaining". This means the system:
+
+A. starts from the conclusion it is trying to reach and works back through its rules for premises that justify it.
+B. learns weights from past divorce judgments and predicts the likely outcome.
+C. starts from the user's facts and runs every rule forward until some conclusion emerges.
+D. predicts the next words of a judgment from a large corpus of text.
+
+**Answer: A.** That is how the slide describes backward-chaining in this rules-based (symbolic) system; the user supplies facts through "yes", "no" or "don't know" answers and menus. B: that is statistical AI (machine learning), not a rules-based system. C: the reverse of what the slide describes. D: that is a language model.
+*Cite: LT-CS2 p43; LT-7 p9*
 
 **Q1-68** · `1.X.3` · Official sample L&T Q10 · `clk-m-1-57`
 
@@ -3913,7 +3962,7 @@ Every Sub-point in `coverage.md` with an end-point ID, and the questions that te
 | 1.VI.4 | Critical mass | Q1-46 |
 | 1.VI.5 | Platform levers | Q1-47 |
 | 1.VI.6 | What network externalities are not | Q1-48 |
-| 1.VII.1 | Uber v Aslam — how control is judged | Q1-49 |
+| 1.VII.1 | Uber v Aslam — how control is judged | Q1-49, Q1-78 |
 | 1.VII.2 | Uber v Aslam — the five findings | Q1-50 |
 | 1.VII.3 | The Singapore policy — not employees | Q1-51 |
 | 1.VII.4 | Who is a platform worker (s 5) | Q1-52 |
@@ -3925,13 +3974,13 @@ Every Sub-point in `coverage.md` with an end-point ID, and the questions that te
 | 1.VIII.3 | Liability of business users | Q1-58 |
 | 1.VIII.4 | Is the platform liable? | Q1-59 |
 | 1.VIII.5 | Dow Jones v Gutnick: place of online publication and choice of law | Q1-75 |
-| 1.IX.1 | What blockchain was designed for | Q1-60, Q1-61 |
-| 1.IX.2 | Hashing and proof of work | Q1-62 |
+| 1.IX.1 | What blockchain was designed for | Q1-60, Q1-61, Q1-77 |
+| 1.IX.2 | Hashing and proof of work | Q1-62, Q1-79 |
 | 1.IX.3 | Tamper-resistance is probabilistic | Q1-63 |
 | 1.IX.4 | Uses and other consensus methods | Q1-64 |
 | 1.IX.5 | ByBit Fintech v Ho Kai Xin | Q1-65 |
 | 1.X.1 | Defining AI | Q1-66 |
-| 1.X.2 | Symbolic versus statistical AI | Q1-67 |
+| 1.X.2 | Symbolic versus statistical AI | Q1-67, Q1-80 |
 | 1.X.3 | What learning means | Q1-68, Q1-69 |
 | 1.X.4 | Language models and generative AI | Q1-70, Q1-71 |
 | 1.X.5 | Legal dispositionism | Q1-72 |
