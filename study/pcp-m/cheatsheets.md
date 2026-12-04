@@ -1371,7 +1371,7 @@ A title search showing a mortgage does not mean bad title: arrange for it to be 
 *Source note: RE2 s3–11; RE-CS1 s7–9; Cyril-RE §3.1–3.2; SQ p79 Q6, p80 Q9 (key p128: B, C).*
 
 ### pcp-m-1-8 — Share value and collective sales
-*Keywords: share value, strata development, proportion of maintenance fees, management fund, sinking fund, voting, collective sale, en bloc, 80% share value, 90% share value, development less than 10 years, more than 10 years, distribution of sale proceeds, Strata Titles Board*
+*Keywords: share value, strata development, proportion of maintenance fees, management fund, sinking fund, voting, collective sale, en bloc, 80% share value, 90% share value, development less than 10 years, more than 10 years, 70%, 65%, 40 years, 60 years, older development, age of development, Land Titles (Strata) (Amendment) Act 2026, collective sale threshold, distribution of sale proceeds, Strata Titles Board*
 
 **End point:** Share value is each strata unit's proportionate share in the development. It fixes:
 - the owner's share of maintenance and sinking fund charges;
@@ -1379,7 +1379,18 @@ A title search showing a mortgage does not mean bad title: arrange for it to be 
 - the consent needed for a collective sale: at least 90% by share value and strata area for a development under 10 years old, 80% if 10 years or more;
 - the distribution of collective sale proceeds.
 
-*Source note: RE2 s9; Cyril-RE §3.4; LTSA s 84A(1)(a)–(b) (SSO, current at 10 Nov 2026): the 90% / 80% thresholds are by share value and by total lot area (excluding accessory lots), counted from the latest TOP (or CSC if no TOP).*
+**Pending change (not yet in force at 4 Dec 2026):** the Land Titles (Strata) (Amendment) Act 2026 (No. 20 of 2026; passed 8 Sep 2026) replaces s 84A(1) with thresholds by age of development, each by share value and by total lot area:
+
+| Age of development | Threshold |
+|---|---|
+| Under 10 years | 90% |
+| At least 10, under 40 years | 80% |
+| At least 40, under 60 years | 70% |
+| 60 years or more | 65% |
+
+Age runs from the latest TOP (or CSC if no TOP) for any building (new s 84FE). It comes into operation on a date the Minister gazettes (s 1). The old thresholds continue for a collective sale agreement whose terms were approved, and which at least one owner signed, before commencement (s 14(2)). Until commencement, apply 90% / 80%.
+
+*Source note: RE2 s9; Cyril-RE §3.4; Land Titles (Strata) (Amendment) Act 2026 ss 1, 2, 8 (s 84FE), 14 (Acts Supplement, 2 Oct 2026; no commencement notification found on SSO at 4 Dec 2026); LTSA s 84A(1)(a)–(b) (SSO, current at 4 Dec 2026): the 90% / 80% thresholds are by share value and by total lot area (excluding accessory lots), counted from the latest TOP (or CSC if no TOP).*
 
 ### pcp-m-1-9 — Lot Base and other searches
 *Keywords: Lot Base System search, LBS, lot particulars, notice of acquisition, lot history, parent lot, amalgamation, subdivision, gift transfer affecting development, bankruptcy search, winding up search, judicial management search, updated searches on completion*
