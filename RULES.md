@@ -45,7 +45,13 @@ What to build, in what priority, and what counts as done is in `PRD.md` (§4 fea
   …" or "here, r X applies, which states that …". Model answers set out, in the rule's own words, only the rule and the limbs they rely on, keeping the limb letters (e.g. "r 44(2) … (c) …; or (d) …"). No word cap; pasting is not allowed. In the text: cases by name in brackets
   with the paragraph number where the sources give one, statutes by section. Never cite
   lecture notes or slides as authority. The `Bar Exam/` path and page go in a source
-  note under the Pre-write, which is not retyped. Application is a pattern (trigger facts
+  note under the Pre-write, which is not retyped. **Answers cite authorities only (Bennett,
+  4 Dec):** in Pre-write and Template prose, model answers and MCQ answer explanations,
+  every inline citation is a real authority — case, statute, rule, practice direction,
+  guidance note, code or regulator guidance. Never an alias for slides, lecture notes, learning
+  plans, contact sessions, faculty Q&A, Sample Questions guides or seniors' notes (`CL1 s5`,
+  `FL3 s16–17`, `Cyril-Exam §2.2`). Replace it with the authority the point rests on, or drop
+  it; the course or seniors' source moves to the Source note or `*Cite:*` line. Application is a pattern (trigger facts
   and how to apply), not a worked answer.
 - **Cheatsheets (every Paper):** one per Topic (ARCHITECTURE AD-5): in `cheatsheets.md` on MCQ
   Papers, and at the head of each `##` Topic in `prewrites.md` on Written Papers, linking to

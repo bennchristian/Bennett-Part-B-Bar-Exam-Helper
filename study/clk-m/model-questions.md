@@ -304,7 +304,7 @@ B. The exception does not apply to sending marketing messages; consent is needed
 C. Marketing needs no consent if the customer is an existing customer.
 D. The bank may rely on "notification of purposes" as a legal basis.
 
-**Answer: B.** Legitimate interests do not cover sending marketing messages. A: true in general, but carved out for marketing. C: there is no existing-customer marketing exception. D: notification is not a legal basis (official key, SampleQs p92 Q8).
+**Answer: B.** Legitimate interests do not cover sending marketing messages. A: true in general, but carved out for marketing. C: there is no existing-customer marketing exception. D: notification is not a legal basis.
 *Cite: PDPA p98 (First Sch Pt 3 para 1(4)); SampleQs p92 Q8, key p130*
 
 **Q0-22** · `0.II.10` · New · `clk-m-0-17`, `clk-m-0-12`
@@ -488,8 +488,8 @@ B. Right to request for correction of their personal data.
 C. Right to request for deletion of their personal data.
 D. Right to withdraw consent to the collection, use and disclosure of their personal data.
 
-**Answer: C.** The PDPA gives no right to deletion; the individual can withdraw consent (s 16) and the organisation must stop retaining data under s 25. A, B and D are real rights: access, correction and withdrawal. Conflict: Cyril-Exam DP §1.3 and Nic-DP p4 list a right to erasure; the module and official key say there is none.
-*Cite: DP-1 p31-32; SampleQs p92 Q9, key p130*
+**Answer: C.** The PDPA gives no right to deletion; the individual can withdraw consent (s 16) and the organisation must stop retaining data under s 25. A, B and D are real rights: access, correction and withdrawal.
+*Cite: DP-1 p31-32; SampleQs p92 Q9, key p130. Conflict: Cyril-Exam DP §1.3 and Nic-DP p4 list a right to erasure; the module and official key say there is none.*
 
 **Q0-37** · `0.IV.4` · Drill 1 DP6 · `clk-m-0-31`, `clk-m-0-13`, `clk-m-0-25`, `clk-m-0-32`
 
@@ -598,8 +598,8 @@ B. Unlimited.
 C. $10 million.
 D. $5 million (10% of annual turnover in Singapore).
 
-**Answer: D.** Turnover above $10 million gives 10% of Singapore turnover, here $5 million. A: the $1 million cap applies only where turnover is $10 million or less. B and C: not the statutory figure. Conflict: DP-1 p35 and Cyril-Exam DP §1.4 say "10% or $1 million, whichever is higher"; same result here, statute wording followed.
-*Cite: PDPA p64-65 (s 48J(3)); DP-1 p35*
+**Answer: D.** Turnover above $10 million gives 10% of Singapore turnover, here $5 million. A: the $1 million cap applies only where turnover is $10 million or less. B and C: not the statutory figure.
+*Cite: PDPA p64-65 (s 48J(3)); DP-1 p35. Conflict: DP-1 p35 and Cyril-Exam DP §1.4 say "10% or $1 million, whichever is higher"; same result here, statute wording followed.*
 
 **Q0-46** · `0.V.3` · New · `clk-m-0-37`
 
@@ -890,8 +890,8 @@ B. It is owned by a Singapore-incorporated company.
 C. It is located wholly or partly in Singapore.
 D. Its loss or compromise would have a debilitating effect on the essential service.
 
-**Answer: B.** Ownership or place of incorporation is not a criterion for designation. A, C and D are the s 7(1) criteria (necessary for continuous delivery of an essential service; loss would be debilitating; located wholly or partly in Singapore). On C: since 31 Oct 2025, s 7(1A) also lets a system wholly outside Singapore be designated if it would otherwise qualify; B is still the answer. Conflict: DP-2 p20 says "located in Singapore"; the Act says wholly or partly.
-*Cite: SSO-CYSA s 7; CYSA p13-15 (s 7), p69-71 (First Sch); DP-2 p18-21*
+**Answer: B.** Ownership or place of incorporation is not a criterion for designation. A, C and D are the s 7(1) criteria (necessary for continuous delivery of an essential service; loss would be debilitating; located wholly or partly in Singapore). On C: since 31 Oct 2025, s 7(1A) also lets a system wholly outside Singapore be designated if it would otherwise qualify; B is still the answer.
+*Cite: SSO-CYSA s 7; CYSA p13-15 (s 7), p69-71 (First Sch); DP-2 p18-21. Conflict: DP-2 p20 says "located in Singapore"; the Act says wholly or partly.*
 
 **Q0-59** · `0.VII.1` · New · `clk-m-0-46`
 
@@ -902,8 +902,8 @@ B. any computer or computer system owned by an essential service provider.
 C. any computer connected to the internet and located in Singapore.
 D. a system that an essential-service provider relies on but does not own, for which the provider has been designated under s 16A(1).
 
-**Answer: A.** That is the s 2 definition. The single "critical information infrastructure" definition was deleted by Act 19 of 2024 (in force 31 Oct 2025). Section 2 now defines provider-owned CII (designated under s 7(1) or (1A)) and third-party-owned CII (s 16A(1)) separately. B: ownership alone is not enough; designation is needed. C: an internet connection or location alone does not make a system CII. D: that is third-party-owned CII (clk-m-0-69). Conflict: the library's 2022 CYSA (p5) and DP-2 p16 give the old definition, "a computer or computer system designated under s 7(1)"; the current Act is followed.
-*Cite: SSO-CYSA s 2 (verified 4 Nov 2026), ss 7, 16A; CYSA p5 (s 2); DP-2 p16*
+**Answer: A.** That is the s 2 definition. The single "critical information infrastructure" definition was deleted by Act 19 of 2024 (in force 31 Oct 2025). Section 2 now defines provider-owned CII (designated under s 7(1) or (1A)) and third-party-owned CII (s 16A(1)) separately. B: ownership alone is not enough; designation is needed. C: an internet connection or location alone does not make a system CII. D: that is third-party-owned CII (clk-m-0-69).
+*Cite: SSO-CYSA s 2 (verified 4 Nov 2026), ss 7, 16A; CYSA p5 (s 2); DP-2 p16. Conflict: the library's 2022 CYSA (p5) and DP-2 p16 give the old definition, "a computer or computer system designated under s 7(1)"; the current Act is followed.*
 
 **Q0-60** · `0.VII.2` · New · `clk-m-0-47`
 
@@ -926,8 +926,8 @@ B. Both are reportable within the prescribed period, and the owner must also kee
 C. Only (ii) is reportable, because the owner's duty does not reach a supplier's system.
 D. Only incidents affecting systems interconnected with the CII are reportable, so (ii) is not reportable.
 
-**Answer: B.** Since 31 Oct 2025, s 14(1) covers the CII, any system under the owner's control whether or not interconnected, and a supplier's system interconnected with the CII; s 14(2) requires detection mechanisms. A: reporting goes beyond the CII. C: the supplier's interconnected system is covered. D: the owner's own systems are covered whether or not interconnected. Conflict: DP-2 p25 (the 2022 text) covers only the CII and interconnected systems under the owner's control; follow the current Act.
-*Cite: SSO-CYSA s 14; CYSA p20-21 (s 14); DP-2 p25*
+**Answer: B.** Since 31 Oct 2025, s 14(1) covers the CII, any system under the owner's control whether or not interconnected, and a supplier's system interconnected with the CII; s 14(2) requires detection mechanisms. A: reporting goes beyond the CII. C: the supplier's interconnected system is covered. D: the owner's own systems are covered whether or not interconnected.
+*Cite: SSO-CYSA s 14; CYSA p20-21 (s 14); DP-2 p25. Conflict: DP-2 p25 (the 2022 text) covers only the CII and interconnected systems under the owner's control; follow the current Act.*
 
 **Q0-62** · `0.VII.4` · Drill 1 DP11 · `clk-m-0-49`
 
@@ -962,8 +962,8 @@ B. An owner may appeal a designation, a written direction or a code of practice 
 C. An owner must take part in a cybersecurity exercise when directed, and may appeal a designation, written direction or code of practice to the Minister within 30 days.
 D. Only a designation, and not a written direction or code, can be appealed to the Minister.
 
-**Answer: C.** The exercise duty is in s 16; appeals under s 35B lie to the Minister within 30 days and cover designations (including under ss 16A and 17), written directions and codes. A: participation when directed is mandatory. B: the period is 30 days. D: directions and codes are appealable too. Conflict: DP-2 p27 cites s 15(7)-(8) for the exercise offence but it is s 16(3); the 2022 CYSA puts appeals in s 17, now s 35B (follow the block).
-*Cite: SSO-CYSA ss 16, 35B; CYSA p24-25 (ss 16-17)*
+**Answer: C.** The exercise duty is in s 16; appeals under s 35B lie to the Minister within 30 days and cover designations (including under ss 16A and 17), written directions and codes. A: participation when directed is mandatory. B: the period is 30 days. D: directions and codes are appealable too.
+*Cite: SSO-CYSA ss 16, 35B; CYSA p24-25 (ss 16-17). Conflict: DP-2 p27 cites s 15(7)-(8) for the exercise offence but it is s 16(3); the 2022 CYSA puts appeals in s 17, now s 35B (follow the block).*
 
 **Q0-65** · `0.VII.6` · mock-1 PP4 · `clk-m-0-51`
 
@@ -1094,7 +1094,7 @@ B. It means an electronic, magnetic, optical, electrochemical or other data proc
 C. It covers every device, because the Minister has prescribed no exclusions and may not do so.
 D. It excludes several kinds of device that the Minister has already prescribed by Gazette notification.
 
-**Answer: B.** That is the s 2 definition, including related storage or communications facilities. A: the definition expressly includes them. C: the Minister may prescribe devices to be excluded by Gazette notification; none is prescribed at present, but the power exists. D: DP-2 p16 says none is prescribed at present. Verified 4 Nov 2026: the current SSO text of s 2 is the same as the 2022 text.
+**Answer: B.** That is the s 2 definition, including related storage or communications facilities. A: the definition expressly includes them. C: the Minister may prescribe devices to be excluded by Gazette notification; none is prescribed at present, but the power exists. D: none is prescribed at present, but the power to exclude exists. Verified 4 Nov 2026: the current SSO text of s 2 is the same as the 2022 text.
 *Cite: SSO-CYSA s 2; CYSA p5 (s 2); DP-2 p16*
 
 **Q0-76** · `0.VII.12` · New · `clk-m-0-72`
@@ -1180,8 +1180,8 @@ B. Unlawful stalking (s 7).
 C. Harassment, alarm or distress likely to be caused to a person who perceives the conduct (s 4).
 D. Fear or provocation of violence (s 5).
 
-**Answer: C.** Section 4 carries a fine of up to $5,000 only. A: s 3 carries up to 6 months as well. B and D: ss 7 and 5 carry up to 12 months. Conflict: Cyril-Exam DP §3.2.2 and Nic-DP p11 add imprisonment to s 4; the Act is fine only.
-*Cite: POHA p10 (s 4); DP-3 p10*
+**Answer: C.** Section 4 carries a fine of up to $5,000 only. A: s 3 carries up to 6 months as well. B and D: ss 7 and 5 carry up to 12 months.
+*Cite: POHA p10 (s 4); DP-3 p10. Conflict: Cyril-Exam DP §3.2.2 and Nic-DP p11 add imprisonment to s 4; the Act is fine only.*
 
 **Q0-79** · `0.VIII.3` · New · `clk-m-0-57`
 
@@ -1192,8 +1192,8 @@ B. It is punishable by a fine up to $5,000 and/or up to 6 months, and the "no re
 C. It is punishable by a fine up to $5,000 and/or up to 12 months, and the "no reason to believe it would be seen" defence applies only to s 5(1)(b).
 D. It is punishable by a fine up to $5,000 and/or up to 12 months, and no defence is available.
 
-**Answer: C.** The penalty is a fine up to $5,000 and/or up to 12 months, and the defence applies only to s 5(1)(b). A: fine only is s 4. B: 6 months is s 3, and the defence is limited. D: the defence exists for s 5(1)(b). Conflict: Cyril-Exam DP §3.2.3 applies the defence to all of s 5; follow the Act.
-*Cite: POHA p11-12 (s 5)*
+**Answer: C.** The penalty is a fine up to $5,000 and/or up to 12 months, and the defence applies only to s 5(1)(b). A: fine only is s 4. B: 6 months is s 3, and the defence is limited. D: the defence exists for s 5(1)(b).
+*Cite: POHA p11-12 (s 5). Conflict: Cyril-Exam DP §3.2.3 applies the defence to all of s 5; follow the Act.*
 
 **Q0-80** · `0.VIII.4` · New · `clk-m-0-58`
 
@@ -1290,8 +1290,8 @@ B. A targeted correction order (s 15D).
 C. A correction order (s 15B).
 D. A POFMA correction direction.
 
-**Answer: C.** Section 15B lets the court order the publisher to publish a correction notice. A: a disabling order is against an intermediary and blocks access. B: a targeted correction order is against an intermediary, to notify users who accessed it. D: POFMA works by ministerial direction, not a POHA court order. Conflict: DP-3 p21 labels it "(SPO)"; the statute name is correction order.
-*Cite: POHA p39 (s 15B); DP-3 p21*
+**Answer: C.** Section 15B lets the court order the publisher to publish a correction notice. A: a disabling order is against an intermediary and blocks access. B: a targeted correction order is against an intermediary, to notify users who accessed it. D: POFMA works by ministerial direction, not a POHA court order.
+*Cite: POHA p39 (s 15B); DP-3 p21. Conflict: DP-3 p21 labels it "(SPO)"; the statute name is correction order.*
 
 **Q0-86** · `0.IX.2` · New · `clk-m-0-63`, `clk-m-0-66`
 
@@ -1314,8 +1314,8 @@ B. A disabling order (s 15C).
 C. A correction order (s 15B).
 D. A general correction order (s 15E).
 
-**Answer: B.** A disabling order directs an internet intermediary to disable access by end-users in Singapore (and identical copies for prescribed intermediaries). A: "publishing" excludes intermediary services. C: s 15B is against the publisher to publish a notice. D: s 15E needs a prescribed respondent and serious harm and results in a correction, not blocking. Conflict: DP-3 p22 calls it "correction order (DO)"; the statute name is disabling order.
-*Cite: POHA p40-41 (s 15C); DP-3 p22*
+**Answer: B.** A disabling order directs an internet intermediary to disable access by end-users in Singapore (and identical copies for prescribed intermediaries). A: "publishing" excludes intermediary services. C: s 15B is against the publisher to publish a notice. D: s 15E needs a prescribed respondent and serious harm and results in a correction, not blocking.
+*Cite: POHA p40-41 (s 15C); DP-3 p22. Conflict: DP-3 p22 calls it "correction order (DO)"; the statute name is disabling order.*
 
 **Q0-88** · `0.IX.4` · New · `clk-m-0-65`, `clk-m-0-66`
 
@@ -1326,8 +1326,8 @@ B. A disabling order (s 15C).
 C. A correction order (s 15B).
 D. A targeted correction order (s 15D).
 
-**Answer: D.** Section 15D lets the court order an internet intermediary to send a correction notice to end-users in Singapore who accessed the statement. A: s 15E needs a prescribed respondent and serious harm, and both are missing. B: s 15C blocks access and does not notify. C: s 15B is against the publisher. Conflict: Cyril-Exam DP §4.1.4 calls it a "direction"; under POHA it is an order.
-*Cite: POHA p41-42 (s 15D), p42-43 (s 15E); POHA Regs p3 (reg 4(4))*
+**Answer: D.** Section 15D lets the court order an internet intermediary to send a correction notice to end-users in Singapore who accessed the statement. A: s 15E needs a prescribed respondent and serious harm, and both are missing. B: s 15C blocks access and does not notify. C: s 15B is against the publisher.
+*Cite: POHA p41-42 (s 15D), p42-43 (s 15E); POHA Regs p3 (reg 4(4)). Conflict: Cyril-Exam DP §4.1.4 calls it a "direction"; under POHA it is an order.*
 
 **Q0-89** · `0.IX.4` · New · `clk-m-0-65`, `clk-m-0-66`
 
@@ -1362,8 +1362,8 @@ B. A prescribed respondent (such as a newspaper, broadcaster, telco or intermedi
 C. A prescribed respondent only; serious harm is not needed.
 D. A publisher who knew the statement was false, plus serious harm.
 
-**Answer: B.** Both a prescribed respondent and serious reputational harm are needed. A and C: dropping either limb is wrong. D: the respondent need not know the statement is false (s 15 requirements). Conflict: Cyril-Exam DP §4.1.5 lists WeChat and YouTube as prescribed; reg 4(4) lists Facebook/Instagram, Twitter, HardwareZone, Google Search and Baidu.
-*Cite: POHA p42-43 (s 15E); POHA Regs p3 (reg 4(4)); POHA p37-38 (s 15)*
+**Answer: B.** Both a prescribed respondent and serious reputational harm are needed. A and C: dropping either limb is wrong. D: the respondent need not know the statement is false (s 15 requirements).
+*Cite: POHA p42-43 (s 15E); POHA Regs p3 (reg 4(4)); POHA p37-38 (s 15). Conflict: Cyril-Exam DP §4.1.5 lists WeChat and YouTube as prescribed; reg 4(4) lists Facebook/Instagram, Twitter, HardwareZone, Google Search and Baidu.*
 
 **Q0-92** · `0.IX.6` · Official sample DPCR Q3 · `clk-m-0-67`
 
@@ -1398,8 +1398,8 @@ B. It is a POFMA measure (non-core): ministerial directions, whereas POHA works 
 C. It is a POHA targeted correction order, under s 15D.
 D. It is a POHA general correction order, under s 15E.
 
-**Answer: B.** POFMA acts by ministerial directions (correction, stop communication, access blocking, directions to intermediaries); s 7 makes communicating a known falsehood likely to cause specified harms an offence. A, C, D: POHA false-statement remedies are court orders, not ministerial directions. Conflict: Cyril-Exam DP §4.1.4 calls the targeted correction order a "direction"; under POHA it is an order.
-*Cite: DP-3 p27; POFMA p13-15; DP-Plan p6; POHA p41-42 (s 15D)*
+**Answer: B.** POFMA acts by ministerial directions (correction, stop communication, access blocking, directions to intermediaries); s 7 makes communicating a known falsehood likely to cause specified harms an offence. A, C, D: POHA false-statement remedies are court orders, not ministerial directions.
+*Cite: DP-3 p27; POFMA p13-15; DP-Plan p6; POHA p41-42 (s 15D). Conflict: Cyril-Exam DP §4.1.4 calls the targeted correction order a "direction"; under POHA it is an order.*
 
 **Q0-95** · `0.IX.8` · New · `clk-m-0-71`
 
@@ -1620,8 +1620,8 @@ B. Lessig foresaw the collapse of the dot-com bubble and argued that greater reg
 C. Lessig argued that the Internet was sufficiently distinctive to warrant separate legal study, not merely because it was a new technology, but because its architecture could regulate behaviour and enable new forms of harmful conduct.
 D. Lessig believed that the Internet would fundamentally transform legal practice, and that legal education should therefore be redesigned.
 
-**Answer: C.** Cyberspace is special enough for specialised study because its architecture regulates behaviour, not merely because it is new. A, B, D: none of these is Lessig's reason. Conflict: Cyril-Exam LT §1.2 and Nic-LT p2 say Lessig wanted "a new field of law"; the slide says only that specialised study is useful, and the block follows the slide.
-*Cite: LT-1 p25-26; SampleQs p95 Q7, key p130*
+**Answer: C.** Cyberspace is special enough for specialised study because its architecture regulates behaviour, not merely because it is new. A, B, D: none of these is Lessig's reason.
+*Cite: LT-1 p25-26; SampleQs p95 Q7, key p130. Conflict: Cyril-Exam LT §1.2 and Nic-LT p2 say Lessig wanted "a new field of law"; the slide says only that specialised study is useful, and the block follows the slide.*
 
 **Q1-8** · `1.I.4` · New · `clk-m-1-4`
 
@@ -1644,8 +1644,8 @@ B. Elliot argued that law can never be a technology.
 C. Elliot (1984) described Holmes's common law as a system of artificial intelligence learning by cybernetic feedback, and whether law is a technology depends on how "law" and "technology" are defined.
 D. Law is a technology because it is now delivered through computers.
 
-**Answer: C.** The slide reports Elliot's description of Holmes's common law, and treats the answer as turning on definitions. A: it is Elliot, writing about Holmes. B: the slide does not say that. D: not the reasoning. Conflict: Cyril-Exam LT §1.1 says Holmes himself called the common law AI; the slide quotes Elliot writing about Holmes, and the block follows the slide.
-*Cite: LT-1 p14-15*
+**Answer: C.** The slide reports Elliot's description of Holmes's common law, and treats the answer as turning on definitions. A: it is Elliot, writing about Holmes. B: the slide does not say that. D: not the reasoning.
+*Cite: LT-1 p14-15. Conflict: Cyril-Exam LT §1.1 says Holmes himself called the common law AI; the slide quotes Elliot writing about Holmes, and the block follows the slide.*
 
 ### 1.II Regulation theory
 
@@ -1770,8 +1770,8 @@ B. Laws are role-specific and set standards in advance; regulations are overarch
 C. Laws and regulations are the same thing, so including both in "regulation" causes no confusion.
 D. The laws/regulations distinction is Bennett Moses's, not Yeong's.
 
-**Answer: A.** Laws are overarching with ex post enforcement; regulations apply to specific roles with ex ante standards. B: reversed. C: the lecturer notes that putting both under "regulation" has potential to confuse. D: the slide attributes it to Yeong. Conflict: Cyril-Exam LT §2.2.2 attributes it to Bennett Moses; the slide gives it to Yeong, and the block follows the slide.
-*Cite: LT-2 p13-14*
+**Answer: A.** Laws are overarching with ex post enforcement; regulations apply to specific roles with ex ante standards. B: reversed. C: the lecturer notes that putting both under "regulation" has potential to confuse. D: the slide attributes it to Yeong.
+*Cite: LT-2 p13-14. Conflict: Cyril-Exam LT §2.2.2 attributes it to Bennett Moses; the slide gives it to Yeong, and the block follows the slide.*
 
 **Q1-20** · `1.II.6` · Drill 2 LT3 · `clk-m-1-11`
 
@@ -2212,8 +2212,8 @@ B. it uses data for a specified purpose without regular or routine human interve
 C. the worker is economically dependent on the platform.
 D. the written contract describes the worker as an employee.
 
-**Answer: B.** s 6(1) needs all three limbs. A: all three are needed, not any one. C: economic dependence is not the test. D: labels do not decide it. Conflict: Cyril-Exam LT §3.2 gives the pre-statute three factors; the PWA test is followed.
-*Cite: LT-5 p23*
+**Answer: B.** s 6(1) needs all three limbs. A: all three are needed, not any one. C: economic dependence is not the test. D: labels do not decide it.
+*Cite: LT-5 p23. Conflict: Cyril-Exam LT §3.2 gives the pre-statute three factors; the PWA test is followed.*
 
 **Q1-54** · `1.VII.6` · New · `clk-m-1-44`
 
@@ -2262,8 +2262,8 @@ B. Only the user who wrote the comment can be liable.
 C. The company may be a publisher: it intentionally participated by running the page and encouraging comments, whether or not it knew of the defamatory content.
 D. The company is liable only once notified and it fails to remove the comment.
 
-**Answer: C.** Intentional participation means voluntary and active, irrespective of knowledge ([62], [66]). A: Fairfax, the page owner, not Facebook, was liable. B: the page owner is also a publisher. D: liability did not depend on notice. Conflict: Cyril-Exam LT §3.3 says "platforms (or business users)" can be liable; the slide says Fairfax, not Facebook, and the block follows the slide.
-*Cite: LT-5 p31-35*
+**Answer: C.** Intentional participation means voluntary and active, irrespective of knowledge ([62], [66]). A: Fairfax, the page owner, not Facebook, was liable. B: the page owner is also a publisher. D: liability did not depend on notice.
+*Cite: LT-5 p31-35. Conflict: Cyril-Exam LT §3.3 says "platforms (or business users)" can be liable; the slide says Fairfax, not Facebook, and the block follows the slide.*
 
 **Q1-58** · `1.VIII.3` · New · `clk-m-1-48`
 
@@ -2470,8 +2470,8 @@ B. Language models are statistical AI systems created by taking a corpus of text
 C. Language models are statistical AI systems created by taking a corpus of text, deleting words, and training the model to predict missing words. "Large" language models are language models that have a sufficiently large number of neurons and computational operations in its algorithmic structure.
 D. Language models are sentient AI systems created by taking feeding large amounts of texts in popular human languages into large neural networks so that the AI system can pick up all there is to know about human language, culture, and society, and act as if it were human itself.
 
-**Answer: C.** "Large" refers to a large number of parameters (GPT-3.5: 175 billion). A: size of the text corpus is not what "large" means. B: not about language populations. D: not sentient. Conflict: Cyril-Exam LT §5.2.3 gives a different timeline (GPT-3 in 2020, GPT-5); the slide's timeline is followed.
-*Cite: LT-7 p22-25; SampleQs p94 Q4, key p130*
+**Answer: C.** "Large" refers to a large number of parameters (GPT-3.5: 175 billion). A: size of the text corpus is not what "large" means. B: not about language populations. D: not sentient.
+*Cite: LT-7 p22-25; SampleQs p94 Q4, key p130. Conflict: Cyril-Exam LT §5.2.3 gives a different timeline (GPT-3 in 2020, GPT-5); the slide's timeline is followed.*
 
 **Q1-71** · `1.X.4` · mock-1 PP14 · `clk-m-1-58`
 
@@ -2594,8 +2594,8 @@ B. The contract is annullable only if the omission of the Indonesian version was
 C. The contract is annullable only if the omission of the Indonesian version was in good faith.
 D. The omission has no effect on validity, whatever the parties' good faith.
 
-**Answer: B.** Absence of an Indonesian version makes the contract annullable only where the omission was not in good faith. A: not automatic voidness. C: states the good-faith condition the wrong way round. D: good faith does matter. Conflict: Cyril-Exam CMP §1.2.2 states the rule the other way round; the transcript is followed.
-*Cite: Cmp-1 p7-9; Cmp-1T p4-6*
+**Answer: B.** Absence of an Indonesian version makes the contract annullable only where the omission was not in good faith. A: not automatic voidness. C: states the good-faith condition the wrong way round. D: good faith does matter.
+*Cite: Cmp-1 p7-9; Cmp-1T p4-6. Conflict: Cyril-Exam CMP §1.2.2 states the rule the other way round; the transcript is followed.*
 
 **Q2-7** · `2.I.6` · New · `clk-m-2-6`
 
@@ -2832,8 +2832,8 @@ B. A fundamental breach is needed for termination and also for any claim in dama
 C. Termination is not available, and damages are the only remedy.
 D. A material or fundamental breach is generally required to terminate.
 
-**Answer: D.** Most civil-law systems require a material or fundamental breach to terminate. A: minor breach is not enough. B: damages are available for any breach, so the requirement is limited to termination (and damages in lieu of performance). C: termination is available. Conflict: Cyril-Exam CMP §2.5 says a fundamental breach is needed for damages too; the transcript limits it to termination (and damages in lieu of performance) and is followed.
-*Cite: Cmp-2T p9*
+**Answer: D.** Most civil-law systems require a material or fundamental breach to terminate. A: minor breach is not enough. B: damages are available for any breach, so the requirement is limited to termination (and damages in lieu of performance). C: termination is available.
+*Cite: Cmp-2T p9. Conflict: Cyril-Exam CMP §2.5 says a fundamental breach is needed for damages too; the transcript limits it to termination (and damages in lieu of performance) and is followed.*
 
 **Q2-24** · `2.IV.3` · New · `clk-m-2-22`
 
@@ -2960,8 +2960,8 @@ B. The parties fix the manner and extent of compensation by agreement, and the c
 C. The CCC gives only broad principles, leaving the forms of compensation to judicial discretion.
 D. Compensation is limited to money, and restitution of property is not available.
 
-**Answer: A.** Section 438 has the court fix the manner and extent, including restitution of property or its value, and the lecturer says the forms are exhaustively set out. B: the court fixes it. C: that is the Cyril-Exam view. D: restitution of property or its value is included. Conflict: Cyril-Exam CMP §3.3 says the CCC gives only broad principles; the lecturer's exhaustive position is followed.
-*Cite: Cmp-1 p13; Cmp-1T p8*
+**Answer: A.** Section 438 has the court fix the manner and extent, including restitution of property or its value, and the lecturer says the forms are exhaustively set out. B: the court fixes it. C: the lecturer treats the forms as exhaustively set out, not as broad principles. D: restitution of property or its value is included.
+*Cite: Cmp-1 p13; Cmp-1T p8. Conflict: Cyril-Exam CMP §3.3 says the CCC gives only broad principles; the lecturer's exhaustive position is followed.*
 
 **Q2-33** · `2.V.6` · New · `clk-m-2-31`
 
@@ -2972,8 +2972,8 @@ B. The claim is in time, because the 10 years run from knowledge.
 C. The claim is time-barred, because the 10 years from the act ended before Q sued, and the earlier period governs.
 D. The claim is time-barred, because the 1 year runs from the act.
 
-**Answer: C.** Section 448 gives 1 year from knowledge or 10 years from the act, whichever is first; the 10 years ended in January 2025. A: ignores the 10-year limit. B: the 10 years run from the act. D: the 1 year runs from knowledge, not the act. Conflict: Cyril-Exam CMP §3.3 runs the year from the act; the module runs it from knowledge and is followed.
-*Cite: Cmp-1 p13; Cmp-1T p8-9*
+**Answer: C.** Section 448 gives 1 year from knowledge or 10 years from the act, whichever is first; the 10 years ended in January 2025. A: ignores the 10-year limit. B: the 10 years run from the act. D: the 1 year runs from knowledge, not the act.
+*Cite: Cmp-1 p13; Cmp-1T p8-9. Conflict: Cyril-Exam CMP §3.3 runs the year from the act; the module runs it from knowledge and is followed.*
 
 ### 2.VI Civil court jurisdiction (competence)
 
@@ -2986,8 +2986,8 @@ B. This goes to absolute competence and may be raised at any time.
 C. The court cannot consider it once evidence has been led.
 D. Domicile is irrelevant; Indonesian courts have nationwide jurisdiction.
 
-**Answer: A.** Domicile (Art 118(1) HIR) is relative competence, raised by exception and decided before the merits. B: absolute competence is subject matter. C: the exception is decided first, not barred by evidence. D: nationwide jurisdiction describes Thai specialised courts. Conflict: Cyril-Exam CMP §4.1.3 ties "decided first" to the absolute-competence exception (Art 134 HIR); the slide follows the relative-competence rule.
-*Cite: Cmp-4 p2-4*
+**Answer: A.** Domicile (Art 118(1) HIR) is relative competence, raised by exception and decided before the merits. B: absolute competence is subject matter. C: the exception is decided first, not barred by evidence. D: nationwide jurisdiction describes Thai specialised courts.
+*Cite: Cmp-4 p2-4. Conflict: Cyril-Exam CMP §4.1.3 ties "decided first" to the absolute-competence exception (Art 134 HIR); the slide follows the relative-competence rule.*
 
 **Q2-35** · `2.VI.2` · New · `clk-m-2-33`
 
@@ -3010,8 +3010,8 @@ B. It may only enforce the award or refuse enforcement.
 C. It may only register the award.
 D. It may only register, set aside and enforce the award.
 
-**Answer: D.** District courts may only register, set aside and enforce international arbitral awards. A: no merits review. B and C: too narrow, since setting aside is included. Conflict: Cyril-Exam CMP §4.1.3 says the court can only enforce or refuse enforcement; the slide includes setting aside and is followed.
-*Cite: Cmp-4 p4*
+**Answer: D.** District courts may only register, set aside and enforce international arbitral awards. A: no merits review. B and C: too narrow, since setting aside is included.
+*Cite: Cmp-4 p4. Conflict: Cyril-Exam CMP §4.1.3 says the court can only enforce or refuse enforcement; the slide includes setting aside and is followed.*
 
 **Q2-37** · `2.VI.4` · mock-1 PP16 · `clk-m-2-35`
 
@@ -3072,8 +3072,8 @@ B. The judge must refuse the case, because the law is silent.
 C. Relief on justice and fairness is available only if requested in writing under Art 2.
 D. Justice is based on common-law equity, not Pancasila.
 
-**Answer: A.** Judges must explore society's sense of justice (Art 5(1)) and may not refuse a case because the law is absent or unclear (Art 10(1)); justice is based on Pancasila (Art 2(2)). B: refusal is barred. C: the slide shows no written-request rule. D: justice rests on Pancasila. Conflict: Cyril-Exam CMP §4.3.1 says it must be requested in writing under Art 2; the slide shows no such rule and is followed.
-*Cite: Cmp-4 p6*
+**Answer: A.** Judges must explore society's sense of justice (Art 5(1)) and may not refuse a case because the law is absent or unclear (Art 10(1)); justice is based on Pancasila (Art 2(2)). B: refusal is barred. C: the slide shows no written-request rule. D: justice rests on Pancasila.
+*Cite: Cmp-4 p6. Conflict: Cyril-Exam CMP §4.3.1 says it must be requested in writing under Art 2; the slide shows no such rule and is followed.*
 
 **Q2-39** · `2.VII.2` · Drill 3 CM10 · `clk-m-2-37`
 
@@ -3170,8 +3170,8 @@ B. As an in-house counsel in Thailand, you cannot claim privilege over your work
 C. Because you practiced in a Thai law firm, you can claim privilege over your work product, but the investigators can override this claim if they obtain a court order.
 D. As an in-house counsel in Thailand, you cannot claim privilege over your work product, but the investigators need a court order to access the documents.
 
-**Answer: B.** Thailand has no legal professional privilege, and in-house lawyers are generally not bound by the confidentiality obligation, so per the official key the police can access the documents. A and C: no privilege can be claimed, and past private practice does not change that. D: the key says no court order is needed. Conflict: the 2019 Guide says only a court can compel disclosure to enforcement authorities and that licensed in-house lawyers may arguably be protected; the slides and the official key say otherwise and are followed.
-*Cite: Cmp-4 p9; Guide p8-11; SampleQs p98 Q3, key p130; Cyril-Exam CMP §4.4.2*
+**Answer: B.** Thailand has no legal professional privilege, and in-house lawyers are generally not bound by the confidentiality obligation, so per the official key the police can access the documents. A and C: no privilege can be claimed, and past private practice does not change that. D: the key says no court order is needed.
+*Cite: Cmp-4 p9; Guide p8-11; SampleQs p98 Q3, key p130; Cyril-Exam CMP §4.4.2. Conflict: the 2019 Guide says only a court can compel disclosure to enforcement authorities and that licensed in-house lawyers may arguably be protected; the slides and the official key say otherwise and are followed.*
 
 **Q2-47** · `2.VIII.7` · Official sample Comparative Q2 · `clk-m-2-45`
 
@@ -3262,8 +3262,8 @@ B. Y law, because it is the law of D's place of residence.
 C. Y law, because it is the law of the place of performance.
 D. Y law, because it is the law identified in the express governing law clause.
 
-**Answer: D (official key); C on the slides.** The stem mentions no governing law clause, so D has no factual basis; on the slides the objective stage gives very heavy weight to the place of performance, which is Y (delivery and payment in Y), so C. A and B: residence is not the very important factor. Conflict: the official key says D but the slide rule points to C, so C is the answer the slides support; if the exam repeats this stem without a clause, answer C.
-*Cite: CoL-2 p10-11; SampleQs p102 Q1, key p131*
+**Answer: D (official key); C on the slides.** The stem mentions no governing law clause, so D has no factual basis; on the slides the objective stage gives very heavy weight to the place of performance, which is Y (delivery and payment in Y), so C. A and B: residence is not the very important factor.
+*Cite: CoL-2 p10-11; SampleQs p102 Q1, key p131. Conflict: the official key says D but the slide rule points to C, so C is the answer the slides support; if the exam repeats this stem without a clause, answer C.*
 
 **Q3-7** · `3.I.5` · Drill 4 CL2 · `clk-m-3-5`
 
@@ -3274,8 +3274,8 @@ B. The US-dollar price — pointing to US law.
 C. The place of performance — pointing to Vietnamese law.
 D. The ICC form — pointing to the law of the ICC's seat.
 
-**Answer: C.** Place of performance is very important (First Laser). A, B, D: internationalised language, forms and currencies are not important. Conflict: Cyril-Exam CoL §2.2.1 says equal weight is placed on all factors at stage 3; the slide says different weight, so follow the slide.
-*Cite: CoL-2 p10-11*
+**Answer: C.** Place of performance is very important (First Laser). A, B, D: internationalised language, forms and currencies are not important.
+*Cite: CoL-2 p10-11. Conflict: Cyril-Exam CoL §2.2.1 says equal weight is placed on all factors at stage 3; the slide says different weight, so follow the slide.*
 
 ### 3.II Choice of law — tort
 
@@ -3687,8 +3687,8 @@ B. Granted, because Y is not the natural forum.
 C. Granted readily, to hold C to the bargain.
 D. Refused, because Singapore has no jurisdiction over C.
 
-**Answer: A.** Singapore will not generally grant an ASI where the parties chose a foreign court (Akai). B: natural forum is the wrong test. C: "readily granted" applies only to Singapore clauses (Sun Travels). D: the stem gives jurisdiction over C. Conflict: Cyril-Exam CoL §4.3 says "will not grant", the slide says "will not generally grant"; follow the slide.
-*Cite: CoL-4 p6*
+**Answer: A.** Singapore will not generally grant an ASI where the parties chose a foreign court (Akai). B: natural forum is the wrong test. C: "readily granted" applies only to Singapore clauses (Sun Travels). D: the stem gives jurisdiction over C.
+*Cite: CoL-4 p6. Conflict: Cyril-Exam CoL §4.3 says "will not grant", the slide says "will not generally grant"; follow the slide.*
 
 **Q3-39** · `3.VIII.4` · Drill 4 CL9 · `clk-m-3-37`
 
@@ -3713,8 +3713,8 @@ B. Yes — D was validly served under X's rules.
 C. No — D was not present in X, did not submit, and agreed no X jurisdiction clause.
 D. No — default judgments are never final and conclusive.
 
-**Answer: C.** International jurisdiction needs the debtor to be claimant, present, to have submitted, or to have agreed a clause choosing that court; a mere nexus such as governing law is not enough. A: governing law is not a basis. B: service is neither required nor sufficient (Pemberton v Hughes). D: "never" is wrong; finality turns on whether the court can reopen the judgment. Conflict: Cyril-Exam CoL §5.2.1 lists five bases, including a prior agreement to submit; the slide lists four, so follow the slide.
-*Cite: CoL-5 p6-8; CoL-5 p9-10*
+**Answer: C.** International jurisdiction needs the debtor to be claimant, present, to have submitted, or to have agreed a clause choosing that court; a mere nexus such as governing law is not enough. A: governing law is not a basis. B: service is neither required nor sufficient (Pemberton v Hughes). D: "never" is wrong; finality turns on whether the court can reopen the judgment.
+*Cite: CoL-5 p6-8; CoL-5 p9-10. Conflict: Cyril-Exam CoL §5.2.1 lists five bases, including a prior agreement to submit; the slide lists four, so follow the slide.*
 
 **Q3-41** · `3.IX.2` · New · `clk-m-3-39`
 

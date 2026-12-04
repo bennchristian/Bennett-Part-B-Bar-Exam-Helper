@@ -55,13 +55,13 @@ can and cannot say in mitigation (PYP21-CRI Q2.2).
 ### pcp-w-1-42 — Divorce application: brief particulars (Statement of Particulars) — skeleton and part notes
 *Keywords: Statement of Particulars, brief particulars, divorce application, Form 2A, Form 2, originating application for divorce, particulars of adultery, particulars of behaviour, particulars of desertion, separation particulars, co-respondent, identity of the other person, dates and incidents, draft the Statement of Particulars*
 
-**When used:** with the originating application for divorce (Form 2A under the FJ(G)R 2024 and the FJC PDs, FL-QA p7;
+**When used:** with the originating application for divorce (Form 2A under the FJ(G)R 2024 and the FJC Practice Directions;
 formerly the Writ and Statement of Particulars under the FJR 2014), to set out the facts relied
 on to prove the s 95A(1) fact. Set as a drafting task in 2021 and 2022 ("content, not
 formatting").
 
-**Skeleton** (the course slides give only that the Form 2 (now Form 2A, FL-QA p7) application states the s 95A fact,
-brief particulars and the ancillary claims (FL9 s8); the layout below is a working layout, not
+**Skeleton** (the Form 2A application states the s 95A fact,
+brief particulars and the ancillary claims (P 2 r 2 FJ(G)R 2024); the layout below is a working layout, not
 the prescribed form):
 
 1. **Title.** In the Family Justice Courts; the application number; [Applicant] v [Respondent]
@@ -102,4 +102,4 @@ the prescribed form):
 - Treating the particulars as a way to win the ancillary matters: the fact relied on does not
   generally affect custody or division (1-12).
 
-*Source note: FL9 s8–9 (Form 2; brief particulars; contested and uncontested tracks); FL3 s15–23 (s 95A facts); FL-CS1 s4 (writ now originating application); Cyril-Exam §3.3.1 (particulars of adultery: consensual intercourse and identity of the other person); PYP21-FAM Q2, PYP22-FAM Q2 (drafting tasks). Layout is a working skeleton, not the prescribed Form 2.*
+*Source note: FL9 s8–9 (Form 2; brief particulars; contested and uncontested tracks); FL3 s15–23 (s 95A facts); FL-CS1 s4 (writ now originating application); Cyril-Exam §3.3.1 (particulars of adultery: consensual intercourse and identity of the other person); PYP21-FAM Q2, PYP22-FAM Q2 (drafting tasks). FL-QA p7 (Form 2A). Layout is a working skeleton, not the prescribed Form 2A.*

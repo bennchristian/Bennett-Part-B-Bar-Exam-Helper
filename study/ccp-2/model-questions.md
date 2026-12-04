@@ -1063,7 +1063,7 @@ B. made clear that the burden is on a claimant to prove that the defendant's con
 C. determined that equitable damages were the appropriate remedy and this would be the value of the claimant's confidential information to the defendant e.g. as assessed with regard to the reduction in time taken to set up the defendant's business.
 D. clarified it was not needed to establish that the information in question has the necessary quality of confidence.
 
-**Answer: C.** The sources contradict A, B and D. A: *I-Admin* is the case that protects the "wrongful loss" interest; *Lim Oon Kuin* confines its test to wrongful loss cases. B: after the first two elements are shown, the burden shifts to the defendant to show his conscience was not affected. D: the claimant must still show the information has the quality of confidence. C is the only option consistent with the sources. In *I-Admin* the defendants used the claimant's compiled materials to save themselves time and expense (springboarding, Cyril-IP §5.2). The bases of damages include the cost of obtaining the information and its market value, measured as a benefit to the defendant (IP7 s14). The pack does not hold *I-Admin*'s remedy ruling in terms, so learn C from this question.
+**Answer: C.** The sources contradict A, B and D. A: *I-Admin* is the case that protects the "wrongful loss" interest; *Lim Oon Kuin* confines its test to wrongful loss cases. B: after the first two elements are shown, the burden shifts to the defendant to show his conscience was not affected. D: the claimant must still show the information has the quality of confidence. C is the only option consistent with the sources. In *I-Admin* the defendants used the claimant's compiled materials to save themselves time and expense (springboarding). The bases of damages include the cost of obtaining the information and its market value, measured as a benefit to the defendant. The pack does not hold *I-Admin*'s remedy ruling in terms, so learn C from this question.
 *Cite: IP7 s9–15; Cyril-IP §5.2–5.3; `ccp-2-0-49`, `ccp-2-0-50`*
 
 ### 0.XII.3 — Damages for breach of confidence; Wrotham Park
@@ -1147,7 +1147,7 @@ B. If you do not plan to use your Patent XYZ, you can consider licensing it to o
 C. Your returns from licensing your copyright to others will only be in the form of a running royalty.
 D. You can consider the cross-licensing proposal from Company ABC, but be advised that the consideration is only in monetary terms and not in mutual licences.
 
-**Answer: B.** The slides say: "If you don't work the IP, you can let others do so" for licence fees and royalties (IP8 s16). A is wrong: an exclusive licence authorises the licensee to the exclusion of any other person, the owner included (CA s 103(1)). One licensee with the owner still using the IP is the separate "sole" category the slides list. C is wrong: returns may be a fully paid-up fee, a running royalty, or both. D is wrong: cross-licensing is the exchange of mutual licences.
+**Answer: B.** If the owner does not work the IP, it can let others do so for licence fees and royalties. A is wrong: an exclusive licence authorises the licensee to the exclusion of any other person, the owner included (CA s 103(1)). One licensee with the owner still using the IP is the separate "sole" category. C is wrong: returns may be a fully paid-up fee, a running royalty, or both. D is wrong: cross-licensing is the exchange of mutual licences.
 *Cite: IP8 s14–20; CA s 103(1); `ccp-2-0-52`*
 
 **Q0-42** · `0.XIII.2` · own question · `ccp-2-0-52`
@@ -1251,7 +1251,7 @@ B. A share acquisition bears no stamp duty.
 C. In a business acquisition the proceeds go directly to the shareholders.
 D. A business acquisition lets the buyer select the assets and leave the claims behind, and the minority shareholder cannot block it as a seller of shares would. The proceeds go to the company, GST may be avoided if the sale qualifies for the excluded-transaction treatment, and employees transfer under s 18A Employment Act.
 
-**Answer: D.** This follows the MA1 s6 comparison. Only a business acquisition lets the buyer select assets and liabilities. A minority's objection can be avoided in a business sale but not in a share sale (unless there is a drag-along right). Proceeds go to the company in a business sale and to the shareholders in a share sale. A share sale bears stamp duty and no GST. In a business sale GST may be avoided under the GST (Excluded Transactions) Order, and employees move under s 18A EA. A, C and B reverse the comparison.
+**Answer: D.** Only a business acquisition lets the buyer select assets and liabilities. A minority's objection can be avoided in a business sale but not in a share sale (unless there is a drag-along right). Proceeds go to the company in a business sale and to the shareholders in a share sale. A share sale bears stamp duty and no GST. In a business sale GST may be avoided under the GST (Excluded Transactions) Order, and employees move under s 18A EA. A, C and B reverse the comparison.
 *Cite: MA1 s3–6; `ccp-2-1-2`*
 
 ### 1.I.3 — Confidentiality agreement
@@ -1479,7 +1479,7 @@ B. II and III only
 C. I and III only
 D. I, II and III
 
-**Answer: A.** One purpose of seller-side due diligence is to keep commercially sensitive documents from bidders. At the "vet and review" step the seller decides what is suitable to disclose, bearing in mind the stage of negotiations. Options include summaries, redacted contracts, release to counsel only, and tiered release, with the most sensitive documents disclosed only when a deal is likely (Cyril-MA §2.3, step 3). III defeats that purpose.
+**Answer: A.** One purpose of seller-side due diligence is to keep commercially sensitive documents from bidders. At the "vet and review" step the seller decides what is suitable to disclose, bearing in mind the stage of negotiations. Options include summaries, redacted contracts, release to counsel only, and tiered release, with the most sensitive documents disclosed only when a deal is likely. III defeats that purpose.
 *Cite: MA2 s10–11, s17; Cyril-MA §2.2–2.3; `ccp-2-1-15`, `ccp-2-1-16`*
 
 ### 1.III.3 — The 8-step due diligence process
@@ -2224,7 +2224,7 @@ B. Ride-hailing
 C. Freight-forwarding
 D. Credit cards
 
-**Answer: A.** The CCS has no jurisdiction over sectors governed by sectoral competition legislation. The slides' examples are the Energy Market Authority and the Infocomm Media Development Authority, the regulator for telecommunications (CL1 s6). Cyril-CL §1 likewise names "telecommunications and media licensees, electricity and gas licensees". Ride-hailing is within the CCS's remit (Grab/Uber), and so are freight-forwarding and credit card services. Cyril's longer list of sector regulators (§2.2) includes MAS for financial services, but telecommunications is the clear case the slides give.
+**Answer: A.** The CCS has no jurisdiction over sectors governed by sectoral competition legislation. Examples are the Energy Market Authority (electricity and gas) and the Infocomm Media Development Authority, the regulator for telecommunications and media. Ride-hailing is within the CCS's remit (Grab/Uber), and so are freight-forwarding and credit card services. Other sector regulators include MAS for some financial services, but telecommunications is the clear case.
 *Cite: CL1 s6; Cyril-CL §1, §2.2; `ccp-2-2-1`, `ccp-2-2-3`*
 
 ### 2.I.2 — "Undertaking"; government-owned companies; single economic unit; Government and statutory bodies
@@ -2560,7 +2560,7 @@ B. A non-price based exclusion resulting in vertical foreclosure.
 C. A price based exclusion resulting in horizontal foreclosure.
 D. A price based exclusion resulting in vertical foreclosure.
 
-**Answer: D.** In the foreclosure grid (CL3 s10), margin squeeze sits under vertical foreclosure, price-based. A covers single branding, tying and exclusive contracts. B covers discrimination and constructive refusal. C covers loyalty rebates and predation.
+**Answer: D.** In the foreclosure grid, margin squeeze sits under vertical foreclosure, price-based. A covers single branding, tying and exclusive contracts. B covers discrimination and constructive refusal. C covers loyalty rebates and predation.
 *Cite: CL3 s10; `ccp-2-2-12`*
 
 ### 2.IV.3 — Cases: SISTIC, Coca-Cola; loyalty rebates
@@ -2710,7 +2710,7 @@ B. Yes, as long as the potential competitor is in the same market as the merged 
 C. Yes, if the goods supplied by the merged entity can be purchased online.
 D. Yes, if response to any exercise of market power by the merged entity post-merger, entry of new competition can be achieved in a timely and sufficient manner and entry barriers are low.
 
-**Answer: D.** Low barriers to entry and potential competition mitigate competition concerns. The CCS examines barriers to entry and whether new competitors are likely to enter "timely and sufficiently" to maintain competition (Cyril-CL §4.2.4). A ignores potential competition. B and C name the wrong tests.
+**Answer: D.** Low barriers to entry and potential competition mitigate competition concerns. The CCS examines barriers to entry and whether new competitors are likely to enter "timely and sufficiently" to maintain competition. A ignores potential competition. B and C name the wrong tests.
 *Cite: CL4 s9–12; Cyril-CL §4.2.4; `ccp-2-2-18`*
 
 ### 2.V.5 — Net economic efficiencies
@@ -3308,7 +3308,7 @@ B. All of the statements
 C. I and II only
 D. I and IV only
 
-**Answer: A.** Singapore stamp duty applies to transfers of shares in a Singapore company (or a foreign company with a share or branch register in Singapore) (III). The foreign subsidiaries' shares are not transferred and are not chargeable property (I wrong). A share transfer is generally an exempt supply for GST (II wrong). Some countries (the course names China and Indonesia) may tax the sale of a Singapore holding company as an indirect transfer of the local subsidiary (IV).
+**Answer: A.** Singapore stamp duty applies to transfers of shares in a Singapore company (or a foreign company with a share or branch register in Singapore) (III). The foreign subsidiaries' shares are not transferred and are not chargeable property (I wrong). A share transfer is generally an exempt supply for GST (II wrong). Some countries (e.g. China and Indonesia) may tax the sale of a Singapore holding company as an indirect transfer of the local subsidiary (IV).
 *Cite: TX2 s3–5, s9–15; `ccp-2-3-12`, `ccp-2-3-9`, `ccp-2-3-13`*
 
 ### 3.III.5 — Tax due diligence, tax warranties, tax indemnity; indirect share transfers
@@ -3417,7 +3417,7 @@ B. III only
 C. III and IV only
 D. None of the options, as I, II, III and IV are all common corporate restructuring options
 
-**Answer: D.** The course lists the restructuring options as share sale, asset sale, liquidation (including striking off) and amalgamation (TX3 s3).
+**Answer: D.** The restructuring options are share sale, asset sale, liquidation (including striking off) and amalgamation (Companies Act ss 215A–215J for amalgamation).
 *Cite: TX3 s2–3; `ccp-2-3-16`*
 
 **Q3-9** · `3.V.1` · own question · `ccp-2-3-16`
@@ -3469,7 +3469,7 @@ B. Stamp duty can be paid upfront and a refund may be available if all the presc
 C. Company A does not need to consider any stamp duty implications arising from this proposed restructuring.
 D. Company B may consider selling Company C shares to Company A but no stamp duty relief is available even if all prescribed conditions for stamp duty relief can be met.
 
-**Answer: B.** Stamp duty may have to be paid upfront before the transfer of legal and beneficial interest in shares, even where relief will be applied for afterwards (Cyril-TX §3.2.3). Relief under the Reconstruction Rules or the APE Rules is available if the prescribed conditions are met, with the application made within 14 days (or 30 days if executed abroad). A and C are wrong: any restructuring involving a transfer of chargeable property, such as shares in Singapore company C, has stamp duty consequences (TX3 s11). D is wrong: relief is possible for share sales as well as amalgamations (TX3 s13).
+**Answer: B.** Stamp duty may have to be paid upfront before the transfer of legal and beneficial interest in shares, even where relief will be applied for afterwards. Relief under the Reconstruction Rules or the APE Rules is available if the prescribed conditions are met, with the application made within 14 days (or 30 days if executed abroad). A and C are wrong: any restructuring involving a transfer of chargeable property, such as shares in Singapore company C, has stamp duty consequences. D is wrong: relief is possible for share sales as well as amalgamations.
 *Cite: SDA s 15; TX3 s9–13; Cyril-TX §3.2.3; `ccp-2-3-18`, `ccp-2-3-12`*
 
 **Q3-11** · `3.V.3` · own question · `ccp-2-3-18`

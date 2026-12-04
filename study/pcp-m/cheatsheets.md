@@ -576,11 +576,11 @@ Always name a substitute executor, choosing someone likely to accept.
 ### pcp-m-0-39 — Distribution on intestacy: s 7 rules 1–9
 *Keywords: ISA s 7, rules of distribution, rule 1, rule 2, rule 3, rule 4, rule 5, rule 6, rule 7, rule 8, rule 9, spouse half, children half, parents, brothers and sisters, nephews and nieces, grandparents, uncles and aunts, intestacy table, who inherits*
 
-**End point:** Go down the table and stop at the first row that fits the survivors.
+**End point:** Go down the table and stop at the first row that fits the survivors. "Issue" means the intestate's children and their descendants (grandchildren, great-grandchildren and so on), including children adopted by court order (ISA s 3); for illegitimate, step and foster children see [0-41](#pcp-m-0-41).
 
 | Survivors | Distribution | Rule |
 |---|---|---|
-| Spouse only (no issue, no parent) | Spouse 100% | r 1 |
+| Spouse only (no children or other descendants, and no parent alive) | Spouse 100% | r 1 |
 | Spouse + issue | Spouse 50%; issue 50% per stirpes | r 2, r 3 |
 | Issue, no spouse | Issue 100% per stirpes | r 3 |
 | Spouse + parent(s), no issue | Spouse 50%; parent(s) 50% | r 4 |
@@ -798,7 +798,7 @@ So advise a testator who leaves out a dependant to record dated reasons. An orde
 **End point:**
 - **Probate:** the court's grant confirming the will and the executor's authority.
 - **Administration:** a grant to an administrator where there is no will, or no executor able and willing.
-- **Grant of representation:** covers both.
+- **Grant of representation:** the general term for either grant: probate (where there is a will and an executor who can act) or letters of administration (otherwise).
 - **Personal representative:** an executor or an administrator.
 - **Executor:** appointed by the will. **Administrator:** appointed by the court.
 - **Trustee:** holds property on trust, e.g. after administration ends.
@@ -2442,7 +2442,7 @@ The SYC itself cannot imprison a husband who refuses access (SQ p70 Q9 B wrong).
 ### pcp-m-2-34 — Baitulmal
 *Keywords: Baitulmal, General Endowment Fund, s 57 AMLA, MUIS trustee, no rightful beneficiary, convert with only non-Muslim heirs, no male beneficiaries, appeal to MUIS to return share on hardship, not applicable to Hanafi*
 
-**End point:** The Baitulmal (General Endowment Fund, s 57), administered by MUIS, takes a share of an estate where there is no rightful heir (e.g. a single person with no relatives, or a convert leaving only non-Muslim heirs who made no will), or where there are no male beneficiaries. Heirs may appeal to MUIS to return the share on hardship (e.g. a widow or daughter). Baitulmal does not apply where the deceased was Hanafi. A will cannot simply exclude the Baitulmal's share (MU3 s26 example).
+**End point:** The Baitulmal (General Endowment Fund, s 57), administered by MUIS, takes a share of an estate where there is no rightful heir (e.g. a single person with no relatives, or a convert leaving only non-Muslim heirs who made no will), or where there are no male beneficiaries. Heirs may appeal to MUIS to return the share on hardship (e.g. a widow or daughter). Baitulmal does not apply where the deceased was Hanafi. A will cannot simply exclude the Baitulmal's share.
 
 *Source note: MU3 s20, s26.*
 

@@ -116,11 +116,11 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 >   - (10) "evidence in support of an alibi" = evidence tending to show that, being elsewhere at the time, the accused was not, or was unlikely to have been, at the scene.
 > - Also decide whether to make representations to AGC (0-8) and, if pleading guilty, collect background for mitigation (0-18).
 
-**P** Before advising on plea the lawyer should decide whether to make representations to the AGC to reduce, consolidate or withdraw charges, and if the client will plead guilty, obtain his background for mitigation (Cyril-Exam §2.2).
+**P** Before advising on plea the lawyer should decide whether to make representations to the AGC to reduce, consolidate or withdraw charges, and if the client will plead guilty, obtain his background for mitigation.
 
 **A** First, break the charge into its elements and set [Client]'s instructions against each: [he admits touching but says it was accidental — this goes to the mental element]. Second, check what [Client] said in his s 22 and s 23 statements; if they contain [an apology or admission], an inconsistent defence at trial will be tested against them (see 0-32 for challenging admissibility). Third, identify defences: [alibi — notice must be given under s 278 CPC; a general exception — he bears the burden under s 107 EA]. Fourth, assess the strength of the evidence and the realistic sentence on each course, and whether representations (0-8) or a plea offer (0-11) are worth seeking first. Fifth, advise frankly on plea, record the advice in writing, and follow [Client]'s decision. **C** Therefore I would advise [Client] that [on the evidence a plea of guilty after representations / claiming trial on the defence of X] is the better course, while making clear that the choice is [his].
 
-*Source note: CL1 s8 (after charge; ss 22, 23 CPC), s14 (r 14(5)(a)(i)); CL5 s41 (r 14(5)(a)(ii)); Cyril-Exam §2.1.2, §2.2 (ss 107, 108 EA; s 278 CPC; representations; mitigation details); CPC-Text s 278(1), (2), (5), (9), (10); CPC-26 pp 49–52 (ss 22(5)–(6), 23(3B)–(3C)), p 572 (Third Schedule). Conflict: Nic-Crim 2.1.1.2 cites the unrepresented-accused rule as s 278(6); the CPC text has it at s 278(9).*
+*Source note: CL1 s8 (after charge; ss 22, 23 CPC), s14 (r 14(5)(a)(i)); CL5 s41 (r 14(5)(a)(ii)); Cyril-Exam §2.1.2, §2.2 (ss 107, 108 EA; s 278 CPC; representations; mitigation details); CPC-Text s 278(1), (2), (5), (9), (10); CPC-26 pp 49–52 (ss 22(5)–(6), 23(3B)–(3C)), p 572 (Third Schedule). Conflict: Nic-Crim 2.1.1.2 cites the unrepresented-accused rule as s 278(6); the CPC text has it at s 278(9); Cyril-Exam §2.2.*
 
 ### pcp-w-0-3 — Getting seized evidence and the accused's own statements (Goldring; CCDC)
 *Keywords: Goldring, access to seized documents, seized phone, in-car camera, WhatsApp, company documents, CCTV, copy of statement, own statement, long statement copy, not given a copy, obtain statement, Case for the Prosecution, Prosecution's Supplementary Bundle, CCDC opt in, Magistrate's Court*
@@ -137,11 +137,11 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 >   - s 166(1)(a), (aa): PSB includes every other written statement of the accused (and transcripts of other audiovisual statements) relating to the charges proceeded with.
 > - The CCDC applies to Second Schedule offences tried in a District Court, and to High Court cases; otherwise only if both sides consent (s 159(3)) — see 0-19.
 
-**P** Unused statements of the accused that favour him may also fall within the Prosecution's Kadar obligations (CL4 s21), so a statement withheld from the CFP and PSB should be sought on that basis too (see 0-22).
+**P** Unused statements of the accused that favour him may also fall within the Prosecution's Kadar obligations, so a statement withheld from the CFP and PSB should be sought on that basis too (see 0-22).
 
 **A** First, identify the item: [his own phone messages / dashcam / statement]. If it was his and was seized, write to the AGC invoking *Goldring*; if it is third-party material (e.g. [mall CCTV]), *Goldring* does not apply and the route is Kadar disclosure (0-22) or the defence's own enquiries. Second, for his statement: if the case is [a Second Schedule offence in the District Court], the CCDC applies and the statement comes in the CFP (if relied on) or the PSB (if not), within the s 161 and s 166 timelines (0-20). If the case is [in the Magistrate's Court] the CCDC does not apply unless both parties consent, so [Client] should consider asking the Prosecution to opt in under s 159(3) (0-19). **C** Therefore [Client] can obtain [the item] by [writing to the AGC under Goldring / the CFP or PSB after the CCDC starts], and I would [write now / seek to opt in].
 
-*Source note: CL1 s9 (Goldring); CL4 s10–15 (ss 162, 166 CPC), s8–9 (s 159); PYP23-CRI Q1.2 (client not given a copy of his statement in a Magistrate's Court case).*
+*Source note: CL1 s9 (Goldring); CL4 s10–15 (ss 162, 166 CPC), s8–9 (s 159); PYP23-CRI Q1.2 (client not given a copy of his statement in a Magistrate's Court case); CL4 s21.*
 
 ### pcp-w-0-4 — Ethics in acting for an accused: confession, inconsistent instructions, personal belief
 *Keywords: client confesses, confession to lawyer, I did it but tell the judge I am innocent, PCR r 14(4), personal opinion of guilt, do you believe him, PCR r 14(3)(b), inconsistent instructions, changing story, PCR r 5, honest, diligence, attendance notes, no promises, witness interviews, discharge from acting, mislead the court*
@@ -245,11 +245,11 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 > - s 95(1): bail shall not be granted where (a) the accused is charged with an offence punishable with death or imprisonment for life; or (b) the court believes on prescribed grounds he will not attend.
 > - s 95(2): carve-outs allow release (e.g. a juvenile, or a sick or infirm person).
 
-**P** In *Yang Yin* the court weighed these factors together; no single factor is decisive, and the risk of absconding is usually met by conditions (passport surrender, reporting, electronic tagging) and a higher quantum rather than refusal (CL1 s24, s26; Cyril-Exam CS1: tagging can assuage the court).
+**P** In *Yang Yin* the court weighed these factors together; no single factor is decisive, and the risk of absconding is usually met by conditions (passport surrender, reporting, electronic tagging) and a higher quantum rather than refusal.
 
 **A** First, confirm [offence] is non-bailable (First Schedule, col 5) and not punishable with death or life imprisonment, so s 95(1)(a) does not bar bail. Second, run the *Yang Yin* factors on the facts: gravity and punishment — [s 379 PC carries up to 3 years; serious but not of the gravest kind]; absconding — [Client spends half the year in Thailand, where his wife and child live, which points to flight risk; but he has [a job / property / parents] here and surrendered his passport]; character — [no antecedents, a teacher with a mortgage and elderly parents]; witnesses — [the complainant is a stranger, little risk of interference]; repetition — [none suggested]. Third, if the offence carries 7 years or less (e.g. s 379 PC, 3 years; s 506 PC, 2 years), ask the prosecution whether it will consent to release on a personal bond (s 93(1A)); otherwise propose conditions to answer the risk: surrender of passport, no leaving Singapore without permission, reporting, electronic tagging, a substantial sum from a suitable bailor (0-7). **C** Therefore [Client] is likely to be offered bail on conditions, though the court [may set a higher amount / impose tagging] because of his overseas ties.
 
-*Source note: CL1 s23–25 (s 93(1)–(5); Selvamsylvester; Yang Yin factors; s 95(1)–(2)); SSO-CPC s 93(1A)–(1D) (Act 5 of 2024, wef 1 Aug 2024 — after the course slides' bail lecture was prepared, not mentioned in CL1); Cyril-Exam §2.4.2 and CS1 notes (tagging); PYP25 Q1.1 (half-year in Thailand: the flight-risk facts; the offence there, s 354(1), is bailable, so that question is answered under 0-5); SQ p64 Q1(b), guide p123–124 (teacher, mortgage, parents; non-bailable, discretion, onus).*
+*Source note: CL1 s23–25 (s 93(1)–(5); Selvamsylvester; Yang Yin factors; s 95(1)–(2)); SSO-CPC s 93(1A)–(1D) (Act 5 of 2024, wef 1 Aug 2024 — after the course slides' bail lecture was prepared, not mentioned in CL1); Cyril-Exam §2.4.2 and CS1 notes (tagging); PYP25 Q1.1 (half-year in Thailand: the flight-risk facts; the offence there, s 354(1), is bailable, so that question is answered under 0-5); SQ p64 Q1(b), guide p123–124 (teacher, mortgage, parents; non-bailable, discretion, onus); CL1 s24, s26; Cyril-Exam CS1 (tagging can assuage the court).*
 
 ### pcp-w-0-7 — Bail conditions, breach, quantum, the bailor and the surety's duties (ss 94, 96, 103 CPC)
 *Keywords: bail conditions, s 94 CPC, surrender passport, travel documents, electronic tagging, no leaving Singapore, breach of bail, arrest without warrant, s 103 CPC, absconding offence, s 103(5), quantum of bail, Ewe Pang Kooi, s 96 CPC, $15,000, cash, fixed deposit, pledge property, bailor, surety, duties of surety, forfeiture, discharge surety, PCR r 14(3)(a), lawyer stand bail*
@@ -325,7 +325,7 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 > - *Teo Seng Tiong* [88]: a warning cannot be an aggravating factor and is excluded from sentencing.
 > - *GCO* [69]: breach of a conditional warning may lead to a fresh charge but is not a discrete aggravating factor.
 
-**P** In *Teo Seng Tiong* the Court of Appeal set out which past conduct counts at sentencing: TIC charges and criminal records do, compounded offences presumptively do, and warnings do not (CL3 s24; see 0-17).
+**P** In *Teo Seng Tiong* the Court of Appeal set out which past conduct counts at sentencing: TIC charges and criminal records do, compounded offences presumptively do, and warnings do not (see 0-17).
 
 **A** First, assess whether withdrawal is realistic: [first offender, low value, restitution made, mental-health context] supports a request on public-interest grounds; [doubt about the dishonesty element] supports an evidential request. Second, make representations (0-8) seeking withdrawal with a [stern] warning. Third, explain the consequences: a stern warning ends the matter with a discharge amounting to an acquittal; a conditional warning leaves the charge capable of revival if [Client] re-offends within [12/24] months, but it will not count as an antecedent or aggravating factor in any later case. **C** Therefore I would seek withdrawal with a stern warning, explaining to [Client] the difference between the two types.
 
@@ -501,11 +501,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - irrelevant or immaterial fact ("the shirt was turquoise, not blue") → court should accept the plea (*Chota* [16]).
 > - *PP v Aniza bte Essa* [2009] 3 SLR(R) 327 at [61]: where the Prosecution objects to unsubstantiated assertions in mitigation, the defence must withdraw them, prove them to the Prosecution's satisfaction, or call evidence (Newton); if unopposed, the court may accept them and give such weight as it thinks fit.
 
-**P** In contact sessions the examiners stressed that the elements are non-negotiable, and that disagreements with the SOF must be based on what the client says happened, not on what helps sentence (Cyril-Exam CS2).
+**P** The elements are non-negotiable, and disagreements with the SOF must be based on what the client says happened, not on what helps sentence.
 
 **A** First, list each fact [Client] disputes and classify it: [that he "planned" the theft — material to sentence (premeditation is aggravating)]; [that he took the item dishonestly — an element]; [the colour of his shirt — immaterial]. Second, raise the material disputes with the Prosecution and seek amendment of the SOF before the hearing, supported by [evidence]. Third, if the Prosecution will not amend a material fact, [Client] may plead guilty to an SOF with that fact disputed and ask for a Newton hearing (0-15), bearing the burden if it is extraneous to the Prosecution's case. Fourth, any disputed element means he cannot plead guilty (0-13). **C** Therefore [Client] can plead guilty if the dispute is confined to [non-elemental facts], which I would first try to negotiate out of the SOF.
 
-*Source note: CL3 s14–17 (Mok Swee Kok [14]; Biplob [6]; Andrew Koh [16]; Chota [16]; Aniza [61]; Ng Chun Hian [24]; dispute table); Cyril-Exam CS1–2 notes.*
+*Source note: CL3 s14–17 (Mok Swee Kok [14]; Biplob [6]; Andrew Koh [16]; Chota [16]; Aniza [61]; Ng Chun Hian [24]; dispute table); Cyril-Exam CS1–2 notes; Cyril-Exam CS2 (examiners' view).*
 
 ### pcp-w-0-15 — Newton hearing: disputed facts material to sentence; competing psychiatric reports
 *Keywords: Newton hearing, s 228(5) CPC, disputed fact, material to sentence, Ng Chun Hian, Catherine Chan, burden of proof, balance of probabilities, beyond reasonable doubt, psychiatric report, IMH report, private psychiatrist, depression, major depressive disorder, OCD, kleptomania, morbid jealousy, contributory link, mitigation, absurd or obviously untenable*
@@ -568,7 +568,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - PCR r 14(8): defence need not disclose any previous conviction or antecedent but must not adduce evidence or make submissions inconsistent with it.
 > - PCR r 15(4): the prosecutor must, after conviction and before sentence, inform the court of (a) known previous convictions or antecedents; (b) relevant sentencing factors and precedents; (c) if the accused is unrepresented, known mitigating circumstances.
 
-**P** Lack of antecedents is a neutral factor, not a mitigating one (CL6 s14, citing *Chew Soo Chun v PP* [2016] 2 SLR 78 at [30]) — see 0-35.
+**P** Lack of antecedents is a neutral factor, not a mitigating one (*Chew Soo Chun v PP* [2016] 2 SLR 78 at [30]) — see 0-35.
 
 **A** First, list [Client]'s past conduct: [a 2000 theft conviction] is a criminal record and will be tendered under s 228(2)(a); [a 2019 compounded offence] presumptively counts, but he may show he compounded for other reasons; [a 2021 stern warning] is irrelevant and should not be referred to. Second, in mitigation, I need not raise the record, but I must not describe him as a "first offender" or of clean record (r 14(8)); I may argue the conviction is old and dissimilar, so of limited weight. **C** Therefore the court may weigh [the conviction and the compounded offence], not the warning, and my mitigation must be consistent with his record.
 
@@ -589,11 +589,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Background to collect (Cyril-Exam §2.2–2.3): personal particulars, education, employment, family, antecedents, medical history and reports, testimonials, awards.
 > - Mitigation must stay consistent with the SOF and with any antecedents (r 14(8)).
 
-**P** A sentencing court calibrates the sentence from the precedent or benchmark by adjusting for aggravating and mitigating factors — e.g. remorse shown by a guilty plea may justify going below an indicative starting point (CL6 s14, illustration 3).
+**P** A sentencing court calibrates the sentence from the precedent or benchmark by adjusting for aggravating and mitigating factors — e.g. remorse shown by a guilty plea may justify going below an indicative starting point.
 
 **A** First, identify the likely sentence and what the Prosecution seeks ([5 days' imprisonment / caning under s 354(2) PC]). Second, marshal the favourable factors: [early plea saving the victim from testifying — genuine remorse]; [no antecedents — neutral but supports character]; [testimonials from employers and colleagues]; [family responsibilities]; [depression contributing to the offence — supports rehabilitation, proved if disputed (0-15)]; [youth]. Third, compare precedents and distinguish those with aggravating features absent here. Fourth, propose a specific sentence ([a fine / short detention order / the lowest imprisonment term]) and, for caning, argue [caning is discretionary for this offence — s 354(2) PC provides imprisonment up to 5 years, or fine, or caning, or any combination — and the facts are at the lowest end]; note that women, men over 50 at the time of caning, and men sentenced to death cannot be caned, though the court may add up to 12 months' imprisonment in lieu (s 325 CPC). Fifth, check nothing in the mitigation denies an element or contradicts the SOF or record. **C** Therefore I would submit a written plea in mitigation (structure at 0-44) asking for [sentence], relying on [factors].
 
-*Source note: CL3 s4, s26–27 (s 228(1)–(4); r 14(2), (7), (8)); CL6 s7, s9, s14 (Chew Soo Chun [30]; Lim Ghim Peow; Praveen); Cyril-Exam §2.2–2.3, §7.2; CPC-Text s 325; PC-Text s 354; PYP23-CRI Q1.3 (avoiding caning on a s 354(2) charge).*
+*Source note: CL3 s4, s26–27 (s 228(1)–(4); r 14(2), (7), (8)); CL6 s7, s9, s14 (Chew Soo Chun [30]; Lim Ghim Peow; Praveen); Cyril-Exam §2.2–2.3, §7.2; CPC-Text s 325; PC-Text s 354; PYP23-CRI Q1.3 (avoiding caning on a s 354(2) charge); CL6 s14 (illustration 3).*
 
 ## 0.V Trial I: disclosure
 
@@ -629,11 +629,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - No opting out: the old s 159(2), which let the defence tell the court on or before the first CCDC that the accused did not want the procedure, was deleted with effect from 14 Feb 2025 (Act 5 of 2024). Where s 159(1) applies, the CCDC now applies. Conflict: Cyril-Exam §3.1 and CS1 (2025 sitting) still describe opting out; the current CPC does not allow it.
 > - What opting in gives the defence (CL4 s7, s10–15): the CFP (summary of facts, witnesses, exhibits, the accused's statements relied on) and the PSB (every other statement of the accused, documentary exhibits, criminal record) — at the price of filing a CFD (s 165), which can be used against him (s 258A) (0-21).
 
-**P** Cyril's contact-session notes record the examiners' view that the CCDC is the "cornerstone" of criminal practice once a client claims trial and "probably going to be part of [the] exam" (Cyril-Exam CS1).
+**P** The CCDC is the cornerstone of criminal practice once a client claims trial.
 
 **A** First, locate the case: [s 354(1) PC in the Magistrate's Court] — the CCDC does not apply automatically. Second, weigh opting in: [Client] cannot recall what he said in his long statement and has no copy; under the CCDC the Prosecution must disclose it in the CFP or the PSB (s 162(1)(e); s 166(1)(a)), along with its witnesses and exhibits, so the defence can prepare properly. The cost is that [Client] must file a CFD setting out his defence, which can be used to cross-examine him if his evidence departs from it (s 258A), so his instructions must be firm. Third, write to the Prosecution proposing to opt in under s 159(3); if it refuses, rely on Kadar disclosure (0-22). **C** Therefore I would advise [Client] to opt in to the CCDC under s 159(3), subject to the Prosecution's consent.
 
-*Source note: CL4 s7–9 (ss 159, 8, 212, 159(3)), s10–15, s18; CPC-26 pp 571–572 (Second Schedule); SSO-CPC s 159(1)–(3) (s 159(2) deleted wef 14 Feb 2025); Cyril-Exam §3.1 and CS1 notes; PYP25 Q1.2 ("Cite the relevant CPC provisions"; Magistrate's Court; can't recall long statement).*
+*Source note: CL4 s7–9 (ss 159, 8, 212, 159(3)), s10–15, s18; CPC-26 pp 571–572 (Second Schedule); SSO-CPC s 159(1)–(3) (s 159(2) deleted wef 14 Feb 2025); Cyril-Exam §3.1 and CS1 notes; PYP25 Q1.2 ("Cite the relevant CPC provisions"; Magistrate's Court; can't recall long statement); Cyril-Exam CS1 (examiners: CCDC the "cornerstone", "probably going to be part of [the] exam").*
 
 ### pcp-w-0-20 — CCDC documents and timelines: CFP, CFD, PSB and defence bundle (ss 161–167 CPC)
 *Keywords: Case for the Prosecution, CFP, s 162 CPC, Case for the Defence, CFD, s 165 CPC, Prosecution's Supplementary Bundle, PSB, s 166 CPC, Defence Bundle of Exhibits, defence supplementary bundle, timelines, 2 weeks, s 161, s 163, s 167, accused's statements, audiovisual recording, view not copy, transcript, list of witnesses, list of exhibits, criminal records*
@@ -651,11 +651,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - 3rd CCDC: any time after the CFD is filed and PSB served (s 163(2)); trial dates fixed (s 167).
 > - Accused need not personally attend the CCDC; documents may be served on counsel (Cyril-Exam §3.7, citing s 167).
 
-**P** Unused statements favourable to the defence can be adduced by the defence at trial once received in the PSB (CL4 s15); a statement withheld from both may be sought under Kadar (CL4 s21).
+**P** Unused statements favourable to the defence can be adduced by the defence at trial once received in the PSB; a statement withheld from both may be sought under Kadar.
 
 **A** First, explain to [Client] the sequence: at the first CCDC the Prosecution is given two weeks to serve the CFP; if it relies on [his long statement containing an admission], that statement will be in it; if not, it comes later in the PSB. Second, his CFD is due two weeks after the second CCDC; it must state his defence ([accident / alibi]) and the facts supporting it, and any objection to the CFP (e.g. [that his statement was involuntary — 0-32]). Because it can be used to cross-examine him (s 258A), he must approve it in writing. Third, the PSB follows within two weeks of the CFD with any other statements he gave; review them for anything favourable. **C** Therefore [Client] will receive [his statements] in the [CFP / PSB] and must file a full and accurate CFD within two weeks of the second CCDC.
 
-*Source note: CL4 s10–18 (ss 161–167; contents; timelines table; audiovisual statements); SSO-CPC s 166(1)–(3) (s 166(2A) added wef 26 May 2025); Cyril-Exam §3.2–3.8; PYP23-CRI Q1.2, PYP25 Q1.2, Q1.4.*
+*Source note: CL4 s10–18 (ss 161–167; contents; timelines table; audiovisual statements); SSO-CPC s 166(1)–(3) (s 166(2A) added wef 26 May 2025); Cyril-Exam §3.2–3.8; PYP23-CRI Q1.2, PYP25 Q1.2, Q1.4; CL4 s15; CL4 s21.*
 
 ### pcp-w-0-21 — Non-compliance and inconsistency in the CCDC: inferences, DNAA and use of the CFD (ss 169, 258A CPC)
 *Keywords: s 169 CPC, adverse inference, failure to serve, inconsistent with CFD, case put at trial inconsistent, discharge not amounting to acquittal, DNAA, s 258A CPC, CFD admissible, cross-examine on CFD, impeach credit, take the Prosecution by surprise, omit allegations from CFD, ambush, new defence at trial*
@@ -781,11 +781,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - After its case the Prosecution may offer its remaining witnesses to the defence; note *Nabill* disclosure of their statements (0-23).
 > - Cyril-Exam §5.1: exhibits are admitted through an appropriate witness; a report by a qualified person may be used as evidence without calling him unless the court or a party requires him (s 263(1) CPC, confirmed in CPC-Text).
 
-**P** Failure to put the defence case to a Prosecution witness invites the submission that the defence account is an afterthought, which weakens [Client]'s evidence when he testifies (CL5 s9, s18).
+**P** Failure to put the defence case to a Prosecution witness invites the submission that the defence account is an afterthought, which weakens [Client]'s evidence when he testifies.
 
 **A** First, before trial identify the Prosecution witnesses whose evidence [Client] disputes ([the complainant on whether the touching was deliberate; the IO on the recording of the statement]). Second, in cross-examination put [Client]'s version to each: [that the contact was accidental when he bent down]; [that the IO threatened him]. Third, note what the Prosecution does not call, and whether *Nabill* or s 116(g) EA helps (0-23, 0-26). **C** Therefore the defence must cross-examine fully and put [Client]'s case to each relevant Prosecution witness.
 
-*Source note: CL5 s3–10 (s 230(1)(a)–(e); Browne v Dunn; s 140(3) EA; offering witnesses); Cyril-Exam §5.1; CPC-Text s 263(1).*
+*Source note: CL5 s3–10 (s 230(1)(a)–(e); Browne v Dunn; s 140(3) EA; offering witnesses); Cyril-Exam §5.1; CPC-Text s 263(1); CL5 s9, s18.*
 
 ### pcp-w-0-26 — Adverse inferences at trial: witnesses not called, CCDC, the accused's silence
 *Keywords: adverse inference, s 116 illustration (g) EA, failure to call witness, evidence not produced, Satli bin Masot, Beh Chew Boo, s 169 CPC, s 258A CPC, accused remains silent, refuses to give evidence, s 291 CPC, s 261 CPC, failure to mention fact in statement, inference from silence*
@@ -803,11 +803,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - s 291(3): if the accused, after being called on to give evidence (or after saying he will), refuses to be sworn, or without good cause refuses to answer a question, the court may draw such inferences as appear proper in deciding guilt;
 >   - s 291(4): the accused is not compelled to testify and is not in contempt for refusing; s 291(6): (3) does not apply if his physical or mental condition makes it undesirable to call him.
 
-**P** The s 23 cautioned statement is where an accused should mention his defence: an alibi or explanation raised for the first time at trial invites an inference under s 261 (CL1 s8; CPC-Text s 261). The *Satli* and *Beh Chew Boo* contrast is from Cyril's notes, which give no citations.
+**P** The s 23 cautioned statement is where an accused should mention his defence: an alibi or explanation raised for the first time at trial invites an inference under s 261.
 
 **A** First, identify whose omission it is: [the Prosecution did not call the cashier who witnessed the incident] — argue that she was available and central, so the court should presume her evidence would have been unfavourable (s 116(g); *Beh Chew Boo*); the Prosecution will reply that the case is proved by [CCTV], so no inference (*Satli*). Second, for the defence: warn [Client] that if he declines to testify when called on (s 291(3)), departs from his CFD (s 169), or relies on a fact he did not mention when charged (s 261), the court may draw an inference against him, which bears on the advice whether to testify (0-29). **C** Therefore the court [may / is unlikely to] draw an adverse inference against [party] on these facts.
 
-*Source note: CL-LP p4 item 6 ("Adverse inferences"); CPC-Text ss 261, 291(3)–(6); CL4 s17–18 (ss 169, 258A); CL5 s41 (r 14(5)(a)(ii)); Cyril-Exam §5.1.1 (s 116(g) EA; Satli bin Masot; Beh Chew Boo — secondary, no citations).*
+*Source note: CL-LP p4 item 6 ("Adverse inferences"); CPC-Text ss 261, 291(3)–(6); CL4 s17–18 (ss 169, 258A); CL5 s41 (r 14(5)(a)(ii)); Cyril-Exam §5.1.1 (s 116(g) EA; Satli bin Masot; Beh Chew Boo — secondary, no citations); CL1 s8; CPC-Text s 261; the *Satli* and *Beh Chew Boo* contrast is from Cyril's notes, which give no citations.*
 
 ### pcp-w-0-27 — Submission of no case to answer (s 230(1)(f)–(k) CPC; Haw Tua Taw)
 *Keywords: no case to answer, submission of no case, close of Prosecution's case, dismiss the charges, prima facie case, Haw Tua Taw, some evidence not inherently incredible, each element, Ong Lee Koon, Wong Wee Keong, discharge amounting to acquittal, s 230(1)(j), s 230(1)(k), call on accused to give defence, standard allocution*
@@ -824,11 +824,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - s 230(1)(g): the court may alter or frame a new charge before calling on the defence (0-28).
 > - *Ong Lee Koon* [19]: do not make the submission just for the sake of it.
 
-**P** The standard allocution under s 230(1)(m) tells the accused the court finds "some evidence, not inherently incredible, that satisfies each and every element" and calls on him to give evidence (CL5 s15).
+**P** The standard allocution under s 230(1)(m) tells the accused the court finds "some evidence, not inherently incredible, that satisfies each and every element" and calls on him to give evidence.
 
 **A** First, list the elements of [s 392 robbery by night] and the evidence on each: [DNA and fingerprints on the balaclava and dagger; the admitted confession]. Each element is supported by evidence that is not inherently incredible, so a prima facie case exists. Second, the submission is therefore unlikely to succeed, and making it without basis is discouraged (*Ong Lee Koon*). Third, the other courses: when called on, [Client] may plead guilty (s 230(1)(n)(i)) or give his defence, testify or remain silent (0-29), mindful of possible inferences (0-26). Fourth, the ruling admitting his confession cannot be appealed now; it may be challenged in an appeal after conviction (0-38). **C** Therefore [Client] is unlikely to obtain a dismissal at this stage and should prepare to [testify / consider a plea].
 
-*Source note: CL5 s12–16 (s 230(1)(f)–(m); Haw Tua Taw [17]; Ong Lee Koon [19]; allocution); Cyril-Exam §5.2 (Wong Wee Keong — secondary); CL7 s4 (no interlocutory appeal); PYP21-CRI Q1.3.*
+*Source note: CL5 s12–16 (s 230(1)(f)–(m); Haw Tua Taw [17]; Ong Lee Koon [19]; allocution); Cyril-Exam §5.2 (Wong Wee Keong — secondary); CL7 s4 (no interlocutory appeal); PYP21-CRI Q1.3; CL5 s15.*
 
 ### pcp-w-0-28 — Altering the charge or framing a new charge at trial (s 230(1)(g); ss 128–131 CPC)
 *Keywords: amend charge, alter charge, frame new charge, s 230(1)(g) CPC, s 128 CPC, s 129 CPC, s 130, s 131 CPC, recall witnesses after amendment, Tan Khee Wan Iris, not ready to proceed, adjourn, new trial, prejudice*
@@ -883,11 +883,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - s 131: on an altered or new charge, parties must be allowed to recall witnesses unless frivolous or vexatious.
 > - s 230(1)(t): Prosecution may call or recall any person for rebuttal at the close of the defence case; liable to cross-examination by the defence.
 
-**P** The rebuttal right is the Prosecution's; the defence's protection is the right to cross-examine the rebuttal witness (CL5 s23).
+**P** The rebuttal right is the Prosecution's; the defence's protection is the right to cross-examine the rebuttal witness.
 
 **A** First, identify the reason: [new evidence emerged during the defence case — e.g. Client's alibi]; the Prosecution may call rebuttal evidence under s 230(1)(t), and I will cross-examine. [If the defence needs a Prosecution witness back because of a later disclosure, apply under s 283 on the basis that his evidence is essential to a just decision.] **C** Therefore [the witness] [may / must] be recalled under [s 283 / s 131 / s 230(1)(t)].
 
-*Source note: CL5 s20–23 (ss 283(1)–(2), 131, 230(1)(t)).*
+*Source note: CL5 s20–23 (ss 283(1)–(2), 131, 230(1)(t)); CL5 s23.*
 
 ### pcp-w-0-31 — Impeaching a witness by prior inconsistent statement (ss 147, 157(c) EA)
 *Keywords: impeachment, impeach credit, prior inconsistent statement, s 147 EA, s 157(c) EA, Muthusamy, Heah Lian Kin, cannot remember, Kwang Boon Keong, serious or material discrepancy, Loganatha Venkatesan, effect of impeachment, explain discrepancies, accused's statement used in cross-examination*
@@ -987,11 +987,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Rehabilitation: reform to prevent future crime; presumptive for young offenders (*Praveen*) and offenders whose mental disorders contribute to their offending (*Lim Ghim Peow*); probation, community sentences.
 > - Examples (CL6 s10): rising offence (scams) → general deterrence; serial thief → specific deterrence; schizophrenic offender → rehabilitation (MTO); escalating sexual violence → prevention (PD); drink-driving death → retribution.
 
-**P** In *Lim Ghim Peow* the Court of Appeal said rehabilitation may take precedence where deterrence is rendered less effective by a serious psychiatric condition, while still serving the public interest in reducing recidivism (CL6 s9).
+**P** In *Lim Ghim Peow* the Court of Appeal said rehabilitation may take precedence where deterrence is rendered less effective by a serious psychiatric condition, while still serving the public interest in reducing recidivism.
 
 **A** First, identify the features: [Client is 50, first offender, grieving, with depression linked to the thefts]. Second, deterrence is weakened if her condition affected her choices, and rehabilitation is engaged (*Lim Ghim Peow*), subject to proving the condition (0-15). [Or: Client is 18 — rehabilitation is presumptive (Praveen).] [Or: the offence is a prevalent scam — general deterrence dominates.] Third, translate into sentence: [a community-based sentence such as an MTO rather than imprisonment — available for theft (s 379 PC, up to 3 years) unless an exclusion in s 337(1) applies (e.g. a previous prison term over 3 months), and only if the appointed psychiatrist's report states the condition is treatable, she is suitable, and it contributed to the offence (s 339(3))]. **C** Therefore the court should treat [rehabilitation] as dominant and impose [sentence].
 
-*Source note: CL6 s4–10 (Sargeant; Law Aik Meng [24]–[29]; Praveen; Lim Ghim Peow; examples); CPC-Text ss 337(1)–(2), 339(1)–(4); PC-Text s 379.*
+*Source note: CL6 s4–10 (Sargeant; Law Aik Meng [24]–[29]; Praveen; Lim Ghim Peow; examples); CPC-Text ss 337(1)–(2), 339(1)–(4); PC-Text s 379; CL6 s9.*
 
 ### pcp-w-0-35 — Sentencing options and calibrating an individual sentence; probation
 *Keywords: sentencing options, fine, imprisonment, caning, probation, discharge, reformative training, community sentence, DRO, CSO, MTO, mandatory treatment order, SDO, short detention order, corrective training, preventive detention, aggravating factors, mitigating factors, neutral factors, Chew Soo Chun, benchmark, starting point, sentencing framework, Sentencing Advisory Panel, guilty plea reduction, probation eligibility, maximum sentence*
@@ -1014,11 +1014,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - So in PYP21-CRI Q1.4 (robbery by night with a mandatory minimum; 25 at offence, 26 at conviction) probation was not available.
 > - Court's sentencing limits (s 303 CPC): District Court — imprisonment up to 10 years, fine up to $30,000, caning up to 12 strokes; Magistrate's Court — imprisonment up to 3 years, fine up to $10,000, caning up to 6 strokes; General Division — any sentence authorised by law.
 
-**P** Cyril's contact-session notes stress knowing the client's sentencing options before advising on plea, since some offences exclude community-based sentences (Cyril-Exam CS2).
+**P** Know the client's sentencing options before advising on plea, since some offences exclude community-based sentences.
 
 **A** First, identify the prescribed punishment for [offence] and any mandatory minimum or caning (which rules out community sentences, s 337(1)(b), and probation unless the offender is 18–20 and a first such offender, POA s 5(1) proviso). Second, find the precedent or benchmark and place [Client]'s case: [no premeditation, low value, restitution — lower]; [antecedent of similar theft — higher]. Third, consider whether a non-custodial option is available and suited ([MTO for an offender whose psychiatric condition contributed — not barred by s 337(1), with a favourable appointed psychiatrist's report under s 339(3)]; [no community sentence where the offence carries a mandatory minimum, as for robbery by night in PYP21-CRI Q1]). **C** Therefore the likely sentence is [range], and I would submit for [option].
 
-*Source note: CL6 s12–17 (options; Chew Soo Chun [30]; illustrations; frameworks and SAP not tested); CPC-Text ss 303(1)–(3), 337, 339 (unchanged on SSO-CPC); SSO-POA s 5(1)–(5) (current as at 10 Nov 2026; proviso para (a) amended wef 30 Dec 2025); Cyril-Exam §7.7.3 and CS2 notes (secondary); PYP21-CRI Q1.4, PYP23-CRI Q1.3.*
+*Source note: CL6 s12–17 (options; Chew Soo Chun [30]; illustrations; frameworks and SAP not tested); CPC-Text ss 303(1)–(3), 337, 339 (unchanged on SSO-CPC); SSO-POA s 5(1)–(5) (current as at 10 Nov 2026; proviso para (a) amended wef 30 Dec 2025); Cyril-Exam §7.7.3 and CS2 notes (secondary); PYP21-CRI Q1.4, PYP23-CRI Q1.3; Cyril-Exam CS2.*
 
 ### pcp-w-0-36 — Aggregate sentences: s 307(1) CPC, the one-transaction rule and totality (Shouffee)
 *Keywords: consecutive sentences, concurrent sentences, aggregate sentence, global sentence, s 307(1) CPC, at least two consecutive, three distinct offences, one-transaction rule, Mohamed Shouffee bin Adam, same legally protected interest, proximity time place, continuity, totality principle, crushing sentence, last look, fines aggregate, Raveen Balakrishnan, all four consecutive, 16 weeks*
@@ -1061,11 +1061,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Disposal of property (s 364(2)): property in respect of which an offence was committed, used or intended for an offence, or constituting evidence, and produced before or in the custody of the court or police → forfeiture, confiscation, destruction or delivery to any person; a disposal inquiry if competing claims.
 > - Contact session (Cyril-Exam CS2): counsel may ask for backdating to first remand or deferment to settle affairs; neither is guaranteed; the bailor should be ready for increased bail.
 
-**P** Imprisonment for default in paying a fine runs consecutively with any other term (Cyril-Exam §7.4).
+**P** Imprisonment for default in paying a fine runs consecutively with any other term.
 
 **A** First, for deferment: [Client] needs [two weeks to arrange care for his elderly parents]; reasons are good, no prior adjournments, offence not grave, bail secures attendance — apply under s 318. For backdating: [he was remanded for 10 days] — ask that the sentence run from the date of remand. Second, for seized property, take each item: [stolen wallet — return to the owner]; [knife used in the robbery — forfeiture or destruction, though it has sentimental value]; [laptop with nothing incriminating — return to the accused]; [gambling proceeds — forfeiture]; [stolen Rolex pawned — competing claims of owner and pawnbroker, disposal inquiry]. These outcomes are applications of s 364(2) (and s 364(4): property includes what it was converted into); a disposal inquiry decides competing claims. **C** Therefore the court [may defer / backdate / order disposal of X to Y].
 
-*Source note: Cyril-Exam §7.3–7.6 and CS2 notes (Loh Kok Siew — secondary, not in CL6); CPC-Text ss 147, 319(1), 364(1)–(4); SSO-CPC s 318 (current text, amended wef 31 Jul 2026), s 319 (no change to (1)(a)–(b)); PYP21-CRI Q2.3 (deferred sentence), Q2.6 (s 364 disposal of five items).*
+*Source note: Cyril-Exam §7.3–7.6 and CS2 notes (Loh Kok Siew — secondary, not in CL6); CPC-Text ss 147, 319(1), 364(1)–(4); SSO-CPC s 318 (current text, amended wef 31 Jul 2026), s 319 (no change to (1)(a)–(b)); PYP21-CRI Q2.3 (deferred sentence), Q2.6 (s 364 disposal of five items); Cyril-Exam §7.4.*
 
 ## 0.VIII Appeals and other applications
 
@@ -1098,11 +1098,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Appellate courts (one-tier system): General Division (s 19 SCJA) hears appeals from Magistrates' and District Courts, Family Courts exercising criminal jurisdiction, and Youth Courts; Court of Appeal (s 60D SCJA) hears appeals from the General Division's original criminal jurisdiction. Magistrate's Appeals are usually heard by one judge; CJ may direct 3 or more (odd number) for an important point of law (s 386(1)); Court of Appeal 3, or 5 or more (s 386(2)).
 > - (non-core) Criminal review, reference and revision: not in syllabus (CL7 s2).
 
-**P** In *Knight Glenn* the High Court held there is no appeal against an interlocutory ruling; such rulings are challenged in an appeal against the final outcome (CL7 s4).
+**P** In *Knight Glenn* the High Court held there is no appeal against an interlocutory ruling; such rulings are challenged in an appeal against the final outcome.
 
 **A** First, identify what [Client] wants to challenge: [his 16-week aggregate sentence after pleading guilty] — he cannot appeal his conviction (s 375) but may appeal the sentence (s 374(4)); [the ruling admitting his confession mid-trial] — no appeal now; raise it in an appeal against conviction. Second, the appeal from the [District/Magistrate's] Court lies to the General Division of the High Court as a Magistrate's Appeal. Third, go on to procedure and risks (0-39 to 0-41). **C** Therefore [Client] may appeal against [sentence] to the General Division, [but not against conviction].
 
-*Source note: CL7 s3–9 (overview; s 374; Ang Cheng Hai; Knight Glenn; s 374(3)–(4); Lim Choon Teck; s 375; s 377(1); Huang Meizhe; SCJA ss 19, 60D; s 386); PYP21-CRI Q1.3 (appealing the admission ruling), Q1.6; PYP25 Q2.5.*
+*Source note: CL7 s3–9 (overview; s 374; Ang Cheng Hai; Knight Glenn; s 374(3)–(4); Lim Choon Teck; s 375; s 377(1); Huang Meizhe; SCJA ss 19, 60D; s 386); PYP21-CRI Q1.3 (appealing the admission ruling), Q1.6; PYP25 Q2.5; CL7 s4.*
 
 ### pcp-w-0-39 — Appeal procedure and timelines: Notice and Petition of Appeal; summary rejection (ss 377, 378, 384 CPC)
 *Keywords: notice of appeal, 14 days, s 377(2) CPC, Form 66, appeal against conviction time runs from sentence, s 381 prisoner, record of proceedings, grounds of decision, petition of appeal, s 378(1), Form 67, appeal lapses, s 378(3), grounds limited, s 378(6), summary rejection, s 384, procedural timelines*
@@ -1117,11 +1117,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - s 378(1): Petition within 14 days of receiving the ROP/GD; Form 67: substance of the decision appealed and sufficient particulars of the points of law or fact said to be in error; signed. s 378(3): failure to file → appeal lapses. s 378(6): no reliance on grounds outside the Petition without the appellate court's permission (applied practically for unrepresented appellants).
 > - s 384: summary rejection where the grounds raise no question of law, the evidence suffices for conviction, and there is no material raising reasonable doubt or suggesting the sentence should be reduced.
 
-**P** Cyril's 2025 exam note records that he guessed "30 days" for the appeal period; the correct period is 14 days from sentence (s 377(2); CL7 s11). Conflict: Cyril-Exam §7.7.3 note says "about 30 days (pretty sure I'm wrong)"; the course materials (14 days) are followed.
+**P** The appeal period is 14 days from sentence, not 30 (s 377(2) CPC).
 
 **A** First, compute the deadline: sentence on [date] → NOA by [date + 14 days], in Form 66. Second, apply for bail or a stay pending appeal at the same time if [Client] wants to stay out of prison (0-40). Third, on receiving the GD and ROP, file the Petition within 14 days, setting out every ground ([sentence manifestly excessive; failure to apply the one-transaction rule; totality]), since others need permission. Fourth, explain the risks: summary rejection if the grounds are weak, and possible enhancement (0-41). **C** Therefore [Client] must file the Notice of Appeal by [date] and the Petition within 14 days of receiving the grounds.
 
-*Source note: CL7 s10–18 (timeline; s 377(2), Form 66; s 381; ROP/GD; s 378(1), (3), (6), Form 67; s 384); Cyril-Exam §7.7.3 end-note (Conflict: "30 days"); PYP21-CRI Q1.6, PYP25 Q2.5.*
+*Source note: CL7 s10–18 (timeline; s 377(2), Form 66; s 381; ROP/GD; s 378(1), (3), (6), Form 67; s 384); Cyril-Exam §7.7.3 end-note (Conflict: "30 days"); PYP21-CRI Q1.6, PYP25 Q2.5; CL7 s11; Conflict: Cyril-Exam §7.7.3 guessed "about 30 days (pretty sure I'm wrong)"; the course materials (14 days) are followed.*
 
 ### pcp-w-0-40 — Bail and stay of execution pending appeal (ss 382–383 CPC; Adith)
 *Keywords: bail pending appeal, stay of execution, s 382 CPC, s 383 CPC, Adith s/o Sarvotham, not spend a day in prison, appeal does not stay sentence, length of sentence versus time for appeal, absconding, security*
@@ -1143,11 +1143,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - length of sentence compared with the time the appeal is likely to take;
 >   - whether prejudice can be ameliorated by other measures.
 
-**P** In *Adith* the High Court identified the comparison between the length of the sentence and the time the appeal will take as a key factor: a short sentence that would be served before the appeal is heard makes the appeal nugatory without a stay (CL7 s13).
+**P** In *Adith* the High Court identified the comparison between the length of the sentence and the time the appeal will take as a key factor: a short sentence that would be served before the appeal is heard makes the appeal nugatory without a stay.
 
 **A** First, file the NOA (0-39) and apply for bail pending appeal and a stay. Second, run the *Adith* factors: [Client] [has been on bail throughout without breach; no record; a [7.5-year] sentence (so the "nugatory" factor is weak) / a [16-week] sentence that could be served before the appeal is heard (strong)]; [offence serious]; offer security and conditions. **C** Therefore [Client] is [likely / unlikely] to obtain a stay and bail pending appeal.
 
-*Source note: CL7 s10, s13 (ss 382, 383; Adith [29], [32]); PYP21-CRI Q1.6 ("does not want to spend a day in prison"), Q2.3; PYP25 Q2.5.*
+*Source note: CL7 s10, s13 (ss 382, 383; Adith [29], [32]); PYP21-CRI Q1.6 ("does not want to spend a day in prison"), Q2.3; PYP25 Q2.5; CL7 s13.*
 
 ### pcp-w-0-41 — Powers on appeal, altering the charge, enhancing sentence; threshold for intervention (ss 390, 394 CPC)
 *Keywords: powers of appellate court, s 390 CPC, dismiss appeal, retrial, reverse acquittal, alter finding, reduce or enhance sentence, alter charge on appeal, s 390(4), GDC v PP, enhancement on accused's appeal, Wong Tian Jun De Beers, risk of appeal, s 394 CPC, manifestly excessive, manifestly inadequate, wrong in law, against the weight of evidence, PP v UI, Siew Boon Loong, substantial alteration*
@@ -1185,11 +1185,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - *Tan Peng Khoon* [38], [45]: (a) length of delay in prosecuting the appeal; (b) explanation for the delay; (c) some prospect of success; heightened concern for prejudice where the Prosecution seeks the extension.
 > - Criminal motions (*Amarjeet Singh* [27]–[28], [33]): ancillary relief supporting a primary action (trial, appeal, revision) — e.g. extension of time to file the Notice or Petition of Appeal; adducing additional evidence; bail where a lower court refused (not in syllabus).
 
-**P** The three *Tan Peng Khoon* factors are weighed together: a short delay with a good explanation and some merit favours an extension; a long unexplained delay in a hopeless appeal does not (CL7 s27).
+**P** The three *Tan Peng Khoon* factors are weighed together: a short delay with a good explanation and some merit favours an extension; a long unexplained delay in a hopeless appeal does not.
 
 **A** First, the delay: sentence on [date], about [one week] past the deadline — short. Second, the explanation: [he did not know of the 14-day limit / changed lawyers] — explain on affidavit. Third, merits: [the sentence appears manifestly excessive because…]. Fourth, also ask for deferment or a stay so that the appeal is not nugatory ([his sentence starts in a week]; 0-37, 0-40). **C** Therefore I would file a criminal motion under s 380 for an extension, with a supporting affidavit, and seek a stay of the sentence pending its hearing.
 
-*Source note: CL7 s26–27 (Amarjeet Singh [27]–[28], [33]; s 380(1); Tan Peng Khoon [38], [45]); PYP21-CRI Q2.3.*
+*Source note: CL7 s26–27 (Amarjeet Singh [27]–[28], [33]; s 380(1); Tan Peng Khoon [38], [45]); PYP21-CRI Q2.3; CL7 s27.*
 
 ### pcp-w-0-43 — Fresh evidence on appeal (s 392 CPC; Ladd v Marshall)
 *Keywords: fresh evidence, additional evidence on appeal, s 392 CPC, Ladd v Marshall, non-availability, reasonable diligence, relevance, reliability, criminal motion, finality, miscarriage of justice*
@@ -1205,11 +1205,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - reliability.
 > - Brought by criminal motion with the appeal (CL7 s26).
 
-**P** The conditions balance two opposing considerations: avoiding a miscarriage of justice and ensuring finality in proceedings (CL7 s28).
+**P** The conditions balance two opposing considerations: avoiding a miscarriage of justice and ensuring finality in proceedings.
 
 **A** First, non-availability: [the CCTV was only disclosed after trial / a witness surfaced later] — could it have been found with reasonable diligence? Second, relevance: [it goes to identity]. Third, reliability: [timestamped footage — reliable]. **C** Therefore I would file a criminal motion under s 392 to adduce [the evidence], which [is likely to] satisfy *Ladd v Marshall*.
 
-*Source note: CL7 s26, s28 (s 392(1); Ladd v Marshall conditions).*
+*Source note: CL7 s26, s28 (s 392(1); Ladd v Marshall conditions); CL7 s28.*
 
 ## 1.I Therapeutic justice, mediation and the family lawyer
 
@@ -1236,7 +1236,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - s 46 WC: parental responsibility to safeguard the children's welfare (*VET v VEU* [2020] 4 SLR 1120 at [15]–[16]).
 > - TJ Model para 19: costs orders against conduct inconsistent with TJ (FL2 s32).
 
-**P** Cyril notes that TJ is "not an examinable doctrine but an approach and mindset" (Cyril-Exam §9); use it to frame advice, not as a stand-alone rule.
+**P** TJ is not an examinable doctrine but an approach and mindset; use it to frame advice, not as a stand-alone rule.
 
 **A** First, frame the advice: [Client] wants to [use the divorce to punish Spouse's adultery / cut the father out of the children's lives]. Explain that the court looks forward, not back; that the children's welfare is paramount; and that hostile tactics may be counter-productive and attract costs (TJ Model para 19). Second, explain how I will act: measured correspondence, cooperation with opposing counsel on parenting issues (*VDX v VDY*), and candid advice to [Client] where his position is unreasonable (*BOI v BOJ*). **C** Therefore [Client] should approach the dispute in a way that supports a workable co-parenting future, which is also how the court will assess it.
 
@@ -1259,11 +1259,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Advantages (FL8 s25–26): non-adversarial; parties decide; control over the outcome; avoids an imposed decision; practical solutions without blame; saves time and costs; avoids the trauma of contested hearings.
 > - Preparation (FL8 s15–21): explain process and purpose; explore options and advise whether positions are reasonable; open mind and readiness to compromise; written case summary; documents (CPF statements, housing loan, bank statements, valuation, renovation costs, payslips, tax, vehicle and hire-purchase documents); for maintenance, income and monthly expenses; for assets, a list with values.
 
-**P** Contested divorces may still be resolved at mediation: counselling helps where the parties doubt whether the marriage has broken down, and once breakdown is clear the parties explore an uncontested divorce (FL8 s17; FL-CS1 s15).
+**P** Contested divorces may still be resolved at mediation: counselling helps where the parties doubt whether the marriage has broken down, and once breakdown is clear the parties explore an uncontested divorce.
 
 **A** First, discharge r 15A: tell [Client] of mediation, counselling and the FJC's and private options, and advise amicable resolution. Second, explain that with [two children under 21] the court must order mediation/counselling (s 139I). Third, describe the process and its advantages for [Client], including confidentiality (s 139B) [important for parents who want to avoid publicity]. Fourth, prepare: a written summary, a list of assets and values with documents, income and expense evidence, and realistic ranges for division and maintenance; focus discussions on the children's arrangements. [If the asset pool exceeds $2 million and children are not contested, the court will not mediate assets; suggest private mediation.] **C** Therefore [Client] should approach mediation prepared and with an open mind, as it offers the best chance of a durable settlement recorded as a consent order.
 
-*Source note: FL-SYL [96]–[97]; FL8 s2–28 (ss 139F, 139I, 139J; process; PD thresholds; r 15A; advantages; preparation); FL1 s5, s9; Cyril-Exam §8 (s 139B and Part 10A summary); PYP21-FAM Q3, PYP22-FAM Q3.*
+*Source note: FL-SYL [96]–[97]; FL8 s2–28 (ss 139F, 139I, 139J; process; PD thresholds; r 15A; advantages; preparation); FL1 s5, s9; Cyril-Exam §8 (s 139B and Part 10A summary); PYP21-FAM Q3, PYP22-FAM Q3; FL8 s17; FL-CS1 s15.*
 
 ### pcp-w-1-3 — Offer of amicable resolution and the judge-led approach (FJ(G)R Parts 4 and 8) (non-core)
 *Keywords: offer of amicable resolution, FJ(G)R Part 4 rule 1, reasonable grounds, reject offer, costs, indemnity costs, Part 22 rule 5, offer to settle, judge-led approach, Part 8, case conference, assigned judge, Objectives, child's welfare paramount, without prejudice at case conference*
@@ -1279,11 +1279,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Judge-led approach (P 8): identify issues and parties; ensure relevant evidence; control timelines. Powers include ordering mediation and counselling, allowing oral applications, interviewing children, appointing experts or independent counsel, limiting affidavits and submissions, restricting disclosure.
 > - Case conferences (P 8 r 5): consider settlement; give directions; dispense with or extend requirements; make orders for a child's welfare summarily, after hearing the parties; WP or confidential communications disclosed at a case conference remain inadmissible (P 8 r 7). Assigned judge (PD para 79).
 
-**P** The offer of amicable resolution is part of the TJ "hardware" before divorce, alongside the Co-Parenting Programme (FL2 s15).
+**P** The offer of amicable resolution is part of the TJ "hardware" before divorce, alongside the Co-Parenting Programme.
 
 **A** First, before filing, advise [Client] to send [Spouse] an offer of amicable resolution on [divorce / ancillary matters], unless there are reasonable grounds not to ([family violence]). Second, consider any offer received on its merits; rejecting it without reasonable grounds risks costs. Third, explain the judge-led process: case conferences to narrow issues and move towards resolution. **C** Therefore [Client] should make a reasonable offer before filing and engage with case management.
 
-*Source note: FL9 s2–6 (FJ(G)R 2024 commencement; Objectives P 1 r 4; P 4 r 1(2)–(3), r 4(3); P 22 r 5(c)), s12–15 (P 8; case conferences; PD paras 79–80).*
+*Source note: FL9 s2–6 (FJ(G)R 2024 commencement; Objectives P 1 r 4; P 4 r 1(2)–(3), r 4(3); P 22 r 5(c)), s12–15 (P 8; case conferences; PD paras 79–80); FL2 s15.*
 
 ## 1.II Before filing: programmes, jurisdiction and procedure
 
@@ -1342,11 +1342,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - (non-core) custody: *Spiliada* applies; the child's welfare is paramount, but the question is which forum "would more effectively evaluate the best interests of the child"; decide the forum first, then any fresh orders; habitual residence is relevant but not the sole factor; Hong Kong, first seised and further advanced, was preferred since two sets of proceedings were not in the child's welfare (*TDX v TDY* [2015] SGHCF 4 at [12]–[15], [20]–[22], [33], [56]–[62]); under the ICAA, by contrast, habitual residence can be conclusive (*TUC v TUD* [2017] SGHCF 12 at [53]–[56]) (1-23).
 > - Habitual residence (*Lee Mei-Chih*): same as "ordinarily resident"; habitually and normally resident apart from temporary or occasional absences; voluntarily adopted; a degree of settled purpose (general or specific — education, business, employment, family); whether absences break the 3-year continuum — 12 months' total absence held substantial, so not habitually resident.
 
-**P** In *Lee Mei-Chih* a total of 12 months' absence on overseas trips within the three years broke habitual residence, despite legitimate reasons (FL3 s11).
+**P** In *Lee Mei-Chih* a total of 12 months' absence on overseas trips within the three years broke habitual residence, despite legitimate reasons.
 
 **A** First, check domicile: [Peter is a Singapore citizen, so deemed domiciled (s 3(5)) — jurisdiction under s 93(1)(a)]. Second, if neither is a citizen, check habitual residence: [Bao Ho and Linh, Vietnamese, have lived and worked here on Employment Passes for 5 years; their residence is voluntary with a settled purpose (employment, children's schooling)] — satisfied unless long absences break the three years (*Lee Mei-Chih*). [A Malaysian couple who moved here in June 2020 and have not returned meet the 3 years by [date].] [A domicile of choice may also be argued if they intend to stay indefinitely.] Third, if [Spouse] has started proceedings abroad or applies for a stay: is [country] clearly more appropriate — where do they reside, where are the assets and children, which court is first seised and further advanced (*BDA v BDB*; *AZS v AZR*; for children, *TDX v TDY*)? **C** Therefore the court has jurisdiction under s 93(1)([a/b]) WC [and is unlikely to stay the proceedings].
 
-*Source note: FL-SYL [8]; FL3 s8–11 (s 93; s 3(5); Peter Rogers May [2006] [13] and [2009]; Lee Mei-Chih); Cyril-Exam §2.2, §3.1 (s 93(2) nullity); FL-LP competency 4; eLit (BDA v BDB [17]–[33]; AZS v AZR [11]–[23]; TDX v TDY [12]–[62]; TUC v TUD [53]–[56]); SQ guide p126; PYP23-FAM Q3.1, PYP25 Q3.1, PYP21-FAM Q1.*
+*Source note: FL-SYL [8]; FL3 s8–11 (s 93; s 3(5); Peter Rogers May [2006] [13] and [2009]; Lee Mei-Chih); Cyril-Exam §2.2, §3.1 (s 93(2) nullity); FL-LP competency 4; eLit (BDA v BDB [17]–[33]; AZS v AZR [11]–[23]; TDX v TDY [12]–[62]; TUC v TUD [53]–[56]); SQ guide p126; PYP23-FAM Q3.1, PYP25 Q3.1, PYP21-FAM Q1; FL3 s11.*
 
 ### pcp-w-1-6 — Divorce procedure under the Family Justice (General) Rules 2024
 *Keywords: divorce procedure, FJ(G)R 2024, originating application for divorce, OAD, Form 2A, Form 2, is procedure examinable, Practice Directions, writ for divorce, Applicant, Respondent, contested divorce, uncontested divorce, simplified track, brief particulars, Form 4, notice to contest, 14 days, cross-application, AEIC, interim judgment, ancillary matters, First Ancillary Affidavit, Form 15, 28 days, disclosure, Form 84, Form 17, consent, originating application Form 53*
@@ -1363,11 +1363,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Form (FL-QA p7): the originating application for divorce (OAD) is Form 2A; P 2 r 2 still refers to Form 2, but the FJC Practice Directions form is 2A.
 > - Scope (FL-QA p3): read and understand the black-font items in FL-SYL, and know that the Rules and Practice Directions governing family practice exist (FL-SYL [99]: FJ(G)R 2024; FJC PD 2024); the step-by-step detail above is not in FL-SYL.
 
-**P** Asked whether the family procedure lecture is examined, the faculty pointed to FL-SYL's black-font items and said candidates should know that the Rules and Practice Directions exist (FL-QA p3); this is why the track-by-track detail is labelled non-core. (non-core) The slides present this as a flow; the Form and rule numbers above are read from the slide images (FL9 s8–11), checked visually on 10 Nov 2026.
+**P** Family procedure is examinable only so far as the syllabus's core items go; candidates should know that the Family Justice (General) Rules 2024 and the FJC Practice Directions 2024 exist, which is why the track-by-track detail is labelled non-core.
 
 **A** First, choose the track: [Spouse will consent to divorce on mutual agreement and ancillary matters are agreed — uncontested, simplified]; [Spouse denies adultery — he may file Form 4 within 14 days to contest; consider a fact he will accept (1-11 to 1-16)]. Second, plan the ancillary stage after Interim Judgment: prepare [Client]'s Form 15 affidavit with documents within 28 days, and seek disclosure of [Spouse]'s assets if needed (1-37). **C** Therefore [Client] should file in Form 2A on [fact], aiming for an uncontested track, and prepare the ancillary affidavit for filing after Interim Judgment.
 
-*Source note: FL9 s2–4, s7–11; FL-CS1 s4, s15 (terminology changes; two-stage process); FL-QA p3 (scope of procedure), p7 (Form 2A); FL-SYL [99]. Form and rule numbers read from the FL9 slide images.*
+*Source note: FL9 s2–4, s7–11; FL-CS1 s4, s15 (terminology changes; two-stage process); FL-QA p3 (scope of procedure), p7 (Form 2A); FL-SYL [99]. Form and rule numbers read from the FL9 slide images; FL9 s8–11 (flow; Form and rule numbers read from the slide images, checked visually on 10 Nov 2026).*
 
 ### pcp-w-1-7 — Relief without divorce: Guardianship of Infants Act, maintenance, property disputes, judicial separation
 *Keywords: no divorce, unmarried parents, Guardianship of Infants Act, GIA s 3, GIA s 5, GIA s 5A, enforcement of access, within 3 years of marriage, children arrangements without divorce, maintenance during marriage, s 69 WC, MSS, s 59 WC property dispute, judicial separation, s 101 WC, deed of separation, PPO without divorce*
@@ -1380,11 +1380,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Without divorce (FL6 s43): (1) wife's or incapacitated husband's maintenance (s 69, standalone); (2) protection orders against family violence (Part 7); (3) child maintenance (ss 68–70; same principles); (4) custody etc. under the GIA; (5) property disputes during marriage (s 59; general property law applies).
 > - Judicial separation (FL-CS1 s7): s 101 WC; different from a deed of separation; reason to apply — the court may make ancillary orders. Cyril: where adultery is known within the first 3 years, judicial separation may be sought, and a judgment of judicial separation relied on later in divorce proceedings (Cyril-Exam §3.3.1). s 101(1): either party may apply for judicial separation on the s 95A facts, ss 95 and 95A applying with modifications; s 101(2): after judgment the applicant need no longer cohabit; s 102: judicial separation is no bar to a later divorce application (WC-Text). Asked whether s 101 is tested, the faculty referred only to FL-SYL (FL-QA p6), which does not list judicial separation; it was taught in FL-CS1 s7 and is not marked optional, so it is kept as core.
 
-**P** A wife who files under s 69 while divorce proceedings are imminent should note that once the marriage ends she must claim under s 113 instead (FL5 s10; Cyril-Exam §5.2.2) — see 1-25.
+**P** A wife who files under s 69 while divorce proceedings are imminent should note that once the marriage ends she must claim under s 113 instead — see 1-25.
 
 **A** First, identify why divorce is not available or wanted: [married only 18 months]. Second, match the relief: [children — GIA application for care and control and access]; [money — s 69 maintenance for her and the children]; [violence — PPO (1-38)]; [a formal separation with ancillary orders — judicial separation]. Third, note that divorce can follow after three years, or earlier on exceptional hardship or depravity (1-10). **C** Therefore [Client] should apply for [relief] now without divorcing.
 
-*Source note: FL4 s3, s16 (GIA ss 3, 5); FL6 s43; FL-CS1 s7, s17; FL-QA p6–7 (judicial separation; GIA ss 3, 5, 5A); Cyril-Exam §3.3.1 and §4 (judicial separation; GIA — secondary).*
+*Source note: FL4 s3, s16 (GIA ss 3, 5); FL6 s43; FL-CS1 s7, s17; FL-QA p6–7 (judicial separation; GIA ss 3, 5, 5A); Cyril-Exam §3.3.1 and §4 (judicial separation; GIA — secondary); FL5 s10; Cyril-Exam §5.2.2.*
 
 ## 1.III Nullity
 
@@ -1414,11 +1414,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Void vs voidable (FL3 s4; FL-CS1 s7): void = void from the beginning; voidable = valid until annulled; a judgment of nullity of a voidable marriage annuls it only from the time the judgment is made final, and the marriage is treated as having existed until then (s 110(2)).
 > - Only parties to the marriage may seek a judgment of nullity (Cyril-Exam §2.2, citing *Tan Ah Thee*).
 
-**P** In *Tan Ah Thee* the High Court held that an improper motive for marrying does not make a marriage void or voidable; sham marriages are valid unless they fall within s 11A (FL3 s4, s7).
+**P** In *Tan Ah Thee* the High Court held that an improper motive for marrying does not make a marriage void or voidable; sham marriages are valid unless they fall within s 11A.
 
 **A** First, find the defect: [Spouse's earlier marriage in [country] was never dissolved — s 11]; [the marriage was arranged so that Spouse could obtain a long-term visit pass, and $X was paid — s 11A, unless both reasonably believed it would be genuine]. Second, conclude that the marriage is void ab initio and advise a judgment of nullity for certainty (s 104), on jurisdiction under s 93 (both residing in Singapore suffices for nullity, 1-5). **C** Therefore the marriage is void under s 105 read with s [X] WC.
 
-*Source note: FL-SYL [4]–[5]; FL3 s3–4, s7 (s 105; s 104; s 11A(1)–(2); Tan Ah Thee); FL-CS1 s7, s11; WC-Text s 110(2); Cyril-Exam §2.1–2.3.*
+*Source note: FL-SYL [4]–[5]; FL3 s3–4, s7 (s 105; s 104; s 11A(1)–(2); Tan Ah Thee); FL-CS1 s7, s11; WC-Text s 110(2); Cyril-Exam §2.1–2.3; FL3 s4, s7.*
 
 ### pcp-w-1-9 — Voidable marriages and bars to relief (ss 106, 107 WC)
 *Keywords: voidable marriage, s 106 WC, non-consummation, incapacity, wilful refusal, Kwong Sin Hwa, Chinese customary rites, Heng Joo See, deceive the court, lack of consent, duress, mistake, unsoundness of mind, Tan Ah Thee, mental disorder unfit for marriage, venereal disease, pregnant by another man, s 107 bars, 3 years, ignorant of facts, approbation*
@@ -1437,11 +1437,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - (3) for s 106(e)–(f), the applicant must have been ignorant of the facts alleged at the time of the marriage;
 >   - (4) (1) replaces the old rules on approbation, ratification or lack of sincerity.
 
-**P** Wilful non-consummation is the most common ground; lack of consent is next (FL3 s6–7).
+**P** Wilful non-consummation is the most common ground; lack of consent is next.
 
 **A** First, identify the ground: [Spouse insisted on a Chinese tea ceremony before consummation, then refused to hold it — wilful refusal by refusing the agreed pre-condition (Kwong Sin Hwa)]. Second, check the bars: [Client did not lead Spouse to think he would not seek annulment]; [for grounds (c)–(f), filed within 3 years]; [for (e)/(f), he did not know]. Third, remind [Client] of the duty of candour (*Heng Joo See*). **C** Therefore [Client] can apply for a judgment of nullity under s 106([b]).
 
-*Source note: FL-SYL [6]–[7]; FL3 s4–7 (s 106; Kwong Sin Hwa; Heng Joo See; Tan Ah Thee); WC-Text s 107(1)–(4); Cyril-Exam §2.4.*
+*Source note: FL-SYL [6]–[7]; FL3 s4–7 (s 106; Kwong Sin Hwa; Heng Joo See; Tan Ah Thee); WC-Text s 107(1)–(4); Cyril-Exam §2.4; FL3 s6–7.*
 
 ## 1.IV Divorce
 
@@ -1490,11 +1490,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Children (Leong Wai Kum, cited FL3 s25): exceptionally the court might refuse or delay judgment if a child would respond particularly badly; no case law.
 > - *Cheong Kim Seah*: once separation is proved or admitted, professions of love and care cannot rebut breakdown.
 
-**P** A refusal on the "just and reasonable" proviso is highly exceptional; where breakdown is proved there is usually no reason not to dissolve the marriage (Cyril-Exam §3.3.2; FL3 s24).
+**P** A refusal on the "just and reasonable" proviso is highly exceptional; where breakdown is proved there is usually no reason not to dissolve the marriage.
 
 **A** First, identify the fact relied on (1-12 to 1-16) and prove it. Second, [Spouse] says [she still loves him and wants counselling]; under *William Cheng* a one-sided wish to reconcile does not stop the divorce, and her assurances of love do not rebut breakdown (*Cheong Kim Seah*). Third, consider whether anything makes divorce unjust: [her claimed financial hardship is not grave; the children's welfare can be protected by ancillary orders]. **C** Therefore the court is likely to find irretrievable breakdown and grant the divorce.
 
-*Source note: FL-SYL [11]–[14]; FL3 s14–15, s24–26 (s 95(2); s 95A; William Cheng [43]; Leong Wai Kum; Cheong Kim Seah); Cyril-Exam §3.3, §3.3.2.*
+*Source note: FL-SYL [11]–[14]; FL3 s14–15, s24–26 (s 95(2); s 95A; William Cheng [43]; Leong Wai Kum; Cheong Kim Seah); Cyril-Exam §3.3, §3.3.2; Cyril-Exam §3.3.2; FL3 s24.*
 
 ### pcp-w-1-12 — Adultery (s 95A(1)(a), (2) WC)
 *Keywords: adultery, s 95A(1)(a), intolerable to live with, consensual sexual intercourse, Tan Meng Hock, private investigator, surveillance report, PI report, hotel, identity of co-respondent, admitted adultery, inclination and opportunity, 6 months living together, s 95A(2), forgave and reconciled, new act of adultery, improper association, adultery irrelevant to ancillary matters, standard of proof, beyond reasonable doubt, WQX v WQW, Tan Meng Heok, NK v NL*
@@ -1510,11 +1510,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - s 95A(2): (a) living together for periods totalling up to 6 months after the adultery became known is disregarded in deciding intolerability; (b) if they lived together for more than 6 months after the applicant knew, that act cannot be relied on (new acts can).
 > - Cyril (Cyril-Exam §3.3.1): the respondent may admit the adultery and the particulars; the other person must be identified if known (FL3 s16); the 6 months is a total and may be made up of several periods (s 95A(2): "for a total of 6 months or less").
 
-**P** The fact relied on does not generally affect the ancillary matters, so a client choosing adultery "to help on custody and assets" should be told it will not: custody is decided on the child's welfare (1-17) and division on contributions, with conduct relevant only if gross (1-33) (FL6 s16–25). In *NK v NL* [2007] 3 SLR(R) 743 at [11]–[12] the Court of Appeal held the alleged adultery of both parties, even if true, irrelevant to the ancillary matters under a no-fault divorce law, unless it directly affects a legal issue such as a party's capacity to contribute or to care for the children (FL-QA p4).
+**P** The fact relied on does not generally affect the ancillary matters, so a client choosing adultery "to help on custody and assets" should be told it will not: custody is decided on the child's welfare (1-17) and division on contributions, with conduct relevant only if gross (1-33). In *NK v NL* [2007] 3 SLR(R) 743 at [11]–[12] the Court of Appeal held the alleged adultery of both parties, even if true, irrelevant to the ancillary matters under a no-fault divorce law, unless it directly affects a legal issue such as a party's capacity to contribute or to care for the children.
 
 **A** First, the evidence: [PI report of a hotel stay with a colleague; photos and texts] — inclination and opportunity, likely sufficient if contested, but prepare to meet a high standard: ask whether the evidence as a whole justifies a finding of adultery (*WQX v WQW*); [Spouse denies]. Second, intolerability and the six-month rule: [Client found out 8 months ago and kept living with him, trying to reconcile] — over six months, so she cannot rely on that act unless there are later acts; [Celeste obtained the report 4 weeks ago and moved out of the master bedroom long before] — within six months. Third, alternatives: [his behaviour since — the vase incident; improper association] as unreasonable behaviour (1-13), or, since [Spouse] will consent to divorce but not admit adultery, mutual agreement (1-16) or separation (1-15). Fourth, correct the misconception about ancillary matters. **C** Therefore [Client] [can / cannot] proceed on adultery; the safer course is [fact].
 
-*Source note: FL3 s15–17 (s 95A(1)(a), (2); Tan Meng Hock; evidence; improper association); FL-QA p4 (NK v NL [11]–[12]), p6–7 (standard of proof; Tan Meng Heok; WQX v WQW [6], [7], [18]); Cyril-Exam §3.3.1 Fact 1; FL6 s16, s25; SQ p66 and guide p126–127; PYP23-FAM Q4.1, PYP25 Q3.2, PYP21-FAM, PYP22-FAM.*
+*Source note: FL3 s15–17 (s 95A(1)(a), (2); Tan Meng Hock; evidence; improper association); FL-QA p4 (NK v NL [11]–[12]), p6–7 (standard of proof; Tan Meng Heok; WQX v WQW [6], [7], [18]); Cyril-Exam §3.3.1 Fact 1; FL6 s16, s25; SQ p66 and guide p126–127; PYP23-FAM Q4.1, PYP25 Q3.2, PYP21-FAM, PYP22-FAM; FL6 s16–25.*
 
 ### pcp-w-1-13 — Unreasonable behaviour (s 95A(1)(b), (3) WC; Wong Siew Boey)
 *Keywords: unreasonable behaviour, behaviour, s 95A(1)(b), cannot reasonably be expected to live with, Wong Siew Boey v Lee Boon Fatt, subjective objective test, personalities, cumulative effect, active or passive, violence, verbal abuse, financial irresponsibility, gambling, neglect, improper association, s 95A(3), 6 months, moved out after incident, conduct towards family and outsiders*
@@ -1531,7 +1531,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - *Wong Siew Boey* (FL-QA p6): whether the applicant can reasonably be expected to live with the respondent is a finding of fact; the court took the cumulative effect of the husband's behaviour, including his behaviour towards other family members and outsiders so far as it related to the marriage; [17] sets out what the court weighed in finding irretrievable breakdown.
 > - Examples (Cyril-Exam §3.3.1 Fact 2): improper association; family violence (verbal abuse, physical violence, outbursts); financial irresponsibility; irresponsibility towards children.
 
-**P** Where adultery cannot be proved, the applicant can still rely on improper association as unreasonable behaviour (FL3 s16).
+**P** Where adultery cannot be proved, the applicant can still rely on improper association as unreasonable behaviour.
 
 **A** First, list the behaviour: [repeated physical abuse, including on 29 June 2021]; [secret withdrawal of over $1 million from the joint account to fund gambling]; [threw a vase that scarred her face]; [ongoing association with a KTV hostess]. Second, intolerability is subjective — [Client] finds it intolerable. Third, objectively, given [her personality and the cumulative effect], she cannot reasonably be expected to live with him. Fourth, check s 95A(3): [she left immediately / stayed less than 6 months after the last incident]; that she moved out does not itself prove the behaviour unreasonable, so the incidents must carry the case. **C** Therefore [Client] can rely on unreasonable behaviour, which is [the strongest available fact].
 
@@ -1549,7 +1549,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Constructive desertion: conduct equivalent to driving the other spouse out (Cyril-Exam, citing *Seah Cheng Hock* — secondary).
 > - s 95A(4): desertion is still continuous even if the parties lived together for a total of 6 months or less during the period, but that time does not count towards the 2 years (so more than 6 months together breaks continuity).
 
-**P** If the separation is by mutual consent there is no desertion, but the time may count towards separation under s 95A(1)(d)–(e) (Cyril-Exam §3.3.1 Fact 3) — see 1-15.
+**P** If the separation is by mutual consent there is no desertion, but the time may count towards separation under s 95A(1)(d)–(e) — see 1-15.
 
 **A** First, the conduct: [Spouse moved out on [date], over 2 years ago]. Second, consent and intention: [Client objected; Spouse said the marriage was over and has not returned] — intention inferred; [if he left for an overseas posting, no intention]. Third, continuity: [a 3-month return in between is disregarded but does not count]. **C** Therefore [Client] [can / cannot] rely on desertion.
 
@@ -1569,7 +1569,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - *Tan Lee Tiang*: same roof — must show separate households (parties who ate and lived together and jointly cared for the children ran one household).
 > - s 95A(5): living apart is still continuous even if the parties lived together for a total of 6 months or less, but that time does not count towards the 3 or 4 years.
 
-**P** Separation is the no-fault, amicable route (FL3 s21), useful where the respondent denies fault but accepts the marriage is over.
+**P** Separation is the no-fault, amicable route, useful where the respondent denies fault but accepts the marriage is over.
 
 **A** First, date the separation: [Client moved out of the master bedroom in June 2022]. Second, assess whether there were separate households: [separate meals, finances, no conjugal relations, no joint outings] — or [they still ate together and cared jointly for the child, as in Tan Lee Tiang — one household]. Third, compute the period to filing: [3 years from June 2025 with consent; 4 years from June 2026 without]. Fourth, if the period is not met, consider mutual agreement (1-16). **C** Therefore [Client] [can rely on 3 years' separation with consent from [date] / should rely on another fact].
 
@@ -1631,11 +1631,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - *Tan Siew Kee* [12]: welfare in its widest sense — general well-being and all aspects of upbringing (religious, moral, physical), happiness, comfort and security; a loving parent and a stable home; not measured in money (also *Lim Chin Huat Francis v Lim Kok Chye Ivan* [1999] 2 SLR(R) 392 at [86]).
 > - "Child of the marriage" (s 92, per Cyril-Exam §4.1 and FL-CS1 s12): includes children of void marriages, adopted children, and any other child, whether or not a child of either spouse, who was a member of the family of the husband and wife when they ceased to live together or immediately before proceedings, whichever first occurred; parties to a void marriage are deemed husband and wife (s 92, WC-Text).
 
-**P** The parties' wishes are considered but are subordinate to welfare: PCR r 15A requires counsel to advise that the court decides on the child's welfare and best interests, not the wishes of parent or child (FL8 s24).
+**P** The parties' wishes are considered but are subordinate to welfare: PCR r 15A requires counsel to advise that the court decides on the child's welfare and best interests, not the wishes of parent or child.
 
 **A** First, identify the children: [twins aged 12; Raymond, 16, Husband's son by an affair, raised by Wife since infancy and close to the twins] — Raymond was a member of the family when they ceased to live together, so he is likely a child of the marriage. Second, set the test: welfare is paramount; the parents' wishes [Wife wants sole care; Husband wants Raymond] and the children's wishes [Raymond at 16 can express an independent view] are relevant but subordinate. **C** Therefore the court will decide [the children's arrangements] on their welfare, including [Raymond].
 
-*Source note: FL-SYL [16]–[19]; FL4 s2, s4, s16–19 (s 125; s 3 GIA; BNS v BNT; Tan Siew Kee [12]; Lim Chin Huat Francis [86]); FL-CS1 s12 (s 122 read with s 92); Cyril-Exam §4.1 (s 92 categories — secondary); PYP22-FAM (Raymond).*
+*Source note: FL-SYL [16]–[19]; FL4 s2, s4, s16–19 (s 125; s 3 GIA; BNS v BNT; Tan Siew Kee [12]; Lim Chin Huat Francis [86]); FL-CS1 s12 (s 122 read with s 92); Cyril-Exam §4.1 (s 92 categories — secondary); PYP22-FAM (Raymond); FL8 s24.*
 
 ### pcp-w-1-18 — Custody: joint, sole or no order (s 126 WC; CX v CY)
 *Keywords: custody, sole custody, joint custody, no order as to custody, s 126 WC, upbringing and education, major decisions, CX v CY, ZO v ZP, acrimony, uncooperative parent, exclude the other parent, abuse, exceptional circumstances, s 46 WC parental responsibility, APE v APF, sole custody threshold high, father overseas, estranged parent, enrichment classes*
@@ -1656,7 +1656,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - (non-core) the father had spent long periods overseas and the child was estranged from him, but he had stayed involved in major decisions (schooling, enrichment classes), his decisions were sound and he was not abusive ([13]–[19]);
 >   - (non-core) the mother did not show an exceptional case, so joint custody was ordered ([20]).
 
-**P** In *CX v CY* the mother had tried to exclude the father from the child's life by denying access, and the Court of Appeal made a joint custody order to signal that she must cooperate (Cyril-Exam §4.2).
+**P** In *CX v CY* the mother had tried to exclude the father from the child's life by denying access, and the Court of Appeal made a joint custody order to signal that she must cooperate.
 
 (non-core) Likewise, in *APE v APF* [2015] SGHC 17 at [13]–[20], the High Court held that the threshold for sole custody is a high one and ordered joint custody although the father had spent long periods overseas, because he had stayed involved in the major decisions on the child's schooling and enrichment, his decisions were sound and he had not been abusive.
 
@@ -1682,7 +1682,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - siblings should not be separated (*Kim Chun Ahe*).
 > - Cyril-Exam §4.3: *Wong Phila Mae* — children settled in schools; disruption causes emotional stress; *Soon Peck Wah* — child of 4; maternal bond; older children's views become relevant.
 
-**P** (non-core) In *AFK v AFM* a split order was made because of a large age gap: the teenage elder children had their own lives and the youngest had a settled routine with the mother (Cyril-Exam §4.3) — a reason absent where the children are twins or close in age.
+**P** (non-core) In *AFK v AFM* a split order was made because of a large age gap: the teenage elder children had their own lives and the youngest had a settled routine with the mother — a reason absent where the children are twins or close in age.
 
 **A** First, identify the primary caregiver and the status quo: [Client has cared for both children; Husband took Joseph by force five months ago, travels often and leaves him with neighbours] — the current arrangement for Joseph is a status quo created unilaterally and carries little weight. Second, siblings: [Joseph (7) and Joy (5) / the 4-year-old twins] should stay together; there is no age gap or special reason for a split. Third, young children: [Soon Peck Wah] supports the mother where all else is equal. Fourth, shared care: requires cooperation and practicality; [the parties' hostility and Husband's travel] make it unsuitable. Fifth, [Joseph's resistance to Client] should be explored through a welfare report (1-21) and addressed by access arrangements, not by rewarding the removal. **C** Therefore [Client] is likely to obtain sole care and control of both children, with liberal access to [Husband].
 
@@ -1710,13 +1710,13 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - (non-core) *BKJ v BKK* [2013] SGDC 261: supervised access "will normally only be necessary if there is a risk of abuse or some other kind of danger to the child"; a mere unsubstantiated fear or suspicion does not justify it. The judgment is not publicly available (not on eLitigation; paywalled elsewhere), so cite it through *APE v APF* [2015] SGHC 17 at [21], which quotes it at [23]; Cyril-Exam §4.4.1 gives [16]. Best-supported pinpoint: [23], as quoted in *APE v APF* [21].
 >   - (non-core) *TIX v TIY* [2015] SGFC 146: supervised access is ordered only if supervision is necessary (Nic-Fam §4.3.3.1.1; Shang; Timo — secondary). The judgment is not publicly available, so there is no pinpoint; FL-SYL [34] also lists "priority of access", which no source explains — in an answer, cite *TIX v TIY* only for the necessity point and rely on *APE v APF* [32] for the circumstances.
 
-**P** In *APE v APF* [2015] SGHC 17 at [25], [32], [37], the child had not seen the father since 2012; rather than deny access, the court ordered supervised access at first, through a family service, so that the relationship could be repaired (Cyril-Exam §4.4.1).
+**P** In *APE v APF* [2015] SGHC 17 at [25], [32], [37], the child had not seen the father since 2012; rather than deny access, the court ordered supervised access at first, through a family service, so that the relationship could be repaired.
 
 (non-core) In *BHL v BHM* at [12]–[17] the High Court applied the joint-parenthood principle to hold that the wife's allegations did not justify refusing the husband overnight access.
 
 **A** First, explain to [Client] that access is the children's right as much as [Husband]'s, and that his infidelity is not a ground to deny it. Second, assess the evidence of risk: [no violence towards the children] → unsupervised, liberal access (weekday, weekend, overnight, holidays); [a history of violence or drunkenness, supported by police reports, medical reports or a protection order] → supervised or specified access with review; [only Client's suspicion] → not enough (*BKJ v BKK*). Third, estrangement: [the children have not seen Husband for two years / are afraid of him] → supervised access at a DSSA, then stepped up, rather than no access (*APE v APF*). Fourth, implementation: [handovers end in shouting matches] → supervised exchange or handover at a neutral venue. Fifth, propose conditions to address genuine concerns: [no alcohol during access; no new partner present; no visits at school]. Sixth, tell [Client] that supervision is a stage, not an end: the order can be reviewed once [Husband stays sober / the relationship is repaired]. **C** Therefore [Husband] will likely have [liberal / initially supervised] access, and [Client] should focus on evidence-based conditions rather than denying access.
 
-*Source note: FL-SYL [30]–[34] ([31]–[34] non-core); FL4 s9–13 (types; APE v APF; conditions cases; BG v BF); Cyril-Exam §4.4 (summarises the non-core cases); Nic-Fam §4.3.3 and the peer muggers in Nic's `3. Peer Muggers` (Shang, Cel, Timo: Tay Ah Hoe, TIX v TIY, BKJ v BKK — secondary); eLit (BHL v BHM [11]–[17]; APE v APF [13]–[37], quoting BKJ v BKK [23]; Tay Ah Hoe [5]–[7]); PYP23-FAM Q5.2, PYP21-FAM.*
+*Source note: FL-SYL [30]–[34] ([31]–[34] non-core); FL4 s9–13 (types; APE v APF; conditions cases; BG v BF); Cyril-Exam §4.4 (summarises the non-core cases); Nic-Fam §4.3.3 and the peer muggers in Nic's `3. Peer Muggers` (Shang, Cel, Timo: Tay Ah Hoe, TIX v TIY, BKJ v BKK — secondary); eLit (BHL v BHM [11]–[17]; APE v APF [13]–[37], quoting BKJ v BKK [23]; Tay Ah Hoe [5]–[7]); PYP23-FAM Q5.2, PYP21-FAM; Cyril-Exam §4.4.1.*
 
 ### pcp-w-1-21 — Evidence in children's cases: welfare reports, the child's views, judicial interviews
 *Keywords: evidence in children's cases, s 130 WC, welfare officer, child welfare reports, custody evaluation report, access evaluation report, CAPS, Child Representative, parenting coordinator, WKM v WKN, judicial interview, ZO v ZP, AZB v AZC, child's wishes, expert evidence, psychological assessment, child psychologist, mental health professional, JAC v JAD, Rule 35 FJR, P 10 r 4 FJ(G)R, leave of court, parental alienation*
@@ -1747,11 +1747,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - the court's own welfare reports (CAPS custody or access evaluation; s 130) are the usual route to professional views of the child.
 > - (non-core) FJC Practice Directions 2024 on children's issues (FL-SYL [37]): solicitors tell the court at the hearing whether there are relevant children and whether welfare arrangements are made (s 123 WC) (para 10); permission to proceed without the parenting programme needs an affidavit giving reasons (s 94A(4); para 11); urgent child-welfare issues at a case conference need 48 hours' notice (para 80(4)); mandatory counselling and mediation where there is a child under 21, attendance compulsory unless excused, e.g. for family violence (paras 81(3), 82); court-ordered private mediation only where no child issues are contested (para 84); the counsellor may involve the child if in the child's interest (para 85(4)); enforcement of access orders by compliance bond for breaches from 2 Jan 2025 (paras 46A–46H); Child Representative appointed from a panel, must act expeditiously and inform Child Protection Services of suspected abuse (para 98); Parenting Coordination Programme (para 99); expert examination of a child (para 95); in the Therapeutic Justice model, children's welfare is prioritised, child issues may be heard first and an early child report obtained (paras 90B(2)(d), 90F(6)–(7)); urgent applications to stop a child leaving Singapore (para 105).
 
-**P** The child's wishes are relevant under s 125(2)(b) only where he is of an age to express an independent opinion, and the weight given depends on maturity and whether the views are his own (FL-SYL [19], [22]).
+**P** The child's wishes are relevant under s 125(2)(b) only where he is of an age to express an independent opinion, and the weight given depends on maturity and whether the views are his own.
 
 **A** First, propose a Custody Evaluation Report by CAPS to assess [both homes, Joseph's resistance and whether it reflects Husband's influence]. Second, if [Joseph, 7] is mature enough and wishes to speak, suggest a judicial interview rather than having the parties report his views, explaining to [Client] that the court listens to the child's voice but he is not choosing (*AZB v AZC* [11]–[12], [26]); [if he is young or under pressure from a parent] rely on the reports and a Child Representative instead ([24]–[25]). Third, advise [Client] not to arrange a private psychologist's assessment of the child without the court's leave; if [Husband] asks for one, oppose it as not in the child's best interests (*JAC v JAD*, non-core), especially where [a CAPS report is already being prepared / the child has been interviewed / the child is already anxious about the dispute], and point to the s 130 report as the proper route. **C** Therefore [Client] should ask the court to call for a welfare report [and consider a judicial interview].
 
-*Source note: FL-SYL [35]–[40] ([36]–[39] non-core); PD24 paras 10–11, 46A–46H, 80–85, 90B–90F, 95, 98–99, 105; eLit (AZB v AZC [11]–[40]; XZE v XZF [2026] SGFC 45 [8]); FL4 s21 (s 130; WKM v WKN [67]; report types; r 35 FJR 2014); Cyril-Exam §4.5 (r 35 leave — secondary).*
+*Source note: FL-SYL [35]–[40] ([36]–[39] non-core); PD24 paras 10–11, 46A–46H, 80–85, 90B–90F, 95, 98–99, 105; eLit (AZB v AZC [11]–[40]; XZE v XZF [2026] SGFC 45 [8]); FL4 s21 (s 130; WKM v WKN [67]; report types; r 35 FJR 2014); Cyril-Exam §4.5 (r 35 leave — secondary); FL-SYL [19], [22].*
 
 ### pcp-w-1-22 — Taking a child out of Singapore and relocation (s 126(3)–(5), s 131 WC; BNS v BNT)
 *Keywords: relocation, relocate overseas, move back home with the children, take child out of Singapore, s 126(3) WC, written consent of both parents, leave of court, holiday less than one month, s 126(4), s 126(5) offence, s 131 injunction, BNS v BNT, welfare overrides any other consideration, no presumption, primary caregiver's reasonable wishes, transfer insecurity to the child, left-behind parent, stronger the bond the larger the void, poorly conceived plan, Canada, UYK v UYJ, UKY v UYJ, trailing spouse, no presumption for or against relocation, attachment, developmental needs, AZB v AYZ, AYD v AYE, TAA v TAB, sole custody still needs consent, Spain, AZB v AYZ, AYD v AYE, US, reasonable and in good faith, return to Hong Kong, fact-centric*
@@ -1844,11 +1844,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - s 70: a non-parent who voluntarily accepted the child as a member of the family must maintain him if the parents fail to; duty ceases when the child is taken away on the breakdown of the marriage (e.g. interim judgment) (*EB v EC* [2006] 2 SLR(R) 475; *TDT v TDS* [2016] 4 SLR 145).
 > - s 127: maintenance in matrimonial proceedings; Parts 8 and 9 (ss 68, 69) apply.
 
-**P** In *WBU v WBT* the High Court apportioned the child's maintenance by the parents' income ratio, while noting that apportionment depends on the facts, including earning capacity, assets and commitments (FL5 s5).
+**P** In *WBU v WBT* the High Court apportioned the child's maintenance by the parents' income ratio, while noting that apportionment depends on the facts, including earning capacity, assets and commitments.
 
 **A** First, list the children's reasonable monthly expenses: [school fees, food, transport, therapy for the younger child's cerebral palsy, helper] — strip out extravagances (*APE v APF*). Second, compare the parents' incomes: [Husband $12,000; Wife nil since she stopped work to care for the child]; apportion by income ratio and earning capacity — [Husband bears most]. Third, duration: [the 18-year-old about to enter NS — maintenance may extend beyond 21 under s 69(5)]; [the disabled child — likely beyond 21]. Fourth, [Raymond, the husband's son raised by Wife] — Husband as parent must maintain him; Wife's s 70 duty ends on the breakdown. **C** Therefore [Husband] should pay about [$X] a month for the children, [extending beyond 21 for Y].
 
-*Source note: FL-SYL [44]–[47]; FL5 s3–8 (ss 68, 69(2)–(5), 70, 127; WX v WW; UHA v UHB; WBU v WBT; EB v EC; TDT v TDS); Cyril-Exam §5.1 (s 69(4) factors; APE v APF; s 69(3) — secondary); PYP21-FAM, PYP22-FAM. The slide cites *WX v WW* as "[2009] 3 SLR(R)" without a page.*
+*Source note: FL-SYL [44]–[47]; FL5 s3–8 (ss 68, 69(2)–(5), 70, 127; WX v WW; UHA v UHB; WBU v WBT; EB v EC; TDT v TDS); Cyril-Exam §5.1 (s 69(4) factors; APE v APF; s 69(3) — secondary); PYP21-FAM, PYP22-FAM. The slide cites *WX v WW* as "[2009] 3 SLR(R)" without a page; FL5 s5.*
 
 ### pcp-w-1-25 — Maintenance during marriage (s 69 WC) and after divorce is filed (s 113): which applies
 *Keywords: maintenance during marriage, s 69 WC, married woman, incapacitated husband, Muslim wife, foreign wife, void marriage, voidable marriage, s 3(2A), s 113 WC, divorce filed, Foo Ah Yan v Chiam Heng Chow, temporary relief, misconduct, no-fault, MSS, interim maintenance*
@@ -1866,11 +1866,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Right independent of misconduct (no-fault divorce), though the amount may be affected.
 > - Practical (Cyril-Exam §5.2.2): filing under s 69 when divorce is imminent is risky, as divorce ends the s 69 basis; interim maintenance may be sought pending the ancillary hearing (FL-CS1 s7).
 
-**P** In *Foo Ah Yan* the Court of Appeal distinguished the two regimes: the spouse's position during marriage and after its breakdown differ, so the considerations and goals vary (FL5 s11).
+**P** In *Foo Ah Yan* the Court of Appeal distinguished the two regimes: the spouse's position during marriage and after its breakdown differ, so the considerations and goals vary.
 
 **A** First, the status: [no divorce yet; Husband stopped depositing money into the joint account] → s 69 on proof of neglect or refusal. [Divorce already filed] → s 113 (interim maintenance pending ancillary matters). Second, for an incapacitated husband, confirm incapacity [and that he is not Muslim]. **C** Therefore [Client] should claim under [s 69 now / s 113 in the divorce].
 
-*Source note: FL-SYL [41]–[43], [48]–[49]; FL5 s10–11 (s 69; s 3(2A); Foo Ah Yan; misconduct); FL-CS1 s7, s13; Cyril-Exam §5.2.2; PYP22-FAM (husband cut off the joint account).*
+*Source note: FL-SYL [41]–[43], [48]–[49]; FL5 s10–11 (s 69; s 3(2A); Foo Ah Yan; misconduct); FL-CS1 s7, s13; Cyril-Exam §5.2.2; PYP22-FAM (husband cut off the joint account); FL5 s11.*
 
 ### pcp-w-1-26 — Maintenance of a wife or incapacitated husband on divorce (ss 113, 114 WC)
 *Keywords: spousal maintenance, wife maintenance, s 113 WC, s 114 WC factors, needs and ability to pay, financial preservation, Quek Lee Tiam v Ho Kim Swee, standard of living before breakdown, exert herself, gainful employment, remarriage, BG v BF even out inequities, Foo Ah Yan, ATE v ATD, supplementary to division, nominal maintenance, $1, general insurer, wife with own income, dividends, standard of living, lump sum*
@@ -1891,7 +1891,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - *ATE v ATD*: supplementary to division; nominal maintenance not ordered as a matter of course; the former husband is not a "general insurer".
 > - Cyril: maintenance not meant to create lifelong dependency; a wife who receives a large share of assets may get none (*UTL v UTM*, secondary).
 
-**P** In *ATE v ATD* the Court of Appeal declined to make a nominal order as a matter of course, since something more must be shown to justify preserving a future claim (FL5 s9).
+**P** In *ATE v ATD* the Court of Appeal declined to make a nominal order as a matter of course, since something more must be shown to justify preserving a future claim.
 
 (non-core) In *Quek Lee Tiam* at [18], [22] the High Court described the aim as financial preservation of the former wife's pre-breakdown standard of living, but required her to exert herself to find gainful employment and earn what she reasonably could.
 
@@ -1912,11 +1912,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - *ATE v ATD*: nominal maintenance not automatic (1-26).
 > - s 118: the court may at any time vary or rescind any subsisting maintenance order, on the application of either party, where the order was based on misrepresentation or mistake of fact or there has been a material change in circumstances.
 
-**P** Cyril notes that *ATE v ATD* has qualified the older practice of nominal maintenance to preserve the right (Cyril-Exam §5.3).
+**P** *ATE v ATD* has qualified the older practice of nominal maintenance to preserve the right.
 
 **A** First, duration: [the order to Client will end on her remarriage or either party's death, unless a fixed period is set]. Second, future claims: if [Client] has no present need but may later (e.g. [deteriorating health]), she must show "something more" for a nominal order (*ATE v ATD*); otherwise she may be shut out (*Tan Bee Giok*). Third, variation: if [Husband loses his job], he may apply under s 118 to vary or rescind on a material change in circumstances. **C** Therefore [Client] should [seek an order now, even if modest] to preserve the ability to vary later.
 
-*Source note: FL-SYL [52]–[54]; FL5 s9 (s 117; ATE v ATD); WC-Text ss 117, 118; Cyril-Exam §5.2.2–5.3 (Tan Bee Giok; APE v APF).*
+*Source note: FL-SYL [52]–[54]; FL5 s9 (s 117; ATE v ATD); WC-Text ss 117, 118; Cyril-Exam §5.2.2–5.3 (Tan Bee Giok; APE v APF); Cyril-Exam §5.3.*
 
 ## 1.VII Division of matrimonial assets
 
@@ -1979,11 +1979,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Duty of full and frank disclosure (*USB v USA* [2020] 2 SLR 588); failure → adverse inferences (*UZN v UZM* [2021] 1 SLR 426) (1-37).
 > - Practical steps (FL6 s39–40): identify assets under s 112(10) (1-29); note third-party rights (1-36); value and compute net pool (assets minus debts); for an HDB flat, the Matrimonial Property Plan and HDB/CPF information; classify the marriage; apply ANJ or not (1-33, 1-34); consider practical outcomes (who can afford to keep the flat; HDB and CPF feasibility).
 
-**P** In *Lock Yeng Fun* the Court of Appeal discouraged treating equality as the starting point or norm, as it could lead a judge to seek equality regardless of the facts (FL6 s17).
+**P** In *Lock Yeng Fun* the Court of Appeal discouraged treating equality as the starting point or norm, as it could lead a judge to seek equality regardless of the facts.
 
 **A** First, set out the method: identify the pool (1-29 to 1-31), choose the methodology (1-32), apply the ANJ approach or the long single-income approach (1-33, 1-34), and adjust for adverse inferences (1-37). Second, flag practical outcomes: [whether Client can keep the HDB flat and service the loan; CPF refunds]. Third, property abroad: [Husband's condominium in Johor] is in the pool; the court can order its transfer or sale, and [Wife] should obtain a mirror order in [Malaysia] to enforce it there. [Non-core — if the divorce was granted abroad: (i) recognition and jurisdiction — [the Japanese divorce is recognised; Client has lived here for ten years] (ss 121B–121C); (ii) apply for permission, showing substantial ground — [the foreign court made no order on the Singapore condominium and CPF] (s 121D); (iii) appropriate forum under s 121F — [both lived here; the assets are here; no relief was obtained or available abroad; applied promptly]; (iv) the court then divides as under s 112 (s 121G).] **C** Therefore the court will divide the pool justly and equitably according to the parties' direct and indirect contributions.
 
-*Source note: FL-SYL [55], [85] ([85] non-core); FL-QA p1–2 (Lock Yeng Fun, ANJ, TNL; Lim Hui Min article), p4–5 (property abroad; mirror orders); WC-Text ss 121A–121G; eLit (UFN v UFM [1]–[65]); Cyril-Exam §6; FL6 s3–8, s17, s39–40 (s 112(1); NK v NL; Lim Choon Lai; Lock Yeng Fun; broad brush cases; Chapter 4A; UFN v UFM; USB v USA; UZM v UZN); PYP21-FAM, PYP22-FAM, PYP23-FAM Q6, PYP25 Q5.*
+*Source note: FL-SYL [55], [85] ([85] non-core); FL-QA p1–2 (Lock Yeng Fun, ANJ, TNL; Lim Hui Min article), p4–5 (property abroad; mirror orders); WC-Text ss 121A–121G; eLit (UFN v UFM [1]–[65]); Cyril-Exam §6; FL6 s3–8, s17, s39–40 (s 112(1); NK v NL; Lim Choon Lai; Lock Yeng Fun; broad brush cases; Chapter 4A; UFN v UFM; USB v USA; UZM v UZN); PYP21-FAM, PYP22-FAM, PYP23-FAM Q6, PYP25 Q5; FL6 s17.*
 
 ### pcp-w-1-29 — Identifying matrimonial assets (s 112(10) WC; USB v USA)
 *Keywords: matrimonial assets, s 112(10) WC, acquired during marriage, pre-marital asset, ordinarily used by the family, matrimonial home, substantially improved, USB v USA, four categories, transformed pre-marital asset, portion paid during marriage, CPF, HDB flat, condominium bought before marriage, renovation, rented out, sole name, Koh Kim Lan Angela, substantial improvement, direct causal link, indirect contributions too remote, Chen Siew Hwee, family business, shares in husband's company, BJS v BJT, tenanted property, Ryan Neil John, minimal increase in value, Ong Boon Huat, asset excluded although acquired during marriage, disowned purchase, substantially improved not mere improvement, discounting, discount, TND v TNC, TNC v TND, Bayshore property, CPF used for HDB flat*
@@ -2016,13 +2016,13 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - (non-core) examples: renovation paid for by the other spouse that raises a property's value; work that measurably raises a business's turnover or profit; not cleaning, nominal directorships or minor admin (Cel, secondary).
 > - (non-core) Excluding an asset acquired during the marriage (FL-SYL [58(f)]): *Ong Boon Huat Samuel v Chan Mei Lan Kristine* [2007] SGCA 19 (FL-SYL cites the earlier procedural decision [2006] SGCA 26): a flat bought in the husband's sole name after the marriage had broken down, which the wife had disowned along with its liabilities, was excluded though it "technically falls under the definition of a matrimonial asset"; the power to divide is discretionary and the court "may generally decline to do so where a valid reason is given"; she "cannot now claim what she once rejected" ([20]–[27]); in a short, childless marriage division usually follows direct financial contributions ([28]).
 
-**P** *USB v USA* defined matrimonial assets as "all the material gains of the marital partnership" (FL6 s14).
+**P** *USB v USA* defined matrimonial assets as "all the material gains of the marital partnership".
 
 (non-core) In *Koh Kim Lan* the Court of Appeal brought the husband's company shares into the pool because the wife's efforts in the business, though relatively minor, bore a direct causal link to its growth, and reflected their small extent in her 15% share ([27], [31], [45]).
 
 **A** First, list each asset and classify it: [HDB flat in joint names bought during the marriage — category (i)]; [CPF balances accrued during the marriage; car; bank accounts in each name — category (i)]; [Aljunied apartment bought before the marriage in Husband's sole name, used as the family home for 2 years while awaiting the HDB keys — ordinarily used for shelter, category (ii); Wife's $20,000 renovation may also be substantial improvement]; [its later rental does not undo the transformation]; [Husband's pre-marital shop or company, in which Wife worked] — substantial improvement only if her work bears a direct causal link to a measurable improvement (higher turnover or profit), not mere indirect financial support (*Chen Siew Hwee*) or nominal roles; a small but real role still counts, with its size reflected in her share (*Koh Kim Lan*); [a holiday flat bought before marriage, mostly rented out] — not ordinarily used (*BJS v BJT*); [a flat Husband bought after the marriage broke down, which Wife refused to have anything to do with] — may be excluded although acquired during the marriage (*Ong Boon Huat* [25]); [an asset bought before marriage and never used by the family — only the portion paid during the marriage, category (iii)]; [Husband says the transformed pre-marital flat should be "discounted" — it stays in at full value, but he may ask for more weight on direct contributions (*TND v TNC* [35]–[36]; 1-33)]. Second, note pre-marital CPF and assets that remain outside. Third, value the pool net of debts at the correct dates (1-31). **C** Therefore the pool comprises [list], including [the Aljunied apartment] at its full value.
 
-*Source note: FL-SYL [57]–[58], [63]–[64] ([58], [63]–[64] non-core); WC-Text s 112(10); FL6 s9, s12–16 (s 112(10); USB v USA categories; TNC v TND; examples); FL-QA p1 ("substantially improved"), p3 (TND v TNC [35]–[36]; HDB and CPF); eLit (Koh Kim Lan [26]–[45]; Chen Siew Hwee [51]; BJS v BJT [23]–[32]; Ong Boon Huat [2007] SGCA 19 [20]–[28]); Nic-Fam, Shang, Cel, Timo (secondary); PYP25 Q5 (Aljunied apartment); PYP21-FAM, PYP22-FAM.*
+*Source note: FL-SYL [57]–[58], [63]–[64] ([58], [63]–[64] non-core); WC-Text s 112(10); FL6 s9, s12–16 (s 112(10); USB v USA categories; TNC v TND; examples); FL-QA p1 ("substantially improved"), p3 (TND v TNC [35]–[36]; HDB and CPF); eLit (Koh Kim Lan [26]–[45]; Chen Siew Hwee [51]; BJS v BJT [23]–[32]; Ong Boon Huat [2007] SGCA 19 [20]–[28]); Nic-Fam, Shang, Cel, Timo (secondary); PYP25 Q5 (Aljunied apartment); PYP21-FAM, PYP22-FAM; FL6 s14.*
 
 ### pcp-w-1-30 — Gifts, inheritances, inter-spousal gifts and windfalls
 *Keywords: gift, inheritance, excluded from pool, matrimonial home exception, substantially improved, wedding gift, gift from parents, donor's intention, unwarranted windfall, CLC v CLB, donee spouse intention, re-gift, family estate, Chen Siew Hwee, inter-spousal gift, gift from husband, watches, handbags, jewellery, Wan Lai Cheng v Quek Seow Kee, Tan Hwee Lee v Tan Cheng Guan, Yeo Gim Tong Michael, de minimis, windfall, unexpected sale price, AYM v AYL, lottery, lottery winnings, TOTO, 4D, ticket bought for the family, presumption of equal contribution, BOI v BOJ, AAE v AAF, Ang Teng Siong*
@@ -2049,11 +2049,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 
 **P** (non-core) In *BOI v BOJ* [2019] SGCA 30 at [29]–[39], the Court of Appeal attributed lottery winnings won during the marriage equally to both spouses, presuming that both had contributed equally since the ticket was not shown to have been bought for the husband alone, and the wife's share of the pool rose accordingly.
 
-In *CLC v CLB* the Court of Appeal added the donee's intention as a further way of converting a gift or inheritance into, or out of, the pool (FL6 s14).
+In *CLC v CLB* the Court of Appeal added the donee's intention as a further way of converting a gift or inheritance into, or out of, the pool.
 
 **A** First, identify the source of each asset: [Grange Road bungalow — wedding gift from Wife's parents, registered jointly, used as the matrimonial home] → included as the matrimonial home; [Wife's two Hong Kong properties — gifts, never used by the family or improved] → excluded; [Wife's inheritance placed in the joint account and used for the family] → consider *CLC v CLB* (intention to bring it into the family estate). Second, gifts between the spouses: [watches, handbags and a car Husband gave Wife] → included (*Wan Lai Cheng*; *Tan Hwee Lee*), unless [small birthday gifts] de minimis; if it would be clearly inequitable for [Husband] to share in them, argue it at the division stage. Third, windfalls: [Husband's $1m 4D win during the marriage] → matrimonial asset; presumed bought for both and attributed equally unless he proves he bought it for himself alone (*BOI v BOJ*); [a win after separation] → not equal; [an unexpected sale price after a consent order] → may justify varying maintenance (*AYM v AYL*). **C** Therefore [asset] is [included / excluded], and [the lottery win is shared equally].
 
-*Source note: FL-SYL [67]–[72] (all non-core); FL6 s11, s14 (s 112(10) proviso; VOD v VOC; CLC v CLB; Chen Siew Hwee; Wan Lai Cheng); eLit (Chen Siew Hwee [32], [36]; Wan Lai Cheng [40]–[57]; Yeo Gim Tong [12]–[14]; AAE v AAF [8]–[12]; Ang Teng Siong; Tan Hwee Lee [41]–[52]; AYM v AYL [27]–[44]; BOI v BOJ [9]–[39]); PYP21-FAM (Grange Road bungalow; HK properties), PYP22-FAM (gifted watches and handbags).*
+*Source note: FL-SYL [67]–[72] (all non-core); FL6 s11, s14 (s 112(10) proviso; VOD v VOC; CLC v CLB; Chen Siew Hwee; Wan Lai Cheng); eLit (Chen Siew Hwee [32], [36]; Wan Lai Cheng [40]–[57]; Yeo Gim Tong [12]–[14]; AAE v AAF [8]–[12]; Ang Teng Siong; Tan Hwee Lee [41]–[52]; AYM v AYL [27]–[44]; BOI v BOJ [9]–[39]); PYP21-FAM (Grange Road bungalow; HK properties), PYP22-FAM (gifted watches and handbags); FL6 s14.*
 
 ### pcp-w-1-31 — Dates for identifying and valuing the pool (ARY v ARX; BPC v BPB)
 *Keywords: date of interim judgment, IJ, operative date, pool of assets date, valuation date, ancillary matters hearing, AM hearing, bank accounts, CPF accounts, ARY v ARX, BPC v BPB, date of separation, date of filing, departure from default*
@@ -2065,11 +2065,11 @@ In *CLC v CLB* the Court of Appeal added the donee's intention as a further way 
 > - Four possible dates for identifying the pool: (a) separation; (b) filing of the divorce; (c) Interim Judgment; (d) ancillary matters hearing.
 > - Default (*ARY v ARX*; *BPC v BPB*): identify at Interim Judgment; value at the AM hearing; bank and CPF monies at the Interim Judgment date; departure where the circumstances justify it.
 
-**P** In *BPC v BPB* the Court of Appeal confirmed the separate dates for identification (Interim Judgment) and valuation (ancillary hearing) (FL-SYL [60]).
+**P** In *BPC v BPB* the Court of Appeal confirmed the separate dates for identification (Interim Judgment) and valuation (ancillary hearing).
 
 **A** First, identify the pool at [Interim Judgment, July 2025]: [assets acquired after that, e.g. Husband's new car, fall outside unless the default is departed from]. Second, value [the HDB flat and Aljunied apartment] at the AM hearing (current valuations), but [bank and CPF balances] at the Interim Judgment date. Third, consider whether there is reason to depart: [money withdrawn after separation to defeat the claim — argue for an earlier date or add it back]. **C** Therefore the pool is fixed at [date] and valued at [date].
 
-*Source note: FL-SYL [59]–[60]; FL6 s10 (ARY v ARX; BPC v BPB; four dates; default).*
+*Source note: FL-SYL [59]–[60]; FL6 s10 (ARY v ARX; BPC v BPB; four dates; default); FL-SYL [60].*
 
 ### pcp-w-1-32 — Global assessment and classification methodologies (NK v NL; UTQ v UTR)
 *Keywords: global assessment methodology, classification methodology, NK v NL, UTQ v UTR, classes of assets, indirect contributions constant across classes, adverse inference one class, net value, which methodology, ANJ under either methodology*
@@ -2084,7 +2084,7 @@ In *CLC v CLB* the Court of Appeal added the donee's intention as a further way 
 > - *NK v NL* applied classification because an adverse inference was drawn about the husband's cash assets (per Cyril).
 > - Both methodologies classify the basket of assets; the *ANJ* structured approach can be applied to either (FL-QA p1).
 
-**P** Section 112 is a broad directive; recent trends guide the likely proportions (FL6 s18).
+**P** Section 112 is a broad directive; recent trends guide the likely proportions.
 
 **A** First, ask whether any class of assets was built by one party alone or is affected by an adverse inference: [Husband's investment portfolio funded solely from his pre-marital wealth and efforts; an adverse inference about his undisclosed accounts] → classification may be appropriate. Otherwise [a dual-income couple with jointly funded assets] → global assessment. **C** Therefore the court is likely to use the [global] methodology.
 
@@ -2116,17 +2116,17 @@ In *CLC v CLB* the Court of Appeal added the donee's intention as a further way 
 >   - *NK v NL* [2007] 3 SLR(R) 743 at [11]–[12]: the alleged adultery of both parties, even if true, was irrelevant to the ancillary matters; under no-fault divorce it matters only if it directly affects a legal issue (e.g. a party's capacity to contribute or to care for the children).
 > - Exam (FL-QA p5): the facts will not be enough to calculate percentage contributions; discuss the key principles (pool and dates, valuation, methodology and trends, full and frank disclosure).
 
-**P** In *ANJ v ANK* the Court of Appeal designed the structured approach so that financial and non-financial contributions receive equal emphasis in reaching a just and equitable division (FL6 s19).
+**P** In *ANJ v ANK* the Court of Appeal designed the structured approach so that financial and non-financial contributions receive equal emphasis in reaching a just and equitable division.
 
 (non-core) In *Twiss v Twiss* [2015] SGCA 52 at [15]–[24] the Court of Appeal replaced the judge's "uplift" method with the ANJ steps and, giving more weight to the wife's indirect contributions in a fairly long marriage with career sacrifice, awarded her 75%.
 
 In *UYQ v UYP* [2020] SGCA 3 at [3]–[5] the Court of Appeal warned against mechanistic application and restored a 67:33 division to the wife.
 
-In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contributions at 80.54% and her indirect contributions at 70%, giving her 75% of a modest pool, and treated the husband's poor health as a matter for maintenance rather than division (FL-QA p2).
+In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contributions at 80.54% and her indirect contributions at 70%, giving her 75% of a modest pool, and treated the husband's poor health as a matter for maintenance rather than division.
 
 **A** First, classify the marriage: [15 years; both worked until Wife stopped 3 years ago to care for the disabled younger child] — dual-income for most of it, so ANJ applies (not *TNL v TNK*). Second, direct contributions: [HDB flat — equal initial payments and CPF; Husband alone serviced the mortgage for 3 years; Aljunied apartment — Husband's pre-marital asset, Wife's $20,000 renovation; CPF and bank balances in each name] → roughly [65:35] to Husband. Third, indirect contributions: [Wife's care of the boys, especially the younger child with cerebral palsy, and sacrifice of her HOD career; Husband's support] → [35:65] in Wife's favour. Fourth, average with weight: in a 15-year marriage with young children, equal weight is reasonable → about [50:50]; the court leans towards a homemaker who sacrificed her career. Fifth, adjustments: [needs of the disabled child (s 112(2)(c)); the rental income used for the mortgage; any adverse inference]. Sixth, conduct: [Wife's affair] is irrelevant unless it bore directly on her contributions or care of the children (*NK v NL* [11]–[12]); [Husband's poisoning or serious violence towards Wife] may be extreme enough to reduce his indirect contributions (*Chan Tin Sun*). Give likely ranges, not computed figures: the facts will not support a calculation. **C** Therefore [Wife] can expect about [45–50]% of the pool, and [Husband] should be advised accordingly.
 
-*Source note: FL-SYL [56], [73]–[77] ([75] non-core); FL-QA p2 (YKM v YKN), p3 (CPF; TND v TNC [35]–[36]), p3–4 (Chan Tin Sun; NK v NL [11]–[12]), p5 (no calculation in the exam); eLit (UYQ v UYP [2020] SGCA 3 [2]–[5] and [2019] SGHCF 16 [62]–[65]; UBM v UBN [15]–[61]; Twiss [15]–[24]); FL6 s16, s19–21 (s 112(2); ANJ steps and considerations; developments); Cyril-Exam §6 Steps 3–4 (example; adjustments); PYP23-FAM Q6, PYP25 Q5.*
+*Source note: FL-SYL [56], [73]–[77] ([75] non-core); FL-QA p2 (YKM v YKN), p3 (CPF; TND v TNC [35]–[36]), p3–4 (Chan Tin Sun; NK v NL [11]–[12]), p5 (no calculation in the exam); eLit (UYQ v UYP [2020] SGCA 3 [2]–[5] and [2019] SGHCF 16 [62]–[65]; UBM v UBN [15]–[61]; Twiss [15]–[24]); FL6 s16, s19–21 (s 112(2); ANJ steps and considerations; developments); Cyril-Exam §6 Steps 3–4 (example; adjustments); PYP23-FAM Q6, PYP25 Q5; FL6 s19.*
 
 ### pcp-w-1-34 — Long single-income marriages and trends in proportions (TNL v TNK)
 *Keywords: long marriage, single-income marriage, homemaker, sole breadwinner, TNL v TNK, equal division, ANJ not applied, BOR v BOS, Yeo Chong Lin v Tay Ang Choo Nancy, exceptional contributions, $69 million, 65%, short marriage, childless, direct contributions dominate, UBM v UBN, DBA v DBB, appellate threshold 10%, trends*
@@ -2141,7 +2141,7 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 > - Features affecting proportions (FL6 s25): length of marriage; size of pool; total failure of one spouse in his or her role; total failure by one spouse in carrying out his or her role (*Chan Siew Fong v Chan Fook Kee* [2002] 1 SLR(R) 93); gross misconduct, e.g. poisoning a spouse (*Chan Tin Sun v Fong Quay Sim* [2015] SGCA 2) — only extreme conduct counts; adultery does not (*NK v NL* [11]–[12]; FL-QA p3–4; 1-33).
 > - Single vs dual income (*DBA v DBB* [2024] SGHC(A) 12); "single-income" includes some financial contribution by the homemaker (Cyril, citing *UBM v UBN* [2017] SGHCF 13).
 
-**P** In *TNL v TNK* the Court of Appeal explained that the ANJ approach, applied mechanically to a long single-income marriage, could require artificially high indirect ratios for the homemaker, so precedent should guide instead (Cyril-Exam §6).
+**P** In *TNL v TNK* the Court of Appeal explained that the ANJ approach, applied mechanically to a long single-income marriage, could require artificially high indirect ratios for the homemaker, so precedent should guide instead.
 
 **A** First, classify: [married since 2002, about 20 years; Wife gave up her gym job in 2006 to raise the children; Husband the main earner] — long and substantially single-income → *TNL v TNK* applies, inclining to equal division. Second, check exceptions: [is the pool extraordinarily large and built by Husband's exceptional efforts? $2m apartment and investments — substantial but not Yeo Chong Lin]. Third, adjust for any gross misconduct or adverse inference ([Wife's undisclosed $240,000 POSB account — 1-37]). [For a short, childless marriage, expect division close to the direct contributions ratio.] **C** Therefore [Wife] can expect about [45–50]% of the pool.
 
@@ -2211,11 +2211,11 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 > - The court adopts the approach that best achieves a just and equitable division of the true gains of the marriage.
 > - Ethics (PCR-Text): the practitioner must inform the client of the duty to be truthful to the court and comply with legal requirements (r 10(2)); must, so far as able, prevent the client from suppressing evidence and not assist in it (r 10(3)(a)); and must not knowingly assist or permit the client to mislead the court (r 10(6)(a)); if the client has given false evidence, cease to act or not perpetuate it (r 10(4)).
 
-**P** In *NK v NL* the Court of Appeal applied an uplift because it could not tell how much of the $2.7 million in undisclosed cash had been spent rather than concealed (Cyril-Exam §6, Adverse Inferences).
+**P** In *NK v NL* the Court of Appeal applied an uplift because it could not tell how much of the $2.7 million in undisclosed cash had been spent rather than concealed.
 
 **A** First, if [Husband] is the non-discloser: [he earned over $25,000 a month for years and withdrew over $1 million from the joint account without explanation, yet discloses little] — a prima facie case, and he alone knows what happened to the money (*BPC* [60]). Apply quantification where a specific sum can be identified ([the $1m withdrawn — add back]), otherwise an uplift. Seek disclosure orders (Part 9 FJ(G)R) first. Second, if [Client] wants to hide [a $240,000 POSB account]: advise that disclosure is mandatory; concealment risks an adverse inference that may cost her more than the account, undermines her credibility, and I cannot act on an instruction to conceal it from the court. **C** Therefore [the court is likely to draw an adverse inference against Husband by quantifying the $1m / Client must disclose the account].
 
-*Source note: FL-SYL [80]; FL6 s8, s27–31 (USB v USA; UZN v UZM; BPC v BPB [60], [64]; UBM v UBN [15]; two approaches); Cyril-Exam §6 (NK v NL uplift example — secondary); PYP21-FAM (S$1m withdrawals), PCR-Text r 10(2)–(4), (6); PYP22-FAM (Cherry's POSB account; margin "Duty to disclose").*
+*Source note: FL-SYL [80]; FL6 s8, s27–31 (USB v USA; UZN v UZM; BPC v BPB [60], [64]; UBM v UBN [15]; two approaches); Cyril-Exam §6 (NK v NL uplift example — secondary); PYP21-FAM (S$1m withdrawals), PCR-Text r 10(2)–(4), (6); PYP22-FAM (Cherry's POSB account; margin "Duty to disclose"); Cyril-Exam §6 (Adverse Inferences).*
 
 ## 1.VIII Protection against family violence
 
@@ -2248,7 +2248,7 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 > - Scope (FL7 s4): all persons including Muslims; complements the Penal Code, POHA, the Children and Young Persons Act and torts; purpose — protect the family while maintaining harmony.
 > - Cyril: de facto partners (boyfriends, girlfriends, cohabitees) are not family members; alternatives are police reports, POHA, torts.
 
-**P** Past papers before 2025 refer to old s 65; the current provisions are ss 58A, 58B, 60 and 60A (FL7 s2).
+**P** Past papers before 2025 refer to old s 65; the current provisions are ss 58A, 58B, 60 and 60A.
 
 **A** First, relationship: [Chun Li is Ryu's wife and the child's mother] — family member under s 58A(a) and (c)/(b). Second, applicant: [Ryu, an adult, applies for himself (s 60(2)(c)); as the child's father, a family member of a child under 18, he may apply for the child (s 60(2)(a)(i))]. [If the abuser were a boyfriend, Part 7 would not apply — consider POHA.] **C** Therefore [Ryu] has standing to apply for a protection order for himself and the child.
 
@@ -2272,11 +2272,11 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 > - Necessity factors (FL7 s10): whether the parties still live together or are likely to be in contact; the original cause of conflict and whether resolved; severity of the incident; the respondent's perspective on the violence.
 > - Cyril adds: once family violence is proved, an order is prima facie necessary unless other factors show otherwise; a stand-alone incident weighs against; whether the respondent can still use violence; an objectively observable danger, though not necessarily immediate.
 
-**P** The 2026 sample answer guide and past papers treat the question as two-stage: first characterise the conduct under s 58B, then weigh necessity on the parties' present circumstances (FL7 s7–10; PYP23-FAM Q4.2, PYP25 Q4).
+**P** The 2026 sample answer guide and past papers treat the question as two-stage: first characterise the conduct under s 58B, then weigh necessity on the parties' present circumstances.
 
 **A** First, family violence: [Chun Li slapped Ryu twice — physical abuse (pain); she threw cutlery and a spoon ricocheted and bruised the child's cheek — physical injury to the child, and the quarrel was perceived by the child (s 58B(6))]. [John threw a vase at the wall in frustration; a shard scarred Jenny — he says it was an accident, but throwing the vase in a quarrel was conduct that caused injury and intimidated her; arguably physical and emotional abuse.] Second, exceptions: [not self-defence; not lawful correction]. Third, necessity: [a single incident, out of character, provoked by discovering the affair; she is remorseful; the parties are separating] → weighs against; [but they share the home until the divorce, conflict over the affair is unresolved, and there is contact through the child] → weighs for. Fourth, consequences for the divorce: a PPO is relevant to the children's welfare but not decisive on care and control (1-19). **C** Therefore the application [is likely / unlikely] to succeed for [Ryu] and [the child]; I would advise [Chun Li] to [offer an undertaking or attend counselling, and present her remorse and the isolated nature of the incident].
 
-*Source note: FL-SYL [89], [91]–[92]; FL7 s7–11 (s 60A; s 58B(1), (5)–(6); s 58B(2)(c); TCV v TCU; necessity factors); Cyril-Exam §7 Steps 2.1–2.2 (abuse definitions; necessity gloss; TQY v TQX, LP v LQ, McCartney — secondary); PYP23-FAM Q4.2, PYP25 Q4, PYP21-FAM, PYP22-FAM.*
+*Source note: FL-SYL [89], [91]–[92]; FL7 s7–11 (s 60A; s 58B(1), (5)–(6); s 58B(2)(c); TCV v TCU; necessity factors); Cyril-Exam §7 Steps 2.1–2.2 (abuse definitions; necessity gloss; TQY v TQX, LP v LQ, McCartney — secondary); PYP23-FAM Q4.2, PYP25 Q4, PYP21-FAM, PYP22-FAM; FL7 s7–10.*
 
 ### pcp-w-1-40 — Other orders: expedited order, exclusion, stay away, no contact, counselling, MTO, monitoring, removal (ss 60B–61A WC)
 *Keywords: expedited order, EO, s 61 WC, 28 days, danger pending application, domestic exclusion order, DEO, s 60B(2)(a), exclusive occupation, s 61A, stay away order, no contact order, s 60B, counselling order, s 60E, 36 months, mandatory treatment order, s 60F, psychiatric condition, electronic monitoring order, s 60C, removal order, s 60D, care order, supervision order, protector*
@@ -2295,11 +2295,11 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 > - Removal order (s 60D): only on a protector's application; last resort; must be accompanied by a care order and supervision order; may prohibit Y returning home or contacting X.
 > - Protector (FL7 s28): appointed by the Director-General of Social Welfare; assesses risk, enters premises, obtains information, makes emergency orders where danger is imminent, applies for protection orders.
 
-**P** An expedited order requires only a danger of family violence while the main application is pending, so it suits cases where the victim still lives with the respondent (FL7 s12).
+**P** An expedited order requires only a danger of family violence while the main application is pending, so it suits cases where the victim still lives with the respondent.
 
 **A** First, urgency: [Husband assaulted Client on 29 June and lives in the flat] → apply for an expedited order with the PPO application, and a DEO to exclude him from the flat regardless of his ownership. Second, ongoing protection: stay away (from her workplace) and no contact orders. Third, therapeutic: a counselling order for both and [the children]; [if his violence is linked to a psychiatric condition, ask the court to consider an MTO assessment]. **C** Therefore [Client] should seek [an expedited order, DEO and counselling order] at filing.
 
-*Source note: FL-SYL [93]–[95]; FL7 s11–18, s28 (ss 60A, 61(2), 60B(2)(a)–(c), (3), 61A, 60E, 60F, 60C, 60D; protector).*
+*Source note: FL-SYL [93]–[95]; FL7 s11–18, s28 (ss 60A, 61(2), 60B(2)(a)–(c), (3), 61A, 60E, 60F, 60C, 60D; protector); FL7 s12.*
 
 ### pcp-w-1-41 — Breach, variation and procedure for protection orders (s 63C WC; FJ(G)R)
 *Keywords: breach of PPO, family violence offence, s 63C WC, fine $10,000, 12 months, 18 months aggravated, arrestable offence, s 63D, beyond reasonable doubt, counselling order breach $2,000, vary, suspend, revoke, s 60A(4), s 60A(5), change of circumstances, procedure, quasi-criminal, s 179A(4), iFAMS, Family Protection Centre, Court Family Specialist, duty judge, summons, mention, trial in camera, Teng Cheng Sin, child evidence*
@@ -2322,8 +2322,8 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 >   - mentions: affidavits, striking out, witnesses, discovery, experts, related proceedings (including Syariah Court), trial dates;
 >   - trial: in camera; complainant and witnesses, then respondent and witnesses; incidents after filing not considered (*Teng Cheng Sin v Law Fay Yuen* [2003] 3 SLR(R) 356); children's evidence with care (*QU v QV* [2008] SGDC 364, applying *Lee Kwang Peng v PP* [1997] 2 SLR(R) 569).
 
-**P** In *Teng Cheng Sin* the High Court held that disputed incidents occurring after the application was filed are not considered at the trial of that application (FL7 s27).
+**P** In *Teng Cheng Sin* the High Court held that disputed incidents occurring after the application was filed are not considered at the trial of that application.
 
 **A** First, for breach: [Husband called and turned up at her workplace despite a no contact order] → report to the police; a family violence offence, arrestable, punishable under s 63C. Second, for the application: file in the prescribed form with all incidents, attend the CFS meeting and the duty judge, seek an expedited order. Third, at trial: confine evidence to incidents before filing; prepare [the child]'s evidence carefully if needed. Fourth, for variation: [the parties have reconciled and completed counselling] → apply to vary or revoke under s 60A(4)–(5). **C** Therefore [Client] should [report the breach / file the complaint / apply to vary] as set out.
 
-*Source note: FL7 s19–28 (breach provisions; s 63C(1); s 63D; ss 60E(8), (10), 60F(30); variation provisions; s 60A(5); procedure; Teng Cheng Sin; QU v QV; Lee Kwang Peng).*
+*Source note: FL7 s19–28 (breach provisions; s 63C(1); s 63D; ss 60E(8), (10), 60F(30); variation provisions; s 60A(5); procedure; Teng Cheng Sin; QU v QV; Lee Kwang Peng); FL7 s27.*

@@ -2809,7 +2809,7 @@ B. Divorce by cerai taklik.
 C. Divorce by khuluk.
 D. Divorce by fasakh on failure to maintain.
 
-**Answer: C.** Nafkah iddah is payable except where the divorce is by hakam pronouncement, by khuluk, or a third talak (MU-CS1 s23). Quantum turns on the husband's means, standing, lodging and cost of living (norm $500–$1,500 a month for incomes below $7,000).
+**Answer: C.** Nafkah iddah is payable except where the divorce is by hakam pronouncement, by khuluk, or a third talak (AMLA ss 35(2)(e), 51). Quantum turns on the husband's means, standing, lodging and cost of living (norm $500–$1,500 a month for incomes below $7,000).
 *Cite: AMLA ss 35(2)(e), 51; MU2 s34; MU-CS1 s23–24; `pcp-m-2-24`*
 
 ### 2.V.4 — Mutaah

@@ -411,7 +411,7 @@ B. The interest is generally subject to Singapore withholding tax when paid to t
 C. A choice of jurisdiction clause should be left out of a cross-border facility, because arbitration is always required.
 D. Legal opinions are never a condition precedent in a cross-border loan.
 
-**Answer: B.** Payments of interest deemed derived from Singapore under ITA s 12(6) are generally subject to withholding tax when paid to non-residents (RL-DCM p23), and transfers are usually permitted on condition the borrower pays no more, for example in withholding tax (RL-XB p8). A is wrong: the no-deduction clause works only as far as the governing law allows (RL-XB p9). C is wrong: the agreement should choose a jurisdiction wherever possible; arbitration is an alternative that may suit some jurisdictions (RL-XB p9). D is wrong: legal opinions are a usual condition precedent (RL-XB p2).
+**Answer: B.** Payments of interest deemed derived from Singapore under ITA s 12(6) are generally subject to withholding tax when paid to non-residents, and transfers are usually permitted on condition the borrower pays no more, for example in withholding tax. A is wrong: the no-deduction clause works only as far as the governing law allows. C is wrong: the agreement should choose a jurisdiction wherever possible; arbitration is an alternative that may suit some jurisdictions. D is wrong: legal opinions are a usual condition precedent.
 *Cite: RL-XB p2, p8–9; RL-DCM p23; `ccp-1-0-55`*
 
 ### 0.IV Taking security

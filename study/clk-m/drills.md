@@ -157,24 +157,24 @@ D. Only the access and correction rights apply.
 
 #### Answers — Drill 1 Data Protection & Cyber Regulation
 
-| Q | Ans | Why it's right | Why the others are wrong |
-|---|---|---|---|
-| DP1 | **C** | No later than 3 calendar days after the day the organisation *makes the assessment* [PDPA s 26D(1) p36] | A: the clock starts at assessment, not discovery. B: calendar days, not business hours. D: 30 days is PDPC's *assessment* guidance, not the deadline [KC p130] |
-| DP2 | **B** | Significant scale (≥500) makes it notifiable; individuals are notified only for harm-type breaches [PDPA s 26B, s 26D(2); DBNR reg 4] | A: scale alone suffices. C: individuals are not needed for scale-only breaches. D: individuals are notified "on or after" the PDPC, not before |
-| DP3 | **A** | A data intermediary owes only ss 24, 25, 26C(3)(a) and 26E; the controller is treated as if it processed the data itself [PDPA s 4(2)–(3) p13] | B: too wide. C: responsibility is not transferred (SingHealth). D: the intermediary tells the *controller*, which tells the PDPC |
-| DP4 | **B** | A foreign company is an "organisation" whether or not formed in Singapore [PDPA s 2(1)] | A, D, C are the s 4(1) exclusions [PDPA p13] |
-| DP5 | **B** | Legitimate interests do not cover sending marketing messages [PDPA First Sch Part 3 para 1(4) p98] | A: true in general, but carved out for marketing. C: no "existing customer" marketing exception. D: notification is not a legal basis [official key: SampleQs p92 Q8] |
-| DP6 | **A** | No erasure right [DP-1 p31–32; official key: SampleQs p92 Q9]; withdrawal under s 16; the s 25 retention limit applies | B, C: no erasure right. D: portability is not in force [DP-1 p32] |
-| DP7 | **C** | s 48D: knowing or reckless unauthorised disclosure, up to $5k and/or 2 years [PDPA p55–57] | A: the employee exclusion covers acts *in the course of employment*, and the Part 9B offences catch individuals regardless. B: s 48J penalties are on organisations. D: POHA doesn't oust the PDPA |
-| DP8 | **C** | s 48O covers Parts 4–6B, not Part 3 (ss 11–12); loss of control alone ≠ loss (Reed [108]) [PDPA p73; Reed p48] | A: distress counts (Reed [107]) but the wrong Part is relied on. B: the reverse — any PDPC decision must be *final* first. D: distress can be loss |
-| DP9 | **D** | Turnover > $10m → 10% of Singapore turnover = $5m [PDPA s 48J(3) p64] | A: the $1m cap applies only to turnover ≤ $10m. C, B: wrong |
-| DP10 | **D** | Delivering the essential service is not a CII-owner duty [official key: SampleQs p89 Q2] | A: s 13 (7 days). B: s 15 (every 2 years). C: s 14 [CYSA p17–23] |
-| DP11 | **D** | s 35A(5)–(7) (formerly s 11, repealed 31 Oct 2025): no legislative effect, but compliance is required unless waived [SSO-CYSA s 35A; CYSA p19] | A: no legislative effect. C: compliance is mandatory for CII owners. B: CII owners only |
-| DP12 | **D** | "Reasonable" arrangements; includes loss of storage media; contextual factors [PDPA s 24; DP-2 p40–43] | A: "all necessary" is the official sample's distractor. C: no mandated standard. B: intermediaries are bound too [DP-2 p44] |
-| DP13 | **A** | s 3 needs intent plus resulting distress [POHA p8–9]; s 11 tort; s 12 protection order [POHA p23–26] | B: s 4 is fine only. C: the common-law tort is abolished (s 14). D: POHA covers communications by any means |
-| DP14 | **A** | s 15A stop publication order against the publisher; s 15C disabling order against the intermediary [POHA p38–41] | B: no such order. C: ministerial directions are POFMA (non-core), not POHA. D: a general correction order needs a *prescribed* respondent and serious harm (s 15E) |
-| DP15 | **B** | Ownership or incorporation isn't a criterion [CYSA s 7 p13] | A, D, C are the s 7(1) criteria. On C: since 31 Oct 2025, s 7(1A) also lets a system wholly outside Singapore be designated if it would otherwise qualify. B is still the answer [SSO-CYSA s 7] |
-| DP16 | **C** | s 4(4): for someone dead 10 years or less, disclosure and s 24 only; for more than 10 years, the Act doesn't apply [PDPA p14] | A: "never" is wrong. B: the 100-year figure is about records. D: wrong set of provisions |
+| Q | Ans | Why it's right | Why the others are wrong | Course source |
+|---|---|---|---|---|
+| DP1 | **C** | No later than 3 calendar days after the day the organisation *makes the assessment* [PDPA s 26D(1) p36] | A: the clock starts at assessment, not discovery. B: calendar days, not business hours. D: 30 days is PDPC's *assessment* guidance, not the deadline [KC p130] |  |
+| DP2 | **B** | Significant scale (≥500) makes it notifiable; individuals are notified only for harm-type breaches [PDPA s 26B, s 26D(2); DBNR reg 4] | A: scale alone suffices. C: individuals are not needed for scale-only breaches. D: individuals are notified "on or after" the PDPC, not before |  |
+| DP3 | **A** | A data intermediary owes only ss 24, 25, 26C(3)(a) and 26E; the controller is treated as if it processed the data itself [PDPA s 4(2)–(3) p13] | B: too wide. C: responsibility is not transferred (SingHealth). D: the intermediary tells the *controller*, which tells the PDPC |  |
+| DP4 | **B** | A foreign company is an "organisation" whether or not formed in Singapore [PDPA s 2(1)] | A, D, C are the s 4(1) exclusions [PDPA p13] |  |
+| DP5 | **B** | Legitimate interests do not cover sending marketing messages [PDPA First Sch Part 3 para 1(4) p98] | A: true in general, but carved out for marketing. C: no "existing customer" marketing exception. D: notification is not a legal basis | official key: SampleQs p92 Q8 |
+| DP6 | **A** | No erasure right; withdrawal under s 16; the s 25 retention limit applies | B, C: no erasure right. D: portability is not in force | DP-1 p31–32; official key: SampleQs p92 Q9; DP-1 p32 |
+| DP7 | **C** | s 48D: knowing or reckless unauthorised disclosure, up to $5k and/or 2 years [PDPA p55–57] | A: the employee exclusion covers acts *in the course of employment*, and the Part 9B offences catch individuals regardless. B: s 48J penalties are on organisations. D: POHA doesn't oust the PDPA |  |
+| DP8 | **C** | s 48O covers Parts 4–6B, not Part 3 (ss 11–12); loss of control alone ≠ loss (Reed [108]) [PDPA p73; Reed p48] | A: distress counts (Reed [107]) but the wrong Part is relied on. B: the reverse — any PDPC decision must be *final* first. D: distress can be loss |  |
+| DP9 | **D** | Turnover > $10m → 10% of Singapore turnover = $5m [PDPA s 48J(3) p64] | A: the $1m cap applies only to turnover ≤ $10m. C, B: wrong |  |
+| DP10 | **D** | Delivering the essential service is not a CII-owner duty | A: s 13 (7 days). B: s 15 (every 2 years). C: s 14 [CYSA p17–23] | official key: SampleQs p89 Q2 |
+| DP11 | **D** | s 35A(5)–(7) (formerly s 11, repealed 31 Oct 2025): no legislative effect, but compliance is required unless waived [SSO-CYSA s 35A; CYSA p19] | A: no legislative effect. C: compliance is mandatory for CII owners. B: CII owners only |  |
+| DP12 | **D** | "Reasonable" arrangements; includes loss of storage media; contextual factors [PDPA s 24] | A: "all necessary" is the official sample's distractor. C: no mandated standard. B: intermediaries are bound too | DP-2 p40–43; DP-2 p44 |
+| DP13 | **A** | s 3 needs intent plus resulting distress [POHA p8–9]; s 11 tort; s 12 protection order [POHA p23–26] | B: s 4 is fine only. C: the common-law tort is abolished (s 14). D: POHA covers communications by any means |  |
+| DP14 | **A** | s 15A stop publication order against the publisher; s 15C disabling order against the intermediary [POHA p38–41] | B: no such order. C: ministerial directions are POFMA (non-core), not POHA. D: a general correction order needs a *prescribed* respondent and serious harm (s 15E) |  |
+| DP15 | **B** | Ownership or incorporation isn't a criterion [CYSA s 7 p13] | A, D, C are the s 7(1) criteria. On C: since 31 Oct 2025, s 7(1A) also lets a system wholly outside Singapore be designated if it would otherwise qualify. B is still the answer [SSO-CYSA s 7] |  |
+| DP16 | **C** | s 4(4): for someone dead 10 years or less, disclosure and s 24 only; for more than 10 years, the Act doesn't apply [PDPA p14] | A: "never" is wrong. B: the 100-year figure is about records. D: wrong set of provisions |  |
 
 </details>
 
@@ -308,24 +308,24 @@ D. Disagree — AI systems are symbolic and therefore fully transparent.
 
 #### Answers — Drill 2 Law & Technology
 
-| Q | Ans | Why it's right | Why the others are wrong |
-|---|---|---|---|
-| LT1 | **C** | Changing a device's design is architecture/code; law mandating it is law acting *indirectly* [LT-1 p23; LT-2 p7–8] | A is option (i). B is option (ii). D: no price or supply lever |
-| LT2 | **D** | "Doomed to be shallow and to miss unifying principles" [LT-1 p19] | A is closer to Lessig's reply. C: Easterbrook says do little, not regulate ex ante [LT-1 p20–21]. B is Lessig |
-| LT3 | **C** | Too little information early, entrenchment later (Collingridge) [LT-2 p17] | A: Lessig's four constraints. B: Soh / AI attribution [LT-7 p31]. D: Easterbrook |
-| LT4 | **A** | Horse-carriage negligence applied first; then the 1930s Road Traffic Acts brought compulsory insurance because liability was insufficient [LT-3 p6] | C: law followed adoption. B: courts did apply the old rules. D: compensation was still premised on proving negligence [LT-3 p6] |
-| LT5 | **B** | Programmer's knowledge, from programming to formation [98], [103]–[104] [LT-1 p32–34] | A: not the counterparties at execution. C: the "trading floor" approach was rejected; the "reasonable trader" was Mance IJ's dissent [LT-1 p34–35]. D: the contracts were valid |
-| LT6 | **C** | Decided by construing CLA s 6(d) itself; the ETA's carve-out doesn't stop email satisfying it [LT-4 p12] | A: the ETA carves land out [LT-4 p4]. B: s 5 wasn't the ratio. D: irrelevant |
-| LT7 | **D** | ETA s 14: an invitation to make offers [Nic-ETA p15] | A: only if it clearly shows intent to be bound. C: automated systems can contract (s 15). B: no human review needed (s 15) |
-| LT8 | **A** | Participants add value for others [LT-5 p5–6]; same idea as official sample Q2 | C: that describes a negative externality like smoking — the sample's distractor. B, D: irrelevant |
-| LT9 | **B** | s 6(1): "all of the following are satisfied" [LT-5 p23] | A: all three limbs are needed, not any one. C: economic dependence is not the test. D: labels don't decide it |
-| LT10 | **B** | The Tripartite Workgroup said not employees; platforms with control owe basic protections [LT-5 p21] | A: not employees. C: protections exist. D: UK law isn't adopted; Aslam is principle only [LT-5 p10] |
-| LT11 | **C** | Voller: intentional participation, voluntary and active, irrespective of knowledge [LT-5 p31–32] | A: Fairfax (the page owner), *not* Facebook, was liable [LT-5 p31]. B: the page owner is also a publisher. D: liability didn't depend on notice |
-| LT12 | **D** | The "OG definition": a solution to double-spending; trust in code instead of third parties [LT-6 p4, p9–10] | A: the sample's "anonymous, untraceable" distractor. C: transactions are public, not hidden [LT-6 p16]. B: a later use [LT-6 p24] |
-| LT13 | **B** | Probabilistic tamper-resistance; 50% attacks happen (Ethereum Classic) [LT-6 p23] | A: hashing alone isn't enough. C: data is public. D: no central administrator |
-| LT14 | **A** | A thing in action / incorporeal property right [LT-6 p25–26] | C: they *are* property. B: not choses in possession. D: no such condition |
-| LT15 | **D** | "Learning" = adjusting coefficients [LT-7 p16–18] | A: that's symbolic AI [LT-7 p7–8]. C: anthropomorphic metaphor [LT-7 p33]. B: wrong |
-| LT16 | **A** | Dispositionism and the Fundamental Attribution Error; look to situational actors [LT-7 p29–31] | B: personality claims are "symptomatic" of the bias; DABUS failed [LT-7 p29, 32]. C: not sentient. D: statistical systems are not symbolic |
+| Q | Ans | Why it's right | Why the others are wrong | Course source |
+|---|---|---|---|---|
+| LT1 | **C** | Changing a device's design is architecture/code; law mandating it is law acting *indirectly* | A is option (i). B is option (ii). D: no price or supply lever | LT-1 p23; LT-2 p7–8 |
+| LT2 | **D** | "Doomed to be shallow and to miss unifying principles" | A is closer to Lessig's reply. C: Easterbrook says do little, not regulate ex ante. B is Lessig | LT-1 p19; LT-1 p20–21 |
+| LT3 | **C** | Too little information early, entrenchment later (Collingridge) | A: Lessig's four constraints. B: Soh / AI attribution. D: Easterbrook | LT-2 p17; LT-7 p31 |
+| LT4 | **A** | Horse-carriage negligence applied first; then the 1930s Road Traffic Acts brought compulsory insurance because liability was insufficient | C: law followed adoption. B: courts did apply the old rules. D: compensation was still premised on proving negligence | LT-3 p6 |
+| LT5 | **B** | Programmer's knowledge, from programming to formation [98], [103]–[104] | A: not the counterparties at execution. C: the "trading floor" approach was rejected; the "reasonable trader" was Mance IJ's dissent. D: the contracts were valid | LT-1 p32–34; LT-1 p34–35 |
+| LT6 | **C** | Decided by construing CLA s 6(d) itself; the ETA's carve-out doesn't stop email satisfying it | A: the ETA carves land out. B: s 5 wasn't the ratio. D: irrelevant | LT-4 p12; LT-4 p4 |
+| LT7 | **D** | ETA s 14: an invitation to make offers | A: only if it clearly shows intent to be bound. C: automated systems can contract (s 15). B: no human review needed (s 15) | Nic-ETA p15 |
+| LT8 | **A** | Participants add value for others; same idea as official sample Q2 | C: that describes a negative externality like smoking — the sample's distractor. B, D: irrelevant | LT-5 p5–6 |
+| LT9 | **B** | s 6(1): "all of the following are satisfied" | A: all three limbs are needed, not any one. C: economic dependence is not the test. D: labels don't decide it | LT-5 p23 |
+| LT10 | **B** | The Tripartite Workgroup said not employees; platforms with control owe basic protections | A: not employees. C: protections exist. D: UK law isn't adopted; Aslam is principle only | LT-5 p21; LT-5 p10 |
+| LT11 | **C** | Voller: intentional participation, voluntary and active, irrespective of knowledge | A: Fairfax (the page owner), *not* Facebook, was liable. B: the page owner is also a publisher. D: liability didn't depend on notice | LT-5 p31–32; LT-5 p31 |
+| LT12 | **D** | The "OG definition": a solution to double-spending; trust in code instead of third parties | A: the sample's "anonymous, untraceable" distractor. C: transactions are public, not hidden. B: a later use | LT-6 p4, p9–10; LT-6 p16; LT-6 p24 |
+| LT13 | **B** | Probabilistic tamper-resistance; 50% attacks happen (Ethereum Classic) | A: hashing alone isn't enough. C: data is public. D: no central administrator | LT-6 p23 |
+| LT14 | **A** | A thing in action / incorporeal property right | C: they *are* property. B: not choses in possession. D: no such condition | LT-6 p25–26 |
+| LT15 | **D** | "Learning" = adjusting coefficients | A: that's symbolic AI. C: anthropomorphic metaphor. B: wrong | LT-7 p16–18; LT-7 p7–8; LT-7 p33 |
+| LT16 | **A** | Dispositionism and the Fundamental Attribution Error; look to situational actors | B: personality claims are "symptomatic" of the bias; DABUS failed. C: not sentient. D: statistical systems are not symbolic | LT-7 p29–31; LT-7 p29, 32 |
 
 </details>
 
@@ -423,20 +423,20 @@ D. The memos are protected only if the KPK lacks a court order.
 
 #### Answers — Drill 3 Comparative Laws
 
-| Q | Ans | Why it's right | Why the others are wrong |
-|---|---|---|---|
-| CM1 | **A** | No stare decisis; precedent persuades only where case law is uniform (jurisprudence constante), and competing decisions carry no weight [Cmp-1 p15; Cmp-1T p9] | B, C: no binding precedent in civil law. D: the code is primary; cases don't override it |
-| CM2 | **D** | 1847 Dutch code; the Dutch text is authoritative; overridden by new statutes rather than amended [Cmp-1T p3–4] | A: not enacted in Indonesian and rarely amended. B: that describes the Thai CCC (6 books) [Cmp-1 p11]; Indonesia has 4. C: contract law is still in the Code [Cmp-1T p4] |
-| CM3 | **C** | Art 1349 [Cmp-2 p3] | A: reverses the rule. B: Art 1342 applies only to *clear* wording. D: the Thai-text rule is Thai CCC s 14 |
-| CM4 | **B** | CCC s 14 (Thai text prevails) and s 12 (words over figures) [Cmp-2 p5] | A: both rules reversed. C: s 13 says the *lowest* amount governs — and s 12 is the specific rule for words versus figures. D: no drafter's choice |
-| CM5 | **C** | Civil law needs consent, capacity, and lawful and certain content — not consideration [Cmp-2 p2; Cmp-2T p1] | A, B, D are the three civil-law requirements |
-| CM6 | **A** | s 6 presumption [Cmp-2 p7]; good faith governs interpretation and performance and can override express terms [Cmp-2T p6–7] | B: too narrow (s 368 also covers performance). C: not limited to negotiations. D: courts apply it even though it is undefined [Pongsapan p17] |
-| CM7 | **B** | s 425 joint liability for acts in the course of employment [Cmp-1 p13]; s 448: 1 year from knowledge, and 18 months is out of time [Cmp-1 p13] | A: wrong limitation period and ignores s 425. C: s 437 is not sole liability, and it's time-barred anyway. D: s 420 covers negligence |
-| CM8 | **D** | Damage may be material *or immaterial*; physical damage is not required [Cmp-3 p2] | A, B, C are the listed elements [Cmp-3 p2] |
-| CM9 | **A** | Domicile (Art 118(1) HIR) is relative competence, raised by exception and decided first [Cmp-4 p3–4] | B: absolute competence is subject matter. C: the exception is decided first, not barred. D: nationwide jurisdiction describes Thai specialised courts [Cmp-4 p5] |
-| CM10 | **D** | Art 56(1) and its elucidation: may override laws except mandatory law (dwingende regels) [Cmp-4 p7] | A: mandatory law is preserved. C: that applies only *without* the ex aequo mandate. B: it is expressly available in arbitration |
-| CM11 | **C** | Thailand has no duty to disclose; a request needs a copy or a reference to the document [Guide p9] | A, B, D describe common-law discovery [Cmp-4 p8–9] |
-| CM12 | **B** | Indonesian confidentiality attaches only to licensed advocates, and regulators like the KPK can seize documents [Guide p5–7] | A: there is no LPP concept in Indonesia. C: "Sans prejudice" is for settlement communications between lawyers. D: there is no court-order shield against the KPK |
+| Q | Ans | Why it's right | Why the others are wrong | Course source |
+|---|---|---|---|---|
+| CM1 | **A** | No stare decisis; precedent persuades only where case law is uniform (jurisprudence constante), and competing decisions carry no weight | B, C: no binding precedent in civil law. D: the code is primary; cases don't override it | Cmp-1 p15; Cmp-1T p9 |
+| CM2 | **D** | 1847 Dutch code; the Dutch text is authoritative; overridden by new statutes rather than amended | A: not enacted in Indonesian and rarely amended. B: that describes the Thai CCC (6 books); Indonesia has 4. C: contract law is still in the Code | Cmp-1T p3–4; Cmp-1 p11; Cmp-1T p4 |
+| CM3 | **C** | Art 1349 | A: reverses the rule. B: Art 1342 applies only to *clear* wording. D: the Thai-text rule is Thai CCC s 14 | Cmp-2 p3 |
+| CM4 | **B** | CCC s 14 (Thai text prevails) and s 12 (words over figures) | A: both rules reversed. C: s 13 says the *lowest* amount governs — and s 12 is the specific rule for words versus figures. D: no drafter's choice | Cmp-2 p5 |
+| CM5 | **C** | Civil law needs consent, capacity, and lawful and certain content — not consideration | A, B, D are the three civil-law requirements | Cmp-2 p2; Cmp-2T p1 |
+| CM6 | **A** | s 6 presumption; good faith governs interpretation and performance and can override express terms | B: too narrow (s 368 also covers performance). C: not limited to negotiations. D: courts apply it even though it is undefined | Cmp-2 p7; Cmp-2T p6–7; Pongsapan p17 |
+| CM7 | **B** | s 425 joint liability for acts in the course of employment; s 448: 1 year from knowledge, and 18 months is out of time | A: wrong limitation period and ignores s 425. C: s 437 is not sole liability, and it's time-barred anyway. D: s 420 covers negligence | Cmp-1 p13 |
+| CM8 | **D** | Damage may be material *or immaterial*; physical damage is not required | A, B, C are the listed elements | Cmp-3 p2 |
+| CM9 | **A** | Domicile (Art 118(1) HIR) is relative competence, raised by exception and decided first | B: absolute competence is subject matter. C: the exception is decided first, not barred. D: nationwide jurisdiction describes Thai specialised courts | Cmp-4 p3–4; Cmp-4 p5 |
+| CM10 | **D** | Art 56(1) and its elucidation: may override laws except mandatory law (dwingende regels) | A: mandatory law is preserved. C: that applies only *without* the ex aequo mandate. B: it is expressly available in arbitration | Cmp-4 p7 |
+| CM11 | **C** | Thailand has no duty to disclose; a request needs a copy or a reference to the document | A, B, D describe common-law discovery | Guide p9; Cmp-4 p8–9 |
+| CM12 | **B** | Indonesian confidentiality attaches only to licensed advocates, and regulators like the KPK can seize documents | A: there is no LPP concept in Indonesia. C: "Sans prejudice" is for settlement communications between lawyers. D: there is no court-order shield against the KPK | Guide p5–7 |
 
 </details>
 
@@ -565,22 +565,22 @@ D. The court must decline jurisdiction.
 
 #### Answers — Drill 4 Conflict of Laws
 
-| Q | Ans | Why it's right | Why the others are wrong |
-|---|---|---|---|
-| CL1 | **B** | An express choice works even with "absolutely no connection"; the only limit is bona fides (Peh Teck Quee) [CoL-2 p9] | A: performance only matters at the implied/objective stage. C: the lex fori is not a fallback for unconnected choices. D: there is no connection requirement |
-| CL2 | **C** | Place of performance is "usually very important" (First Laser) [CoL-2 p11] | A, B, D: internationalised language, forms and currencies are "usually not important" [CoL-2 p11] |
-| CL3 | **C** | Negligence → where D's negligent conduct occurred (Man Diesel) [CoL-2 p16] | A: the lex loci delicti is not where damage was suffered [CoL-2 p15]. B: C's incorporation matters for *service-out damage*, not choice of law. D: no claimant-favouring rule |
-| CL4 | **D** | Misrepresentation → where it was received and acted upon (JIO Minerals) [CoL-2 p16] | A: the place of making is not the test. B: the lex fori is half of double actionability, not the lex loci delicti. C: the place of payment is irrelevant |
-| CL5 | **C** | Double actionability: both laws must make D liable (Rickshaw) [CoL-2 p14] | A: the lex loci delicti alone is not enough. B: the flexible exception needs the disapplied law to be "purely fortuitous"; it is rare [CoL-2 p18]. D: the lex fori is not the only law |
-| CL6 | **A** | For companies, damage is suffered at the place of incorporation, not where the bank account is (MAN Diesel) [CoL-3 p19] | B: this is the exact trap the slide rejects. C: negligence *is* a damage-based tort, but the damage still must be in Singapore. D: all three PD 63(2) limbs are needed [CoL-3 p16] |
-| CL7 | **B** | Fleeting presence suffices (Burgundy) [CoL-3 p9]. In service-in cases D must show Singapore is not the natural forum [CoL-3 p10] | A: fleeting presence is enough. C: C carries the burden only in *service-out* cases [CoL-3 p20]. D: there is no automatic decline; it is Spiliada discretion |
-| CL8 | **D** | Filing a defence on the merits is a "clear and unequivocal" step (Reputation Administration) [CoL-3 p31–32] | A: a notice to contest is not submission (O 6 r 6(4)). B, C: challenging existence or natural forum is not submission (O 6 r 7(6)) [CoL-3 p32] |
-| CL9 | **C** | Non-contractual ASIs need vexation or oppression, not just natural forum (comity) [CoL-4 p8–9] | A, B: natural forum alone is insufficient. D: "never" is wrong; non-contractual ASIs exist (Lakshmi) [CoL-4 p9] |
-| CL10 | **A** | Singapore won't grant an ASI where the parties chose a *foreign* court (Akai) [CoL-4 p6] | B: natural forum is the wrong test. C: "readily granted" applies only to *Singapore* clauses (Sun Travels). D: the stem gives jurisdiction over C |
-| CL11 | **C** | International jurisdiction = claimant / presence / submission / clause only; a PD 63(3)-type nexus such as governing law is not enough [CoL-5 p7–8] | A: governing law ≠ international jurisdiction. B: service is neither required nor sufficient (Pemberton) [CoL-5 p8]. D: "never" is wrong; finality turns on reopenability [CoL-5 p9] |
-| CL12 | **B** | Intrinsic fraud (concocted testimony) is a defence only on evidence *not* considered abroad (Les Placements) [CoL-5 p14] | A: not all fraud. C: concocted testimony is intrinsic, not extrinsic. D: D had notice and was heard |
-| CL13 | **D** | Only definite-sum judgments are enforceable (Desert Palace) [CoL-5 p18]; recognised judgments can still estop [CoL-5 p4, 20] | A: not a money judgment. B: there is no governing-law condition. C: it can still found estoppel |
-| CL14 | **A** | Only the specific offending rule is disapplied, as contrary to fundamental policy (Oppenheimer) [CoL-2 p24–25] | B: the rest of X law still governs. C: party choice doesn't override fundamental policy. D: this is a choice-of-law issue, not jurisdiction |
+| Q | Ans | Why it's right | Why the others are wrong | Course source |
+|---|---|---|---|---|
+| CL1 | **B** | An express choice works even with "absolutely no connection"; the only limit is bona fides (Peh Teck Quee) | A: performance only matters at the implied/objective stage. C: the lex fori is not a fallback for unconnected choices. D: there is no connection requirement | CoL-2 p9 |
+| CL2 | **C** | Place of performance is "usually very important" (First Laser) | A, B, D: internationalised language, forms and currencies are "usually not important" | CoL-2 p11 |
+| CL3 | **C** | Negligence → where D's negligent conduct occurred (Man Diesel) | A: the lex loci delicti is not where damage was suffered. B: C's incorporation matters for *service-out damage*, not choice of law. D: no claimant-favouring rule | CoL-2 p16; CoL-2 p15 |
+| CL4 | **D** | Misrepresentation → where it was received and acted upon (JIO Minerals) | A: the place of making is not the test. B: the lex fori is half of double actionability, not the lex loci delicti. C: the place of payment is irrelevant | CoL-2 p16 |
+| CL5 | **C** | Double actionability: both laws must make D liable (Rickshaw) | A: the lex loci delicti alone is not enough. B: the flexible exception needs the disapplied law to be "purely fortuitous"; it is rare. D: the lex fori is not the only law | CoL-2 p14; CoL-2 p18 |
+| CL6 | **A** | For companies, damage is suffered at the place of incorporation, not where the bank account is (MAN Diesel) | B: this is the exact trap the slide rejects. C: negligence *is* a damage-based tort, but the damage still must be in Singapore. D: all three PD 63(2) limbs are needed | CoL-3 p19; CoL-3 p16 |
+| CL7 | **B** | Fleeting presence suffices (Burgundy). In service-in cases D must show Singapore is not the natural forum | A: fleeting presence is enough. C: C carries the burden only in *service-out* cases. D: there is no automatic decline; it is Spiliada discretion | CoL-3 p9; CoL-3 p10; CoL-3 p20 |
+| CL8 | **D** | Filing a defence on the merits is a "clear and unequivocal" step (Reputation Administration) | A: a notice to contest is not submission (O 6 r 6(4)). B, C: challenging existence or natural forum is not submission (O 6 r 7(6)) | CoL-3 p31–32; CoL-3 p32 |
+| CL9 | **C** | Non-contractual ASIs need vexation or oppression, not just natural forum (comity) | A, B: natural forum alone is insufficient. D: "never" is wrong; non-contractual ASIs exist (Lakshmi) | CoL-4 p8–9; CoL-4 p9 |
+| CL10 | **A** | Singapore won't grant an ASI where the parties chose a *foreign* court (Akai) | B: natural forum is the wrong test. C: "readily granted" applies only to *Singapore* clauses (Sun Travels). D: the stem gives jurisdiction over C | CoL-4 p6 |
+| CL11 | **C** | International jurisdiction = claimant / presence / submission / clause only; a PD 63(3)-type nexus such as governing law is not enough | A: governing law ≠ international jurisdiction. B: service is neither required nor sufficient (Pemberton). D: "never" is wrong; finality turns on reopenability | CoL-5 p7–8; CoL-5 p8; CoL-5 p9 |
+| CL12 | **B** | Intrinsic fraud (concocted testimony) is a defence only on evidence *not* considered abroad (Les Placements) | A: not all fraud. C: concocted testimony is intrinsic, not extrinsic. D: D had notice and was heard | CoL-5 p14 |
+| CL13 | **D** | Only definite-sum judgments are enforceable (Desert Palace); recognised judgments can still estop | A: not a money judgment. B: there is no governing-law condition. C: it can still found estoppel | CoL-5 p18; CoL-5 p4, 20 |
+| CL14 | **A** | Only the specific offending rule is disapplied, as contrary to fundamental policy (Oppenheimer) | B: the rest of X law still governs. C: party choice doesn't override fundamental policy. D: this is a choice-of-law issue, not jurisdiction | CoL-2 p24–25 |
 
 </details>
 
@@ -774,27 +774,27 @@ D. Singapore law applies as the lex fori only.
 
 <details><summary>Answers — Part B</summary>
 
-| Q | Ans | Why it's right | Why the others are wrong |
-|---|---|---|---|
-| PP1 | **A** | s 26: the recipient is bound by enforceable obligations of comparable standard, e.g. a contract naming the countries [PDPA p33–34; PDPR Part 3] | B: consent is one route, not the only one. C: a contract suffices. D: vendors are not exempt |
-| PP2 | **C** | s 23 [PDPA p32–33] | A: too wide. B: not request-driven. D: no such category in s 23 |
-| PP3 | **D** | PDPR reg 5 [PDPR p5] | A: no rejection rule. B: no such penalty. C: no referral step |
-| PP4 | **C** | s 15: audit every 2 years, risk assessment yearly [CYSA p22] | A: reversed. B, D: wrong |
-| PP5 | **C** | s 4 is a fine of up to $5,000 only [POHA p10] | A: s 3 carries up to 6 months. B, D: ss 5 and 7 carry up to 12 months |
-| PP6 | **A** | s 15E: a prescribed respondent, a statement causing serious reputational harm, and a notice to the public [POHA p42–43] | B: a disabling order is against an intermediary, to block access. C: stops publication, no notice. D: POFMA, ministerial, non-core |
-| PP7 | **D** | s 25 requires both limbs, and legal purposes still apply [PDPA p33] | A, C: only once *both* limbs are met. B: no such duty |
-| PP8 | **B** | [LT-2 p13] | A: Yeong calls the term a misnomer. C, D: not his view |
-| PP9 | **D** | [LT-5 p29–30] | A: the opposite of the holding. B: platform liability wasn't in issue. C: wrong |
-| PP10 | **B** | Mance IJ [200] [LT-1 p35] | A: that's the majority's test. C, D: not his test |
-| PP11 | **D** | ETA s 13 [Nic-ETA p14–15] | A: that's despatch. B: retrieval alone suffices only for a *designated* address. C: wrong |
-| PP12 | **A** | The negative loop until critical mass [LT-5 p6] | B: Collingridge is about regulatory timing. C: a negative externality is harm to non-users. D: Easterbrook |
-| PP13 | **A** | [90] [LT-5 p18] | B, C: freedom to log on wasn't decisive; the holding was "workers" (employee status was left open). D: the written contract is not the starting point [76]–[77] |
-| PP14 | **C** | [LT-7 p24–25] | A: "generative AI is not new". B: generative AI is statistical. D: metaphor, not sentience [LT-7 p33] |
-| PP15 | **C** | Art 1342 [Cmp-2 p3] | A: Art 1343 applies only to unclear wording. B: Art 1349 applies in doubt. D: Art 1346 applies to ambiguous wording |
-| PP16 | **B** | [Cmp-4 p5] | A, C: first instance and civil. D: the Labour Court has 8 regional branches |
-| PP17 | **D** | Shanghai Turbo: forum bias for Singapore [CoL-3 p27] | A: the natural-forum test applies to non-exclusive *foreign* clauses. C, B: wrong |
-| PP18 | **B** | O 8 r 1(3) [CoL-3 p24] | A: that's for no-clause service out. C, D: wrong |
-| PP19 | **A** | Henderson: a closely related issue that should have been raised (Merck), with no fresh evidence or good reason [CoL-5 p21] | B: issue estoppel needs the same issue *decided*. C: a tort choice-of-law rule. D: jurisdiction |
-| PP20 | **B** | EFT Holdings' five factors [CoL-2 p16] | A, C: no single-place rule for conspiracy. D: double actionability needs both laws [CoL-2 p14] |
+| Q | Ans | Why it's right | Why the others are wrong | Course source |
+|---|---|---|---|---|
+| PP1 | **A** | s 26: the recipient is bound by enforceable obligations of comparable standard, e.g. a contract naming the countries [PDPA p33–34; PDPR Part 3] | B: consent is one route, not the only one. C: a contract suffices. D: vendors are not exempt |  |
+| PP2 | **C** | s 23 [PDPA p32–33] | A: too wide. B: not request-driven. D: no such category in s 23 |  |
+| PP3 | **D** | PDPR reg 5 [PDPR p5] | A: no rejection rule. B: no such penalty. C: no referral step |  |
+| PP4 | **C** | s 15: audit every 2 years, risk assessment yearly [CYSA p22] | A: reversed. B, D: wrong |  |
+| PP5 | **C** | s 4 is a fine of up to $5,000 only [POHA p10] | A: s 3 carries up to 6 months. B, D: ss 5 and 7 carry up to 12 months |  |
+| PP6 | **A** | s 15E: a prescribed respondent, a statement causing serious reputational harm, and a notice to the public [POHA p42–43] | B: a disabling order is against an intermediary, to block access. C: stops publication, no notice. D: POFMA, ministerial, non-core |  |
+| PP7 | **D** | s 25 requires both limbs, and legal purposes still apply [PDPA p33] | A, C: only once *both* limbs are met. B: no such duty |  |
+| PP8 | **B** | Yeong: the term is a misnomer; the law regulates how technology is applied and supplied | A: Yeong calls the term a misnomer. C, D: not his view | LT-2 p13 |
+| PP9 | **D** | Sharing a link without comment was publication of the article (*Lee Hsien Loong v Leong Sze Hian* [2021] SGHC 66) | A: the opposite of the holding. B: platform liability wasn't in issue. C: wrong | LT-5 p29–30 |
+| PP10 | **B** | Mance IJ [200] | A: that's the majority's test. C, D: not his test | LT-1 p35 |
+| PP11 | **D** | ETA s 13 | A: that's despatch. B: retrieval alone suffices only for a *designated* address. C: wrong | Nic-ETA p14–15 |
+| PP12 | **A** | The negative loop until critical mass | B: Collingridge is about regulatory timing. C: a negative externality is harm to non-users. D: Easterbrook | LT-5 p6 |
+| PP13 | **A** | [90] | B, C: freedom to log on wasn't decisive; the holding was "workers" (employee status was left open). D: the written contract is not the starting point [76]–[77] | LT-5 p18 |
+| PP14 | **C** | Generative AI is a subset of predictive AI: next-word prediction, scaled up | A: "generative AI is not new". B: generative AI is statistical. D: metaphor, not sentience | LT-7 p24–25; LT-7 p33 |
+| PP15 | **C** | Art 1342 | A: Art 1343 applies only to unclear wording. B: Art 1349 applies in doubt. D: Art 1346 applies to ambiguous wording | Cmp-2 p3 |
+| PP16 | **B** | Four specialised courts sit at first instance with nationwide jurisdiction; most appeals go straight to the Supreme Court | A, C: first instance and civil. D: the Labour Court has 8 regional branches | Cmp-4 p5 |
+| PP17 | **D** | Shanghai Turbo: forum bias for Singapore | A: the natural-forum test applies to non-exclusive *foreign* clauses. C, B: wrong | CoL-3 p27 |
+| PP18 | **B** | O 8 r 1(3) | A: that's for no-clause service out. C, D: wrong | CoL-3 p24 |
+| PP19 | **A** | Henderson: a closely related issue that should have been raised (Merck), with no fresh evidence or good reason | B: issue estoppel needs the same issue *decided*. C: a tort choice-of-law rule. D: jurisdiction | CoL-5 p21 |
+| PP20 | **B** | EFT Holdings' five factors | A, C: no single-place rule for conspiracy. D: double actionability needs both laws | CoL-2 p16; CoL-2 p14 |
 
 </details>
