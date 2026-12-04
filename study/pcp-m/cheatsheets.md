@@ -2061,7 +2061,7 @@ The notice may be extended by agreement (15.13). SQ p79 Q8: I and II are correct
 
 ## 2.II Jurisdiction of the Syariah Court
 
-- **What can the SYC hear? (s 35(2))** marriage, talak / khuluk / taklik / fasakh, betrothal, nullity, children, property on divorce, emas kahwin, mutaah → [2-4](#pcp-m-2-4)
+- **What can the SYC hear? (s 35(2))** marriage, talak / khuluk / taklik / fasakh, betrothal, nullity, children, property on divorce, emas kahwin, mutaah → [2-4](#pcp-m-2-4); what emas kahwin / hantaran belanja mean → [2-22](#pcp-m-2-22)
 - **Personal jurisdiction: are both Muslims / married under Muslim law? Converted after a civil (ROM) marriage?** *Yeo Pei Chern*, *Noor Azizan* → [2-5](#pcp-m-2-5)
 - **What makes a valid Muslim marriage? Married overseas, unregistered?** 5 essentials; s 109 → [2-6](#pcp-m-2-6)
 - **Foreigner / not domiciled: territorial jurisdiction** → domicile or 3 years' habitual residence (s 35(3)) → [2-7](#pcp-m-2-7)
@@ -2184,6 +2184,7 @@ No undue burden is placed on an applicant. Parties may instead consent to the FJ
 - **How does an SYC divorce differ from an FJC divorce? (no interim judgment; certificate after 3 months)** → [2-14](#pcp-m-2-14)
 - **Grounds: WC irretrievable breakdown v talak, taklik, fasakh, khuluk; can only the husband divorce?** → [2-15](#pcp-m-2-15)
 - **Talak: pronounced outside court; registration; rujuk; third talak** → [2-16](#pcp-m-2-16)
+- **Husband wants a divorce, wife refuses or disputes the talak** → [2-16](#pcp-m-2-16)
 - **Wife's options: cerai taklik (breach of marriage condition)** → [2-17](#pcp-m-2-17)
 - **Fasakh grounds (s 49): no maintenance 3 months, prison 3 years, cruelty, impotence…** → [2-18](#pcp-m-2-18)
 - **Khuluk (divorce by redemption)** → [2-19](#pcp-m-2-19)
@@ -2218,7 +2219,7 @@ The husband applies by talak. The wife may apply to register a talak or ask the 
 *Source note: MU2 s18, s22–23; MU-CS1 s19; SQ p67 Q1 (key p128: D).*
 
 ### pcp-m-2-16 — Talak
-*Keywords: talak, talaq, pronouncement by husband, I divorce you with one talak, s 46B AMLA, no need to prove fault, disputed pronouncement, wife denies talak, evidence of parties and witnesses, Mohamed Salleh v Habibah, AM v AN, certainty of words, BQ v BR, registration of divorce, s 46, valid only after registration by SYC, rujuk, revocation within 3 months, re-solemnise, third talak, cannot remarry unless wife marries another, 2008 amendments all divorces registered in court*
+*Keywords: talak, talaq, pronouncement by husband, husband wants divorce, wife refuses divorce, wife objects, wife does not agree, I divorce you with one talak, s 46B AMLA, no need to prove fault, disputed pronouncement, wife denies talak, evidence of parties and witnesses, Mohamed Salleh v Habibah, AM v AN, certainty of words, BQ v BR, registration of divorce, s 46, valid only after registration by SYC, rujuk, revocation within 3 months, re-solemnise, third talak, cannot remarry unless wife marries another, 2008 amendments all divorces registered in court*
 
 **End point:** The most common divorce is talak, pronounced by the husband (e.g. "I divorce you with one talak") (s 46B). No fault need be proved. If the wife disputes it, the SYC gets the husband to confirm what he said and when, hears the evidence of the parties and witnesses (*Mohamed Salleh v Habibah* (1997) 1 SSAR 84; *AM v AN* [2012] 6 SSAR 202), and decides whether the words were certain and unequivocal (*BQ v BR* [2016] 7 SSAR 36). A talak pronounced outside court is valid only once registered by the SYC on either party's application (ss 46, 46B). Since the 2008 amendments, all divorces are registered at the SYC.
 - First or second talak: revocable by reconciliation (rujuk) within 3 months; after that, the parties must re-solemnise.
@@ -2294,7 +2295,7 @@ Parties appear in person, by advocate and solicitor, or by an authorised agent (
 - **Third party (e.g. wife's mother) co-owns the house; HDB / CPF rules** → [2-28](#pcp-m-2-28)
 
 ### pcp-m-2-22 — Orders the SYC makes on divorce (s 52(3))
-*Keywords: s 52(3) AMLA, powers on divorce, emas kahwin, hantaran belanja, mutaah, custody maintenance and education of minor children, disposition or division of property, dissolution of marriage, nafkah iddah, child of the parties defined, adopted child, children above 21, no orders without divorce application*
+*Keywords: s 52(3) AMLA, powers on divorce, emas kahwin, mas kahwin, mahr, dower, obligatory marriage payment, hantaran belanja, marriage expenses, s 52(1) married or divorced woman, mutaah, custody maintenance and education of minor children, disposition or division of property, dissolution of marriage, nafkah iddah, child of the parties defined, adopted child, children above 21, no orders without divorce application*
 
 **End point:** At any stage of divorce or nullity proceedings, or after the decree, the SYC may on application order (s 52(3)):
 - (a) emas kahwin and marriage expenses (hantaran belanja) to the wife;
@@ -2302,9 +2303,11 @@ Parties appear in person, by advocate and solicitor, or by an authorised agent (
 - (c) custody, maintenance and education of the minor children;
 - (d) disposition or division of property.
 
+**Terms (AMLA s 2, s 52(1)):** *Emas kahwin* is the obligatory marriage payment the husband owes the wife under Muslim law when the marriage is solemnised, paid in cash or in kind, or owed as a debt with or without security (s 2). *Hantaran belanja* is marriage expenses (s 52(1)). Either may be claimed by a married or a divorced woman (s 52(1)). *Iddah* is the period in which a divorced woman or a widow may not remarry under Muslim law (s 2).
+
 The common orders are dissolution (confirmation of talak), nafkah iddah, mutaah, custody, care and control and access, and division of matrimonial assets. "Child of the parties" includes a legally adopted child (s 2). In practice the SYC makes no orders for children over 21.
 
-*Source note: MU1 s40–41; MU-CS1 s9, s27.*
+*Source note: MU1 s40–41; MU-CS1 s9, s27; AMLA s 2 ("emas kahwin", "iddah") and s 52(1) (SSO, in force from 2 Oct 2026).*
 
 ### pcp-m-2-23 — Wife's maintenance during marriage
 *Keywords: wife maintenance during marriage, s 69 Women's Charter, FJC, s 51(1) AMLA not invoked, Chaytor Alan James v Zaleha Rahman, talak pronounced but no divorce certificate, still married woman, maintenance order lapses on divorce certificate, arrears*
