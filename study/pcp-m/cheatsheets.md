@@ -1615,7 +1615,7 @@ SQ p77 Q1: Mr Tan, a PR buying his first residential property, pays 5% ABSD, so 
 *Source note: RE-CS1 s18, s20–21; RE1 s9; Cyril-RE §2.2 (Trust remission); Stamp Duties (Free Trade Agreements) (Remission) Rules (RE-Statutes copy); IRAS "Common Stamp Duty Remissions and Reliefs for Property" (FTA remission listed) and ABSD page (ABSD (Trust) refund: apply within 6 months after execution; developers' trusts 40%, 5% non-remittable); RE-CS1 s20 (slide image read).*
 
 ### pcp-m-1-26 — Seller's Stamp Duty
-*Keywords: Seller's Stamp Duty, SSD, holding period, 4 July 2025, 16%, 12%, 8%, 4%, 4 years, 11 March 2017, 3 years, industrial SSD 15% 10% 5%, exemptions, housing developer, HDB, compulsory acquisition, bankruptcy sale, RPA forced sale, Condition 7.4 deduct SSD from price, last contract date*
+*Keywords: Seller's Stamp Duty, SSD, holding period, 4 July 2025, 16%, 12%, 8%, 4%, 4 years, 11 March 2017, 3 years, industrial SSD 15% 10% 5%, 12 January 2013, exemptions, housing developer, HDB, compulsory acquisition, bankruptcy sale, RPA forced sale, Condition 7.4 deduct SSD from price, last contract date*
 
 **End point:** SSD is payable by a seller who disposes of residential (or industrial) property within the holding period. It is charged on the higher of price and market value, and the holding period runs from the seller's acquisition to his disposal.
 
@@ -1624,12 +1624,12 @@ SQ p77 Q1: Mr Tan, a PR buying his first residential property, pays 5% ABSD, so 
 | On or after 4 Jul 2025 | 16% | 12% | 8% | 4% | nil |
 | 11 Mar 2017 – 3 Jul 2025 | 12% | 8% | 4% | nil | nil |
 
-| Industrial (from 11 Mar 2017) | ≤1 yr 15% | >1–2 yrs 10% | >2–3 yrs 5% | longer nil |
+| Industrial, acquired on or after 12 Jan 2013 | ≤1 yr 15% | >1–2 yrs 10% | >2–3 yrs 5% | longer nil |
 |---|---|---|---|---|
 
 Exempt include licensed developers selling what they built, HDB/JTC, compulsory acquisition, bankruptcy or winding-up sales, and foreigners forced to sell under the RPA. If the vendor does not pay, the purchaser may deduct the SSD from the price and pay it, and that counts as payment to the vendor (LSCS Condition 7.4.2). The vendor must show proof 5 clear business days before completion (7.4.1).
 
-*Source note: RE-CS1 s18 (3 Jul 2025 announcement); IRAS SSD page, checked 10 Nov 2026 (rates by acquisition date as tabled; also 16/12/8/4% over 4 years for acquisitions 14 Jan 2011–10 Mar 2017); Cyril-RE §2.3 (exemptions); LSCS 2020 Condition 7.4. Conflict: Cyril-RE gives only the 2017 rates (3-year period); IRAS's current table is followed.*
+*Source note: RE-CS1 s18 (3 Jul 2025 announcement); IRAS SSD page, checked 10 Nov 2026 (rates by acquisition date as tabled; also 16/12/8/4% over 4 years for acquisitions 14 Jan 2011–10 Mar 2017); IRAS industrial SSD page (last updated 13 Aug 2026, checked 4 Dec 2026: 15/10/5% over 3 years for industrial property acquired on or after 12 Jan 2013, unchanged since); Cyril-RE §2.3 (exemptions); LSCS 2020 Condition 7.4. Conflict: Cyril-RE gives only the 2017 rates (3-year period); IRAS's current table is followed.*
 
 ### pcp-m-1-27 — Mixed-use property
 *Keywords: mixed-use property, shophouse, HDB shop with living quarters, apportion residential and non-residential, BSD on each part, ABSD residential part only, SSD residential part, industrial part*
