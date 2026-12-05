@@ -33,7 +33,7 @@ Topic headings read `<subject>.<Topic>`.
 
 **End point:** Finance is equity or debt, raised privately or publicly: private equity = subscriptions from private investors (e.g. venture capital); public equity = offers of shares to the public or existing shareholders (e.g. IPO); private debt = borrowing from banks or other corporates (e.g. term loan); public debt = issuing debt instruments (notes or bonds). Debt is raised by bank loans (bilateral or syndicated) or by debt securities: bonds (usually maturity of a year or more), medium-term notes under MTN programmes, and commercial paper (under a year). Other forms include vendor financing and securitisation.
 
-> **Types of financing (BF1 s5)**
+> **Types of financing**
 > - Equity, private: subscriptions from private investors (e.g. venture capital).
 > - Equity, public: offer of shares to the public or existing shareholders (e.g. IPO).
 > - Debt, private: borrowing from banks or other corporates (e.g. term loan).
@@ -149,7 +149,7 @@ Topic headings read `<subject>.<Topic>`.
 
 **End point:** If a representation is untrue, the lender can refuse further advances and demand immediate repayment (misrepresentation is an event of default). Representations matter at signing and throughout the term, so many are repeated, e.g. on each drawdown or the first day of each interest period.
 
-> **Customary representations (BF1 s16–17)**
+> **Customary representations**
 > - Legal: status; binding obligations; no conflict with other obligations; power and authority; validity and admissibility in evidence; governing law and enforcement; deduction of tax; no filing or stamp taxes; pari passu ranking.
 > - Information: no default; no misleading information; financial statements; no proceedings pending or threatened; authorised signatures.
 > - State of business (possibly the whole group): insolvency; no breach of laws; environmental laws; taxation; holding and dormant companies; security and financial indebtedness.
@@ -169,7 +169,7 @@ Topic headings read `<subject>.<Topic>`.
 
 **End point:** On an event of default the lender may cancel undrawn commitments, demand immediate repayment (accelerate) and enforce its security. Cross-default means a default under another financing is a default under this one (cross-acceleration: only when the other debt is actually accelerated). Remedy periods may apply.
 
-> **Customary events of default (BF1 s19)**
+> **Customary events of default**
 > - Non-payment (with a grace period)
 > - Breach of financial covenants
 > - Breach of other obligations (including information undertakings)
@@ -206,17 +206,17 @@ Legal opinions are a usual condition precedent. Several clauses work only as far
 
 The customary legal representations include "governing law and enforcement", "deduction of tax" and "no filing or stamp taxes".
 
-> **What the reading list and slides say (RL-XB; BF1)**
-> - Same layout irrespective of governing law; LMA forms (first 1999) standard in English-language agreements (RL-XB p1).
-> - Local checks: licence to lend; company's power under its constitution to borrow and give security; some jurisdictions prohibit security for another (even related) company's obligations; incentives/disincentives for foreign lenders; exchange controls (RL-XB p1).
-> - Conditions precedent include the borrower's powers, signatory authorisation, accounts, security documents and legal opinions (RL-XB p2).
-> - Transfers: usually allowed if the borrower will not pay more (e.g. different withholding tax), or with borrower consent not unreasonably withheld (RL-XB p8).
-> - No deductions: borrower pays without deduction even if otherwise entitled; effective only as far as the governing law allows (RL-XB p9).
-> - Jurisdiction: choose a jurisdiction for court proceedings wherever possible; arbitration may be more suitable in some jurisdictions (RL-XB p9).
-> - Registration: facility agreements usually need none; security usually must be registered, sometimes as a condition of validity (RL-XB p9).
-> - Customary legal reps: status, powers, authorisation, validity and admissibility in evidence, governing law and enforcement, deduction of tax, no filing or stamp taxes, pari passu ranking (BF1 s17).
+> **Practice points**
+> - Same layout irrespective of governing law; LMA forms (first 1999) standard in English-language agreements.
+> - Local checks: licence to lend; company's power under its constitution to borrow and give security; some jurisdictions prohibit security for another (even related) company's obligations; incentives/disincentives for foreign lenders; exchange controls.
+> - Conditions precedent include the borrower's powers, signatory authorisation, accounts, security documents and legal opinions.
+> - Transfers: usually allowed if the borrower will not pay more (e.g. different withholding tax), or with borrower consent not unreasonably withheld.
+> - No deductions: borrower pays without deduction even if otherwise entitled; effective only as far as the governing law allows.
+> - Jurisdiction: choose a jurisdiction for court proceedings wherever possible; arbitration may be more suitable in some jurisdictions.
+> - Registration: facility agreements usually need none; security usually must be registered, sometimes as a condition of validity.
+> - Customary legal reps: status, powers, authorisation, validity and admissibility in evidence, governing law and enforcement, deduction of tax, no filing or stamp taxes, pari passu ranking.
 
-*Source note: RL-XB p1–3, p6, p8–9; BF1 s17, s21; Cyril-BF §1.3.4 (governing law, jurisdiction, arbitration boilerplate); RL-DCM p23 (Singapore withholding tax, ITA s 12(6); rates as at the note's date, with the 24% rise for individuals "proposed" from YA 2024). False positive in the 18 Nov audit: the Cross-border note has no section on tax gross-up, state or sovereign immunity, currency indemnity, or enforcement of foreign judgments, and no other course source covers them, so they are not stated here. A process agent and an English-law immunity waiver appear only in the bond reading (RL-BondDocs; see [0-35](#ccp-1-0-35)).*
+*Source note: RL-XB p1–3, p6, p8–9; BF1 s17, s21; Cyril-BF §1.3.4 (governing law, jurisdiction, arbitration boilerplate); RL-DCM p23 (Singapore withholding tax, ITA s 12(6); rates as at the note's date, with the 24% rise for individuals "proposed" from YA 2024). False positive in the 18 Nov audit: the Cross-border note has no section on tax gross-up, state or sovereign immunity, currency indemnity, or enforcement of foreign judgments, and no other course source covers them, so they are not stated here. A process agent and an English-law immunity waiver appear only in the bond reading (RL-BondDocs; see [0-35](#ccp-1-0-35)); also RL-XB p2, RL-XB p8, RL-XB p9.*
 
 ## 0.IV Taking security
 
@@ -543,7 +543,7 @@ The customary legal representations include "governing law and enforcement", "de
 
 **End point:** The Code 2018 defines corporate governance as "having the appropriate people, processes and structures to direct and manage the business and affairs of the company to enhance long-term shareholder value, whilst taking into account the interests of other stakeholders". The course lists eight general principles of good governance, which apply whatever the company's size.
 
-> **Principles of good corporate governance (CG1 s4)**
+> **Principles of good corporate governance**
 > - Transparency
 > - Accountability
 > - Integrity
@@ -553,7 +553,7 @@ The customary legal representations include "governing law and enforcement", "de
 > - Capability
 > - Leadership
 
-*Source note: CG1 s3 (Introduction to the Code 2018), s4; Cyril-CG §1.1–1.2.*
+*Source note: CG1 s3 (Introduction to the Code 2018), s4; Cyril-CG §1.1–1.2; also CG1 s4.*
 
 ### ccp-1-1-2 — Who is responsible: regulators, CGAC, the board and its dual role
 *Keywords: corporate governance ecosystem, ACRA, MAS, SGX RegCo, Corporate Governance Advisory Committee, CGAC, board of directors, s 157A Companies Act, managed by or under the direction of the directors, dual role, conformance, performance, Cadbury Report*
@@ -801,7 +801,7 @@ The customary legal representations include "governing law and enforcement", "de
 
 **End point:** For a company, an interested person is a director, CEO or controlling shareholder of the issuer, or an associate of any of them (Rule 904(4)(a)). A controlling shareholder holds directly or indirectly 15% or more of the voting shares, or in fact exercises control. An associate of an individual covers his immediate family (spouse, child, adopted child, step-child, sibling, parent), the trustees of a trust of which he or his immediate family is a beneficiary, and any company in which he and his immediate family together have an interest of 30% or more. So the CEO's adopted child and a director's brother are interested persons, and so is a company in which a director holds 5% and her husband 30% (35% together) (SQ p15 Q5: options A–C all false).
 
-> **Definitions (CG3 s4)**
+> **Definitions**
 > - "Associate" of a director, CEO or controlling shareholder (individual): (i) his immediate family, i.e. spouse, child, adopted child, step-child, sibling and parent; (ii) trustees of any trust of which he or his immediate family is a beneficiary; (iii) any company in which he and his immediate family together have an interest of 30% or more.
 > - "Controlling shareholder": a person who (a) holds directly or indirectly 15% or more of the voting shares in the issuer; or (b) in fact exercises control over the issuer.
 
@@ -925,20 +925,20 @@ The customary legal representations include "governing law and enforcement", "de
 
 **End point:** The Code (4th ed., issued with the Practice Guidance in August 2018 by MAS) is the foundation of Singapore's governance principles but is not law; Rule 710 applies it on a "comply or explain" basis. An issuer must describe its governance practices in its annual report with specific reference to the Principles and Provisions, and must comply with the Principles. Where its practice varies from a Provision, it must explicitly state which Provision, explain the reason, and explain how its practice is consistent with the intent of the relevant Principle. So a company without a lead independent director may keep its arrangement if it gives a meaningful explanation of the departure (SQ p16 Q9, key B). The Practice Guidance complements the Code but is voluntary; its content is overseen by the CGAC. Benefits of comply-or-explain: avoids burdensome mandatory rules and one-size-fits-all solutions, sets aspirational standards, allows innovation, and lets companies internalise good governance.
 
-> **Hierarchy (CG3 s18)**
+> **Hierarchy**
 > - Listing Rules: mandatory rules every listed company must follow — mandatory.
 > - Code 2018, 13 Principles: overarching, non-disputable statements of good governance — mandatory (comply and explain).
 > - Code 2018 Provisions: actionable steps supporting the Principles — comply or explain.
 > - Practice Guidance: non-binding guidance and best practice — voluntary.
 
-*Source note: CG3 s15–19; LM r 710; CODE paras 7–8 (Introduction); SQ p16 Q9 and p114 (key B). The slide says "52 Provisions"; not counted here.*
+*Source note: CG3 s15–19; LM r 710; CODE paras 7–8 (Introduction); SQ p16 Q9 and p114 (key B). The slide says "52 Provisions"; not counted here; also CG3 s18.*
 
 ### ccp-1-1-35 — Structure of the Code: the 13 Principles
 *Keywords: Code structure, board matters, remuneration matters, accountability and audit, shareholder rights and engagement, managing stakeholder relationships, Principle 1 to 13*
 
 **End point:** The Code has five sections and 13 Principles.
 
-> **The 13 Principles (CG4 s3)**
+> **The 13 Principles (Code of Corporate Governance 2018)**
 > - Board matters: 1 The Board's conduct of affairs; 2 Board composition and guidance; 3 Chairman and CEO; 4 Board membership; 5 Board performance.
 > - Remuneration matters: 6 Procedures for developing remuneration policies; 7 Level and mix of remuneration; 8 Disclosure on remuneration.
 > - Accountability and audit: 9 Risk management and internal controls; 10 Audit Committee.
@@ -1030,7 +1030,7 @@ The customary legal representations include "governing law and enforcement", "de
 
 **End point:** The board must have at least two non-executive independent directors, and IDs must make up at least one-third of the board; a vacancy should be filled within two months and in any case within three (Rule 210(5)(c), mandatory). Under the Code: non-executive directors make up a majority of the board (Provision 2.3); IDs make up a majority where the Chairman is not independent (Provision 2.2); the Chairman and CEO are separate persons (Provision 3.1); and the board has a lead independent director where the Chairman is conflicted, especially when not independent (Provision 3.3).
 
-> **Board composition table (CG4 s6)**
+> **Board composition table**
 > - Non-executive directors: majority — Provision 2.3.
 > - Independent directors, regular board: at least 2, and one-third of the board — Rule 210(5)(c).
 > - Independent directors if the Chairman is not independent: majority of the board — Provision 2.2.
@@ -1319,7 +1319,7 @@ The customary legal representations include "governing law and enforcement", "de
 
 **End point:** A company is deemed unable to pay its debts if a creditor owed more than S$15,000 (previously S$10,000 under the Companies Act) has served a demand by leaving it at the registered office, and the company has for 3 weeks afterwards neglected to pay the sum or to secure or compound for it to the creditor's reasonable satisfaction (s 125(2)(a)). The demand should state that the company may secure or compound the debt; otherwise it risks challenge as irregular (*BNP Paribas v Jurong Shipyard* [2009] 2 SLR(R) 949). The period is 3 weeks (SQ p19 Q3, key A). A S$2,000 debt cannot found the presumption, however long the company has failed to pay (SQ p21 Q7, key D).
 
-> **s 125(2)(a) IRDA (as summarised in INS1, INS-CS1)**
+> **s 125(2)(a) IRDA**
 > - A creditor to whom the company is indebted in a sum exceeding S$15,000 then due;
 > - has served on the company, by leaving at its registered office, a written demand requiring payment;
 > - and the company has for 3 weeks thereafter neglected to pay the sum, or to secure or compound for it to the reasonable satisfaction of the creditor.
@@ -2100,11 +2100,11 @@ On the facts, a director and his company that granted a legal mortgage securing 
 > - mortgages;
 > - statutory liens (other in rem claims).
 
-*Source note: ADM-LP p1 (objective: priorities of competing in rem claims); ADM2 s10 ("Common Maritime Claims & Priorities", listing maritime lien, mortgage, possessory lien, statutory liens) and s23 (sample question: mortgagee v arresting bunker supplier; no answer given); ADM-Guide paras 74–76 and the standard sale order para 15; Cel-ADM (lecture 1: liens matter for priority). The full ranking (incl. possessory lien after maritime liens and before mortgages) is the generally stated order; the course slides list the categories without ranking them expressly.*
+*Source note: ADM-LP p1 (objective: priorities of competing in rem claims); ADM2 s10 ("Common Maritime Claims & Priorities", listing maritime lien, mortgage, possessory lien, statutory liens) and s23 (sample question: mortgagee v arresting bunker supplier; no answer given); ADM-Guide paras 74–76 and the standard sale order para 15; Cel-ADM (lecture 1: liens matter for priority). The full ranking (incl. possessory lien after maritime liens and before mortgages) is the generally stated order; the course slides list the categories without ranking them expressly; also ADM2 s17, s19.*
 
 ## 3.III Invoking the jurisdiction in rem (s 4 HCAJA)
 
-- **Which s 4 route? Mortgage / ownership claim (s 4(2)); maritime lien (s 4(3)); everything else (s 4(4))** (ADM2 s17, s19) → [3-7](#ccp-1-3-7), [3-8](#ccp-1-3-8), [3-9](#ccp-1-3-9)
+- **Which s 4 route? Mortgage / ownership claim (s 4(2)); maritime lien (s 4(3)); everything else (s 4(4))** → [3-7](#ccp-1-3-7), [3-8](#ccp-1-3-8), [3-9](#ccp-1-3-9)
 - **Repair yard / supplier: owner liable and still owner when action brought** → s 4(4)(a)–(c) (SQ p47 Q10, key C) → [3-9](#ccp-1-3-9)
 - **Time charterer v demise charterer: demise charterer liable and still demise charterer** → s 4(4)(c) (SQ p46 Q7, key D) → [3-9](#ccp-1-3-9)
 - **Arrest another ship of the person liable — sister ship** (SQ p45 Q5, key D) → [3-10](#ccp-1-3-10)
@@ -2212,11 +2212,11 @@ On the facts, a director and his company that granted a legal mortgage securing 
 
 **End point:** The originating claim in rem and the warrant of arrest are served on the ship, generally by fixing them to the windows in front of the wheelhouse (O 33 r 10); the Sheriff then notifies the MPA and the arrest is reported. An arrest effected outside Singapore's port limits (though within territorial waters) without authority was set aside, with damages, in *The Trade Resolve* [1999] 4 SLR(R) 424. The arresting party must keep the Sheriff in funds for the ship's preservation during the arrest.
 
-*Source note: ADM-Guide paras 24–26, 75; Cel-ADM (lecture 2: The Trade Resolve); Cyril-ADM §5.*
+*Source note: ADM-Guide paras 24–26, 75; Cel-ADM (lecture 2: The Trade Resolve); Cyril-ADM §5; also ADM2 s20.*
 
 ## 3.VI Security and release
 
-- **How much security can the arresting party demand?** Reasonably arguable best case + interest (up to 3 years) + costs; capped by ship's value (ADM2 s20) → [3-18](#ccp-1-3-18)
+- **How much security can the arresting party demand?** Reasonably arguable best case + interest (up to 3 years) + costs; capped by ship's value → [3-18](#ccp-1-3-18)
 - **Owner offers a P&I Club letter of undertaking / bank guarantee / payment into court — must the claimant accept? Club in financial difficulty; wording answering to English judgment** → [3-19](#ccp-1-3-19)
 - **Dispute about amount or wording; owner provides security under protest** → [3-20](#ccp-1-3-20)
 - **Getting the ship released quickly: demand security from the party liable, or put up security and reserve rights; instrument of release; caveat against release; judicial sale** (SQ p44 Q4, key A) → [3-21](#ccp-1-3-21)
@@ -2247,12 +2247,12 @@ On the facts, a director and his company that granted a legal mortgage securing 
 
 **End point:** Once security is provided (or the claim is settled), a party applies for an instrument of release (O 33 r 13), undertaking to pay the Sheriff's fees and expenses; it must search for caveats against release and, if one exists, give the caveator at least 24 hours' written notice to withdraw it or arrest in its own action. If no security is posted and there is no settlement, the arrest continues, and the Court may order the ship's appraisement and judicial sale. A new owner whose ship is arrested for the old owner's crew wages (a valid maritime lien claim) should not apply to set aside the arrest for want of jurisdiction; to release the ship quickly it should demand that the old owner provide security (claim, 3 years' interest, costs) while reserving its rights, and if the old owner refuses, put up the security itself under reservation (SQ p44 Q4, key A: option A is the advice NOT to give).
 
-*Source note: ADM2 s13; ADM-Guide paras 40–43, 71–72; SQ p44 Q4 and p116 (key A).*
+*Source note: ADM2 s13; ADM-Guide paras 40–43, 71–72; SQ p44 Q4 and p116 (key A); also ADM2 s21, ADM2 s22.*
 
 ## 3.VII Challenging the arrest; wrongful arrest
 
-- **Can the owner set aside the arrest? No jurisdiction (wrong relevant person, demise charterer at the wrong time); non-disclosure; claim unsustainable; arrest to enforce a settlement; outside port limits** (ADM2 s21) → [3-22](#ccp-1-3-22)
-- **Can the owner get damages for wrongful arrest? Only for bad faith or gross negligence (malice)** (ADM2 s22) → [3-23](#ccp-1-3-23)
+- **Can the owner set aside the arrest? No jurisdiction (wrong relevant person, demise charterer at the wrong time); non-disclosure; claim unsustainable; arrest to enforce a settlement; outside port limits** → [3-22](#ccp-1-3-22)
+- **Can the owner get damages for wrongful arrest? Only for bad faith or gross negligence (malice)** → [3-23](#ccp-1-3-23)
 
 ### ccp-1-3-22 — Grounds to set aside the arrest or strike out the action
 *Keywords: set aside warrant of arrest, lack of admiralty jurisdiction, ss 3 and 4 HCAJA, Bunga Melati 5, not party liable in personam, The Eurohope security for foreign court action, non-disclosure, Eagle Prestige, striking out, legally or factually unsustainable, The STX Mumbai, anticipatory breach, The Dilmun Fulmar enforce settlement, The Trade Resolve outside port limits, after release, Ruben Tankers*

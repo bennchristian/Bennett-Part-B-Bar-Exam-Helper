@@ -100,7 +100,7 @@ not yet confirmed against the current statute or an authoritative source.
 
 **End point:** Before gifting immovable property, check the beneficiary. A foreign person cannot take restricted residential (landed) property under the RPA without approval of the Land Dealings Approval Unit (s 25(5) RPA). Otherwise the executors sell and give the proceeds instead of the property in specie (s 3(4) RPA). An HDB flat needs HDB's consent (s 59 HDA). A beneficiary of mortgaged land takes it subject to the mortgage debt. The debt is not paid from the personal estate unless the will says so expressly; a general direction to pay debts is not enough (s 26 CLA).
 
-> **Course and Cyril details**
+> **Rule in full**
 > - RPA s 3(3)–(4): no residential property passes to a foreign beneficiary; the PRs must sell to a citizen or approved purchaser within 5 years of death and pay him the proceeds (see [1-31](#pcp-m-1-31)).
 > - HDA s 59: a transmission or transfer of the flat by the PRs needs HDB's written consent (s 59(1)). HDB may have the flat vested in itself if (a) no grant is taken out within 12 months of death, (b) the PRs do not apply for consent within 6 months of the grant, or (c) the sale or transfer is not completed within 12 months of consent (s 59(3)); it may also do so if it refuses consent (s 59(2)).
 > - CLA s 26: (1) the devisee cannot have the mortgage debt paid out of other property unless the testator showed a contrary intention; (2) the land is primarily liable for its mortgage; (3) a general direction to pay debts out of personal estate does not shift it, unless the will refers expressly or by necessary implication to mortgage debts.
@@ -172,8 +172,8 @@ Undue influence needs coercion that overpowers free will, which is a high bar (*
 
 > **Course practice points**
 > - Ask whether this is a first will; if not, check the testator knows he is revoking the earlier one (Chee Mu Lin Muriel [60]).
-> - See the testator alone if a beneficiary attends; probe reasons for leaving a child out (PR-6c sample note).
-> - Course links the test to MCA ss 4–5 (PR-6a p4).
+> - See the testator alone if a beneficiary attends; probe reasons for leaving a child out.
+> - The test is linked to MCA ss 4–5.
 
 > **WWI v WWJ [2024] SGFC 22 (affirmed [2024] SGHCF 28)**
 > - The mother, nearly 90, scored 14/28 on a Mini-Mental State Examination; the doctor recommended a full assessment. Instead, a son took her to sign an LPA and a new (2nd) will leaving him everything, witnessed by two estate planners who asked cursory questions. The other son then had her make a 3rd will in his favour.
@@ -181,7 +181,7 @@ Undue influence needs coercion that overpowers free will, which is a high bar (*
 > - A rational-looking will does not help if capacity is lacking: its terms may come from the beneficiary, not the testator.
 > - Practice point: where capacity is in doubt, get a full medical assessment before the will is signed.
 
-*Source note: PR1 s4; PR-6a p4, p26–27 (para 15.1, Chee Mu Lin Muriel [62]); PR-6c p1–7; PR-SYL p2 item 4 (Chee Mu Lin Muriel [2010] 4 SLR 373 at [37]–[62]; ULV v ULW [2019] 3 SLR 1270; WWI v WWJ [2024] SGFC 22; XBO v XBP [2024] SGHCF 36); Cyril-PR §1.2 (limbs, presumptions, burden, XBO). WWI v WWJ: the District Court decision of DJ Chiang (15 Jan 2024) was affirmed in [2024] SGHCF 28 (DCA 10/2024), whose account of the facts and findings at [5]–[22] the box follows (eLitigation, read 18 Nov 2026). The limbs follow Cyril; the Course Materials cite the cases without setting out the limbs.*
+*Source note: PR1 s4; PR-6a p4, p26–27 (para 15.1, Chee Mu Lin Muriel [62]); PR-6c p1–7; PR-SYL p2 item 4 (Chee Mu Lin Muriel [2010] 4 SLR 373 at [37]–[62]; ULV v ULW [2019] 3 SLR 1270; WWI v WWJ [2024] SGFC 22; XBO v XBP [2024] SGHCF 36); Cyril-PR §1.2 (limbs, presumptions, burden, XBO). WWI v WWJ: the District Court decision of DJ Chiang (15 Jan 2024) was affirmed in [2024] SGHCF 28 (DCA 10/2024), whose account of the facts and findings at [5]–[22] the box follows (eLitigation, read 18 Nov 2026). The limbs follow Cyril; the Course Materials cite the cases without setting out the limbs; also PR-6c sample note.*
 
 ### pcp-m-0-12 — Formal validity of wills made abroad (s 5 WA)
 *Keywords: s 5 Wills Act, formal validity, internal law, place of execution, domicile, habitual residence, nationality, vessel, aircraft, immovable property lex situs, revocation, power of appointment, affidavit of foreign law, foreign will*
@@ -244,14 +244,14 @@ If the will was executed outside Singapore, the Court may require an affidavit o
 
 Missing notes may lead the court to doubt the solicitor and draw adverse inferences (*Low Ah Cheow* [38]; *Mahidon Nichiar* [105]). A solicitor whose will fails for defective execution is liable in negligence to the disappointed beneficiaries (*Cheo Yeoh & Associates LLC v AEL*).
 
-> **Attendance note contents (PR1 s29; PR-6c p2–3)**
+> **Attendance note contents**
 > - how long known and who introduced the testator; date and mode of instructions;
 > - medical history; any confusion or memory loss (call a doctor if in doubt);
 > - discussion of earlier wills and reasons for departures;
 > - how the will was explained; language and the interpreter's competence; whether the other witness understood;
 > - who else was present; where, when and how executed.
 
-*Source note: PR1 s26–29; PR-6a p1–2, p13 (Low Ah Cheow [73], Chee Mu Lin Muriel [60]), p24 (taking wills away to execute is perilous), p32 (para 15.6 Cheo Yeoh [2015] 4 SLR 325); PR-6c p1–2; PR-SYL p2 item 3(d).*
+*Source note: PR1 s26–29; PR-6a p1–2, p13 (Low Ah Cheow [73], Chee Mu Lin Muriel [60]), p24 (taking wills away to execute is perilous), p32 (para 15.6 Cheo Yeoh [2015] 4 SLR 325); PR-6c p1–2; PR-SYL p2 item 3(d); also PR1 s29, PR-6c p2–3.*
 
 ### pcp-m-0-16 — Evidence of due execution: affidavits required by the Registrar
 *Keywords: affidavit of due execution, P 6 r 6, P 6 r 7, P 6 r 8, P 6 r 9, P 6 r 10, Family Justice (Probate and Other Matters) Rules 2024, FJC PD para 210, attestation clause missing, blind testator, illiterate testator, signed by another, alterations, attempted revocation, undated will, different pens*
@@ -364,7 +364,7 @@ To send the share elsewhere, or to the dead child's issue, say so expressly.
 > **Exam pattern (PR-PP1 Q1(c), alternative clause 5: residue to named children, Mark predeceased leaving widow and son Martin)**
 > - **Kim Seng left a will:** s 26 saves Mark's share into **Mark's estate**, not to Martin. It then passes under Mark's will or, if none, on Mark's intestacy: widow 50%, Martin 50% (ISA s 7 r 2).
 > - **Kim Seng died intestate instead:** ISA r 3 sends Mark's share **straight to Martin**; Mark's widow takes nothing (proviso 1 to r 3).
-> - Faculty confirmed both points and corrected CS1 slide 14, which had said "to Martin" (PR-FAQ).
+> - The faculty confirmed both points; an earlier course slide that said "to Martin" was wrong.
 
 *Source note: PR1 s21–22, s32; PR-6a p28–30 (para 15.3, s 26 quoted, Re Loke Soh Lui [1997] 3 SLR(R) 956 at [20]–[28], [37]); Cyril-PR §1.6.3; PR-FAQ = faculty written response on SILE Campus (Probate Practice Papers topic), quoted by Bennett 3 Dec 2026 (no copy in `Bar Exam/`). Conflict: Cyril says under s 26 the gift "goes to the descendants"; the Course Materials (Re Loke Soh Lui) say it goes to the deceased child's estate, which is followed. WA current per SSO listing.*
 
@@ -385,7 +385,7 @@ To send the share elsewhere, or to the dead child's issue, say so expressly.
 
 **End point:** A specific gift is adeemed (fails) if at death its subject matter no longer belongs to the testator: sold, destroyed, given away, acquired by Government, or changed in character so it no longer fits the description. The beneficiary gets neither the property nor its proceeds unless the will expressly gives the proceeds (*Low Gim Har* [57]–[59]). General and demonstrative gifts do not adeem. Whether ademption has occurred is a question of construction.
 
-> **Ademption occurs when (Low Gim Har, per Cyril)**
+> **Ademption occurs when (Low Gim Har)**
 > - the subject matter is disposed of or destroyed before the will takes effect;
 > - it ceases to conform to the description by which it is given (e.g. shares replaced after a takeover);
 > - its nature has changed (e.g. shares under an enforceable but uncompleted sale are treated as money).
@@ -824,14 +824,14 @@ So advise a testator who leaves out a dependant to record dated reasons. An orde
 - **No valid will** → letters of administration (s 18), distributed under the ISA.
 - **Commonwealth or Hong Kong grant** → resealing (ss 47–49).
 
-> **Other grants (PR5 s6)**
+> **Other grants**
 > - s 19: to an attorney of a person entitled who is absent from Singapore;
 > - s 20: pending a probate action (no power to distribute);
 > - s 21: during infancy; s 22: for a person lacking mental capacity;
 > - s 23: limited to trust property; s 24: limited to collecting and preserving property;
 > - s 25(2): for estates not fully administered (de bonis non).
 
-*Source note: PR5 s3–7; Cyril-PR §4.3.1.*
+*Source note: PR5 s3–7; Cyril-PR §4.3.1; also PR5 s6.*
 
 ### pcp-m-0-58 — Which court hears the application
 *Keywords: Family Division of the High Court, Family Courts, Family Justice Courts, estate value exceeds S$5 million, Family Justice (Family Proceedings before Family Division of High Court) Order 2014, s 2(a), assets held as trustee excluded, debts not deducted*
@@ -1271,7 +1271,7 @@ SQ p75 Q10 (Louise in a coma; daughter Pansy deputy): collecting rent (II) and m
 
 **End point:**
 - **Individuals:** must be 21, sui juris and not bankrupt.
-- **Companies:** a company registered under the Companies Act generally has capacity to own land. The old s 23(2) Companies Act licence requirement for non-profit companies has been deleted, so they now have full capacity (CS1 s31). Check the RPA definitions ("foreign person", "Singapore company", "approved purchaser") for residential property.
+- **Companies:** a company registered under the Companies Act generally has capacity to own land. The old s 23(2) Companies Act licence requirement for non-profit companies has been deleted, so they now have full capacity. Check the RPA definitions ("foreign person", "Singapore company", "approved purchaser") for residential property.
 - **Societies:** cannot hold land in the society's name, only through their trustees.
 
 *Source note: RE1 s4; RE-CS1 s31 (s 23(2) CA deleted); Cyril-RE (Slide 1 table).*
@@ -1938,7 +1938,7 @@ The vendor receives $48,258.06 from the purchaser and $27,500 from the CVY accou
 ### pcp-m-1-46 — How the money flows on completion
 *Keywords: mode of payment, cashier's orders, purchaser's CPF $200,000 to CPF Board, bank loan $400,000 to CPF Board, $250,000 to vendor's bank, cash difference to purchaser's solicitors' CVY account, Payout Form BC, ePI, STARS eLodgment, countersign, Letter of Authority, SAL Conveyancing Money Service*
 
-**End point:** Each funding source is paid in the vendor's prescribed mode. In the RE6 example:
+**End point:** Each funding source is paid in the vendor's prescribed mode. For example:
 - the purchaser's $200,000 CPF → cashier's order to CPF Board (towards the vendor's CPF refund);
 - the bank loan of $650,000 → $400,000 to CPF Board and $250,000 to the vendor's bank;
 - the purchaser's cash $98,258.06 into his solicitors' CVY account → $50,000 to the vendor's bank and $48,258.06 to the vendor.

@@ -1435,17 +1435,17 @@ An administrator is whoever develops, maintains or manages the location, control
 **End point:** Behaviour is regulated by four constraints: law, social norms, markets and architecture, which in cyberspace is code. Law acts directly, or indirectly by changing the other three. Code and law constrain in different ways. Law tells people how to behave and threatens punishment if they deviate. Code sets the conditions of access in advance, making some behaviour possible and other behaviour impossible, and it is plastic: chosen by those who write it.
 
 > **Code versus law (Lessig, "What Cyberlaw Might Teach")**
-> - **Law acting directly** tells individuals how they ought to behave and threatens punishment if they deviate (an ex post sanction) [LT-1 p23; LT-2 p7].
-> - **Law acting indirectly** changes one of the other constraints: norms, markets or architecture [LT-1 p23; LT-2 p8].
-> - **Code** is the software, architecture or protocols of cyberspace [LT-1 p24]:
+> - **Law acting directly** tells individuals how they ought to behave and threatens punishment if they deviate (an ex post sanction).
+> - **Law acting indirectly** changes one of the other constraints: norms, markets or architecture.
+> - **Code** is the software, architecture or protocols of cyberspace:
 >   - it is experienced as conditions of access;
 >   - it makes some behaviour possible and other behaviour impossible;
 >   - it is chosen by code writers, so it too regulates.
-> - **Code is plastic,** so it can regulate more, and more subtly, and can substitute for law or norms [LT-1 p24].
-> - The same constraint can be reached by different means at different cost; changing code may be cheaper than changing law (the car radio) [LT-2 p7].
-> - **"Code is law."** Because code regulates, law must regulate code if public values, especially constitutional values, are to be preserved [LT-1 p25].
+> - **Code is plastic,** so it can regulate more, and more subtly, and can substitute for law or norms.
+> - The same constraint can be reached by different means at different cost; changing code may be cheaper than changing law (the car radio).
+> - **"Code is law."** Because code regulates, law must regulate code if public values, especially constitutional values, are to be preserved.
 
-*Source note: LT-1 p23-25; LT-2 p6-8; Drill 2 LT1*
+*Source note: LT-1 p23-25; LT-2 p6-8; Drill 2 LT1; also LT-2 p7, LT-2 p8, LT-1 p24, LT-1 p25.*
 
 ### clk-m-1-4 — Lessig — why cyberspace is special
 *Keywords: Lessig, What Cyberlaw Might Teach, specialised study, constitutional values*
@@ -1494,7 +1494,7 @@ An administrator is whoever develops, maintains or manages the location, control
 
 **End point:** The four modalities are market, architecture (including code), law and norms. Regulations do count as law: the slide lists "(formal) regulations" under law, beside liability rules and other legal rules. So "regulations" is not a fifth modality, and it is the right answer to "which is NOT one of the four modalities?" ("codes" is architecture). In Lessig's general sense, "regulation" is what all four constraints do. The same constraint can be imposed through different modalities at different cost.
 
-> **The four modalities (LT-2 p6)**
+> **The four modalities**
 > - **Market:** supply, demand, price.
 > - **Architecture:** physical space; code.
 > - **Law:** (formal) regulations; liability rules; other legal types (property rules, inalienability rules).

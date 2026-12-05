@@ -64,7 +64,7 @@ read `<subject>.<Topic>`.
 
 **End point:** A mark devoid of any distinctive character (s 7(1)(b)) or consisting exclusively of signs that may serve in trade to designate the kind, quality, quantity, intended purpose, value, geographical origin, time of production or other characteristics of the goods or services (s 7(1)(c)) is not registered. Each ground operates independently though they may overlap, and failing any one is enough; s 7(1)(b) is a catch-all that includes descriptive marks, but the converse is not necessarily true (*Love & Co* at [44]–[45]). "LOVE" for jewellery was both devoid of distinctive character (unimaginative design, widespread use in the trade) and descriptive of the intended purpose (s 7(1)(c)). A mark is not refused under s 7(1)(b) or (c) if before the application date it has in fact acquired distinctive character through use (s 7(2)). SQ p23 Q1: II correct; III and IV wrong (key B).
 
-> **Spectrum of marks (IP1 s23)**
+> **Spectrum of marks**
 > - Fanciful (no meaning in common language): Kodak for anything — registrable.
 > - Arbitrary: Apple for computers — registrable.
 > - Suggestive: Jaguar for cars — registrable.
@@ -83,7 +83,7 @@ read `<subject>.<Topic>`.
 > - High: invented words; words with little bearing on the product — understood as trade marks even before use.
 > - Low: partly descriptive, laudatory or mood words — may acquire distinctiveness through advertising and use.
 
-*Source note: IP1 s16–23; TMA s 7(1)(b)–(c), (2); Cyril-IP §1.2.4; SQ p23 Q1 (key B, p115).*
+*Source note: IP1 s16–23; TMA s 7(1)(b)–(c), (2); Cyril-IP §1.2.4; SQ p23 Q1 (key B, p115); also IP1 s23.*
 
 ### ccp-2-0-54 — Why trade marks; trade marks v patents v copyright
 *Keywords: rationale of trade marks, why trade marks, guarantee of origin, guarantee of quality, short cut for consumers, search costs, just desserts, investment in goodwill, attractive power, dilution non-examinable, comparison of IP rights, registration needed, automatic protection, term of protection, 10 years renewable, 20 years from filing, life plus 70 years, distinguish trade marks patents copyright*
@@ -376,7 +376,7 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 
 **End point:** The filing date (s 26 PA) matters because novelty and inventive step are judged at the priority date, usually the filing date (s 17(1) with ss 14–15). The application is published as soon as possible after 18 months from the filing or priority date (s 27 with Patents Rule 29(1)); the applicant may ask for early publication (s 27(2)), e.g. to expedite grant. Effects of publication: (a) the information loses protection as confidential information (*QB Net v Earnson* [2007] 1 SLR(R) 1 at [87]); (b) the application becomes prior art worldwide; (c) once the patent is granted, the applicant can recover damages for infringement dating back to publication (s 76).
 
-> **Application and grant process (IP4 s11; flowchart; 2 to 4 years on average)**
+> **Application and grant process (2 to 4 years on average)**
 > - 1. Applicant files the application. 2. Registrar does a Preliminary Examination.
 > - 3. Applicant requests Search and/or Examination (or Supplementary Examination).
 > - 4. Unresolved objections → Notice of Intention to Refuse. 5. Applicant may request an Examination Review within 2 months.
@@ -468,11 +468,11 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 
 **End point:** Revoke a patent when it is cited against your own application, when you are sued (defence and counterclaim), or when it blocks your freedom to operate. The court or Registrar may revoke on (only) the grounds in s 80(1) PA, including: (a) the invention is not patentable (e.g. not new, not inventive); (b) the patent was granted to a person not entitled to it; (c) insufficiency; (d) added matter. Process at IPOS (s 82(1)(d), Rule 80): application → counter-statement (amendment of the specification may be filed with it) → applicant's evidence → proprietor's evidence → evidence in reply. The patent may be revoked unconditionally (s 80(5)(a)), or, where a ground invalidates it only to a limited extent, the patentee may amend under s 83 to avoid revocation (s 80(5)(b)). Revocation takes effect from the date of grant (s 80(7)). Re-examination (s 38A) is non-examinable.
 
-> **Revocation v re-examination (IP4 s40)**
+> **Revocation v re-examination**
 > - Revocation (s 80; rr 80–84): High Court or Registrar; inter partes; both sides file evidence; longer, more expensive.
 > - (non-core) Re-examination (s 38A; r 52A, non-examinable): Registrar only; ex parte; applicant has no role after filing; shorter, cheaper.
 
-*Source note: IP4 s39–44; IP2 s15–16; PA s 80(1), (5), (7); Cyril-IP §2.6.*
+*Source note: IP4 s39–44; IP2 s15–16; PA s 80(1), (5), (7); Cyril-IP §2.6; also IP4 s40.*
 
 ## 0.IX Copyright: subject matter, protection criteria and ownership
 
@@ -541,7 +541,7 @@ Copyright passes as personal property by assignment, will or operation of law (s
 
 **End point:** Copyright is a negative right: the exclusive right to do, and authorise others to do, the acts in the Act (s 108(1)(a) CA), not a positive right to do them. Rights are set by type of work: authorial works ss 112–113, sound recordings s 121, films s 124 (others non-examinable).
 
-> **The main exclusive rights (IP6 s5–11)**
+> **The main exclusive rights**
 > - Reproduction (ss 41–50): common to all works; any material form (hard/soft copy, 2D↔3D); a copy of a substantial part counts; includes temporary or incidental copies.
 > - Publication (ss 53, 55, 56, 58, 60): supplying copies of an unpublished work to the public; happens once. Publication also matters for connecting factors and duration.
 > - Communication to the public (s 61): electronic transmission, wired or wireless, e.g. streaming; not causing images or sounds to be seen or heard (s 70; s 124(b)–(c)).
@@ -550,7 +550,7 @@ Copyright passes as personal property by assignment, will or operation of law (s
 
 **Copies and publication:** a copy of a sound recording is a record embodying it (or a substantial part) derived from the original record (s 44); a copy of a film is any article in which its images or sounds are embodied (s 45). A work is published only when copies are supplied to the public (s 53); merely colourable publication is ignored; a publication is still the first if all earlier publications were within 30 days of it; unauthorised acts are ignored in deciding whether and when a work was published (s 58); s 60 lists acts (e.g. by libraries and archives) that are not publication.
 
-*Source note: IP6 s2–11; CA ss 108, 112–113, 121, 124; Cyril-IP §3.3; CA ss 44–45, 53, 58, 60.*
+*Source note: IP6 s2–11; CA ss 108, 112–113, 121, 124; Cyril-IP §3.3; CA ss 44–45, 53, 58, 60; also IP6 s5–11.*
 
 ### ccp-2-0-41 — Duration of copyright
 *Keywords: duration, s 114, life of author plus 70 years, end of calendar year of death, published authorial work, author not identified, sound recording s 122, film s 125, 70 years after first publication, calendar year, posthumous works, Government works duration, photographs, 31 Dec 2022 cut-off, s 115*
@@ -737,7 +737,7 @@ Sound recording owners have a right to equitable remuneration for public perform
 
 **End point:** In a share acquisition the buyer buys the target company's shares from its shareholders, takes the company with all its liabilities, and the business carries on undisturbed. In a business acquisition the buyer buys selected assets (and liabilities) from the target company itself. Questions that drive the choice: does the buyer want only some assets; which liabilities will it assume; what actual or contingent liabilities exist; the corporate structure; consents needed; execution risk.
 
-> **Comparison (MA1 s6)**
+> **Comparison**
 > - Selecting assets/liabilities: share — no; business — yes.
 > - Disruption / loss of goodwill: share — minimal; business — probable (each asset and contract transferred).
 > - Proceeds go to: share — the shareholder(s); business — the company.
@@ -746,7 +746,7 @@ Sound recording owners have a right to equitable remuneration for public perform
 > - Stamp duty: share — yes; business — depends on the assets.
 > - Employees: share — no change to the employment relationship; business — s 18A Employment Act 1968.
 
-*Source note: MA1 s3–6; Cyril-MA §1.2–1.3. Cyril adds that a sale of the whole or substantially the whole of the undertaking needs shareholder approval (s 160 CA, see [1-7](#ccp-2-1-7)) and that share transfer duty is 0.2%; the slides say only "Yes" (see [3-12](#ccp-2-3-12) for stamp duty).*
+*Source note: MA1 s3–6; Cyril-MA §1.2–1.3. Cyril adds that a sale of the whole or substantially the whole of the undertaking needs shareholder approval (s 160 CA, see [1-7](#ccp-2-1-7)) and that share transfer duty is 0.2%; the slides say only "Yes" (see [3-12](#ccp-2-3-12) for stamp duty); also MA1 s6.*
 
 ### ccp-2-1-3 — Confidentiality agreement
 *Keywords: confidentiality agreement, non-disclosure agreement, NDA, target's counsel standard form, use of information, term, permitted disclosures, return or destruction of confidential information, non-solicitation, no hire, auction*
@@ -871,7 +871,7 @@ Sound recording owners have a right to equitable remuneration for public perform
 
 **End point:** Scope depends on the target's profile (an IP company → IP and patents; a manufacturer → land, environment, HR), typical risk areas, deal structure (asset v share sale), the relative importance of jurisdictions, time, budget, materiality and the role of other advisers.
 
-> **Documents and issues (MA2 s22–26)**
+> **Documents and issues**
 > - Corporate secretarial records: validity and chain of title to shares; transfer restrictions (moratorium, pre-emption); minority protections; encumbrances; restrictions on granting security.
 > - Material contracts: change of control (share sale); prohibition on assignment (business sale); term and termination; onerous terms; warranties, indemnities, guarantees; governing law.
 > - Past acquisitions/disposals: deferred consideration; unexpired warranties/indemnities; restrictive covenants.
@@ -886,7 +886,7 @@ Sound recording owners have a right to equitable remuneration for public perform
 >
 > **Form:** long form (rare; describes every document) or short form "exceptions only" (common; material issues only); state exclusions (financial, tax, environmental) and assumptions.
 
-*Source note: MA2 s19–27; Cyril-MA §2.4–2.5.*
+*Source note: MA2 s19–27; Cyril-MA §2.4–2.5; also MA2 s22–26.*
 
 ### ccp-2-1-18 — Dealing with negative findings
 *Keywords: negative findings, adverse findings, adjust price, restructure transaction, business sale rather than share sale, concessions, condition for closing, condition precedent, performance related payment, earn-out, specific indemnity, reduce warranty limits, escrow, seller's credit risk, post-closing, walking away*
@@ -921,7 +921,7 @@ Sound recording owners have a right to equitable remuneration for public perform
 ### ccp-2-1-21 — Other sources of law and regulation
 *Keywords: Companies Act, s 210 scheme of arrangement, s 215 compulsory acquisition, ss 215A-215J amalgamation, ss 76 76A financial assistance, Securities and Futures Act, s 138 Securities Industry Council, s 139 SIC administer Take-over Code, s 140 offence no reasonable grounds to perform offer, s 295A REITs compulsory acquisition, insider trading Part VII, Business Trusts Act s 40A, SGX-ST Listing Manual, Rule 723 10% free float, Rule 1105 90% suspension, Rules 1307 1309 voluntary delisting*
 
-**End point:** Companies Act (Singapore target): s 210 schemes of arrangement; s 215 compulsory acquisition; ss 215A–215J amalgamations (reading list also: ss 76, 76A financial assistance). SFA: s 139 — the SIC administers and enforces the Code; s 140 — an offence to make, give notice of or announce a take-over offer without reasonable grounds for believing one can perform the obligations if it is accepted; s 295A compulsory acquisition for REITs; Part VII insider trading. Business Trusts Act s 40A compulsory acquisition for business trusts. SGX-ST Listing Manual: r 723 (10% free float); r 1105 (trading suspended when the offeror and concert parties hold 90%); rr 1307, 1309 (voluntary delisting).
+**End point:** Companies Act (Singapore target): s 210 schemes of arrangement; s 215 compulsory acquisition; ss 215A–215J amalgamations (also ss 76, 76A: financial assistance). SFA: s 139 — the SIC administers and enforces the Code; s 140 — an offence to make, give notice of or announce a take-over offer without reasonable grounds for believing one can perform the obligations if it is accepted; s 295A compulsory acquisition for REITs; Part VII insider trading. Business Trusts Act s 40A compulsory acquisition for business trusts. SGX-ST Listing Manual: r 723 (10% free float); r 1105 (trading suspended when the offeror and concert parties hold 90%); rr 1307, 1309 (voluntary delisting).
 
 See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–212) and `ccp-2-1-46` (s 161).
 
@@ -1036,12 +1036,12 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 
 **End point:**
 
-> **Approvals (MA3 s45–47)**
+> **Approvals**
 > - Shareholder approval: general offer — no (but the offer must be conditional on >50% acceptances; a voluntary offer may set a higher level); scheme — yes; amalgamation — yes; delisting — yes.
 > - Court sanction: general offer — no; scheme — yes; amalgamation — no; delisting — no.
 > - SIC clearance: required for all four.
 
-*Source note: MA3 s44–47; Cyril-MA §3.3.*
+*Source note: MA3 s44–47; Cyril-MA §3.3; also MA3 s45–47.*
 
 ### ccp-2-1-45 — Compulsory acquisition (s 215) and schemes: ss 211–212 CA (non-core)
 *Keywords: compulsory acquisition, s 215 Companies Act, squeeze-out, 90% acceptances, 4 months, notice within 2 months, dissenting shareholder, apply to court within 1 month, statement of other dissenters, s 215(3) right to be bought out, 3 months, shares held by transferee excluded, related corporations, nominees, close family s 215(9A), s 211 explanatory statement, directors' interests, s 212 reconstruction amalgamation, transfer of undertaking, dissolution without winding up*
@@ -1063,7 +1063,7 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 
 **End point:** Acquisitions by the offeror include those by persons acting in concert: individuals or companies who, under an agreement, arrangement or understanding (formal or informal), co-operate through acquiring shares to obtain or consolidate effective control. Certain persons are presumed to act in concert unless the contrary is established. An associated company is one in which 20% to 50% of the equity is owned or controlled. SQ p29 Q5: a company with a 15%-held corporation is not presumed; a company with its parent's subsidiaries and a person with a fund he manages on a discretionary basis are (key C).
 
-> **Presumed concert parties (MA3 s49–51)**
+> **Presumed concert parties**
 > - A company, its parent, subsidiaries, fellow subsidiaries, their associated companies, companies of which they are associated companies, and anyone who gave financial assistance (other than a bank in the ordinary course) to any of them to buy voting rights.
 > - A company with any of its directors (with close relatives and related trusts).
 > - A company with any of its pension funds and employee share schemes.
@@ -1081,7 +1081,7 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 
 To rebut the close-relatives presumption the SIC looks at the pattern, volume, timing and price of purchases, voting, and whether the relatives have independent means (Note 1). Under Rule 14, concert parties who are close relatives are treated like unrelated concert parties.
 
-*Source note: MA3 s48–51; Cyril-MA §3.4; SQ p29 Q5 (key C, p115); Take-over Code (24 Jan 2019 version in Nic's M&A statutes), Definitions ('acting in concert' presumptions (b), (f), (h); 'close relatives'), Note 1, Rule 14 Note 5; compared with the 16 Jun 2026 edition in force from 16 Jul 2026, `study/ccp-1/authorities/ccp-2 1 M&A/Singapore Code on Take-overs and Mergers (SIC, 16 Jun 2026 ed, in force from 16 Jul 2026).pdf`, Definitions para 5 ('close relatives'), read 3 Dec 2026. The presumptions (a)-(h) and Note 1 are unchanged; only the 'close relatives' definition changed.*
+*Source note: MA3 s48–51; Cyril-MA §3.4; SQ p29 Q5 (key C, p115); Take-over Code (24 Jan 2019 version in Nic's M&A statutes), Definitions ('acting in concert' presumptions (b), (f), (h); 'close relatives'), Note 1, Rule 14 Note 5; compared with the 16 Jun 2026 edition in force from 16 Jul 2026, `study/ccp-1/authorities/ccp-2 1 M&A/Singapore Code on Take-overs and Mergers (SIC, 16 Jun 2026 ed, in force from 16 Jul 2026).pdf`, Definitions para 5 ('close relatives'), read 3 Dec 2026. The presumptions (a)-(h) and Note 1 are unchanged; only the 'close relatives' definition changed; also MA3 s49–51.*
 
 ## 1.VIII Joint ventures: nature, forms and documents
 
@@ -1109,10 +1109,10 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 
 **End point:** A JV company has a constitution and a JV/shareholders' agreement (the principal commercial agreement, supplementing the constitution). The constitution is regulated by the Companies Act, binds all shareholders including future ones, and can be amended by shareholders with at least 75% of the votes (special resolution). The SHA is governed solely by contract law and binds only its parties, so it is amended only with their consent. SQ p28 Q2 and p32 Q9: I and II correct; III wrong — not by ordinary resolution (key B).
 
-> **Key issues in an SHA (MA4 s11)**
+> **Key issues in an SHA**
 > - Parties; purpose and scope; conditions precedent to formation; share capital and equity interests; governance (board and management); additional financing; financial matters; reporting and information; inter-party relationship issues; transfers of shares; insolvency, default and change of control; governing law; dispute resolution.
 
-*Source note: MA4 s9–11; Cyril-MA §4.3, §4.3.1; SQ p28 Q2, p32 Q9 (key B, p115).*
+*Source note: MA4 s9–11; Cyril-MA §4.3, §4.3.1; SQ p28 Q2, p32 Q9 (key B, p115); also MA4 s11.*
 
 ### ccp-2-1-36 — Should the JV company be a party to the SHA?
 *Keywords: parties to shareholders' agreement, shareholders, parent companies, JV company as party, direct undertaking, easier to enforce, directors disregard shareholders, multiple parties, consent required in dispute, fetter statutory powers, unenforceable*
@@ -1233,7 +1233,7 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 
 **End point:** A restriction by object needs no proof of actual effect. Price-fixing, market sharing, bid-rigging, output limitation and sharing particularly sensitive information (price, cost, capacity, commercial plans, individual future prices, output or production) are hard-core: presumed always to have an appreciable adverse effect on competition, whatever the parties' subjective intent. Other agreements (other information sharing, standardisation agreements, conduct in industry associations, joint purchasing/selling) are assessed for an appreciable adverse effect. Generally not appreciable where the parties' combined market share (with their groups) is below 20% for competitors or 25% for non-competitors, or the agreement is between SMEs — though exceeding the thresholds does not itself prove an effect.
 
-> **Hard-core ("by object") list (CL2 s8)**
+> **Hard-core ("by object") list**
 > - 1. Price-fixing — incl. components of price (pricing policy, promotions), maximum or minimum prices.
 > - 2. Market sharing — allocating geographical areas or categories of customers/services.
 > - 3. Bid-rigging — cover pricing, bid suppression, bid rotation, market division.
@@ -1242,7 +1242,7 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 
 **Fine print (s34G):** "agreement" includes gentlemen's agreements, written or oral, enforceable or not (para 2.10). In the safe harbours, where it is hard to tell whether the parties are competitors, the 20% threshold applies; an SME has annual turnover of not more than S$100m or not more than 200 employees (para 2.25 and fn 3). Shares include the parties' group undertakings (para 2.27). Exceeding a threshold does not by itself make the effect appreciable (para 2.26). Hard-core agreements are always appreciable, even between SMEs or below the thresholds (para 2.24).
 
-*Source note: CL2 s7–8; CL-CS1 s5 (CCS Guidelines s 34 para 3.25); Cyril-CL §2.1.2 (appreciability thresholds and SMEs from the s 34 Guidelines as summarised by Cyril); s34G paras 2.10, 2.24–2.27.*
+*Source note: CL2 s7–8; CL-CS1 s5 (CCS Guidelines s 34 para 3.25); Cyril-CL §2.1.2 (appreciability thresholds and SMEs from the s 34 Guidelines as summarised by Cyril); s34G paras 2.10, 2.24–2.27; also CL2 s8.*
 
 ### ccp-2-2-6 — Information exchange
 *Keywords: information exchange, information sharing, reduce or remove uncertainty, publicly available, non-commercially sensitive, non-strategic, sufficiently historic, sufficiently aggregated, individualised future prices, intended future output, one-way disclosure, mere receipt, presumed to act on it, clear statement rejecting, Ferry Operators to Batam, Batam Fast, Penguin, concerted practice by object, hard-core v other risk areas*
@@ -1314,21 +1314,21 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 
 **End point:** Define the relevant product market — all products buyers regard as reasonable substitutes for the focal product (demand side), and suppliers who could switch production (supply side) — using the SSNIP (hypothetical monopolist) test: the smallest group of products and area in which a hypothetical monopolist could profitably sustain a small but significant non-transitory price increase. Then define the geographic market. The CCS need not accept the parties' definition: in *SATS/SFI* it split contract food services into business-industrial, education, healthcare and uniformed segments, as hospital catering needs dieticians and specific expertise. In practice economists are engaged. SQ p34 Q4: the CCS defines geographic markets flexibly, possibly beyond Singapore (key D). SQ p37 Q9: luxury resort accommodation on the Paradise Coast for corporate customers (key A).
 
-> **Textbook detail (MCS pp 70–74)**
-> - Market definition is the first step; market shares and the SLC analysis are done inside the market found (MCS p70).
-> - The hypothetical monopolist test (HMT) is the CCS's primary conceptual approach, a "price-elevation" test. In a merger the prevailing price is taken as the competitive benchmark (MCS p72).
-> - Method: raise the focal product's price by a SSNIP. If enough buyers switch, add the next-best substitutes and repeat. Stop when the price rise becomes profitable (MCS pp 73–74).
-> - The CCS uses about 10%, but not as a hard and fast rule. A lower SSNIP may suit consumer goods that are a large share of the average consumer's basket. For cheap goods, 10% may not register at all. In surveys, 5% or a price point (sugar from S$0.85 to S$1.00) may be easier for customers to picture (MCS pp 73–74).
-> - The market need not be defined precisely if the result is the same on every plausible definition (MCS p70). Avoid a "zero-one" approach: products outside the market can still constrain, and shares may understate a merger of close competitors or overstate distant ones (MCS pp 71–72).
+> **Market definition in detail**
+> - Market definition is the first step; market shares and the SLC analysis are done inside the market found.
+> - The hypothetical monopolist test (HMT) is the CCS's primary conceptual approach, a "price-elevation" test. In a merger the prevailing price is taken as the competitive benchmark.
+> - Method: raise the focal product's price by a SSNIP. If enough buyers switch, add the next-best substitutes and repeat. Stop when the price rise becomes profitable.
+> - The CCS uses about 10%, but not as a hard and fast rule. A lower SSNIP may suit consumer goods that are a large share of the average consumer's basket. For cheap goods, 10% may not register at all. In surveys, 5% or a price point (sugar from S$0.85 to S$1.00) may be easier for customers to picture.
+> - The market need not be defined precisely if the result is the same on every plausible definition. Avoid a "zero-one" approach: products outside the market can still constrain, and shares may understate a merger of close competitors or overstate distant ones.
 
-*Source note: CL3 s7, s16–17; Cyril-CL §3.1 (Step 1); CL-LP p6 (economists); MCS pp 70–74; SQ p34 Q4, p37 Q9 (keys D, A, p115). MCS pp 82–83 records the SATS/SFI conclusion as separate product markets for healthcare and non-healthcare contract food services; this fits the slides' four segments, as healthcare is the segment split out. MCS (2011) uses the pre-2018 name "CCS" and cites the then CCS Guidelines; the slides' current statements win if they differ.*
+*Source note: CL3 s7, s16–17; Cyril-CL §3.1 (Step 1); CL-LP p6 (economists); MCS pp 70–74; SQ p34 Q4, p37 Q9 (keys D, A, p115). MCS pp 82–83 records the SATS/SFI conclusion as separate product markets for healthcare and non-healthcare contract food services; this fits the slides' four segments, as healthcare is the segment split out. MCS (2011) uses the pre-2018 name "CCS" and cites the then CCS Guidelines; the slides' current statements win if they differ; also MCS p70, MCS p72, MCS pp 73–74, MCS pp 71–72.*
 
 ### ccp-2-2-26 — Evidence of substitution; supply side; geographic market; CCS case examples
 *Keywords: evidence of substitution, customer surveys, selection bias, hostile take-over, leading questions, preference v ability to switch, sample size, diversion, scanner data, contemporaneous documents, internal documents, board minutes, product characteristics, packaged holidays, giffen goods, switching costs, switching within one year, own-price elasticity, cross-price elasticity, price trends, price correlation, critical loss analysis, price concentration, supply-side substitution, within one year, sunk investment, technical feasibility, spare capacity, buyer preference, potential entry, geographic market, travel, transport costs, national preferences, imports, small open economy, Computer Systems Holdings Singapore Computer Systems, CSH SCS, NCS Singtel, IT services, Gartner, verticals, Fresenius Asia Renal Care, haemodialysis, peritoneal dialysis, Wacker Chemie Air Products, VAE dispersions powders, Kraft Danone, biscuits, Dubai Drydocks Labroy Marine, shipbuilding ship repair, SATS SFI, Compass Sodexho, F&N King's Creameries, ice cream, national market, worldwide market*
 
 **End point:** Demand-side substitution turns on price, intended use and characteristics. Products may be in one market though they look different, or in different markets though they look alike. Products buyers would take more than a year to switch to, or switch to only at significant cost, are generally outside the market (shorter for frequent purchases). Supply-side substitution counts only if it is quick (generally under a year), effective (enough scale to affect price) and needs no substantial sunk investment. It turns on technical feasibility and economic incentives, and can be blocked by lack of spare capacity, inputs or distribution, or by buyer loyalty. Potential entry is weighed either here or later as a constraint in the SLC analysis. The geographic market is the area where competition conditions are similar enough and different from neighbouring areas, tested with the same 10% price rise. Significant imports, or the real prospect of them, point to a wider market, which matters in a small open economy like Singapore.
 
-> **Evidence (MCS pp 75–80)**
+> **Evidence**
 > - Surveys: subjective. Watch for design bias, motives to block (e.g. a hostile take-over), leading questions, asking preference rather than ability to switch, only unhappy customers replying, and small samples.
 > - Diversion data (e.g. supermarket scanner data); contemporaneous documents (minutes, internal communications, business plans); product characteristics.
 > - Own- and cross-price elasticities: little change in quantity bought means limited substitutability.
@@ -1337,28 +1337,28 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 > - Price-concentration studies: prices lower where both products are sold suggests close substitutes.
 >
 > **CCS cases (holdings only; the full decisions need not be read)**
-> - *Computer Systems Holdings/Singapore Computer Systems* (400/004/08): narrower IT markets by service type, customer vertical or project value were considered. No concern arose on any of them, so the precise product market was left open. Worldwide IT market, with signs of a narrower Singapore market for government, defence and finance work (local staff, security clearance). Cleared (MCS pp 70, 77, 84–86, 88).
-> - *Fresenius Medical Care/Asia Renal Care* (400/005/10; MCS misprints it as 400/005/40): haemodialysis and peritoneal dialysis may not be close substitutes (medical advice, patient habit). The CCS assessed both an HD-only market and an HD+PD market (MCS p71).
-> - *Wacker Chemie/Air Products Polymers* (400/001/08): VAE dispersions and VAE powders are separate product markets, as adhesive customers could not switch between them (MCS p78).
-> - *Kraft Foods/Groupe Danone* (400/006/07): whether biscuits split into sweet and savoury was left open, as the result was the same. The geographic market was broader than Singapore, contrary to the parties' claim, as most biscuits eaten in Singapore are imported (MCS pp 81, 89).
-> - *Dubai Drydocks World/Labroy Marine* (400/008/07): the parties said shipbuilding, repair and conversion form one market (same factors of production). Narrower markets raised no concern, so the precise market was left open (MCS pp 82–83).
-> - *SATS/Singapore Food Industries* (100/1303/08): separate markets for healthcare and non-healthcare contract food services. Healthcare needs dieticians and hospital experience (supply side), and risk-averse hospitals prefer providers with a track record, which is why even Compass Group and Sodexho had made no inroads (demand side) (MCS pp 82–83).
-> - *F&N Foods/King's Creameries* (400/007/10): the market for the sale and distribution of industrial ice cream is national in scope. Ice cream preferences are national and it needs cold logistics, although retailers also sell imports (MCS pp 87–88).
+> - *Computer Systems Holdings/Singapore Computer Systems* (400/004/08): narrower IT markets by service type, customer vertical or project value were considered. No concern arose on any of them, so the precise product market was left open. Worldwide IT market, with signs of a narrower Singapore market for government, defence and finance work (local staff, security clearance). Cleared.
+> - *Fresenius Medical Care/Asia Renal Care* (400/005/10): haemodialysis and peritoneal dialysis may not be close substitutes (medical advice, patient habit). The CCS assessed both an HD-only market and an HD+PD market.
+> - *Wacker Chemie/Air Products Polymers* (400/001/08): VAE dispersions and VAE powders are separate product markets, as adhesive customers could not switch between them.
+> - *Kraft Foods/Groupe Danone* (400/006/07): whether biscuits split into sweet and savoury was left open, as the result was the same. The geographic market was broader than Singapore, contrary to the parties' claim, as most biscuits eaten in Singapore are imported.
+> - *Dubai Drydocks World/Labroy Marine* (400/008/07): the parties said shipbuilding, repair and conversion form one market (same factors of production). Narrower markets raised no concern, so the precise market was left open.
+> - *SATS/Singapore Food Industries* (100/1303/08): separate markets for healthcare and non-healthcare contract food services. Healthcare needs dieticians and hospital experience (supply side), and risk-averse hospitals prefer providers with a track record, which is why even Compass Group and Sodexho had made no inroads (demand side).
+> - *F&N Foods/King's Creameries* (400/007/10): the market for the sale and distribution of industrial ice cream is national in scope. Ice cream preferences are national and it needs cold logistics, although retailers also sell imports.
 
-*Source note: MCS pp 75–89 (Shiau & Chen, Merger Control in Singapore, 1st ed 2011, ch 3.2; Core Knowledge reading per CL-LP). Of these cases the slides and Contact Session 1 cover only SATS/SFI (CL3 s16–17); the rest come from the textbook alone. Fresenius case number checked against CCCS-Reg (18 Nov 2026).*
+*Source note: MCS pp 75–89 (Shiau & Chen, Merger Control in Singapore, 1st ed 2011, ch 3.2; Core Knowledge reading per CL-LP). Of these cases the slides and Contact Session 1 cover only SATS/SFI (CL3 s16–17); the rest come from the textbook alone. Fresenius case number checked against CCCS-Reg (18 Nov 2026); also MCS pp 75–80, MCS pp 70, 77, 84–86, 88, MCS misprints it as 400/005/40, MCS p71, MCS p78, MCS pp 81, 89, MCS pp 82–83, MCS pp 87–88.*
 
 ### ccp-2-2-27 — Price discrimination, chains of substitution, temporal markets, aftermarkets, captive sales
 *Keywords: other considerations in market definition, price discrimination, captive buyers, non-captive buyers, arbitrage, locked in, flu vaccinations, roses February, certificate paper, barley beer, airlines business leisure red-eye, separate markets, chains of substitution, ripple effect, A B C D E, Johor Perak groceries, price interdependence, temporal markets, peak and off-peak, seasonal, truffles hairy crabs fa gao, inter-generational products, tablet computers, complements, secondary markets, aftermarkets, whole-life cost, printers ink cartridges, video game consoles, razors and blades, system market, multiple markets, dual markets, cars car servicing, cars tyres, cars petrol, reputation for exploitation, captive sales, merchant market, vertically integrated, excluded from market share*
 
 **End point:** Four further factors can change the market found:
-- **Price discrimination:** charging captive buyers more, for reasons unrelated to cost, needs (i) the ability to tell captive from non-captive buyers and (ii) no arbitrage between them. Buyers are captive when locked in by switching costs or technical specs, at certain times (flu jabs in flu season, roses in February), or by use (certificate-grade paper, barley for brewers). If a hypothetical monopolist can discriminate, each group may be a separate market (airline business v leisure travellers). If it cannot, the market may be wider (MCS pp 90–91).
-- **Chains of substitution:** products not directly substitutable can share a market through a chain (E constrains D, D constrains C). Wider-market arguments must be backed by evidence of price interdependence. The chain is most common in geographic markets: Singapore grocery prices constrained by Johor, which is constrained by Perak (MCS pp 91–93).
-- **Temporal markets:** a market defined by time of purchase or production: peak and off-peak services (travel packages, public transport); seasonal goods (truffles, hairy crabs, fa gao); inter-generational products, where buyers wait for the next model (tablets) (MCS p93).
-- **Complements and aftermarkets:** a **system market** (primary and secondary products together, e.g. cars and servicing) suits buyers who weigh whole-life cost, e.g. where the secondary product costs a significant share of the primary, or a reputation for exploiting it would lose new buyers (razors and blades). **Multiple markets:** one primary market but a separate secondary market per brand, where buyers are locked into a limited range (cars and tyres). **Dual markets:** one primary market and one market for all brands of the secondary product, where everything fits everything (cars and petrol). The secondary market is separate where it is rarely needed and its prices hardly affect the primary market (MCS pp 93–97).
+- **Price discrimination:** charging captive buyers more, for reasons unrelated to cost, needs (i) the ability to tell captive from non-captive buyers and (ii) no arbitrage between them. Buyers are captive when locked in by switching costs or technical specs, at certain times (flu jabs in flu season, roses in February), or by use (certificate-grade paper, barley for brewers). If a hypothetical monopolist can discriminate, each group may be a separate market (airline business v leisure travellers). If it cannot, the market may be wider.
+- **Chains of substitution:** products not directly substitutable can share a market through a chain (E constrains D, D constrains C). Wider-market arguments must be backed by evidence of price interdependence. The chain is most common in geographic markets: Singapore grocery prices constrained by Johor, which is constrained by Perak.
+- **Temporal markets:** a market defined by time of purchase or production: peak and off-peak services (travel packages, public transport); seasonal goods (truffles, hairy crabs, fa gao); inter-generational products, where buyers wait for the next model (tablets).
+- **Complements and aftermarkets:** a **system market** (primary and secondary products together, e.g. cars and servicing) suits buyers who weigh whole-life cost, e.g. where the secondary product costs a significant share of the primary, or a reputation for exploiting it would lose new buyers (razors and blades). **Multiple markets:** one primary market but a separate secondary market per brand, where buyers are locked into a limited range (cars and tyres). **Dual markets:** one primary market and one market for all brands of the secondary product, where everything fits everything (cars and petrol). The secondary market is separate where it is rarely needed and its prices hardly affect the primary market.
 
 **Captive sales:** sales to customers linked by full or partial ownership are generally left out of market-share figures; only merchant-market sales to independent third parties count, as a firm keeps supplying its subsidiary even when a better price is offered elsewhere. That traditional view may not hold, e.g. a firm now making only captive sales may enter the merchant market easily.
 
-*Source note: MCS pp 90–97. The extract ends mid-way through the captive-sales exceptions (p97); the rest is not in the course copy. The slides and Cyril do not cover these points. 2023 CCP Paper 2 Q37 asked for an example of a temporal market (school-holiday family tour packages; see Q23-37).*
+*Source note: MCS pp 90–97. The extract ends mid-way through the captive-sales exceptions (p97); the rest is not in the course copy. The slides and Cyril do not cover these points. 2023 CCP Paper 2 Q37 asked for an example of a temporal market (school-holiday family tour packages; see Q23-37); also MCS pp 90–91, MCS pp 91–93, MCS p93, MCS pp 93–97.*
 
 ### ccp-2-2-30 — Asymmetric substitution; benchmark price and the cellophane fallacy; differentiated products and bundles; multi-sided platforms and zero-price markets
 *Keywords: asymmetric substitution, one direction only, luxury to mass-market, supply-side asymmetry, competitive price benchmark, price absent the agreement s 34, price absent the conduct s 47, current prevailing price mergers, cellophane fallacy, supra-competitive price, inferior substitutes, excess profits, previous cases, differentiated products, bundles, furniture sets, adjacent products, multi-sided platforms, two-sided market, indirect network effects, externalities, price structure, feedback loop, Grab Uber single market, Visa MIF separate markets, zero-price markets, free side, data, quality, privacy, after markets*
@@ -1401,7 +1401,7 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 
 **End point:** Abuse is conduct that has, or is likely to have, an adverse effect on the competitive process (a likely effect is enough). Examples (Annex C, s 47 Guidelines): predatory behaviour (pricing below average variable cost, or above AVC but below average total cost), fidelity discounts, price discrimination, refusal to supply and essential facilities, margin squeeze, vertical restraints (exclusive purchasing, quantity forcing, full-line forcing), tying and bundling, and leveraging market power.
 
-> **Foreclosure grid (CL3 s10)**
+> **Foreclosure grid**
 > - Horizontal foreclosure, non-price: single branding, tying/bundling, line forcing, exclusive contracts. Price: loyalty rebates, predation.
 > - Vertical foreclosure, non-price: discrimination, constructive refusal. Price: margin squeeze, constructive refusal.
 
@@ -1409,7 +1409,7 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 
 **Statutory list (s 47(2)):** conduct may in particular be abuse if it consists in (a) predatory behaviour towards competitors; (b) limiting production, markets or technical development to the prejudice of consumers; (c) applying dissimilar conditions to equivalent transactions, placing trading parties at a competitive disadvantage; (d) making contracts subject to supplementary obligations with no connection to their subject. Legitimate exercise of IP rights is not generally abuse (s47G para 4.2).
 
-*Source note: CL3 s9–10; Cyril-CL §3.1 (Step 3); SQ p35 Q5, p36 Q7 (keys C, C, p115); Act s 47(2); s47G paras 4.1–4.5.*
+*Source note: CL3 s9–10; Cyril-CL §3.1 (Step 3); SQ p35 Q5, p36 Q7 (keys C, C, p115); Act s 47(2); s47G paras 4.1–4.5; also CL3 s10.*
 
 ### ccp-2-2-13 — SISTIC, Coca-Cola and loyalty rebates
 *Keywords: SISTIC.com, CCS 600/008/07, CAB 1/2010, Competition Appeal Board upheld, circular theory of harm, exclusive agreements with venues and promoters, discounts, booking fees, perpetuation of dominance, Coca-Cola Singapore Beverages, 2013, on-premise retailers, exclusivity, conditional rebates, undertaking, no right of first refusal, no loyalty-inducing rebates, no exclusive display space, 20% cooler space, retroactive rebate, loyalty-inducing rebates*
@@ -1609,7 +1609,7 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 *Keywords: six-step approach, base penalty, seriousness percentage, relevant turnover in Singapore, affected product and geographic market, last business year, financial year preceding year infringement ended, duration multiplier, aggravating factors, mitigating factors, deterrence, statutory maximum s 69(4), immunity, leniency, fast track discount, turnover not profit not assets, worked example Company Y, Company X specialty chemicals, rounded down to nearest month, 6.83 years, leniency immunity first applicant, reduction up to 50%, passive role not mitigating*
 
 **End point:**
-> **Six steps (CL4 s30)**
+> **Six steps**
 > - 1. Base penalty = seriousness % × the undertaking's Singapore turnover in the affected product and geographic markets in its last business year (the financial year before the year the infringement ended).
 > - 2. Adjust for duration.
 > - 3. Adjust for aggravating or mitigating factors.
@@ -1617,7 +1617,7 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 > - 5. Reduce if the statutory maximum under s 69(4) is exceeded.
 > - 6. Adjust for immunity, leniency reductions and/or fast-track discounts.
 >
-> **Factors (Cyril-CL §5.1)**
+> **Factors**
 > - Aggravating: leader or instigator; directors or senior management involved; coercion of others; intentional rather than negligent.
 > - Mitigating: severe duress; genuine uncertainty whether it was an infringement; adequate compliance programme; ending the infringement once the CCS intervenes; cooperation.
 
@@ -1656,7 +1656,7 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 
 **End point:** Singapore taxes gains of an income nature, not capital gains — there is no capital gains tax (subject to s 10L for foreign assets, see [3-21](#ccp-2-3-21)). Whether a gain is income or capital is highly fact-specific; for trading gains the courts apply the "badges of trade" (*NP v Comptroller* [2007] 4 SLR(R) 599). Shares held on revenue account (e.g. by a share dealer) produce taxable income.
 
-> **Badges of trade (Cyril-TX §1.1.1; *NP*)**: (1) motive; (2) nature of the subject matter; (3) method of financing; (4) multiplicity of similar transactions; (5) length of ownership (a short holding suggests trading); (6) special skill or supplementary work; (7) reasons for the sale. In *NP v CIT* the badges were applied property by property: one flat sold after about 4 months was a trading gain, another held about 2 years was not. *CIT v BBO* [2014] 2 SLR 609 (CA): an insurer's gains on shares held in its insurance funds were capital — mere realisation of an investment, not a profit-making scheme; regulatory fund treatment is not decisive.
+> **Badges of trade (*NP*)**: (1) motive; (2) nature of the subject matter; (3) method of financing; (4) multiplicity of similar transactions; (5) length of ownership (a short holding suggests trading); (6) special skill or supplementary work; (7) reasons for the sale. In *NP v CIT* the badges were applied property by property: one flat sold after about 4 months was a trading gain, another held about 2 years was not. *CIT v BBO* [2014] 2 SLR 609 (CA): an insurer's gains on shares held in its insurance funds were capital — mere realisation of an investment, not a profit-making scheme; regulatory fund treatment is not decisive.
 
 *Source note: TX1 s5; TX2 s4; Cyril-TX §1.1.1; Cyril-TX §1.1.1; *NP v CIT* [2007] SGHC 141; *CIT v BBO* [2014] SGCA 10 (eLitigation).*
 
@@ -1755,13 +1755,13 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 
 **End point:** There is no exit tax on a business transfer; tax follows each asset and liability. GST is payable on a taxable person's sale of business assets, unless the sale qualifies as a transfer of a business as a going concern (TOGC), which is an excluded transaction (SQ p42 Q9, key B). Trading stock (s 32 ITA) is valued at the consideration if sold to a person who carries on (or will carry on) a trade in Singapore and can deduct the cost; otherwise at open market value. Plant, machinery and other capital assets on which allowances were claimed trigger a balancing charge (taxable income, clawing back excess allowances) if the disposal value exceeds the tax written-down value (cost less allowances claimed); for certain related-party sales, buyer and seller may elect to use the TWDV as the sale price so no balancing charge arises (s 24).
 
-> **Summary (TX2 s19)**
+> **Summary**
 > - Share sale: often no income tax for the seller; tax attributes can carry over for the buyer; tax issues follow the company (so tax due diligence, warranties, indemnities); generally GST-exempt; stamp duty on the shares.
 > - Asset sale: no carry-over of tax attributes; no GST if a TOGC; tax issues stay behind; seller may face a balancing charge or tax on trading stock at market value; stamp duty depends on whether chargeable property is transferred.
 
-> **TOGC conditions (IRAS)** — all must be met: (1) the transferee gets control of a business, or a separately operable part, not just assets; (2) it uses the assets to carry on the same kind of business; (3) a transferred part can operate on its own; (4) the business continues after the transfer (only temporary closure); (5) the transferee is GST-registered or becomes registered because of the transfer. Both parties keep records of each asset's description and value. An amalgamation with a s 34C election between GST-registered companies is generally treated as a TOGC by concession (Cyril).
+> **TOGC conditions (IRAS)** — all must be met: (1) the transferee gets control of a business, or a separately operable part, not just assets; (2) it uses the assets to carry on the same kind of business; (3) a transferred part can operate on its own; (4) the business continues after the transfer (only temporary closure); (5) the transferee is GST-registered or becomes registered because of the transfer. Both parties keep records of each asset's description and value. An amalgamation with a s 34C election between GST-registered companies is generally treated as a TOGC by concession.
 
-*Source note: TX2 s16–19; Cyril-TX §2.4; SQ p42 Q9 (key B, p116); IRAS 'Transferring businesses' (GST (Excluded Transactions) Order; e-Tax Guide on TOGC, 7th ed); Cyril-TX §3.2.2.*
+*Source note: TX2 s16–19; Cyril-TX §2.4; SQ p42 Q9 (key B, p116); IRAS 'Transferring businesses' (GST (Excluded Transactions) Order; e-Tax Guide on TOGC, 7th ed); Cyril-TX §3.2.2; also TX2 s19.*
 
 ### ccp-2-3-12 — Stamp duty on transfers; ACD
 *Keywords: stamp duty, tax on instruments, chargeable property, First Schedule Stamp Duties Act 1929, shares in Singapore company, foreign company with share or branch register in Singapore, Singapore immovable property, leases, s 46 SDA, 14 days after execution in Singapore, 30 days after receipt in Singapore if executed abroad, 0.2% on higher of consideration or market value, net asset value proxy, additional conveyance duty, ACD, property-holding entity, Singapore residential property, more than 50% equity interest, mixed-use zoning, ACD rates, buyer ACD 65%, seller ACD 12% 16%, significant owner more than 50%, property-holding entity, Zhao Hui Fang, ABSD charitable purpose trust*
@@ -1889,6 +1889,6 @@ Election: by the amalgamated company in writing within 90 days of the amalgamati
 
 **End point:** Pillar Two (part of the OECD's BEPS 2.0) imposes a global minimum effective tax rate of 15% on MNE groups with annual consolidated revenue of EUR 750 million or more in at least two of the four preceding financial years (Pillar One reallocates profits to market jurisdictions; its timing is still under discussion). Its rules are the IIR, QDMTT, UTPR and STTR. Singapore has implemented the IIR (the multinational enterprise top-up tax, MTT) and a QDMTT (the domestic top-up tax, DTT) for financial years starting on or after 1 Jan 2025, under the Multinational Enterprise (Minimum Tax) Act 2024 and Regulations 2024, and has reserved its position on the UTPR. IIR: top-up tax on subsidiaries' income outside the UPE's jurisdiction, collected from the parent, on Net GloBE Income to the extent the jurisdictional ETR is below 15%. QDMTT: a jurisdiction collects top-up tax on its own group entities up to 15%, credited against IIR top-up tax. Example: a sub with Net GloBE Income $3,000 at 5% ETR → $3,000 × (15% − 5%) = $300 top-up tax. SQ p41 Q7: Pillar Two aims to ensure large MNE groups pay a minimum effective tax, reducing profit shifting (key C); it does not apply to every company or replace corporate income tax.
 
-> **Worked example (TX4 s8; HoldCo applies IIR; 2024)**: Country C sub: ETR 5% on GloBE income $3,000 → $3,000 × (15% − 5%) = $300. Singapore sub: ETR 0% (incentive) on $5,000 → $5,000 × 15% = $750. HoldCo's jurisdiction collects $1,050 under the IIR. Country B (ETR 10%, $2,000) has a QDMTT, so it collects $2,000 × 5% = $100 itself and nothing is due under the IIR. Countries A (22%) and D (24%) owe nothing.
+> **Worked example (HoldCo applies IIR; 2024)**: Country C sub: ETR 5% on GloBE income $3,000 → $3,000 × (15% − 5%) = $300. Singapore sub: ETR 0% (incentive) on $5,000 → $5,000 × 15% = $750. HoldCo's jurisdiction collects $1,050 under the IIR. Country B (ETR 10%, $2,000) has a QDMTT, so it collects $2,000 × 5% = $100 itself and nothing is due under the IIR. Countries A (22%) and D (24%) owe nothing.
 
 *Source note: TX4 s6–8; TX-LP p4 (Act and Regulations 2024); Cyril-TX §5; SQ p41 Q7 (key C, p116); TX4 s8.*
