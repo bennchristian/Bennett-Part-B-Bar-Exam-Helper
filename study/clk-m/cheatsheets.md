@@ -35,11 +35,13 @@ a `Conflict:` sentence.
   - A contract is no excuse; other written law prevails where inconsistent; PDPC guidelines do not bind → [0-7](#clk-m-0-7)
 
 ### clk-m-0-1 — What counts as personal data
-*Keywords: personal data, identifiable individual, true or not, opinion, PDPA s 2(1)*
+*Keywords: personal data, identifiable individual, true or not, opinion, PDPA s 2(1), another individual, more than one individual, living individuals, false or inaccurate*
 
 **End point:** Personal data is data, whether true or not, about an individual who can be identified from that data alone or with other information the organisation has or is likely to have access to; it covers facts and opinions.
 
-*Source note: PDPA p11 (s 2(1)); DP-1 p17; SampleQs p89 Q1, key p130*
+**Exam pattern (SampleQs p89 Q1, which is FALSE?):** true: personal data can include information that is false or inaccurate ("whether true or not"); the same information can be personal data of more than one individual, because information about one individual may contain information about another individual (PDPC Advisory Guidelines on Key Concepts in the PDPA); it must identify the individual alone or with other information. False: "personal data only relates to living individuals", because an individual is a natural person, living or deceased, and data about someone dead 10 years or less is still partly protected (clk-m-0-3). Answer C.
+
+*Source note: PDPA p11 (s 2(1)); DP-1 p17; SampleQs p89 Q1, key p130; KC p16 (more than one individual); DP-1 p17 (living or deceased)*
 
 ### clk-m-0-2 — Business contact information
 *Keywords: business contact information, BCI, PDPA s 4(5)*
@@ -63,11 +65,13 @@ a `Conflict:` sentence.
 *Source note: PDPA p13 (s 4(1)); Reed p21*
 
 ### clk-m-0-5 — Organisations bound, including foreign ones
-*Keywords: organisation, foreign company, partnership, unincorporated association, PDPA s 2(1)*
+*Keywords: organisation, foreign company, partnership, unincorporated association, PDPA s 2(1), individual acting as a partner, corporate entities established in Singapore, established outside Singapore*
 
 **End point:** An "organisation" is any individual, company, association or body of persons, whether or not formed or resident in Singapore, so foreign companies and unincorporated associations are bound.
 
-*Source note: PDPA p11 (s 2(1)); SampleQs p91 Q7, key p130*
+**Exam pattern (SampleQs p91 Q7):** all four are bound: corporate entities established in Singapore; unincorporated associations; individuals acting as a partner in a partnership (an individual is an "organisation"; only individuals acting in a personal or domestic capacity or as an employee are excluded, clk-m-0-4); and corporate entities established outside Singapore. Answer D (all of the above).
+
+*Source note: PDPA p11 (s 2(1)); SampleQs p91 Q7, key p130; KC p22; DP-1 p17*
 
 ### clk-m-0-6 — Data intermediaries — what a DI owes
 *Keywords: data intermediary, DI, DI obligations, data intermediary obligations, processor, processing on behalf, written contract, data controller, protection, retention, DI notifies the organisation, PDPA s 4(2), s 4(3), s 24, s 25, s 26C(3)(a), s 26E*
@@ -120,11 +124,13 @@ a `Conflict:` sentence.
   - Research: public benefit, identifiable form needed, no decisions about the individual → [0-20](#clk-m-0-20)
 
 ### clk-m-0-8 — Marketing messages
-*Keywords: marketing, direct marketing, legitimate interests, business improvement, deemed consent by notification, PDPR reg 13*
+*Keywords: marketing, direct marketing, legitimate interests, business improvement, deemed consent by notification, PDPR reg 13, consent not required, required or authorised by written law, permitted or required by written law, deemed consent, clearly in the individual's interests, PDPA s 13*
 
 **End point:** Legitimate interests, business improvement and deemed consent by notification cannot be used to send marketing messages, so consent (or another basis) is needed; it is false that marketing never needs consent.
 
-*Source note: PDPA p98 (First Sch Pt 3 para 1(4)), p103-105 (Pt 5); PDPR p15 (reg 13); SampleQs p90 Q5, key p130*
+**Exam pattern (SampleQs p90 Q5, which is FALSE?):** false: "consent is not required for marketing purposes" (above). True: no consent is needed where collection, use or disclosure without consent is required or authorised under the PDPA or any other written law (s 13(b)); an organisation may rely on the individual's consent or deemed consent (ss 13(a), 15, 15A); no consent is needed where processing is necessary for a purpose clearly in the individual's interests, subject to the conditions in First Schedule Part 1 (clk-m-0-15). Answer A.
+
+*Source note: PDPA p98 (First Sch Pt 3 para 1(4)), p103-105 (Pt 5); PDPR p15 (reg 13); SampleQs p90 Q5, key p130; PDPA p20 (s 13), p95 (First Sch Pt 1 para 1)*
 
 ### clk-m-0-9 — Valid consent
 *Keywords: consent, validity, false or misleading, beyond reasonable, PDPA s 13, s 14*
@@ -162,11 +168,13 @@ a `Conflict:` sentence.
 *Source note: PDPA p25-26 (s 16)*
 
 ### clk-m-0-14 — Notification of purposes is not a legal basis
-*Keywords: notification of purposes, legal basis, PDPA s 20*
+*Keywords: notification of purposes, legal basis, PDPA s 20, not a basis, legal bases, consent, vital interests, legitimate interests*
 
 **End point:** Notifying purposes is a separate obligation, not a legal basis for collection, use or disclosure.
 
-*Source note: SampleQs p92 Q8, key p130; DP-1 p26*
+**Exam pattern (SampleQs p92 Q8):** the legal bases are: legal obligation or authority under written law; consent and deemed consent; vital interests of individuals (clk-m-0-15); matters affecting the public; legitimate interests of organisations (clk-m-0-17); business asset transactions; business improvement and research (PDPA ss 13, 15, 15A, 17; First and Second Schedules). Notification of purposes (s 20) is not one of them. Answer B.
+
+*Source note: SampleQs p92 Q8, key p130; DP-1 p26 (list of legal bases); PDPA p20 (s 13)*
 
 ### clk-m-0-15 — Vital interests
 *Keywords: vital interests, emergency, next of kin, clearly in the individual's interests, First Schedule Part 1*
@@ -326,11 +334,13 @@ a `Conflict:` sentence.
 *Source note: PDPA p31-32 (s 22), p109-110 (Sixth Sch); PDPR p6-8 (reg 7)*
 
 ### clk-m-0-31 — No right to erasure
-*Keywords: erasure, deletion, right to be forgotten, withdraw consent, retention*
+*Keywords: erasure, deletion, right to be forgotten, withdraw consent, retention, rights of individuals, right of access, right of correction, right to withdraw consent, request for deletion*
 
 **End point:** The PDPA gives no right to deletion; the individual can withdraw consent (s 16) and the organisation must stop retaining data under s 25.
 
-*Source note: DP-1 p31-32; SampleQs p92 Q9, key p130. Conflict: Cyril-Exam DP §1.3 and Nic-DP p4 list a right to erasure; the module and official key say there is none.*
+**Exam pattern (SampleQs p92 Q9):** the individual's rights are to withdraw consent (s 16), to access (s 21) and to correct (s 22) their personal data, data portability (Part 6B, not yet in force) and private action (s 48O). There is no right to request deletion. Answer C.
+
+*Source note: DP-1 p31-32; SampleQs p92 Q9, key p130. Conflict: Cyril-Exam DP §1.3 and Nic-DP p4 list a right to erasure; the module and official key say there is none. Also DP-1 p31 (main rights).*
 
 ### clk-m-0-32 — Data portability
 *Keywords: data portability, porting, not in force*
@@ -616,11 +626,17 @@ a `Conflict:` sentence.
   - (non-core) Marina Bay Sands [2025]: API identifier dropped in a software migration, 665,495 patrons exposed; negligent breach; $315,000 → [0-85](#clk-m-0-85)
 
 ### clk-m-0-40 — The Protection Obligation
-*Keywords: protection obligation, reasonable security arrangements, storage medium, ISO 27001, administrative, technical, physical, PDPA s 24*
+*Keywords: protection obligation, reasonable security arrangements, storage medium, ISO 27001, administrative, technical, physical, PDPA s 24, possession or under its control, all necessary security arrangements, nature of the personal data, possible impact, factors, no one size fits all, recognised standards*
 
 **End point:** An organisation (controller or intermediary) must make reasonable security arrangements against unauthorised access, collection, use, disclosure, copying, modification or disposal, and loss of storage media; there is no one-size-fits-all and no mandated standard such as ISO 27001.
 
-*Source note: PDPA p33 (s 24); DP-2 p40-44; SampleQs p91-92 Q6, Q10, key p130*
+**Exam pattern (SampleQs p91-92 Q6, Q10, which does NOT describe the Protection Obligation?):**
+
+- True: it applies to personal data in the organisation's possession or under its control (s 24); arrangements must aim to prevent unauthorised access, collection, use, disclosure, copying, modification or disposal (s 24(a)) and the loss of any storage medium or device holding personal data (s 24(b)); there is no "one size fits all" solution; arrangements include administrative, technical and physical measures; factors include the nature of the personal data, the form in which it was collected, and the possible impact on the individual if an unauthorised person obtains, modifies or disposes of it (PDPC Advisory Guidelines on Key Concepts in the PDPA, para 17).
+- False (Q6, answer C): organisations must adopt recognised standards such as ISO 27001.
+- False (Q10, answer B): "all necessary" security arrangements; s 24 requires reasonable ones.
+
+*Source note: PDPA p33 (s 24); DP-2 p40-44; SampleQs p91-92 Q6, Q10, key p130; DP-2 p41-43 (Key Concepts para 17: no one size fits all, factors, administrative/technical/physical)*
 
 ### clk-m-0-41 — Breach within the organisation
 *Keywords: data breach, within an organisation, not notifiable, PDPA s 26B(4)*
@@ -829,11 +845,13 @@ The owner must also report any other incident the Commissioner specifies, and ke
 *Source note: SSO-CYSA s 15; CYSA p22 (s 15); DP-2 p26*
 
 ### clk-m-0-52 — Running the essential service is not a duty
-*Keywords: essential service, not an obligation, CII owner*
+*Keywords: essential service, not an obligation, CII owner, obligations of owners of CII, notify the Commissioner, prescribed cybersecurity incident, risk assessment at least once a year, change in beneficial or legal ownership*
 
 **End point:** Providing the essential service using the CII is not one of a CII owner's obligations under the Act.
 
-*Source note: SampleQs p89 Q2, key p130*
+**Exam pattern (SampleQs p89 Q2):** a CII owner's obligations include notifying the Commissioner of a change in beneficial or legal ownership within 7 days (s 13; clk-m-0-47), notifying the Commissioner of a prescribed cybersecurity incident (s 14; clk-m-0-48) and conducting a cybersecurity risk assessment at least once a year (s 15; clk-m-0-51). Providing an essential service using the CII is not an obligation. Answer A.
+
+*Source note: SampleQs p89 Q2, key p130; SSO-CYSA ss 13-15*
 
 ### clk-m-0-53 — Code of Practice — governance
 *Keywords: Cybersecurity Code of Practice, governance, board, risk register, 12 months, cloud, outsourcing*
@@ -1140,11 +1158,13 @@ An administrator is whoever develops, maintains or manages the location, control
 *Source note: SSO-POHA s 15E and illustrations (unchanged by Acts 21 and 23 of 2025); POHA p42-43 (s 15E); POHA Regs p3 (reg 4(4)); Drill 1 DP14. Conflict: Cyril-Exam DP §4.1.5 lists WeChat and YouTube as prescribed for s 15E; reg 4(4) lists Facebook/Instagram, Twitter, HardwareZone, Google Search and Baidu. WeChat and YouTube are prescribed only for disabling and targeted correction orders (regs 2-3; clk-m-0-93). No reported case applies s 15E (eLitigation search, 19 Nov 2026).*
 
 ### clk-m-0-67 — Requirements common to the false-statement orders
-*Keywords: false statement of fact, balance of probabilities, just and equitable, does not know it is false, specific correction order, POHA s 15*
+*Keywords: false statement of fact, balance of probabilities, just and equitable, does not know it is false, specific correction order, POHA s 15, type of order, orders a court may make, stop publication order, correction order, general correction order*
 
 **End point:** The applicant must show on a balance of probabilities a false statement of fact about them, published by the respondent, and that an order is just and equitable; the respondent need not know it is false, and orders may issue even if it was amended or taken down. There is no "specific correction order".
 
-*Source note: SSO-POHA ss 15, 15A(2); POHA p37-38 (ss 15, 15A(2)); SampleQs p89 Q3, key p130. Since 29 Jun 2026, s 15(1) also applies these rules to the two administrator orders (clk-m-0-71).*
+**Exam pattern (SampleQs p89 Q3):** the court's false-statement orders are the stop publication order (s 15A), correction order (s 15B), disabling order (s 15C), targeted correction order (s 15D), general correction order (s 15E) and, since 29 Jun 2026, the two administrator orders (ss 15CA, 15CB; clk-m-0-71). There is no "specific correction order". Answer C.
+
+*Source note: SSO-POHA ss 15, 15A(2); POHA p37-38 (ss 15, 15A(2)); SampleQs p89 Q3, key p130. Since 29 Jun 2026, s 15(1) also applies these rules to the two administrator orders (clk-m-0-71). Also SSO-POHA ss 15A-15E.*
 
 ### clk-m-0-68 — POFMA (non-core)
 *Keywords: POFMA, ministerial direction, correction direction, stop communication direction, access blocking order, declared online location*
@@ -1237,7 +1257,7 @@ An administrator is whoever develops, maintains or manages the location, control
 
 **End point:** The Regulations name the prescribed intermediaries and media for POFMA directions and set what a direction must contain. Targeted correction, disabling and general correction directions: Google Search, Facebook, Instagram, X, HardwareZone, Baidu, TikTok and (now) **LinkedIn**, plus YouTube and WeChat for ss 21-22 (reg 3(1)-(2)). Account restriction directions also cover Messenger and WhatsApp, and (now) LinkedIn (reg 3(3)). Prescribed media for general correction directions are SPH Media, four broadcasters and three telcos (reg 4). Every Part 3 or 4 Direction must state the online location, the basis on which the statement is false, and that the Minister thinks it in the public interest (reg 6).
 
-**What changed:** the current text (2026 Revised Edition, in force from 3 Jul 2026) adds **LinkedIn Corporation** to reg 3(1) (as (g)) and reg 3(3) (as (h)). The version in force from 24 Aug 2023 had no LinkedIn: reg 3(1) ended at TikTok and reg 3(3) at TikTok. Regs 4-8 are unchanged in substance (only statute citations were updated to their 2020 Revised Edition names). TODO: verify the amending instrument and the date LinkedIn was added; the 2026 Revised Edition carries no legislative history.
+**What changed:** the current text (2026 Revised Edition, in force from 3 Jul 2026) adds **LinkedIn Corporation** to reg 3(1) (as (g)) and reg 3(3) (as (h)). The version in force from 24 Aug 2023 had no LinkedIn: reg 3(1) ended at TikTok and reg 3(3) at TikTok. Regs 4-8 are unchanged in substance (only statute citations were updated to their 2020 Revised Edition names). The 2026 Revised Edition does not show which instrument added LinkedIn or when, so the pack claims only that LinkedIn is in the current text and was not in the 24 Aug 2023 version. In the exam, use the current list.
 
 > **POFMA Regulations 2019 (2026 Revised Edition, in force from 3 Jul 2026)**
 > - reg 3(1) (ss 21(2), 22(2), 23(1)(a)): Google Search; Facebook and Instagram (Meta); X; HardwareZone.com (SPH Media); Baidu; TikTok; **LinkedIn** (new).
@@ -1423,11 +1443,13 @@ An administrator is whoever develops, maintains or manages the location, control
 *Source note: LT-1 p16*
 
 ### clk-m-1-2 — Easterbrook — the Law of the Horse
-*Keywords: Easterbrook, Law of the Horse, cyberlaw, unifying principles, Chicago School, property rights, bargaining*
+*Keywords: Easterbrook, Law of the Horse, cyberlaw, unifying principles, Chicago School, property rights, bargaining, separate area of law, particular technology, sound legal principles, technology advances faster than the law*
 
 **End point:** Grouping law around one technology is "doomed to be shallow and to miss unifying principles", so study general rules and keep doing what you have been doing; his prescriptions are clear rules, property rights and bargaining institutions.
 
-*Source note: LT-1 p19-21; SampleQs p94 Q6, key p130*
+**Exam pattern (SampleQs p94 Q6):** the "Law of the Horse" point is that grouping Internet laws into a separate area of law focuses on one technology instead of developing sound legal principles (answer B). It is not the claim that technology moves faster than law, so technology-specific rules date and do harm: Easterbrook does say legislation errs when technology gallops forward, but that is not what the analogy means. It is not that regulating cyberspace is policy rather than law, and not that a distinct cyberlaw is desirable, which is the opposite of his view.
+
+*Source note: LT-1 p19-21; SampleQs p94 Q6, key p130; LT-1 p21 ("technology is galloping forward")*
 
 ### clk-m-1-3 — Lessig — the four constraints; code versus law
 *Keywords: Lessig, four constraints, four modalities, law, norms, markets, architecture, code, code is law, code versus law, difference between code and law, direct regulation, indirect regulation, plastic, ex post sanction*
@@ -1448,9 +1470,11 @@ An administrator is whoever develops, maintains or manages the location, control
 *Source note: LT-1 p23-25; LT-2 p6-8; Drill 2 LT1; also LT-2 p7, LT-2 p8, LT-1 p24, LT-1 p25.*
 
 ### clk-m-1-4 — Lessig — why cyberspace is special
-*Keywords: Lessig, What Cyberlaw Might Teach, specialised study, constitutional values*
+*Keywords: Lessig, What Cyberlaw Might Teach, specialised study, constitutional values, 1999, distinctive, separate legal study, architecture regulates behaviour, new forms of harmful conduct*
 
 **End point:** Cyberspace is special enough that specialised study is useful and possible — because its architecture regulates behaviour, not merely because it is new — and law must regulate code to preserve constitutional values.
+
+**Exam pattern (SampleQs p95 Q7):** Lessig's reason is that the Internet is distinctive enough for separate study, not merely because it is a new technology, but because its architecture can regulate behaviour (answer C). His reason was not Internet companies' valuations or influence, the dot-com collapse, or redesigning legal education.
 
 *Source note: LT-1 p25-26; SampleQs p95 Q7, key p130. Conflict: Cyril-Exam LT §1.2 and Nic-LT p2 say Lessig wanted "a new field of law"; the slide says only that specialised study is useful.*
 
@@ -1783,9 +1807,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: LT-5 p7-8*
 
 ### clk-m-1-38 — What network externalities are not
-*Keywords: externality, smoking, harm to others*
+*Keywords: externality, smoking, harm to others, networking, jobseekers, external parties, smoking and vaping*
 
 **End point:** Harm imposed on non-users (as with smoking) is not a network externality.
+
+**Exam pattern (SampleQs p93 Q2):** network externalities mean that more participants on one platform raise its value for everyone else (clk-m-1-34; answer B). They are not platforms run by external parties exploiting online networks, not adept networking that hurts other jobseekers, and not harm to bystanders such as smoking and vaping.
 
 *Source note: SampleQs p93 Q2, key p130*
 
@@ -1912,11 +1938,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
   - Yes: a thing in action (*ByBit Fintech v Ho Kai Xin*) → [1-54](#clk-m-1-54)
 
 ### clk-m-1-50 — What blockchain was designed for
-*Keywords: blockchain, double-spending problem, peer-to-peer, timestamp server, trust in code, trusted third party, computational proof of transactions, chronological order, written receipts*
+*Keywords: blockchain, double-spending problem, peer-to-peer, timestamp server, trust in code, trusted third party, computational proof of transactions, chronological order, written receipts, original purpose, decentralised, without trusted third parties, anonymous, untraceable, digital assets, financial databases*
 
 **End point:** Its original purpose was to solve double-spending with a peer-to-peer distributed timestamp server that generates "computational proof of the chronological order of transactions" — storing data securely without trusted third parties, replacing trust in banks with "trust in code". Computational proof means the network's hash-chaining and consensus work (proof of work, proof of stake) fixes the agreed order of transactions; it is **not** the blockchain issuing written receipts as evidence (the lecturer's own wrong-answer example). Know highlighted terms at a high level, in plain words.
 
-*Source note: LT-6 p4, p9-10, p24; LT-CS2 p27-28, p37; SampleQs p95 Q9, key p130*
+**Exam pattern (SampleQs p95 Q9):** the original purpose was to store data securely in a decentralised way without relying on trusted third parties (answer D). It was not an extra cryptographic layer on existing financial databases (blockchain replaces the trusted intermediary), not anonymous, untraceable payments (the inputs are transactions that should be on public record), and not creating digital assets transferable like cash (a use, not the original purpose).
+
+*Source note: LT-6 p4, p9-10, p24; LT-CS2 p27-28, p37; SampleQs p95 Q9, key p130; LT-6 p10 (trusted intermediaries; trust in code), p16 (transactions on public record)*
 
 ### clk-m-1-51 — Hashing and proof of work
 *Keywords: hash, SHA-256, proof of work, consensus mechanism, longest chain, previous block hash, leading zeros, guess and check, packets of data, public record*
@@ -1968,25 +1996,31 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: LT-7 p5-6*
 
 ### clk-m-1-56 — Symbolic versus statistical AI
-*Keywords: symbolic AI, statistical AI, rules-based, machine learning, expert system, Susskind, Divorce (Scotland) Act 1976, backward-chaining, inference engine*
+*Keywords: symbolic AI, statistical AI, rules-based, machine learning, expert system, Susskind, Divorce (Scotland) Act 1976, backward-chaining, inference engine, main difference, explicit rules, knowledge bases, implicit patterns, correlations, datasets, explainable, 1950s*
 
 **End point:** Symbolic AI specifies explicit rules and knowledge bases (e.g. Susskind's divorce expert system, whose inference engine backward-chains: it starts from the conclusion sought and works back through its rules for premises that justify it); statistical AI (machine learning) finds implicit patterns in data, because writing every rule is too costly.
 
-*Source note: LT-7 p7-12; LT-CS2 p42-43; SampleQs p93 Q3, key p130*
+**Exam pattern (SampleQs p93 Q3):** the main difference is explicit rules and knowledge bases (symbolic) versus implicit patterns and correlations found in datasets (statistical) (answer D). Symbolic AI is not "simplistic 1950s technology" (Susskind's rule-based divorce system dates from 1987); it is not "incapable of handling most practical problems" (its problem is that writing every rule is costly); and it is not "unexplainable while statistical AI explains itself" (symbolic systems work from rules written out explicitly).
+
+*Source note: LT-7 p7-12; LT-CS2 p42-43; SampleQs p93 Q3, key p130; LT-7 p8-9 (Susskind 1987), p11 (problems with rule-based AI)*
 
 ### clk-m-1-57 — What learning means
-*Keywords: machine learning, learning, coefficients, weights, parameters, explainable, regression, Vasentha, least squares, hypothesis, trained model, neural network, legal prediction*
+*Keywords: machine learning, learning, coefficients, weights, parameters, explainable, regression, Vasentha, least squares, hypothesis, trained model, neural network, legal prediction, numerical weights, metaphor, updating parameters, biological neurons, sentient, autonomous, anthropomorphic*
 
 **End point:** "Learning" is adjusting numerical coefficients (weights) in a model until the fit stabilises: raw data is structured into a dataset, a learning algorithm fits it (measuring fit, e.g. by least squares, and changing coefficients until stable), and the result is a trained model or "hypothesis". Most ML works this way; a neural network chains layers of such equations, each number a coefficient or "parameter". Simple models are "very explainable" (e.g. a sentencing regression on Vasentha).
 
-*Source note: LT-7 p13-19; LT-CS2 p44-47; SampleQs p96 Q10, key p130*
+**Exam pattern (SampleQs p96 Q10):** "learning" is adjusting the numerical weights in a mathematical model stored in computer memory (answer C); "learning" is a metaphor for updating parameters. It is not lab-grown biological neurons ("neurons" are statistical algorithms that compute numerical weights from data), not companies releasing ever more capable models, and not algorithms becoming autonomous or sentient (that personifies the maths, the "anthropomorphic bias").
+
+*Source note: LT-7 p13-19; LT-CS2 p44-47; SampleQs p96 Q10, key p130; LT-7 p26 ("learning" a metaphor for updating parameters), p33 (neurons; anthropomorphic bias)*
 
 ### clk-m-1-58 — Language models and generative AI
-*Keywords: language model, large language model, LLM, parameters, generative AI, predictive AI, GPT*
+*Keywords: language model, large language model, LLM, parameters, generative AI, predictive AI, GPT, corpus of text, deleting words, predict missing words, large, neurons, computational operations, sentient*
 
 **End point:** A language model is trained to predict deleted words from a text corpus; "large" means a large number of parameters (GPT-3.5: 175 billion); generative AI is a subset of predictive AI and is not new.
 
-*Source note: LT-7 p22-25; LT-CS2 p48-49; SampleQs p94 Q4, key p130. Conflict: Cyril-Exam LT §5.2.3 gives a different timeline (GPT-3 in 2020, GPT-5); the slide's timeline is followed.*
+**Exam pattern (SampleQs p94 Q4):** "large" means a large number of neurons (parameters) and computations in the model, e.g. GPT-3.5's 175 billion parameters (answer C). It is not the amount of training text (every language model is trained on a large corpus), not languages spoken by large populations, and language models are not sentient.
+
+*Source note: LT-7 p22-25; LT-CS2 p48-49; SampleQs p94 Q4, key p130. Conflict: Cyril-Exam LT §5.2.3 gives a different timeline (GPT-3 in 2020, GPT-5); the slide's timeline is followed. Also LT-7 p22-24 (large neural networks; GPT-3.5 175 billion parameters; language model built from a large corpus).*
 
 ### clk-m-1-59 — Legal dispositionism
 *Keywords: legal dispositionism, Soh, Fundamental Attribution Error, situation, missing person problem*
@@ -2029,16 +2063,20 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: Cmp-1 p3; Cmp-1T p2-4*
 
 ### clk-m-2-2 — Judicial decisions — no stare decisis
-*Keywords: stare decisis, precedent, jurisprudence constante, persuasive*
+*Keywords: stare decisis, precedent, jurisprudence constante, persuasive, role of judicial decisions, legislation, legal codes, primary emphasis, binding precedent, take precedence*
 
 **End point:** There is no stare decisis and no single decision binds; once case law is uniform it is persuasive (jurisprudence constante), and conflicting decisions carry no weight.
 
-*Source note: Cmp-1 p15; Cmp-1T p9; SampleQs p99 Q6, key p130*
+**Exam pattern (SampleQs p99 Q6):** in civil law the codes are the main source of law; judicial decisions may be persuasive and influential, but the primary emphasis is on legislation and the codes (answer C). Decisions are not binding precedent (no stare decisis), not irrelevant (uniform case law persuades), and they do not take precedence over the legislation that is the main source.
+
+*Source note: Cmp-1 p15; Cmp-1T p9; SampleQs p99 Q6, key p130; Cmp-1 p3 (civil law codified; main source in the codes)*
 
 ### clk-m-2-3 — Doctrine (academic writing)
-*Keywords: doctrine, academic writing, legal scholarship, Dutch scholars*
+*Keywords: doctrine, academic writing, legal scholarship, Dutch scholars, academic legal scholarship, common law, persuasive only, formally binding, civil law compared to common law*
 
 **End point:** Academic writing ("doctrine") is a significant, formally recognised source that shapes how codes are read; in Indonesia, Dutch scholars' readings of the 1847 Code are a source of law.
+
+**Exam pattern (SampleQs p99 Q5):** in civil law, doctrine is a significant, formally recognised source that shapes how codes are read; in common law, academic writing is persuasive only and not binding (answer B). It is not binding in both systems, not irrelevant in both, and common-law judges are not required to consult academic texts. The common-law half is general knowledge: the 2026 materials state only the civil-law side.
 
 *Source note: Cmp-1T p4; SampleQs p99 Q5, key p130*
 
@@ -2209,11 +2247,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: Cmp-2T p6-7; Pongsapan p17*
 
 ### clk-m-2-19 — Abuse of rights — s 421
-*Keywords: Thai CCC s 421, abuse of rights, solely to injure, wrongful act*
+*Keywords: Thai CCC s 421, abuse of rights, solely to injure, wrongful act, billboard, neighbour, sunlight, solely to inconvenience, physical damage, planning regulations, landowner*
 
 **End point:** Exercising a right whose only purpose is to injure another is a wrongful act (supermarket coupons, SC 6599/2559); the actor must aim to cause unilateral injury (SC 1992/2538).
 
-*Source note: Cmp-2 p8; Cmp-3 p4; SampleQs p100 Q8, key p130*
+**Exam pattern (SampleQs p100 Q8):** a landowner who builds a billboard whose sole purpose is to block a neighbour's sunlight may commit a wrongful act under s 421, because she exercised her right solely to injure another (answer C). Owning the land does not permit a use whose only purpose is injury; s 420 covers injury to "any right" of another, so physical damage is not required; and the test is not breach of planning rules.
+
+*Source note: Cmp-2 p8; Cmp-3 p4; SampleQs p100 Q8, key p130; Cmp-3 p4 (s 420 text)*
 
 ## 2.IV Contract remedies and election
 
@@ -2264,11 +2304,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: Cmp-2T p10*
 
 ### clk-m-2-25 — Election of remedies
-*Keywords: election of remedies, renounce performance, positive damages, negative damages, Turkish Code of Obligations*
+*Keywords: election of remedies, renounce performance, positive damages, negative damages, Turkish Code of Obligations, discharge of contracts, termination, damages only remedy, prefer damages, inconsistent remedies*
 
 **End point:** The code prescribes the relief after termination, and the obligee must immediately renounce performance to claim positive damages (as if performed) or negative damages (as if never made); staying silent means being deemed to insist on performance, with only delay damages (Turkish case study; Indonesian and Thai codes are "similar").
 
-*Source note: Cmp-2 p9-11; Cmp-2T p10-11; SampleQs p101 Q10, key p130*
+**Exam pattern (SampleQs p101 Q10):** the election of remedies may be critical because different remedies are available after termination and the code prescribes the relief (answer C). Damages are not the only remedy after termination; civil law often prefers specific performance, not damages (clk-m-2-20); and a party may not pursue inconsistent remedies without electing.
+
+*Source note: Cmp-2 p9-11; Cmp-2T p10-11; SampleQs p101 Q10, key p130; Cmp-2 p9 (different remedies after termination; specific performance often preferred; election critical)*
 
 ### clk-m-2-48 — Indonesia: termination must be requested from the court (Art 1266)
 *Keywords: termination, dissolution, unilateral termination, implied dissolving condition, reciprocal agreement, non-performance, court, judge, grace period, one month, Indonesian Civil Code Art 1266*
@@ -2483,9 +2525,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: Guide p5-7*
 
 ### clk-m-2-44 — Thailand — the lawyer may refuse
-*Keywords: Thailand, no legal professional privilege, lawyer may refuse, court can compel, in-house counsel, police*
+*Keywords: Thailand, no legal professional privilege, lawyer may refuse, court can compel, in-house counsel, police, court order, work product, practising lawyer, criminal investigation*
 
 **End point:** There is no legal professional privilege. The lawyer (not the client) may refuse to disclose a confidential document or fact, but the court can compel disclosure if the refusal is unreasonable. In-house lawyers are generally not bound by the confidentiality obligation. So in the exam, a Thai in-house counsel cannot claim privilege, and the police can access the documents (official key).
+
+**Exam pattern (SampleQs p98 Q3):** a Thai in-house counsel who earlier acted for the client in a law firm cannot claim privilege over that work product, and the police can access the documents (official key B). Not A or C: there is no privilege, and past work in a law firm does not create one. Not D: the key does not add a court-order requirement; the court-compulsion rule above concerns a lawyer who refuses to disclose, and in-house lawyers are generally outside the confidentiality duty.
 
 *Source note: Cmp-4 p9; Guide p8-11; SampleQs p98 Q3, key p130; Cyril-Exam CMP §4.4.2. Conflict: the 2019 Guide says that only a court can compel disclosure to enforcement authorities (p10 Q13), and that licensed in-house lawyers may arguably be protected (p11 Q16). The slides and the official key say in-house lawyers are generally not protected and the police can access the documents, so follow the slides and the key.*
 
@@ -2522,9 +2566,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: CoL-2 p12*
 
 ### clk-m-3-3 — Stage 1 — express choice and bona fides
-*Keywords: express choice, bona fide and legal, no connection, evasion, Peh Teck Quee, Pacific Recreation*
+*Keywords: express choice, bona fide and legal, no connection, evasion, Peh Teck Quee, Pacific Recreation, collude, monopolise, avoid competition laws, evade X law, give effect to agreement*
 
 **End point:** An express choice governs even if the chosen law has no connection to the dispute; the only limit is that it be bona fide and legal — it fails only if the sole purpose was to evade the operation of a foreign law (Peh Teck Quee).
+
+**Exam pattern (SampleQs p102 Q2):** parties choose Y law only to escape X's competition law → arguably not given effect, because a choice made solely to evade a foreign law is not bona fide (answer C). The chosen law need not be Singapore law, validity under Singapore law is not the test, and the parties need no Singapore connection.
 
 *Source note: CoL-2 p8-9; SampleQs p102 Q2, key p131*
 
@@ -2536,11 +2582,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: CoL-2 p10*
 
 ### clk-m-3-5 — Stage 3 — objective choice and weight of factors
-*Keywords: objective choice, reasonable businesspeople, place of performance, First Laser, currency, language*
+*Keywords: objective choice, reasonable businesspeople, place of performance, First Laser, currency, language, place of performance, payment upon delivery, sale of goods, place of residence, express governing law clause*
 
 **End point:** Failing that, apply the law reasonable businesspeople would have chosen: the same factors with different weight — place of performance and the law of related transactions are very important (First Laser), internationalised language, forms and currencies are not.
 
-*Source note: CoL-2 p10-11. Conflict: Cyril-Exam CoL §2.2.1 says equal weight is placed on all factors at stage 3; the slide says different weight.*
+**Exam pattern (SampleQs p102 Q1):** seller in X, buyer in Y, payment on delivery in Y, no governing-law clause in the stem → on the slides, stage 3 points to Y law as the law of the place of performance (option C); either party's place of residence (A, B) is not the weighty factor. Conflict: the official key is D ("express governing law clause"), though the stem mentions no clause. Where a stem does name a clause, the clause governs (stage 1, clk-m-3-3). **In the exam, answer on the stem's facts:** no clause in the stem → C (place of performance, *First Laser*); a clause in the stem → D. Why: D rests on a fact the question does not give, and a governing-law clause only applies at stage 1 if the parties made one. The place of performance is very important at stage 3 (*First Laser*), so the key letter for this sample looks like an error.
+
+*Source note: CoL-2 p10-11. Conflict: Cyril-Exam CoL §2.2.1 says equal weight is placed on all factors at stage 3; the slide says different weight. Also SampleQs p102 Q1, key p131; Cyril-Exam CoL, "Importance of Factors" (place of performance usually very important).*
 
 ## 3.II Choice of law — tort
 
@@ -2590,11 +2638,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: CoL-2 p15*
 
 ### clk-m-3-11 — The flexible exception
-*Keywords: flexible exception, purely fortuitous, third state law, Rickshaw*
+*Keywords: flexible exception, purely fortuitous, third state law, Rickshaw, collude, civil wrong, no civil liability, purely fortuitous, all connecting facts, will C's claim succeed*
 
 **End point:** The court may disapply the lex fori, the lex loci delicti or both (applying a more connected third law), but only where the disapplied law is purely fortuitous; the exception is rare and strictly applied.
 
-*Source note: CoL-2 p17-18; SampleQs p102 Q3, key p131*
+**Exam pattern (SampleQs p102 Q3):** all connecting facts in X, the collusion is a civil wrong under X law, Singapore law gives no liability → Singapore law (the lex fori) is purely fortuitous, so the court may disapply it under the flexible exception and apply X law alone: the claim succeeds (answer D). Not "X law as lex loci delicti" (under double actionability Singapore law must also give liability, clk-m-3-6); not "X law as lex fori" (the lex fori is Singapore law); not "fails because Singapore law applies as lex fori" (that is the default rule, displaced here).
+
+*Source note: CoL-2 p17-18; SampleQs p102 Q3, key p131; CoL-2 p14 (double actionability)*
 
 ## 3.III Limits on choice of law
 
@@ -2650,11 +2700,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: CoL-3 p8-9*
 
 ### clk-m-3-17 — Companies — incorporated or carrying on business
-*Keywords: company presence, Companies Act s 387, s 368, s 376, carrying on business, Adams v Cape*
+*Keywords: company presence, Companies Act s 387, s 368, s 376, carrying on business, Adams v Cape, jurisdiction over a company, time of service, served in Singapore, cause of action arose, SCJA s 16(1)(a)(i)*
 
 **End point:** A company is present if Singapore-incorporated (CA s 387), or if foreign with a place of business or carrying on business here (CA ss 368, 376) — an agent doing its business from a fixed place for a sufficient period (Adams v Cape).
 
-*Source note: CoL-3 p9*
+**Exam pattern (SampleQs p103 Q5; stem mis-pasted, read "When does a Singapore court have jurisdiction over a company?"):** yes: the company carries on business in Singapore, or is Singapore-incorporated, at the time of service, because jurisdiction comes from service in Singapore (SCJA s 16(1)(a)(i)); or approval to serve out is granted under ROC 2021 O 8 r 1(1) (clk-m-3-20). No: carrying on business or incorporation at the time the cause of action arose. Answer B (I, III and V).
+
+*Source note: CoL-3 p9; CoL-3 p8 (SCJA s 16(1)(a)(i)); SampleQs p103 Q5, key p131*
 
 ### clk-m-3-18 — Spiliada stage 1 — D shows another forum is more appropriate
 *Keywords: forum non conveniens, natural forum, Spiliada, Lakshmi, burden on defendant, connecting factors*
@@ -2740,9 +2792,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: CoL-3 p25-26*
 
 ### clk-m-3-26 — Exclusive foreign clause — stay unless strong cause
-*Keywords: exclusive foreign jurisdiction clause, stay, strong cause*
+*Keywords: exclusive foreign jurisdiction clause, stay, strong cause, Country X, Country Y, construction, natural forum, neither party incorporated in Singapore*
 
 **End point:** The strong cause test works in reverse: Singapore will generally stay its proceedings to give effect to an exclusive foreign clause unless there is strong cause not to.
+
+**Exam pattern (SampleQs p104 Q6):** contract governed by X law with an EXCLUSIVE clause for the Y courts, claim brought in Singapore → Singapore will generally stay its proceedings to give effect to the clause (answer C). The governing law, where the parties are incorporated and where the project was built go to natural forum, which is not the test for an exclusive clause.
 
 *Source note: CoL-3 p26; SampleQs p104 Q6, key p131*
 
@@ -2865,9 +2919,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: CoL-4 p3-5*
 
 ### clk-m-3-35 — Contractual ASIs — readily granted
-*Keywords: contractual anti-suit injunction, Singapore jurisdiction clause, Sun Travels, strong cause, delay*
+*Keywords: contractual anti-suit injunction, Singapore jurisdiction clause, Sun Travels, strong cause, delay, exclusive jurisdiction in favour of Singapore, declaration, shareholders' agreement, governing law, incorporated*
 
 **End point:** Where foreign proceedings breach a Singapore jurisdiction clause, an ASI is readily granted (Sun Travels) unless there is strong cause, or unreasonable delay with the foreign case advanced (delay is excused only if spent contesting the foreign court's jurisdiction).
+
+**Exam pattern (SampleQs p104 Q8):** Singapore exclusive jurisdiction clause, Y governing law, D sues in Y for a declaration → C can obtain an ASI because the parties agreed to an exclusive clause in favour of Singapore (answer B). The governing law does not decide the forum (the clause does), and both parties being incorporated in X is irrelevant.
 
 *Source note: CoL-4 p6-7; SampleQs p104 Q8, key p131*
 
@@ -2908,11 +2964,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: CoL-5 p9-10*
 
 ### clk-m-3-40 — Interim and interlocutory orders
-*Keywords: interlocutory order, interim order, good arguable case, strike-out, Lakshmi*
+*Keywords: interlocutory order, interim order, good arguable case, strike-out, Lakshmi, strike out, strike-out application, recognised, final and conclusive, submitted, Giant Light*
 
 **End point:** Interim status-quo orders and findings of a good arguable case are not final; an interlocutory order is final only on the issues it had to finally decide (Lakshmi).
 
-*Source note: CoL-5 p9-10; SampleQs p105 Q9, key p131*
+**Exam pattern (SampleQs p105 Q9):** D unsuccessfully applies in X to strike out C's claim, and C seeks recognition of that decision → no, because refusing a strike-out does not finally decide the merits (answer C). Recognition needs both jurisdiction over the judgment-debtor and a final and conclusive judgment on the merits (Giant Light): D's presence in X, or its submission by making the application, goes only to jurisdiction. Not "all interlocutory decisions fail": an interlocutory order is final on the issues it had to finally decide (Lakshmi).
+
+*Source note: CoL-5 p9-10; SampleQs p105 Q9, key p131; CoL-5 p6-7 (Giant Light)*
 
 ## 3.X Foreign judgments — defences and consequences
 
@@ -2926,11 +2984,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
   - Issue estoppel and Henderson estoppel → [3-46](#clk-m-3-46)
 
 ### clk-m-3-41 — Breach of natural justice
-*Keywords: natural justice, notice, opportunity to be heard, Paulus Tannos, summary judgment without notice*
+*Keywords: natural justice, notice, opportunity to be heard, Paulus Tannos, summary judgment without notice, summary judgment, without prior notice, lacked international jurisdiction, never enforceable, special procedural rule, fraud*
 
 **End point:** Recognition can be refused if the debtor lacked notice (service or actual knowledge) or a meaningful opportunity to be heard (Paulus Tannos).
 
-*Source note: CoL-5 p12-13; SampleQs p105 Q10, key p131*
+**Exam pattern (SampleQs p106 Q10):** summary judgment entered in X without notice → unlikely to be recognised because of a breach of natural justice (answer A). Not lack of jurisdiction (D is incorporated in X, so present there: clk-m-3-38); not "summary judgments are never enforceable" (the defect is the lack of notice, not the type of judgment); not fraud (fraud means sabotaging the trial from within or outside, Les Placements; a procedural rule is not fraud).
+
+*Source note: CoL-5 p12-13; SampleQs p106 Q10, key p131; CoL-5 p14 (fraud)*
 
 ### clk-m-3-42 — Intrinsic fraud
 *Keywords: intrinsic fraud, forged evidence, concocted testimony, Les Placements, Hong Pian Tee*

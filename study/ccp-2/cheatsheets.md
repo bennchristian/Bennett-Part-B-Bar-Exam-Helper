@@ -24,6 +24,7 @@ read `<subject>.<Topic>`.
 - **Client about to file: budget, classes, countries, searches; what happens after filing (examination, publication, opposition)?** → [0-4](#ccp-2-0-4)
 - **Examiner objects: mark not distinctive / descriptive ("LOVE" for jewellery; "Fresh & Crunchy" for apples)** → s 7(1)(b), (c); saved by acquired distinctiveness s 7(2) → [0-5](#ccp-2-0-5)
   - Invented word v arbitrary v suggestive v descriptive v generic; are s 7(1)(b) and (c) the same? → [0-5](#ccp-2-0-5)
+  - Descriptive objection in examination, opposition or invalidity? "MARVELOUS!"; newly derived descriptive sign; decorative colour → [0-5](#ccp-2-0-5)
 - **Why do trade marks exist? How do trade marks, patents and copyright differ?** → [0-54](#ccp-2-0-54)
 - (non-core) **Certification v collective marks; who may file; any time limit; marks common to the trade, immoral or deceptive** → [0-55](#ccp-2-0-55)
 
@@ -60,7 +61,7 @@ read `<subject>.<Topic>`.
 *Source note: IP1 s11–14; Cyril-IP §1.2.2–1.2.3.*
 
 ### ccp-2-0-5 — Absolute grounds: s 7(1)(b), (c) and s 7(2); spectrum of marks
-*Keywords: absolute grounds for refusal, s 7(1)(b) devoid of distinctive character, s 7(1)(c) descriptive, kind, quality, quantity, intended purpose, value, geographical origin, s 7(2) acquired distinctiveness, inherent distinctiveness, invented word, Han's (F & B) v Gusttimo, Love & Co v The Carat Club, LOVE, jewellery, Marvelous AQL, fanciful, arbitrary, suggestive, descriptive, generic, Kodak, Apple, Jaguar*
+*Keywords: absolute grounds for refusal, s 7(1)(b) devoid of distinctive character, s 7(1)(c) descriptive, kind, quality, quantity, intended purpose, value, geographical origin, s 7(2) acquired distinctiveness, inherent distinctiveness, invented word, Han's (F & B) v Gusttimo, Love & Co v The Carat Club, LOVE, jewellery, Marvelous AQL, fanciful, arbitrary, suggestive, descriptive, generic, Kodak, Apple, Jaguar, newly derived sign, colour for aesthetic reasons, MARVELOUS!, computer games, arcade games, examination opposition invalidity, 2023 Q1, 2023 Q3*
 
 **End point:** A mark devoid of any distinctive character (s 7(1)(b)) or consisting exclusively of signs that may serve in trade to designate the kind, quality, quantity, intended purpose, value, geographical origin, time of production or other characteristics of the goods or services (s 7(1)(c)) is not registered. Each ground operates independently though they may overlap, and failing any one is enough; s 7(1)(b) is a catch-all that includes descriptive marks, but the converse is not necessarily true (*Love & Co* at [44]–[45]). "LOVE" for jewellery was both devoid of distinctive character (unimaginative design, widespread use in the trade) and descriptive of the intended purpose (s 7(1)(c)). A mark is not refused under s 7(1)(b) or (c) if before the application date it has in fact acquired distinctive character through use (s 7(2)). SQ p23 Q1: II correct; III and IV wrong (key B).
 
@@ -83,7 +84,11 @@ read `<subject>.<Topic>`.
 > - High: invented words; words with little bearing on the product — understood as trade marks even before use.
 > - Low: partly descriptive, laudatory or mood words — may acquire distinctiveness through advertising and use.
 
-*Source note: IP1 s16–23; TMA s 7(1)(b)–(c), (2); Cyril-IP §1.2.4; SQ p23 Q1 (key B, p115); also IP1 s23.*
+**Exam pattern — 2023 CCP 2 Q1 (pairs of statements):** both halves of D are true: a newly derived sign describing the characteristics of the goods cannot be registered (s 7(1)(c); a new sign has no use from which to acquire distinctiveness under s 7(2)), and copyright protects computer programs ([0-36](#ccp-2-0-36)). The wrong halves of the other pairs: confidential information **can** be protected by technical means (technical protection measures, data rooms, [0-48](#ccp-2-0-48)); patents protect processes as well as products ([0-19](#ccp-2-0-19)); a colour applied for aesthetic reasons that does not in fact designate trade origin is not capable of distinguishing, so it is not a trade mark (s 2(1), [0-1](#ccp-2-0-1)); and patents do not protect confidential information: a patent is granted in exchange for public disclosure ([0-19](#ccp-2-0-19)).
+
+**Exam pattern — 2023 CCP 2 Q3:** I true (an invented word has high inherent distinctiveness, *Han's* at [61]–[64]). II true (a mark devoid of distinctive character can acquire it through use, s 7(2); after registration, s 23(2)). IV true: a s 7(1)(c) objection can be met in examination, in opposition (the absolute grounds are relevant in both examination and opposition, and the opposition grounds overlap with them) and in an application for a declaration of invalidity (s 23(1), [0-14](#ccp-2-0-14)). III ("MARVELOUS!" descriptive of computer and arcade games): the course and seniors' notes cite *Marvelous* only for its principles at [29] and do not give its finding on the facts, so III cannot be confirmed from the sources. **Choose D anyway:** I, II and IV are each true on the sources, and D is the only option that contains all three.
+
+*Source note: IP1 s16–23; TMA s 7(1)(b)–(c), (2); Cyril-IP §1.2.4; SQ p23 Q1 (key B, p115); also IP1 s23; exam patterns: IP1 s14 (absolute and relative grounds relevant in both examination and opposition), IP7 s4–8 (technical protection measures); 2023 CCP 2 Q1, Q3.*
 
 ### ccp-2-0-54 — Why trade marks; trade marks v patents v copyright
 *Keywords: rationale of trade marks, why trade marks, guarantee of origin, guarantee of quality, short cut for consumers, search costs, just desserts, investment in goodwill, attractive power, dilution non-examinable, comparison of IP rights, registration needed, automatic protection, term of protection, 10 years renewable, 20 years from filing, life plus 70 years, distinguish trade marks patents copyright*
@@ -432,7 +437,7 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 - **Which acts infringe a product patent? a process patent? importing a product made by the process?** s 66(1) → [0-32](#ccp-2-0-32)
 - **How wide is the patent? Claim read literally or purposively? Doctrine of equivalents?** Maka: purposive, equivalents rejected → [0-33](#ccp-2-0-33)
 - **Defences: private non-commercial use, experiments; patent not in force; defendant didn't know of the patent ("patented" without the number)** → [0-34](#ccp-2-0-34)
-- **Revoke a blocking patent / counterclaim; grounds; IPOS process; from when?** s 80 → [0-35](#ccp-2-0-35)
+- **Revoke a blocking patent / counterclaim; grounds; IPOS process; from when? Revoked in its entirety or only some claims?** s 80 → [0-35](#ccp-2-0-35)
 
 ### ccp-2-0-32 — Acts of infringement (s 66(1))
 *Keywords: patent infringement, s 66(1), while the patent is in force, in Singapore, without consent, product patent, make, dispose of, offer to dispose of, use, import, keep, process patent, use the process, offer for use, knows or obvious, product obtained directly by the process*
@@ -464,13 +469,15 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 *Source note: IP4 s34–37; PA ss 66(2), 69(1)–(2); Cyril-IP §2.5.3–2.5.4; PA s 66(2)(a)–(i).*
 
 ### ccp-2-0-35 — Revocation of a patent (s 80)
-*Keywords: patent revocation, why revoke, cited against your application, sued for infringement, freedom to operate, s 80(1) grounds, not patentable, not novel, not inventive, not entitled to grant, insufficiency, added matter, High Court or Registrar, s 82(1)(d), Rule 80, counter-statement, amendment s 83, s 80(5)(a), s 80(5)(b), s 80(7) effect from date of grant, re-examination s 38A non-examinable*
+*Keywords: patent revocation, why revoke, cited against your application, sued for infringement, freedom to operate, s 80(1) grounds, not patentable, not novel, not inventive, not entitled to grant, insufficiency, added matter, High Court or Registrar, s 82(1)(d), Rule 80, counter-statement, amendment s 83, s 80(5)(a), s 80(5)(b), s 80(7) effect from date of grant, re-examination s 38A non-examinable, revoked in its entirety, all claims, partial revocation, Registrar of Patents, application in the High Court, 2023 Q8*
 
 **End point:** Revoke a patent when it is cited against your own application, when you are sued (defence and counterclaim), or when it blocks your freedom to operate. The court or Registrar may revoke on (only) the grounds in s 80(1) PA, including: (a) the invention is not patentable (e.g. not new, not inventive); (b) the patent was granted to a person not entitled to it; (c) insufficiency; (d) added matter. Process at IPOS (s 82(1)(d), Rule 80): application → counter-statement (amendment of the specification may be filed with it) → applicant's evidence → proprietor's evidence → evidence in reply. The patent may be revoked unconditionally (s 80(5)(a)), or, where a ground invalidates it only to a limited extent, the patentee may amend under s 83 to avoid revocation (s 80(5)(b)). Revocation takes effect from the date of grant (s 80(7)). Re-examination (s 38A) is non-examinable.
 
 > **Revocation v re-examination**
 > - Revocation (s 80; rr 80–84): High Court or Registrar; inter partes; both sides file evidence; longer, more expensive.
 > - (non-core) Re-examination (s 38A; r 52A, non-examinable): Registrar only; ex parte; applicant has no role after filing; shorter, cheaper.
+
+**Exam pattern — 2023 CCP 2 Q8:** a patent may be revoked on an application to the Registrar of Patents (I), on an application to the High Court (II) and on a counterclaim to an infringement action (III, [0-47](#ccp-2-0-47)). It need **not** be revoked in its entirety for all claims (IV false): where a ground invalidates the patent only to a limited extent, the patentee may amend the specification under s 83, and the patent is revoked only if it does not (s 80(5)(b)). Answer C.
 
 *Source note: IP4 s39–44; IP2 s15–16; PA s 80(1), (5), (7); Cyril-IP §2.6; also IP4 s40.*
 
@@ -656,24 +663,29 @@ Sound recording owners have a right to equitable remuneration for public perform
 
 ## 0.XII Confidential information
 
-- **How should a company protect its confidential information? NDA terms; data room; marking; on/off-boarding** → [0-48](#ccp-2-0-48)
+- **How should a company protect its confidential information? NDA terms; data room; need-to-know; marking; training employees; on/off-boarding; patent?** → [0-48](#ccp-2-0-48)
 - **Ex-employee took / downloaded documents; breach of confidence? Who must prove what?** → [0-49](#ccp-2-0-49)
   - Wrongful gain (use/disclosure for profit) → Coco v Clark three elements → [0-49](#ccp-2-0-49)
   - Wrongful loss (information taken, loss of confidentiality itself) → I-Admin: burden on defendant on third element → [0-49](#ccp-2-0-49)
+  - What did I-Admin decide (burden, quality of confidence, wrongful loss, equitable damages)? → [0-49](#ccp-2-0-49)
 - **What damages? Licence fee, lost profits, Wrotham Park; mental distress** → [0-50](#ccp-2-0-50)
 - (non-core) **What is a trade secret; Computer Misuse Act; factors for confidentiality; ex-employees; public interest; remedies (injunction, account, delivery up)** → [0-59](#ccp-2-0-59)
 
 ### ccp-2-0-48 — Protecting confidential information
-*Keywords: confidential information, trade secrets, two-thirds of IP value, non-disclosure agreement, NDA, confidentiality clause, technical protection measures, encryption, data room, authorised persons, marking documents confidential, records, on-boarding, off-boarding, employees, return of documents, compelled disclosure, group companies, affiliates, litigation detrimental, arbitration*
+*Keywords: confidential information, trade secrets, two-thirds of IP value, non-disclosure agreement, NDA, confidentiality clause, technical protection measures, encryption, data room, authorised persons, marking documents confidential, records, on-boarding, off-boarding, employees, return of documents, compelled disclosure, group companies, affiliates, litigation detrimental, arbitration, need-to-know basis, train employees, documents left unattended, protect it as a patent, 2023 Q12*
 
 **End point:** Protect confidential information (any non-trivial information that is not public) by (1) contract — a freestanding NDA or confidentiality clauses; (2) restricting access — technical measures, data rooms, authorised persons only; (3) raising awareness — marking documents, keeping access records, on-boarding and off-boarding employees. In drafting, consider: what happens to copies and documents after the project; how to handle compelled disclosure (court orders, regulators); disclosure to group companies, affiliates or third parties; and whether litigating the agreement would itself expose the information (consider private dispute resolution).
+
+**Exam pattern — 2023 CCP 2 Q12 (how can confidential information be protected?):** confidentiality clauses in contracts (I), restricting access on a need-to-know basis (II) and training employees to keep it confidential, e.g. not leaving confidential documents unattended (IV, raising awareness), all protect it. Protecting it as a patent (III) does not: a patent is granted in exchange for public disclosure of the invention, which ends its confidentiality ([0-19](#ccp-2-0-19)). Answer D.
 
 *Source note: IP7 s2, s4–8; IP-TSG; Cyril-IP §5.1.*
 
 ### ccp-2-0-49 — Breach of confidence: Coco v Clark and I-Admin
-*Keywords: breach of confidence, Coco v A N Clark, three elements, quality of confidence, obligation of confidence, unauthorised use or disclosure, I-Admin (Singapore) v Hong Ying Ting [2020] SGCA 32, wrongful loss, wrongful gain, Lim Oon Kuin v Rajah & Tann [2022] SGCA 29, information taken, burden shifts to defendant, conscience affected, accident, unaware, public interest, springboarding, reverse engineering, ex-employee copied server, Researcher M*
+*Keywords: breach of confidence, Coco v A N Clark, three elements, quality of confidence, obligation of confidence, unauthorised use or disclosure, I-Admin (Singapore) v Hong Ying Ting [2020] SGCA 32, wrongful loss, wrongful gain, Lim Oon Kuin v Rajah & Tann [2022] SGCA 29, information taken, burden shifts to defendant, conscience affected, accident, unaware, public interest, springboarding, reverse engineering, ex-employee copied server, Researcher M, equitable damages, value of the information to the defendant, time saved setting up business, what I-Admin decided, 2023 Q13*
 
 **End point:** The claimant must show (a) the information has the quality of confidence, (b) it was imparted in circumstances importing an obligation of confidence, and (c) unauthorised use or disclosure (*Coco v Clark*). Under *I-Admin* [2020] SGCA 32, once (a) and (b) are shown, the burden shifts to the defendant to show his conscience was not affected (e.g. he came across it by accident, did not know it was confidential, or there was a strong public interest in disclosure). *Lim Oon Kuin* [2022] SGCA 29 confines *I-Admin* to cases where the interest protected is the loss of confidentiality per se ("wrongful loss") and the defendant has taken the information. Where the claim is for a "wrongful gain" from use or disclosure, the full *Coco* test applies. Obligations of confidence arise in many relationships (doctor, lawyer, banker, employee) and where information is taken without consent (*I-Admin*). Unauthorised use includes springboarding, even from information that is public but laborious to compile; reverse engineering is not prevented. SQ p26 Q8: the employer must still prove the information was confidential — only the third element is reversed (key A); mere possession and referencing is not a defence (C wrong); there was no disclosure for profit (D wrong).
+
+**Exam pattern — 2023 CCP 2 Q13 (what did the Court of Appeal decide in *I-Admin*?):** A is false: *I-Admin* is the case that protects the wrongful loss interest (*Lim Oon Kuin* confines its test to wrongful loss cases). B is false: the burden shifts to the **defendant** to show its conscience was not affected. D is false: the claimant must still show the information has the quality of confidence. **Choose C by elimination:** A, B and D are each contradicted by the sources. The sources do not state *I-Admin*'s ruling on remedy, so do not treat C as a rule. They give only the springboarding facts (the defendants saved the expense of compiling the data themselves) and the general damages bases in [0-50](#ccp-2-0-50).
 
 *Source note: IP7 s9–13, s16; IP-LP p6 (I-Admin on reading list); Cyril-IP §5.2; SQ p26 Q8 (key A, p115).*
 
@@ -705,11 +717,13 @@ Sound recording owners have a right to equitable remuneration for public perform
 *Source note: IP8 s5–13; Cyril-IP §6.1; SQ p24 Q5, p26 Q9 (keys D, D, p115).*
 
 ### ccp-2-0-52 — Extracting value from IP
-*Keywords: extracting value from IP, working the IP, licensing, non-exclusive licence, sole licence, exclusive licence, fully paid-up licence fee, running royalty, franchising, International Franchise Association, McDonald's, cross-licensing, Google Samsung, freedom to operate, collaboration, joint venture, background IP, foreground IP, sideground IP, postground IP, sale of non-core IP, Kodak, Yahoo Verizon, collateralisation, IP-backed loan, securitisation, Bowie bonds*
+*Keywords: extracting value from IP, working the IP, licensing, non-exclusive licence, sole licence, exclusive licence, fully paid-up licence fee, running royalty, franchising, International Franchise Association, McDonald's, cross-licensing, Google Samsung, freedom to operate, collaboration, joint venture, background IP, foreground IP, sideground IP, postground IP, sale of non-core IP, Kodak, Yahoo Verizon, collateralisation, IP-backed loan, securitisation, Bowie bonds, exclusive licence definition, s 103 CA, to the exclusion of any other person, sole licence, owner and one licensee both use, mutual licences, 2023 Q15*
 
 **End point:** Five ways: (1) **working the IP** — apply it to your own goods/services for revenue, brand loyalty and barriers to entry; (2) **licensing** — non-exclusive, sole or exclusive; paid by a fully paid-up fee, running royalty or both; franchising (a licence of IP and a business system, with the franchisor keeping a continuing interest and the franchisee investing its own capital) and cross-licensing (mutual licences, usually patents, giving freedom to operate and avoiding litigation, e.g. Google–Samsung 2014); (3) **collaboration/joint venture** — each party contributes, possibly through a JV vehicle; deal with background, foreground, sideground and postground IP; (4) **sale** — immediate returns, usually of non-core IP or in distress (Kodak's patent sale); compare buying the IP with buying the company that owns it; (5) **collateralisation** (IP as security for a loan) and **securitisation** (royalty receivables transferred to an entity that issues securities, e.g. Bowie bonds).
 
-*Source note: IP8 s14–28; Cyril-IP §6.2.*
+**Licence types:** an exclusive licence authorises the licensee, to the exclusion of any other person (the owner included), to do the licensed acts (CA s 103(1)). A sole licence has one licensee but the owner may still use the IP; a non-exclusive licence leaves the owner free to license others (general usage: the course lists the three types without defining them). **Exam pattern — 2023 CCP 2 Q15:** B is right (license an unused patent to others willing to pay). A describes a sole licence, not an exclusive one. C is wrong: returns may be a fully paid-up fee, a running royalty or both. D is wrong: cross-licensing is the exchange of mutual licences.
+
+*Source note: IP8 s14–28; Cyril-IP §6.2; CA s 103(1) (exclusive licence); Cyril-IP §3.2.3 (exclusive licence excludes others).*
 
 ### ccp-2-0-53 — Issues in IP deals and due diligence
 *Keywords: IP due diligence, identification, investigation, evaluation, Volkswagen, Rolls Royce, Bentley, BMW owned trade mark, patent sale agreement, no warranties and indemnities, seller name does not match register, governing law foreign country, existing licence recorded, expiry date, territory China, who what when where why how, licence negotiation, merger or acquisition, joint venture*
@@ -721,7 +735,7 @@ Sound recording owners have a right to equitable remuneration for public perform
 ## 1.I Structuring a private acquisition and pre-acquisition steps
 
 - **What are the stages of a deal?** Identify target → pre-acquisition (preliminary documents, due diligence) → negotiate/sign SPA and disclosure letter → completion → [1-1](#ccp-2-1-1)
-- **Buy the shares or the business/assets?** Selected assets/liabilities, disruption, who gets the money, minority objections, GST, stamp duty, employees → [1-2](#ccp-2-1-2)
+- **Buy the shares or the business/assets?** Selected assets/liabilities, disruption, who gets the money, minority objections, GST, stamp duty, employees; are contracts novated in a share deal? → [1-2](#ccp-2-1-2)
 - **Before sharing information: confidentiality agreement terms (use, term, permitted disclosure, return, no-hire)** → [1-3](#ccp-2-1-3)
 - **MOU / letter of intent / term sheet: binding? exclusivity / no-shop; break fee** → [1-4](#ccp-2-1-4)
 
@@ -733,7 +747,7 @@ Sound recording owners have a right to equitable remuneration for public perform
 *Source note: MA1 s2; Cyril-MA §1.1.*
 
 ### ccp-2-1-2 — Share acquisition v business acquisition
-*Keywords: share acquisition, business acquisition, asset acquisition, selection of assets and liabilities, business disruption, goodwill, acquisition proceeds to shareholders, proceeds to company, minority shareholder objections, drag-along, GST Excluded Transactions Order, transfer of going concern, stamp duty, employees, s 18A Employment Act, s 160 Companies Act, deal structure, contingent liabilities*
+*Keywords: share acquisition, business acquisition, asset acquisition, selection of assets and liabilities, business disruption, goodwill, acquisition proceeds to shareholders, proceeds to company, minority shareholder objections, drag-along, GST Excluded Transactions Order, transfer of going concern, stamp duty, employees, s 18A Employment Act, s 160 Companies Act, deal structure, contingent liabilities, contracts novated, novation, share purchase agreement with the shareholders not the company, acquires everything including liabilities, 2023 Q56, 2023 Q58*
 
 **End point:** In a share acquisition the buyer buys the target company's shares from its shareholders, takes the company with all its liabilities, and the business carries on undisturbed. In a business acquisition the buyer buys selected assets (and liabilities) from the target company itself. Questions that drive the choice: does the buyer want only some assets; which liabilities will it assume; what actual or contingent liabilities exist; the corporate structure; consents needed; execution risk.
 
@@ -746,7 +760,9 @@ Sound recording owners have a right to equitable remuneration for public perform
 > - Stamp duty: share — yes; business — depends on the assets.
 > - Employees: share — no change to the employment relationship; business — s 18A Employment Act 1968.
 
-*Source note: MA1 s3–6; Cyril-MA §1.2–1.3. Cyril adds that a sale of the whole or substantially the whole of the undertaking needs shareholder approval (s 160 CA, see [1-7](#ccp-2-1-7)) and that share transfer duty is 0.2%; the slides say only "Yes" (see [3-12](#ccp-2-3-12) for stamp duty); also MA1 s6.*
+**Exam pattern — 2023 CCP 2 Q56 (share acquisition):** the buyer acquires the company with everything it owns, liabilities included (I true). The share purchase agreement is with the company's **shareholders**, not the company (II false). The company stays a party to its own contracts, so nothing has to be novated or assigned (III false); check change-of-control clauses instead ([1-17](#ccp-2-1-17)). Assignment and novation are business-sale steps ([1-13](#ccp-2-1-13)). Answer A. **2023 CCP 2 Q58 (asset acquisition):** the buyer identifies the assets (I), takes on only the liabilities agreed (II), and needs the company's shareholders' approval if buying all or substantially all its assets (III, s 160 CA, [1-7](#ccp-2-1-7)). Answer D.
+
+*Source note: MA1 s3–6; Cyril-MA §1.2–1.3. Cyril adds that a sale of the whole or substantially the whole of the undertaking needs shareholder approval (s 160 CA, see [1-7](#ccp-2-1-7)) and that share transfer duty is 0.2%; the slides say only "Yes" (see [3-12](#ccp-2-3-12) for stamp duty); also MA1 s6; MA2 s22 (change of control: share sale; prohibition on assignment: business sale).*
 
 ### ccp-2-1-3 — Confidentiality agreement
 *Keywords: confidentiality agreement, non-disclosure agreement, NDA, target's counsel standard form, use of information, term, permitted disclosures, return or destruction of confidential information, non-solicitation, no hire, auction*
@@ -772,7 +788,7 @@ Sound recording owners have a right to equitable remuneration for public perform
 - **Indemnities v warranties; specific indemnity for a known problem; W&I insurance buy-side/sell-side** → [1-10](#ccp-2-1-10)
 - **Seller discloses a problem in the disclosure letter — can the buyer still sue on the warranty?** → [1-11](#ccp-2-1-11)
 - **Limits on claims: de minimis, basket (first dollar v excess), caps, claim notice periods** → [1-12](#ccp-2-1-12)
-- **What happens at completion? share transfer forms, board resolutions, stamp duty, ACRA; business transfer by assignment/novation** → [1-13](#ccp-2-1-13)
+- **What happens at completion? share transfer forms, board resolutions, stamp duty, ACRA / EROM (when is the transfer effective?); business transfer by assignment/novation** → [1-13](#ccp-2-1-13)
 
 ### ccp-2-1-5 — SPA parties: covenant strength
 *Keywords: SPA parties, seller, buyer, financial resources, special purpose vehicle, SPV, warranty claims, indemnity claims, hold-back, escrow, seller guarantor, parent guarantee, buyer funding, source of funding*
@@ -831,17 +847,20 @@ Sound recording owners have a right to equitable remuneration for public perform
 *Source note: MA1 s22; Cyril-MA §1.5.9.*
 
 ### ccp-2-1-13 — Completion
-*Keywords: completion, share transfer forms, share certificates, board resolutions, approve transfer, appoint directors, stamp duty, ACRA lodgement, electronic register of members, business transfer, assignment, novation, physical delivery, ancillary agreements*
+*Keywords: completion, share transfer forms, share certificates, board resolutions, approve transfer, appoint directors, stamp duty, ACRA lodgement, electronic register of members, business transfer, assignment, novation, physical delivery, ancillary agreements, share transfer form, stamp duty working sheet, notice of transfer, EROM, transfer effective, legally effected, 2023 Q57*
 
 **End point:** Share sale: share transfer forms with share certificates; target board resolutions approving the transfer and appointing new directors; payment of stamp duty; lodgement with ACRA to update the electronic register of members. Business sale: depends on each asset, liability and contract (assignment, novation, physical delivery). Other deliverables include ancillary agreements.
 
-*Source note: MA1 s23; Cyril-MA §1.6.*
+**Exam pattern — 2023 CCP 2 Q57 (transfer of shares in a private company):** (I) the seller executes and delivers a share transfer form; (II) stamp duty is assessed and paid on the transfer (0.2%, within 14 days, [3-12](#ccp-2-3-12)); (III) the transfer is lodged with ACRA, and it is legally effected when ACRA updates the electronic register of members (EROM). Answer D.
+
+*Source note: MA1 s23; Cyril-MA §1.6; Cyril-MA §1.6 (lodgement with ACRA to update the EROM "is when it is legally effected").*
 
 ## 1.III Due diligence
 
 - **What is due diligence? caveat emptor; types (legal, business, financial/tax, environmental)** → [1-14](#ccp-2-1-14)
 - **Why does the seller do DD (vendor DD)? Why does the buyer? Does DD replace warranties?** → [1-15](#ccp-2-1-15)
 - **Steps in the DD process (protect data, acquire, vet, index, distribute, collaborate, analyse, report)** → [1-16](#ccp-2-1-16)
+  - **Seller managing commercially sensitive information: stagger or time the release, redact, summaries, counsel only?** → [1-16](#ccp-2-1-16)
 - **What goes in the DD report: change of control clauses, pre-emption, restrictive covenants, title, licences, insurance, employees, litigation; long form v exceptions-only** → [1-17](#ccp-2-1-17)
 - **DD reveals a problem — what can the buyer do? price, restructure, CP, earn-out, indemnity, escrow, walk away** → [1-18](#ccp-2-1-18)
 
@@ -860,11 +879,13 @@ Sound recording owners have a right to equitable remuneration for public perform
 *Source note: MA2 s10–15; Cyril-MA §2.2; SQ p31 Q6 (key B, p115).*
 
 ### ccp-2-1-16 — The due diligence process
-*Keywords: due diligence process, 8 steps, protect data, seller only, acquire data, vet and review, index store organise, distribute, collaborate with teams, analyse, report, data room*
+*Keywords: due diligence process, 8 steps, protect data, seller only, acquire data, vet and review, index store organise, distribute, collaborate with teams, analyse, report, data room, commercially sensitive information, redact, stagger, timing of release, tiered release, summary of contracts, counsel only, unlimited access, stage of negotiations, 2023 Q60*
 
 **End point:** Eight steps: (1) protect the data to be disclosed (seller only); (2) acquire data; (3) vet and review it; (4) index, store and organise it; (5) distribute it; (6) collaborate with teams; (7) analyse it; (8) report it.
 
-*Source note: MA2 s17; Cyril-MA §2.3.*
+**Step 3 (vet and review), sensitive information:** decide each document's suitability for disclosure, bearing in mind the stage of negotiations; releasing data at the wrong time can prejudice the seller's negotiating position. Options: give only a summary of material contracts; redact sensitive or confidential details; release contracts only to the buyer's counsel, to be anonymised or aggregated; or a tiered (staggered) release, with the most sensitive documents disclosed only when a deal is likely. Unlimited, unfettered access defeats the purpose. 2023 CCP 2 Q60: stagger and redact, not unlimited access (A).
+
+*Source note: MA2 s17; Cyril-MA §2.3; Cyril-MA §2.3 (Step 3: summaries, redaction, counsel only, tiered release).*
 
 ### ccp-2-1-17 — The due diligence report
 *Keywords: due diligence report, profile of target, IP company, manufacturing, typical risk areas, asset sale v share sale, jurisdictions, time, budget, materiality, other advisers, corporate secretarial records, chain of title to shares, pre-emption, moratorium, material contracts, change of control clause, prohibition on assignment, onerous terms, restrictive covenants, finance documents, prepayment, land, licences, permits, insurance, employment, litigation, accounts, long form report, short form exceptions only, assumptions, exclusions*
@@ -899,17 +920,20 @@ Sound recording owners have a right to equitable remuneration for public perform
 
 - **Does the Take-over Code apply? SGX primary listing; foreign company; unlisted company with >50 shareholders and NTA ≥ S$5m; REIT; business trust** → [1-19](#ccp-2-1-19)
   - **Can the SIC waive the Code? (secondary/overseas listing; few Singapore holders)** → [1-19](#ccp-2-1-19)
+  - **Secondary SGX listing (Hong Kong company) or primary listing (Bermuda company); subscription for new shares above 30%?** → [1-19](#ccp-2-1-19)
 - **Is the Code law? What happens on breach? (reprimand, censure, cold-shoulder, payments to shareholders, referral)** → [1-20](#ccp-2-1-20)
 - **Other law: schemes (s 210), compulsory acquisition (s 215), amalgamation; SFA ss 139–140 (no reasonable grounds to perform); free float 10%; 90% suspension; delisting** → [1-21](#ccp-2-1-21)
 - (non-core) **Can the target (or its subsidiary) guarantee or secure the buyer's acquisition loan? s 76 financial assistance and whitewash** → [1-44](#ccp-2-1-44)
 - **Issuing shares to an investor without a general mandate (s 161)** → [1-46](#ccp-2-1-46)
 
 ### ccp-2-1-19 — Ambit of the Take-over Code; SIC waiver
-*Keywords: Singapore Code on Take-overs and Mergers, Take-over Code, non-statutory, Securities Industry Council, SIC, primary listing SGX-ST, foreign-incorporated company, business trust, unlisted public company, more than 50 shareholders, net tangible assets S$5 million, REIT, real estate investment trust, waiver, secondary listing, primary listing overseas, few Singapore shareholders, all offerors, acts in and outside Singapore*
+*Keywords: Singapore Code on Take-overs and Mergers, Take-over Code, non-statutory, Securities Industry Council, SIC, primary listing SGX-ST, foreign-incorporated company, business trust, unlisted public company, more than 50 shareholders, net tangible assets S$5 million, REIT, real estate investment trust, waiver, secondary listing, primary listing overseas, few Singapore shareholders, all offerors, acts in and outside Singapore, secondary listing not caught, Hong Kong company, Bermuda company, subscription for new shares, 2023 Q50*
 
 **End point:** The Take-over Code is a non-statutory set of rules administered by the SIC. It applies to take-overs of: corporations (including foreign-incorporated ones) and registered business trusts (including foreign-registered ones) with a primary listing on the SGX-ST; unlisted Singapore companies and unlisted business trusts with more than 50 shareholders/unitholders and net tangible assets of S$5 million or more; and REITs. It binds all offerors (individual or corporate, resident or not) and all acts done or omitted in and outside Singapore. The SIC may waive the Code for (a) foreign companies/trusts with a primary SGX-ST listing, (b) Singapore companies/trusts with a primary listing overseas, or (c) unlisted public companies/trusts otherwise caught. The applicant must show few affected Singapore-based holders, limited trading in Singapore, and protection under another jurisdiction's laws.
 
-*Source note: MA3 s4–8; Cyril-MA §3.1.*
+**Exam pattern — 2023 CCP 2 Q50:** governed by the Code: an offer for an unlisted Singapore public company with more than 50 shareholders and NTA over S$5 million (I); an offer for a Bermuda (foreign) company with a **primary** SGX-ST listing (III); a subscription for new shares in an SGX-listed Singapore company taking the subscriber above 30% (IV, the mandatory offer rule, [1-22](#ccp-2-1-22)). Not governed: a Hong Kong company with only a **secondary** SGX-ST listing (II), as the Code applies to corporations with a primary listing in Singapore. Answer C.
+
+*Source note: MA3 s4–8; Cyril-MA §3.1; Take-over Code (16 Jun 2026 ed), Introduction ("corporations with a primary listing of their equity securities ... in Singapore"), `study/ccp-1/authorities/ccp-2 1 M&A/`.*
 
 ### ccp-2-1-20 — Sanctions for breach of the Code
 *Keywords: breach of Take-over Code, sanctions, private reprimand, public censure, deprivation of securities market facilities, cold shoulder, advisers abstain from Code work, referral to authorities, criminal offence, ruling to pay holders, compensation, interest*
@@ -953,7 +977,7 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 
 ## 1.V General offers: mandatory, voluntary and partial
 
-- **Offeror crosses 30% (with concert parties) — must it make an offer? Already holds 30–50% and buys more than 1% in 6 months?** → mandatory offer → [1-22](#ccp-2-1-22)
+- **Offeror crosses 30% (with concert parties) — must it make an offer? Already holds 30–50% and buys more than 1% in 6 months? Subscribes for new shares?** → mandatory offer → [1-22](#ccp-2-1-22)
 - **Mandatory offer: conditions (>50% acceptance only); unconditional if already >50%; price: cash, highest price in offer period + 6 months before** → [1-23](#ccp-2-1-23)
 - **Voluntary offer: conditions (>50%, may set 75%/90%, not subjective); price: cash or securities, highest price in 3 months before** → [1-24](#ccp-2-1-24)
 - **Partial offer for <30%, 30–50%, >50%: SIC consent?** → [1-25](#ccp-2-1-25)
@@ -961,11 +985,13 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 - **Irrevocable undertakings; special deals; when must the offer be in cash (10% bought for cash) or include securities?** → [1-27](#ccp-2-1-27)
 
 ### ccp-2-1-22 — Mandatory offer triggers
-*Keywords: mandatory offer, mandatory general offer, MGO, Rule 14, 30% or more of voting rights, persons acting in concert, concert parties, creeping acquisition, between 30% and 50%, more than 1% in any 6-month period, rolling 6 months, general offer, voluntary offer, partial offer*
+*Keywords: mandatory offer, mandatory general offer, MGO, Rule 14, 30% or more of voting rights, persons acting in concert, concert parties, creeping acquisition, between 30% and 50%, more than 1% in any 6-month period, rolling 6 months, general offer, voluntary offer, partial offer, subscription for new shares, issue of new shares, whitewash waiver, independent vote*
 
 **End point:** Types of offer: mandatory (required when Code thresholds are crossed; for all shares), voluntary (for all shares, not triggered by the mandatory rules), partial (for a specified number of shares, voluntary). A mandatory offer is triggered when the offeror acquires shares which, with shares held or acquired by its concert parties, carry 30% or more of the target's voting rights; or when the offeror and concert parties hold between 30% and 50% and acquire in aggregate more than 1% of the voting rights in any rolling 6-month period.
 
-*Source note: MA3 s16–18; Cyril-MA §3.2.1.*
+**New shares count:** the trigger applies however the shares are obtained, including a subscription for new shares. Where an issue of new securities (as consideration for an acquisition, a cash subscription or a scrip dividend) would otherwise oblige a general offer, the SIC normally waives the obligation only if there is an independent shareholders' vote (a "whitewash") (Code, Notes on Dispensation from Rule 14, Note 1).
+
+*Source note: MA3 s16–18; Cyril-MA §3.2.1; Take-over Code (16 Jun 2026 ed), Notes on Dispensation from Rule 14, Note 1, `study/ccp-1/authorities/ccp-2 1 M&A/`.*
 
 ### ccp-2-1-23 — Mandatory offer: conditions and price (Rule 14.3)
 *Keywords: mandatory offer conditions, more than 50% acceptances, mandatory unconditional offer, already hold more than 50%, no other conditions, merger control condition, offer price Rule 14.3, cash or cash alternative, highest price paid, offer period, 6 months before announcement, relevant MGO period, convertibles, options*
@@ -989,9 +1015,11 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 *Source note: MA3 s25–30; Cyril-MA §3.2.1.*
 
 ### ccp-2-1-26 — Offer timetable (Rule 22)
-*Keywords: offer timetable, Rule 22, announcement D, holding announcement D+1, independent financial adviser IFA, offer document posted D+14 to D+21, offeree circular T+14, earliest closing date T+28, 60th day unconditional as to acceptances, settlement 7 business days*
+*Keywords: offer timetable, Rule 22, announcement D, holding announcement D+1, independent financial adviser IFA, offer document posted D+14 to D+21, offeree circular T+14, earliest closing date T+28, 60th day unconditional as to acceptances, settlement 7 business days, kept open at least 28 days, not 30 days, offeree board views within 14 days, 2023 Q52*
 
 **End point:** D: offeror announces its intention to make an offer. D+1: target's holding announcement; target appoints an IFA. D+14 to D+21 (= T): offer document posted. T+14: offeree circular. T+28: earliest closing date. T+60: latest date for the offer to become or be declared unconditional as to acceptances. Settlement within 7 business days after the offer becomes unconditional in all respects.
+
+So the offer document goes out no earlier than 14 days after the announcement, the offeree board gives its views within 14 days of posting, and the offer must stay open at least 28 days after posting (not 30). 2023 CCP 2 Q52: I and II true, III false (A).
 
 *Source note: MA3 s31; Cyril-MA §3.2.1.*
 
@@ -1007,7 +1035,7 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 - **Scheme of arrangement: who proposes it; voting thresholds (majority in number + 75% in value); offeror abstains; Court; when effective** → [1-28](#ccp-2-1-28)
 - **Privatise by voluntary delisting: approvals (shareholders 75%, SGX, SIC — not Court); exit offer in cash, fair and reasonable, IFA** → [1-29](#ccp-2-1-29)
 - **Amalgamation: Singapore companies only, no Court, solvency statements** → [1-30](#ccp-2-1-30)
-- **Which transaction needs shareholder approval / Court sanction / SIC clearance?** → [1-31](#ccp-2-1-31)
+- **Which transaction needs shareholder approval / Court sanction / SIC clearance? (general offer, partial offer, scheme, delisting)** → [1-31](#ccp-2-1-31)
 - (non-core) **Squeezing out minorities after a 90% acceptance; dissenters' right to be bought out (s 215); scheme disclosures and court orders (ss 211–212)** → [1-45](#ccp-2-1-45)
 
 ### ccp-2-1-28 — Scheme of arrangement (s 210 CA)
@@ -1032,7 +1060,7 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 *Source note: MA3 s42–43; Cyril-MA §3.2.4. Conflict (minor): the reading list cites ss 215A–215K; the slides cite ss 215A–215J.*
 
 ### ccp-2-1-31 — Approvals required, by structure
-*Keywords: approvals table, shareholder approval, Court sanction, SIC clearance, general offer, scheme, amalgamation, delisting*
+*Keywords: approvals table, shareholder approval, Court sanction, SIC clearance, general offer, scheme, amalgamation, delisting, partial offer more than 50%, voluntary general offer, 2023 Q51*
 
 **End point:**
 
@@ -1040,6 +1068,9 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 > - Shareholder approval: general offer — no (but the offer must be conditional on >50% acceptances; a voluntary offer may set a higher level); scheme — yes; amalgamation — yes; delisting — yes.
 > - Court sanction: general offer — no; scheme — yes; amalgamation — no; delisting — no.
 > - SIC clearance: required for all four.
+> - Partial offer that could take the offeror above 50%: needs target shareholders' approval as a condition of SIC consent (Rule 16.4, [1-25](#ccp-2-1-25)); a voluntary general offer needs none.
+
+2023 CCP 2 Q51: a partial offer for 51%, a scheme and a voluntary delisting each need shareholder approval; a voluntary general offer does not (D).
 
 *Source note: MA3 s44–47; Cyril-MA §3.3; also MA3 s45–47.*
 
@@ -1086,7 +1117,7 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ## 1.VIII Joint ventures: nature, forms and documents
 
 - **What is a JV? Why enter one? What does the lawyer do?** → [1-33](#ccp-2-1-33)
-- **Which vehicle? client wants no contractual liability for bank loans and contractors → private company limited by shares (not partnership, guarantee company or contractual alliance)** → [1-34](#ccp-2-1-34)
+- **Which vehicle? client wants no contractual liability (no recourse) for bank loans and contractors → private company limited by shares (not partnership, sole proprietorship, guarantee company or contractual alliance)** → [1-34](#ccp-2-1-34)
 - **Constitution v shareholders' agreement: who is bound? how amended (special resolution 75% v consent of parties)? key SHA terms** → [1-35](#ccp-2-1-35)
 - **Should the JV company sign the SHA? fetter on statutory powers** → [1-36](#ccp-2-1-36)
 
@@ -1098,9 +1129,11 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 *Source note: MA4 s3–6; Cyril-MA §4.1.*
 
 ### ccp-2-1-34 — Forms of JV
-*Keywords: forms of joint venture, corporate joint venture, jointly owned corporate vehicle, holds business assets, equity joint venture, contractual alliance, unincorporated, simple contract, no separate legal entity, private company limited by shares, limited liability, company limited by guarantee, general partnership, limited liability partnership*
+*Keywords: forms of joint venture, corporate joint venture, jointly owned corporate vehicle, holds business assets, equity joint venture, contractual alliance, unincorporated, simple contract, no separate legal entity, private company limited by shares, limited liability, company limited by guarantee, general partnership, limited liability partnership, sole proprietorship, real estate joint venture, no recourse, 2023 Q45*
 
 **End point:** (1) Corporate JV: a jointly owned company holds the JV's business assets — the appropriate form for most equity JVs running a continuing business, available almost everywhere. (2) Contractual alliance: an unincorporated alliance under a simple contract, with no separate legal entity, so each party bears the liabilities it incurs. SQ p28 Q1 and p32 Q8: a client who wants a manufacturing JV that will borrow and contract with builders without its own contractual liability should use a private company limited by shares (key D) — a separate entity whose members' liability is limited to their shares and suited to equity investment and bank finance; a general partnership exposes partners to the firm's liabilities and a contractual alliance has no separate entity.
+
+2023 CCP 2 Q45 (real estate JV contracting with banks, contractors and suppliers; client wants no recourse): a private company limited by shares (D). A contractual alliance and a general partnership leave the parties exposed (above); a sole proprietorship has one owner, no separate legal personality and unlimited personal liability (general law; the slides do not discuss it).
 
 *Source note: MA4 s7; Cyril-MA §4.2; SQ p28 Q1, p32 Q8 (key D, p115). The slides list only corporate JVs and contractual alliances; the reasons for rejecting a guarantee company and an LLP are the answer key's choice applied, not stated in the slides.*
 
@@ -1186,16 +1219,20 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 
 ## 2.I Overview: objective, CCS, the Act and its scope
 
-- **Why have competition law? Who enforces it (CCS/CCCS)? What are the Act and Guidelines? Which sectors have their own regulator (EMA, IMDA)?** → [2-1](#ccp-2-2-1)
+- **Why have competition law? Who enforces it (CCS/CCCS)? What are the Act and Guidelines? Which sectors have their own regulator (EMA, IMDA; telecommunications, media, electricity, gas)?** → [2-1](#ccp-2-2-1)
 - **Is it an "undertaking"? Foreign company, individual, non-profit, government-linked company; parent and subsidiary (single economic unit); statutory board** → [2-2](#ccp-2-2-2)
 - **Which prohibition? Agreement (s 34) / unilateral conduct by a dominant firm (s 47) / merger (s 54); exclusions in Third and Fourth Schedules** → [2-3](#ccp-2-2-3)
 
 ### ccp-2-2-1 — Objective of competition law; CCS; the Act and Guidelines
-*Keywords: objective of competition law, perfect competition, efficient allocation of resources, market failure, collusive conduct, abuse of dominance, Competition and Consumer Commission of Singapore, CCS, CCCS, statutory board of MTI, Public Register, Competition Act 2004, CCS Guidelines, 12 sets of guidelines, consumer protection, fair trading, sector-specific regulators, Energy Market Authority, Infocomm Media Development Authority, 23 infringement decisions, no jail terms*
+*Keywords: objective of competition law, perfect competition, efficient allocation of resources, market failure, collusive conduct, abuse of dominance, Competition and Consumer Commission of Singapore, CCS, CCCS, statutory board of MTI, Public Register, Competition Act 2004, CCS Guidelines, 12 sets of guidelines, consumer protection, fair trading, sector-specific regulators, Energy Market Authority, Infocomm Media Development Authority, 23 infringement decisions, no jail terms, telecommunications, media, electricity and gas, ride-hailing, freight-forwarding, credit cards, not all unfair competition, competitors and potential entrants, 2023 Q43, 2023 Q36*
 
 **End point:** Competition law assumes competition is good: it allocates resources efficiently and gives consumers more choice at lower prices. It corrects market failure caused by anti-competitive behaviour such as collusion or abuse of a dominant position. The CCS (a statutory board under MTI; "CCS" and "CCCS" are used interchangeably) administers the Competition Act 2004, which sets out the three prohibitions, gives investigation and enforcement powers and the statutory exclusions. The 12 sets of CCS Guidelines give the analytical framework and in practice are the basis of engagement between the CCS and the competition bar. The CCS also handles consumer protection (fair trading, product safety, weights and measures). Sectors carved out by the Third and Fourth Schedules are governed by sector regulators instead (e.g. EMA, IMDA). As of June 2026 the CCS had issued 23 infringement decisions; there have been no jail terms for anti-competitive conduct.
 
-*Source note: CL1 s3–7; CL-LP p1 (CCS = CCCS); Cyril-CL §1.*
+**Exam pattern — 2023 CCP 2 Q43:** the objective is to protect the process of competition and correct market failure caused by anti-competitive behaviour (A). Without it firms might eliminate or collude with competitors, which harms consumers, other competitors, potential entrants and the economy. The Act does not police all "unfair" competition, only the three prohibitions ([2-3](#ccp-2-2-3)), and it protects neither consumers only nor smaller competitors only.
+
+**Exam pattern — 2023 CCP 2 Q36:** telecommunications and media licensees (IMDA), like electricity and gas licensees (EMA), are governed by their own sectoral competition regimes, not by the CCS (A). Ride-hailing (*Grab/Uber*, [2-22](#ccp-2-2-22)), freight-forwarding and credit cards have no sectoral carve-out and stay within the CCS's remit.
+
+*Source note: CL1 s3–7; CL-LP p1 (CCS = CCCS); Cyril-CL §1; Cyril-CL §1 (correct market failures; sectoral regimes: "telecommunications and media licensees, electricity and gas licensee").*
 
 ### ccp-2-2-2 — Undertakings; single economic unit
 *Keywords: undertaking, any person capable of commercial or economic activity, individual, body corporate, foreign-owned, Singapore-owned, government-owned companies, commercial activity, single economic unit, parent and subsidiary, economic independence, Government, statutory bodies excluded*
@@ -1214,6 +1251,7 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ## 2.II Section 34: anti-competitive agreements
 
 - **Is there an "agreement"? Oral, informal, unenforceable, nod at a meeting, trade association recommendation, concerted practice, parallel pricing** → [2-4](#ccp-2-2-4)
+  - **Anti-competitive talk at a meeting: what must a mere participant do? (Indonesian Foreign Domestic Workers)** → [2-4](#ccp-2-2-4)
 - **Object or effect? Price-fixing, market sharing, bid-rigging, output limits, sharing future prices — presumed appreciable; below 20% (competitors) / 25% (non-competitors) not appreciable** → [2-5](#ccp-2-2-5)
 - **Competitors exchanged information: future prices v historic, aggregated, public data; one competitor merely received a price list** → [2-6](#ccp-2-2-6)
 - **Supplier–distributor agreement: vertical agreements exclusion; hub-and-spoke; IP licence** → [2-7](#ccp-2-2-7)
@@ -1222,11 +1260,13 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 - **The s 34(2) list; trade association price recommendations; common trading terms; joint buying or selling; advertising rules; standards** → [2-28](#ccp-2-2-28)
 
 ### ccp-2-2-4 — Agreements, decisions of associations, concerted practices
-*Keywords: section 34, agreement between undertakings, decision by association of undertakings, concerted practice, object or effect, prevention restriction or distortion of competition within Singapore, legally enforceable or not, written or oral, formal or informal, meeting, correspondence, calls, trade association, non-binding recommendation, practical cooperation, parallel behaviour, tacit approval, public distancing, agreement made outside Singapore*
+*Keywords: section 34, agreement between undertakings, decision by association of undertakings, concerted practice, object or effect, prevention restriction or distortion of competition within Singapore, legally enforceable or not, written or oral, formal or informal, meeting, correspondence, calls, trade association, non-binding recommendation, practical cooperation, parallel behaviour, tacit approval, public distancing, agreement made outside Singapore, Indonesian Foreign Domestic Workers, CCS 500/001/11, employment agencies, mere participant, manifest opposition, leave the meeting, 2023 Q31*
 
 **End point:** Section 34 prohibits agreements between undertakings, decisions by associations of undertakings, and concerted practices which have as their object or effect the prevention, restriction or distortion of competition within Singapore. An agreement needs only a meeting of minds: it may be unenforceable, oral or written, formal or informal, reached at meetings, by correspondence or calls; limited or pressured participation still counts but may reduce the penalty. Decisions of associations include their rules, resolutions and even non-binding recommendations that coordinate members' conduct; members and the association can each be fined. A concerted practice is informal practical cooperation knowingly substituted for the risks of competition — look at contacts between the parties, parallel behaviour that departs from normal competitive conditions, and market structure (few firms, similar costs). Attending a meeting with an anti-competitive purpose without publicly distancing oneself is tacit approval. Agreements made outside Singapore are caught if they affect competition in Singapore.
 
-*Source note: CL2 s6–7; Cyril-CL §2.1, §2.1.2; CL-CS1 s14, s17.*
+*Indonesian Foreign Domestic Workers* (CCS 500/001/11, employment agencies fixing the monthly salaries of new Indonesian domestic workers): mere participation in a meeting with an anti-competitive purpose, without manifest opposition or public distancing, is tacit approval. To avoid liability a participant must leave while openly objecting to the others and publicly distance itself from the conduct. Staying and taking notes, staying but not acting on the information, or leaving quietly are not enough (2023 CCP 2 Q31: D).
+
+*Source note: CL2 s6–7; Cyril-CL §2.1, §2.1.2; CL-CS1 s14, s17; Cyril-CL §2.1.2 (CCS 500/001/11: no manifest opposition or public distancing = tacit approval); Nic's `4. CCCS Cases/Cases Relevant Portion Overview`.*
 
 ### ccp-2-2-5 — Object v effect; hard-core restrictions; appreciability
 *Keywords: by object, by effect, hard-core restrictions, price-fixing, pricing policy, promotions, maximum or minimum prices, market sharing, allocating territories or customers, bid-rigging, cover pricing, bid suppression, bid rotation, output limitation, quotas, information sharing on future prices output production, presumed appreciable adverse effect, appreciable adverse effect, market share thresholds, 20% competitors, 25% non-competitors, SMEs, standardisation agreements, joint purchasing, industry associations, gentlemen's agreement, SME definition S$100 million turnover 200 employees, 20% default where unclear competitors, group undertakings aggregated*
@@ -1378,7 +1418,7 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 - **Is the firm dominant? 60% indicative; barriers to entry; buyer power; regulated prices; collective dominance; dominance alone not an offence** → [2-11](#ccp-2-2-11)
 - **Is it abuse? predatory pricing (below AVC; AVC–ATC), fidelity/loyalty rebates, exclusive dealing, tying and bundling, refusal to supply, essential facilities, margin squeeze, price discrimination** → [2-12](#ccp-2-2-12)
   - **Dominant platform offers exclusivity discounts after a rival enters** → may be abuse if exclusionary/predatory → [2-12](#ccp-2-2-12)
-- **SISTIC (exclusive agreements + discounts); Coca-Cola undertakings (cooler space 20%); retroactive rebates** → [2-13](#ccp-2-2-13)
+- **SISTIC (exclusive agreements + discounts; Esplanade and Singapore Indoor Stadium; theory of harm); Coca-Cola undertakings (cooler space 20%); retroactive rebates** → [2-13](#ccp-2-2-13)
 - **Defence: objective justification (Ramsey pricing, LRIC), efficiency, IP exercise; exclusions; guidance** → [2-14](#ccp-2-2-14)
 - **Dominant in market A, abuse or harm in market B; must the CCCS show a counterfactual?** → [2-29](#ccp-2-2-29)
 
@@ -1412,11 +1452,13 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 *Source note: CL3 s9–10; Cyril-CL §3.1 (Step 3); SQ p35 Q5, p36 Q7 (keys C, C, p115); Act s 47(2); s47G paras 4.1–4.5; also CL3 s10.*
 
 ### ccp-2-2-13 — SISTIC, Coca-Cola and loyalty rebates
-*Keywords: SISTIC.com, CCS 600/008/07, CAB 1/2010, Competition Appeal Board upheld, circular theory of harm, exclusive agreements with venues and promoters, discounts, booking fees, perpetuation of dominance, Coca-Cola Singapore Beverages, 2013, on-premise retailers, exclusivity, conditional rebates, undertaking, no right of first refusal, no loyalty-inducing rebates, no exclusive display space, 20% cooler space, retroactive rebate, loyalty-inducing rebates*
+*Keywords: SISTIC.com, CCS 600/008/07, CAB 1/2010, Competition Appeal Board upheld, circular theory of harm, exclusive agreements with venues and promoters, discounts, booking fees, perpetuation of dominance, Coca-Cola Singapore Beverages, 2013, on-premise retailers, exclusivity, conditional rebates, undertaking, no right of first refusal, no loyalty-inducing rebates, no exclusive display space, 20% cooler space, retroactive rebate, loyalty-inducing rebates, Esplanade, Singapore Indoor Stadium, SIS, Singapore Sports Council, 17 promoters, sole ticketing service provider, booking fee 2008, S$989,000, theory of harm, 2023 Q34*
 
 **End point:** *SISTIC* (CCS 600/008/07; upheld by the CAB, 1/2010): the CCS built its own circular theory of harm — exclusive agreements with venues and promoters (secured with discounts) artificially perpetuated SISTIC's dominance, letting it reap monopoly benefits from ticket buyers. *Coca-Cola Singapore Beverages* (2013): after a complaint about exclusivity conditions and conditional rebates in supply agreements with on-premise retailers, Coca-Cola amended them and undertook: no exclusivity, no right of first refusal, no loyalty-inducing rebates, no exclusive use of display space (retailers may use up to 20% of Coca-Cola's cooler space for other brands). Loyalty rebates are generally pro-competitive but may exclude, depending on structure — e.g. retroactive rebates on all units once a volume threshold is reached.
 
-*Source note: CL3 s11–14; Cyril-CL §3.1 (case studies).*
+**SISTIC facts (CCS media release, 4 Jun 2010):** the Exclusive Agreements were (i) with The Esplanade Co, requiring all events at the Esplanade venues to use SISTIC as sole ticketing service provider; (ii) with the Singapore Sports Council, requiring the same for all events at the Singapore Indoor Stadium (SIS); and (iii) 17 agreements requiring those particular promoters to use SISTIC for all their events. So promoters wishing to use the Esplanade or SIS, and ticket buyers, had no choice. SISTIC had a persistent [85–95]% share. The 2008 booking-fee increase was a **symptom** of the harm, not the theory of harm. The CCS rejected the claimed efficiencies, directed SISTIC to remove the exclusivity clauses and fined it S$989,000. 2023 CCP 2 Q34: B (exclusivity required at the Esplanade and SIS). A (booking fee) is a symptom; C overstates the case, which concerned 17 promoters, not every promoter at every venue.
+
+*Source note: CL3 s11–14; Cyril-CL §3.1 (case studies); CCS media release 4 Jun 2010 and ID CCS 600/008/07 §7.4 (efficiencies rejected), Nic's `4. CCCS Cases/SISTIC`.*
 
 ### ccp-2-2-14 — Objective justification; non-abusive conduct; exclusions
 *Keywords: objective justification, burden on dominant undertaking, proportionality, Ramsey pricing, movie tickets, long-run incremental costs, LRIC, infrastructure, poor creditworthiness, efficiency, innovation, economies of scale, legitimate exercise of IP rights, Third Schedule exclusions s 48, guidance, decision, no immunity pending*
@@ -1446,7 +1488,7 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 - **Is it a "merger"? Acquisition of >50%; 30–50% presumed; minority stake with vetoes; de facto control; full-function JV (joint control, autonomous, lasting)** → [2-15](#ccp-2-2-15)
 - **Excluded: receiver/liquidator, intra-group restructuring, inheritance, temporary holding by a financial institution; Fourth Schedule** → [2-16](#ccp-2-2-16)
 - **Thresholds for concern: merged share 40%+, or 20–40% with CR3 ≥ 70%** → [2-17](#ccp-2-2-17)
-- **Substantial lessening of competition: counterfactual; horizontal (non-coordinated/unilateral, coordinated); vertical (foreclosure of payment gateway/logistics); conglomerate** → [2-18](#ccp-2-2-18)
+- **Substantial lessening of competition: counterfactual; horizontal (non-coordinated/unilateral — closest rivals; coordinated — transparency, stable demand); vertical (foreclosure of payment gateway/logistics); conglomerate; potential competition (timely and sufficient entry)** → [2-18](#ccp-2-2-18)
 - **Can efficiencies save the merger? net economic efficiencies; evidence** → [2-19](#ccp-2-2-19)
 - **Is the target failing? failing firm and failing division conditions; other counterfactuals** → [2-31](#ccp-2-2-31)
 - **Horizontal theories: closest competitors, differentiated products, bidding markets, emerging competitor, buyer mergers; coordinated effects (three conditions, maverick)** → [2-32](#ccp-2-2-32)
@@ -1481,11 +1523,13 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 *Source note: CL4 s5, s8; Cyril-CL §4.2.3; MCS p69 (citing the CCS Guidelines on the Substantive Assessment of Mergers p15).*
 
 ### ccp-2-2-18 — Substantial lessening of competition
-*Keywords: substantial lessening of competition, SLC, s 54(1), counterfactual, with and without the merger, prevailing conditions, failing firm, likely and imminent changes, theories of harm, non-coordinated effects, unilateral effects, coordinated effects, foreclosure, horizontal merger, vertical merger, conglomerate merger, closeness of competition, switching, capacity constraints, buyer power, barriers to entry, homogeneity, stability of demand and costs, countervailing buyer power, potential competition, ShopEase QuickCart*
+*Keywords: substantial lessening of competition, SLC, s 54(1), counterfactual, with and without the merger, prevailing conditions, failing firm, likely and imminent changes, theories of harm, non-coordinated effects, unilateral effects, coordinated effects, foreclosure, horizontal merger, vertical merger, conglomerate merger, closeness of competition, switching, capacity constraints, buyer power, barriers to entry, homogeneity, stability of demand and costs, countervailing buyer power, potential competition, ShopEase QuickCart, closest rivals, closeness of competition, market transparency, potential competition not yet in Singapore, timely and sufficient entry, 2023 Q39, 2023 Q40*
 
-**End point:** Section 54 prohibits mergers that have resulted, or may be expected to result, in a substantial lessening of competition within any market in Singapore. Compare competition with the merger against the appropriate counterfactual (usually prevailing conditions, adjusted for likely and imminent changes such as a failing firm or entry/exit). Then apply theories of harm: **non-coordinated (unilateral) effects** — the merged firm profitably raises price or cuts quality because lost sales are recaptured (factors: purchasing behaviour, switching trends, buyer power, capacity constraints, factors of production); **coordinated effects** — the merger makes collusion more likely or stable (concentration, product homogeneity, buyer power, entry barriers, stable demand and costs); **foreclosure**. Horizontal mergers (same market, same level) raise both effects; vertical (upstream/downstream) mainly foreclosure; conglomerate (different but related markets) rarely. Mitigating factors: countervailing buyer power, low barriers to entry, potential competition, rivalry-enhancing efficiencies. SQ p35 Q6: a merged e-commerce platform controlling a payment gateway and logistics that rivals rely on raises vertical (foreclosure) effects (key B).
+**End point:** Section 54 prohibits mergers that have resulted, or may be expected to result, in a substantial lessening of competition within any market in Singapore. Compare competition with the merger against the appropriate counterfactual (usually prevailing conditions, adjusted for likely and imminent changes such as a failing firm or entry/exit). Then apply theories of harm: **non-coordinated (unilateral) effects** — the merged firm profitably raises price or cuts quality because lost sales are recaptured (factors: closeness of competition, i.e. whether the parties are each other's closest rivals; purchasing behaviour, switching trends, buyer power, capacity constraints, factors of production); **coordinated effects** — the merger makes collusion more likely or stable (concentration, market transparency, product homogeneity, buyer power, entry barriers, stable demand and costs); **foreclosure**. Horizontal mergers (same market, same level) raise both effects; vertical (upstream/downstream) mainly foreclosure; conglomerate (different but related markets) rarely. Mitigating factors: countervailing buyer power, low barriers to entry, potential competition (the CCS examines entry barriers and whether new competitors, including ones not yet in Singapore, would enter in a timely and sufficient way), rivalry-enhancing efficiencies. SQ p35 Q6: a merged e-commerce platform controlling a payment gateway and logistics that rivals rely on raises vertical (foreclosure) effects (key B).
 
-*Source note: CL4 s4–12; Cyril-CL §4.2.4; SQ p35 Q6 (key B, p115).*
+2023 CCP 2 Q39: the parties being each other's closest rivals goes to non-coordinated effects (B); transparency and stable demand and supply go to coordinated effects. 2023 CCP 2 Q40: potential competition not yet in Singapore counts if entry would be timely and sufficient and entry barriers are low (D).
+
+*Source note: CL4 s4–12; Cyril-CL §4.2.4; SQ p35 Q6 (key B, p115); Cyril-CL §4.2.4 (closeness of competition; market transparency; potential competitors entering "timely and sufficiently").*
 
 ### ccp-2-2-19 — Net economic efficiencies
 *Keywords: net economic efficiencies exclusion, outweigh SLC, profits for the companies alone not enough, pass-through not required but persuasive, removal of double mark-up, investment, variety, network effects, one-stop shopping, complementary products, innovation, detailed and verifiable evidence, board papers, merger-specific, timely, quantified, supply-side efficiencies, demand-side efficiencies, dynamic efficiencies, demonstrable, sufficient in extent, Singapore markets, cross-market efficiencies, compare magnitude, Fourth Schedule para 3, burden on parties*
@@ -1531,7 +1575,7 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 - **Must the parties notify? Can they close before clearance? Combined 45% and closed without notifying** → voluntary, not suspensory, but risk of unwinding and penalties → [2-20](#ccp-2-2-20)
   - **Foreign companies cleared by US/EU authorities, Singapore customers** → CCS does its own assessment → [2-20](#ccp-2-2-20)
 - **Remedies: directions, commitments; divestment v behavioural** → [2-21](#ccp-2-2-21)
-- **Core merger cases: Grab/Uber, Grab/Delivery Hero (interim directions), Pathology Asia/Innovative/Quest (commitments), iNova/Mundipharma (cleared), Times/Penguin (non-discrimination commitments)** → [2-22](#ccp-2-2-22)
+- **Core merger cases: Grab/Uber, Grab/Delivery Hero (interim directions), Pathology Asia/Innovative/Quest (commitments), iNova/Mundipharma (cleared), Times/Penguin (non-discrimination commitments), LSEG/Refinitiv (WM/R FX benchmark commitments, 10 years, Monitoring Trustee)** → [2-22](#ccp-2-2-22)
 - **Statutory route: confidential advice (s 55A), notification (ss 57–58), Ministerial exemption, interim measures (s 58A), immunity after clearance (ss 59–60), commitments (ss 60A–60B)** → [2-35](#ccp-2-2-35)
 
 ### ccp-2-2-20 — Filing: voluntary, non-suspensory, risks; cross-border
@@ -1556,20 +1600,23 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 *Source note: CL4 s5 (remedies step); CL-LP p6 (practitioner guidance); Cyril-CL §4.5; MG paras 8.1–8.20; Act s 69(2)–(3).*
 
 ### ccp-2-2-22 — Core merger cases
-*Keywords: Grab Uber, CCCS/500/001/18, completed without notification, intentional or negligent infringement, S$13 million combined penalties, Competition Appeal Board dismissed Uber appeal 2020, not truly voluntary, Grab Delivery Hero, foodpanda, online food ordering and delivery OFOD, anticipated merger, interim directions, no integration, preserve saleability, arm's length, Pathology Asia Holdings, Innovative Diagnostics, Quest Laboratories, in-vitro diagnostic IVD tests, closest competitors, commitments four years, annual audit, iNova Mundipharma, CCCS 400-140-2023-003, consumer healthcare, cleared 5 December 2023, Times Publishing Penguin Random House, book distribution, Times Bookstores, non-discrimination commitments, conditional approval 2017, Grab Uber directions, remove exclusivity, lock-in periods, termination fees, Lion City Rentals, pre-merger pricing, monitoring trustee, 30% of rides suspension, two-sided platform, Difflam, Betadine, throat preparation products, countervailing buyer power, no commitments*
+*Keywords: Grab Uber, CCCS/500/001/18, completed without notification, intentional or negligent infringement, S$13 million combined penalties, Competition Appeal Board dismissed Uber appeal 2020, not truly voluntary, Grab Delivery Hero, foodpanda, online food ordering and delivery OFOD, anticipated merger, interim directions, no integration, preserve saleability, arm's length, Pathology Asia Holdings, Innovative Diagnostics, Quest Laboratories, in-vitro diagnostic IVD tests, closest competitors, commitments four years, annual audit, iNova Mundipharma, CCCS 400-140-2023-003, consumer healthcare, cleared 5 December 2023, Times Publishing Penguin Random House, book distribution, Times Bookstores, non-discrimination commitments, conditional approval 2017, Grab Uber directions, remove exclusivity, lock-in periods, termination fees, Lion City Rentals, pre-merger pricing, monitoring trustee, 30% of rides suspension, two-sided platform, Difflam, Betadine, throat preparation products, countervailing buyer power, no commitments, LSEG, London Stock Exchange Group, Refinitiv, CCCS/400/140/2020/004, WM/R FX benchmarks, WM/Reuters, ten years, Monitoring Trustee, Uber cease operations, 2023 Q41, 2023 Q42*
 
 **End point:**
 - **Grab/Uber (2018):** completed without notifying; the CCS found the failure to notify pre-completion and implementation an intentional or negligent infringement, fined the parties a combined S$13m and gave directions; the CAB dismissed Uber's appeal (29 Dec 2020), holding that a voluntary regime does not make proceeding without notifying risk-free. The CCS may reject a post-completion notification and investigate instead.
 - **Grab/Delivery Hero (2024):** the CCS investigated a possible acquisition of Delivery Hero's SE Asian business as an anticipated merger in online food ordering and delivery and issued interim directions (no integration; preserve foodpanda's viability and saleability; deal at arm's length).
 - **Pathology Asia/Innovative/Quest:** completed acquisition of the two closest competitors in IVD testing; conditionally cleared on commitments (send-out testing, service standards, no exclusivity, early termination without cause, prices to private hospitals) for 4 years, with customer notification and annual audits.
 - **iNova/Mundipharma (2023):** acquisition of Mundipharma's consumer healthcare business, notified and cleared (5 Dec 2023) as not infringing s 54.
+- **LSEG/Refinitiv** (CCCS/400/140/2020/004, conditionally approved 24 May 2021): the concern was continued, non-discriminatory access to Refinitiv's WM/Reuters FX benchmarks, critical inputs for rival index-licensing and clearing providers. Commitments: make the WM/R FX benchmarks available to all existing and future index-licensing and clearing customers; no pricing or terms amounting to a de facto refusal; good-faith dealing. They last **ten years from the CCCS's final decision**, and a **Monitoring Trustee** monitors compliance and assesses complaints, with fast-track dispute resolution and then arbitration. 2023 CCP 2 Q42: A (the options call it an "infringement decision"; it was a conditional clearance).
 - **Times Publishing/Penguin (2017):** acquisition of Penguin's Singapore/Malaysia book distribution by a group that also owns Times Bookstores; conditionally approved on commitments not to discriminate against rival book retailers (vertical concern).
 
 > **More detail**
 > - **Grab/Uber directions** (ID 24 Sep 2018): Grab to drop exclusivity, lock-in periods and termination fees for drivers and to end exclusive arrangements with taxi fleets; drivers of Lion City Rentals and Grab rental fleets free to use any platform; Lion City Rentals not to be sold to Grab without approval, and Uber to accept a reasonable fair-value offer for it from a rival; Grab to keep pre-merger pricing, pricing policies and driver commissions; a monitoring trustee. The directions are suspended if an independent rival reaches 30% of rides for a month, and lapse after 6 consecutive months at that level. Markets: a two-sided platform matching drivers and riders, and rental of private-hire cars. Uber was not a failing firm; unwinding was impracticable, so the remedies were behavioural.
 > - **iNova/Mundipharma** (notified 8 Sep 2023 under s 57; cleared 5 Dec 2023, no commitments): the only overlap was throat preparation products (iNova's Difflam v Mundipharma's Betadine throat range) supplied in Singapore. Cleared because several rivals compete closely, customers switch easily, chain pharmacies and supermarkets have some countervailing buyer power, opaque intermediate prices do not ease coordination, and buyer power and multi-brand ranges rule out foreclosure by bundling.
 
-*Source note: CL4 s18–21, s25, s29; Cyril-CL §4.3; Cyril-CL-T 00:24:15–00:31:00; CCCS-Reg (iNova/Mundipharma clearance 5 Dec 2023; Times/Penguin conditional approval Sep 2017). Conflict: Cyril-CL-T says Grab/Uber penalties were "more than $3 million"; the 2026 slides give a combined S$13m, which is followed; CCCS ID 500/001/18 and media release (Nic's `4. CCCS Cases/Grab Uber Acquisition`); CCCS media release 5 Dec 2023 (iNova/Mundipharma, via web; the course slide shows logos only; market shares were not published in the release).*
+2023 CCP 2 Q41 (*Grab/Uber*): removing Grab drivers' exclusivity (A), keeping Grab's pre-merger pricing and driver commissions (B) and the Lion City Rentals sale direction (C) were all directions. No direction required Uber to cease operations (D): Uber's exit was part of the merger itself.
+
+*Source note: CL4 s18–21, s25, s29; Cyril-CL §4.3; Cyril-CL-T 00:24:15–00:31:00; CCCS-Reg (iNova/Mundipharma clearance 5 Dec 2023; Times/Penguin conditional approval Sep 2017). Conflict: Cyril-CL-T says Grab/Uber penalties were "more than $3 million"; the 2026 slides give a combined S$13m, which is followed; CCCS ID 500/001/18 and media release (Nic's `4. CCCS Cases/Grab Uber Acquisition`); CCCS media release 5 Dec 2023 (iNova/Mundipharma, via web; the course slide shows logos only; market shares were not published in the release); CCCS media release 24 May 2021 (LSEG/Refinitiv commitments, Annex 1), Nic's `4. CCCS Cases/LSED Refinitiv Acquisition`.*
 
 ### ccp-2-2-35 — Merger procedure under the Act: ss 55A–60B
 *Keywords: s 55A confidential advice, anticipated merger, not in public domain, advice not binding, s 56, s 57 notification of anticipated merger, s 58 notification of completed merger, application for decision, Ministerial exemption public interest 14 days, decision valid for specified period, s 58A interim measures, prevent prejudicial action, serious irreparable damage, s 59 effect of favourable decision, s 60, no further action, immunity from penalty, revocation for incomplete false or misleading information, breach of commitment, s 60A commitments, s 60B decision of no infringement, review of commitments*
@@ -1633,7 +1680,7 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 - **Is this income taxable in Singapore? Singapore-sourced (where the work was done) v foreign-sourced received/remitted (s 10(25)); royalties, rent, interest** → [3-2](#ccp-2-3-2)
 - **Is the gain capital (not taxed) or income? badges of trade; shares held on revenue account** → [3-3](#ccp-2-3-3)
 - **Is the expense deductible? wholly and exclusively (s 14(1)); interest, rent, repairs, bad debts, CPF; capital expenditure barred (s 15(1)(c))** → [3-4](#ccp-2-3-4)
-- **Capital allowances: plant v building; s 19 v s 19A (3 years); can the claim be deferred?** → [3-5](#ccp-2-3-5)
+- **Capital allowances: plant v building; goodwill; s 19 v s 19A (3 years); can the claim be deferred?** → [3-5](#ccp-2-3-5)
 
 ### ccp-2-3-1 — Rate, chargeable income, preceding year basis
 *Keywords: corporate income tax rate 17%, local and foreign companies, chargeable income, taxable income after deductions, year of assessment, YA, preceding year basis, basis period, financial year end 30 June, Company Beta YA 2024*
@@ -1670,7 +1717,7 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 *Source note: TX1 s8–10; TX3 s16; Cyril-TX §1.1.2; SQ p39 Q3 (key C, p116); Cyril-TX §1.1.2; *ABD* [2010] SGHC 107; *IA* [2006] SGCA 24; *BFC* [2014] SGCA 39 (eLitigation).*
 
 ### ccp-2-3-5 — Capital allowances
-*Keywords: capital allowances, Part 6 ITA, depreciating assets, plant or machinery, s 19, s 19A accelerated three years, in lieu of s 19, buildings not plant, ZF v Comptroller of Income Tax, plant v building, s 19B writing-down allowances IP, defer capital allowance claim, choose s 19 or s 19A, ZF factors operational role physical nature permanence inextricably connected, dormitories plant, Singapore Cement silo building, Changi Airport runways taxiways aprons structures, initial allowance one-fifth, 6 12 16 years election, 33 1/3%, 75% 25% election*
+*Keywords: capital allowances, Part 6 ITA, depreciating assets, plant or machinery, s 19, s 19A accelerated three years, in lieu of s 19, buildings not plant, ZF v Comptroller of Income Tax, plant v building, s 19B writing-down allowances IP, defer capital allowance claim, choose s 19 or s 19A, ZF factors operational role physical nature permanence inextricably connected, dormitories plant, Singapore Cement silo building, Changi Airport runways taxiways aprons structures, initial allowance one-fifth, 6 12 16 years election, 33 1/3%, 75% 25% election, goodwill, no capital allowance on goodwill, 2023 Q19, 2023 Q21*
 
 **End point:** Part 6 ITA gives capital allowances for depreciating assets; the main class is plant or machinery acquired for a trade, profession or business (ss 19, 19A). They cannot be claimed on buildings (*ZF v Comptroller* [2011] 1 SLR 1044 distinguishes "plant" from "building"). Section 19A gives accelerated allowances over three years, in lieu of s 19 (which writes the cost off over the asset's working life). SQ p40 Q4: a company can choose to defer its capital allowance claim and can choose between s 19 and s 19A (I and IV correct; not every tangible asset qualifies and buildings do not) (key D). IP rights: s 19B (see [3-14](#ccp-2-3-14)).
 
@@ -1679,6 +1726,8 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 > - *Singapore Cement Manufacturing v CIT* [2023] SGHC 57: a cement silo was a building (its equipment did the active work; storage and protection are what buildings do), so no s 19A allowance.
 > - *Changi Airport Group v CIT* [2025] SGHC(A) 20: runways, taxiways and aprons are structures, not plant; no s 19A allowance.
 > - s 19: initial allowance of one-fifth, then annual allowances over working life; for assets acquired from YA 2023 the taxpayer may elect a 6-, 12- or 16-year life (s 19(2)). s 19A: 33⅓% a year over 3 years; for YA 2021, 2022 or 2024 spending, an election for 75% then 25% (s 19A(1E)).
+
+2023 CCP 2 Q19 II: goodwill gets no capital allowance. It is neither plant or machinery (ss 19, 19A) nor an IP right listed in s 19B(11) ([3-14](#ccp-2-3-14)).
 
 *Source note: TX1 s11; Cyril-TX §1.1.3 (s 19: 20% initial allowance, balance over the prescribed working life); SQ p40 Q4 (key D, p116). The deferral point rests on the SQ answer key; the slides do not discuss it; Cyril-TX §1.1.3; *ZF* [2010] SGCA 48; *Singapore Cement* [2023] SGHC 57; *Changi Airport Group* [2025] SGHCA 20 (eLitigation); ITA ss 19, 19A (held consolidation to 1 Jan 2024).*
 
@@ -1724,7 +1773,7 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 - **Seller sells shares at a gain: taxable? capital v revenue; s 13W (20% for 24 months); GST?** → [3-9](#ccp-2-3-9)
 - **Buyer wants the target's unused losses/capital allowances: same business test; 50% substantial shareholding test; Minister's waiver** → [3-10](#ccp-2-3-10)
 - **Asset/business sale: GST and transfer of a going concern; trading stock at market value; balancing charge on plant; s 24 election** → [3-11](#ccp-2-3-11)
-- **Stamp duty: 0.2% on shares (higher of price or value); immovable property; pay within 14/30 days; ACD for residential property-holding entities** → [3-12](#ccp-2-3-12)
+- **Stamp duty: 0.2% on shares (higher of price or value); issue of new shares (none); immovable property; pay within 14/30 days; ACD for residential property-holding entities** → [3-12](#ccp-2-3-12)
 - **Tax due diligence; tax warranties; tax indemnity/tax deed; indirect transfer taxes abroad** → [3-13](#ccp-2-3-13)
 - **Tax incentive for buying shares: M&A allowance (25% of up to S$40m, over 5 years) and 200% deduction of transaction costs** → [3-24](#ccp-2-3-24)
 
@@ -1764,13 +1813,15 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 *Source note: TX2 s16–19; Cyril-TX §2.4; SQ p42 Q9 (key B, p116); IRAS 'Transferring businesses' (GST (Excluded Transactions) Order; e-Tax Guide on TOGC, 7th ed); Cyril-TX §3.2.2; also TX2 s19.*
 
 ### ccp-2-3-12 — Stamp duty on transfers; ACD
-*Keywords: stamp duty, tax on instruments, chargeable property, First Schedule Stamp Duties Act 1929, shares in Singapore company, foreign company with share or branch register in Singapore, Singapore immovable property, leases, s 46 SDA, 14 days after execution in Singapore, 30 days after receipt in Singapore if executed abroad, 0.2% on higher of consideration or market value, net asset value proxy, additional conveyance duty, ACD, property-holding entity, Singapore residential property, more than 50% equity interest, mixed-use zoning, ACD rates, buyer ACD 65%, seller ACD 12% 16%, significant owner more than 50%, property-holding entity, Zhao Hui Fang, ABSD charitable purpose trust*
+*Keywords: stamp duty, tax on instruments, chargeable property, First Schedule Stamp Duties Act 1929, shares in Singapore company, foreign company with share or branch register in Singapore, Singapore immovable property, leases, s 46 SDA, 14 days after execution in Singapore, 30 days after receipt in Singapore if executed abroad, 0.2% on higher of consideration or market value, net asset value proxy, additional conveyance duty, ACD, property-holding entity, Singapore residential property, more than 50% equity interest, mixed-use zoning, ACD rates, buyer ACD 65%, seller ACD 12% 16%, significant owner more than 50%, property-holding entity, Zhao Hui Fang, ABSD charitable purpose trust, issue of new shares, allotment, new shares issued, no stamp duty on issue, 2023 Q23*
 
 **End point:** Stamp duty is a tax on instruments. It is generally imposed on instruments transferring (i) shares in a Singapore company or in a foreign company with a share or branch register in Singapore, or (ii) Singapore immovable property (including leases). It is payable within 14 days after execution if executed in Singapore, or within 30 days after receipt in Singapore if executed abroad (s 46 SDA). A share transfer bears 0.2% on the higher of the consideration or the market value of the shares; with no market value or valuation, IRAS administratively accepts net asset value as a proxy. Additional conveyance duty (ACD) may also apply, on top of stamp duty, to transfers of equity interests in an entity that holds Singapore residential property, or that directly or indirectly owns more than 50% of entities that do; "residential property" is defined broadly, including land zoned for mixed purposes one of which is residential.
 
 > **ACD rates (IRAS)** — on the value of the underlying residential property, scaled by the shareholding: **buyer's ACD** = the buyer's stamp duty tiers (1% to 6%) plus a flat 65% (instruments on or after 27 Apr 2023); **seller's ACD** = 12% if the equity was acquired between 11 Mar 2017 and 3 Jul 2025 and sold within 3 years, or 16% if acquired from 4 Jul 2025 and sold within 4 years. Only significant owners (more than 50%) of property-holding entities are caught. *Zhao Hui Fang v Commissioner of Stamp Duties* [2017] 4 SLR 945: ABSD was not chargeable on residential property bought by trustees of a charitable purpose trust, as there was no identifiable beneficial owner.
 
-*Source note: TX2 s9–10; TX3 s11; Cyril-TX §2.2.4. Rate current per IRAS (11 Nov 2026); IRAS PHE pages (e-Tax Guide on Additional Conveyance Duties); *Zhao Hui Fang* [2017] SGHC 105 (eLitigation).*
+**Issue of new shares:** duty is charged on instruments **transferring** shares. An issue (allotment) of new shares by the company is not a transfer, so no stamp duty is chargeable. 2023 CCP 2 Q23: B. The S$5,000 option (0.2% × 25% × S$10m NAV) would apply only to a transfer of existing shares.
+
+*Source note: TX2 s9–10; TX3 s11; Cyril-TX §2.2.4. Rate current per IRAS (11 Nov 2026); IRAS PHE pages (e-Tax Guide on Additional Conveyance Duties); *Zhao Hui Fang* [2017] SGHC 105 (eLitigation); allotment point applies TX2 s9 ("instruments effecting the transfer of ... shares").*
 
 ### ccp-2-3-13 — Tax due diligence, warranties, indemnity; indirect transfers
 *Keywords: tax due diligence, potential tax liabilities, tax profile, tax returns, scope income tax GST stamp duty withholding tax transfer pricing incentives, statutory limitation periods, materiality, tax warranties, returns filed, provisions, disputes, no tax avoidance, arm's length, tax indemnity, tax deed, pre-completion tax liabilities, definition of tax liability, loss of tax asset, seller limitations, escrow, retention, indirect share transfer, China, Indonesia, see-through taxation, Pillar 2*
@@ -1799,24 +1850,28 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 *Source note: TX2 s20–21; Cyril-TX §2.5.1.*
 
 ### ccp-2-3-15 — Royalties and withholding tax
-*Keywords: withholding tax, WHT, royalty, payment for use of movable property, s 12(7) deemed Singapore-sourced, borne by Singapore resident or permanent establishment, deductible against Singapore income, non-resident, 10% on gross payment, s 43(3A), payer must withhold and pay IRAS, economic burden shifted by contract, gross-up, tax treaty reduced rate, Singapore-Germany treaty 8%*
+*Keywords: withholding tax, WHT, royalty, payment for use of movable property, s 12(7) deemed Singapore-sourced, borne by Singapore resident or permanent establishment, deductible against Singapore income, non-resident, 10% on gross payment, s 43(3A), payer must withhold and pay IRAS, economic burden shifted by contract, gross-up, tax treaty reduced rate, Singapore-Germany treaty 8%, late payment penalty, payee does not report, payer obligation, 2023 Q25*
 
 **End point:** Withholding tax applies to prescribed payments deemed sourced in Singapore and paid to non-residents. A royalty or other payment for the use of, or right to use, movable property is deemed Singapore-sourced if borne by a Singapore resident or a Singapore permanent establishment (except for a business carried on abroad through a foreign PE) or deductible against Singapore-sourced income (s 12(7) ITA). Such a royalty paid to a non-resident is generally subject to withholding tax at 10% of the gross payment (s 43(3A)). The payer must withhold and pay it to IRAS, though the economic burden can be shifted by contract (e.g. gross-up). A tax treaty may reduce the rate (e.g. Singapore–Germany: 8%). SQ p42 Q10: royalties to a non-resident may give rise to withholding tax depending on the rules (key B).
 
-*Source note: TX2 s22–23; Cyril-TX §2.5.2; SQ p42 Q10 (key B, p116). Rate current per IRAS withholding tax rate table (checked 11 Nov 2026).*
+2023 CCP 2 Q25: B is the incorrect statement, since the **payer**, not the non-resident payee, must withhold and pay the tax to IRAS. C is correct: late payment of withholding tax attracts a penalty of 5% of the unpaid tax if not paid by the 15th day of the second month after the month of payment, plus 1% for each further completed month unpaid, capped at 15% (ITA s 45(4), applied to royalties and other s 12(7) payments by s 45A(1)); the Comptroller may remit it for good cause (s 45(7)(b)).
+
+*Source note: TX2 s22–23; Cyril-TX §2.5.2; SQ p42 Q10 (key B, p116). Rate current per IRAS withholding tax rate table (checked 11 Nov 2026); ITA ss 45(4), (7)(b), 45A(1) (SSO consolidation in force from 4 Nov 2026, `study/ccp-1/authorities/ccp-2 3 Taxation/`).*
 
 ## 3.V Corporate restructurings
 
-- **Wind up or strike off a subsidiary: liquidation distribution capital? lost tax attributes; GST deregistration; zero balance sheet before striking off** → [3-16](#ccp-2-3-16)
+- **Restructuring options (share sale, asset sale, liquidation/striking off, amalgamation); wind up or strike off a subsidiary: liquidation distribution capital? lost tax attributes; GST deregistration; zero balance sheet before striking off** → [3-16](#ccp-2-3-16)
 - **Merge group companies by short-form amalgamation: s 34C tax-neutral election; vertical/horizontal; inherits tax liabilities; GST TOGC concession** → [3-17](#ccp-2-3-17)
-- **Stamp duty on amalgamation (notice of amalgamation); relief for reconstructions/associated entities (s 15 SDA); apply within 14/30 days** → [3-18](#ccp-2-3-18)
+- **Stamp duty on amalgamation (notice of amalgamation); relief for reconstructions/associated entities (s 15 SDA); pay upfront then claim relief?; apply within 14/30 days** → [3-18](#ccp-2-3-18)
 
 ### ccp-2-3-16 — Liquidation and striking off
-*Keywords: liquidation, members' voluntary winding up, striking off, liquidating distribution, return of capital, UK cases persuasive, not taxable, loss of tax attributes, unutilised capital allowances, unabsorbed losses, GST deregistration, zero balance sheet, assets distributed, liabilities novated*
+*Keywords: liquidation, members' voluntary winding up, striking off, liquidating distribution, return of capital, UK cases persuasive, not taxable, loss of tax attributes, unutilised capital allowances, unabsorbed losses, GST deregistration, zero balance sheet, assets distributed, liabilities novated, restructuring options, share sale, asset sale, amalgamation, common corporate restructuring, 2023 Q27*
 
 **End point:** A liquidation may be by members' voluntary winding up or striking off. No Singapore case or ITA provision characterises liquidating distributions, but persuasive UK cases treat them as a return of capital, so they should not be taxed. Tax attributes are lost (no carry-over of unutilised capital allowances or losses to the rest of the group), and a GST-registered entity must deregister. Before striking off, the company must reduce its balance sheet to zero — distribute or novate all assets and liabilities.
 
-*Source note: TX3 s3–5; Cyril-TX §3.1.*
+**Restructuring options:** share sale, asset sale ([3-9](#ccp-2-3-9), [3-11](#ccp-2-3-11)), liquidation (including striking off) and amalgamation ([3-17](#ccp-2-3-17)). All four are common options (2023 CCP 2 Q27: D).
+
+*Source note: TX3 s3–5; Cyril-TX §3.1; TX3 s3 (restructuring options).*
 
 ### ccp-2-3-17 — Amalgamation: s 34C and GST
 *Keywords: corporate amalgamation, s 34C ITA election, tax neutral, net book value, surviving company steps into shoes, qualifying amalgamation s 34C(2), short form amalgamation s 215D Companies Act, vertical amalgamation parent and wholly-owned subsidiary s 215D(1), horizontal amalgamation wholly-owned subsidiaries of same corporation s 215D(2), pre-positioning share transfers, deemed disposal of shares at cost, trading stock at net book value, transfer of unabsorbed capital allowances losses donations, inherits tax liabilities, GST TOGC administrative concession, GST group, 90 days election, irrevocable, original cost*
@@ -1828,7 +1883,7 @@ Election: by the amalgamated company in writing within 90 days of the amalgamati
 *Source note: TX3 s6–8; Cyril-TX §3.2.1–3.2.2; ITA s 34C(4)–(8).*
 
 ### ccp-2-3-18 — Stamp duty on amalgamations and relief
-*Keywords: s 32C Stamp Duties Act, deemed conveyance on sale, notice of amalgamation, s 215F Companies Act, chargeable property, immovable property, shares registered in Singapore, s 15 SDA relief from ad valorem duty, reconstruction or amalgamation, transfer between associated entities, Reconstruction Rules, Associated Permitted Entities Rules 2014, APE Rules, bona fide commercial purpose, prescriptive conditions, application to IRAS within 14 days or 30 days, short form amalgamation most straightforward, 90% ownership, 90% consideration in shares, 2 years holding, APE 75% voting capital, 12 months association, Clifford Development reconstruction, s 15A lapsed 31 Mar 2020*
+*Keywords: s 32C Stamp Duties Act, deemed conveyance on sale, notice of amalgamation, s 215F Companies Act, chargeable property, immovable property, shares registered in Singapore, s 15 SDA relief from ad valorem duty, reconstruction or amalgamation, transfer between associated entities, Reconstruction Rules, Associated Permitted Entities Rules 2014, APE Rules, bona fide commercial purpose, prescriptive conditions, application to IRAS within 14 days or 30 days, short form amalgamation most straightforward, 90% ownership, 90% consideration in shares, 2 years holding, APE 75% voting capital, 12 months association, Clifford Development reconstruction, s 15A lapsed 31 Mar 2020, paid upfront, pay first then apply for relief, liquidate intermediate holding company, Hong Kong, 2023 Q28*
 
 **End point:** On an amalgamation, stamp duty is triggered on the deemed conveyance on sale, under the notice of amalgamation (s 215F CA, treated as the instrument), of chargeable property — interests in Singapore immovable property and shares registered in Singapore — vesting in the amalgamated company (s 32C SDA). Relief from ad valorem duty is available if prescribed conditions are met for instruments (a) transferring an undertaking or shares under a scheme of reconstruction or amalgamation, or (b) transferring a beneficial interest in an asset between associated entities (s 15(1) SDA), under the Reconstruction Rules or the Associated Permitted Entities (APE) Rules 2014, to facilitate restructurings with a bona fide commercial purpose. The conditions are highly prescriptive; relief is most straightforward for a short-form amalgamation but possible for share and asset sales. Apply to IRAS with supporting documents within 14 days of execution in Singapore, or 30 days if executed entirely abroad.
 
@@ -1839,7 +1894,9 @@ Election: by the amalgamated company in writing within 90 days of the amalgamati
 > - *Clifford Development v Commissioner of Stamp Duties* [2009] SGCA 17: a "scheme for reconstruction" needs substantially the same persons keeping substantially the same shareholding and business; meeting the Rules' conditions alone is not enough, and relief was refused.
 > - The share-acquisition stamp relief under the M&A scheme (s 15A SDA) lapsed for instruments after 31 Mar 2020.
 
-*Source note: TX3 s9–13; Cyril-TX §3.2.3; IRAS stamp duty relief pages; SDA ss 15, 15A; *Clifford Development* [2009] SGCA 17 (eLitigation; the Learning Plan cites [2009] 3 SLR(R) 363).*
+**Pay first:** stamp duty may have to be paid upfront, before the legal and beneficial interest in the shares passes, even if relief will be applied for afterwards. 2023 CCP 2 Q28 (moving Singapore company C from a Hong Kong intermediate holding company up to its Singapore grandparent): B. Liquidating the Hong Kong company or selling C's shares still transfers chargeable property (shares in Singapore company C), so stamp duty must be considered, and relief is possible for share sales as well as amalgamations.
+
+*Source note: TX3 s9–13; Cyril-TX §3.2.3; IRAS stamp duty relief pages; SDA ss 15, 15A; *Clifford Development* [2009] SGCA 17 (eLitigation; the Learning Plan cites [2009] 3 SLR(R) 363); Cyril-TX §3.2.3 (stamp duty may be required upfront).*
 
 ## 3.VI Borrowing costs and withholding tax on interest
 

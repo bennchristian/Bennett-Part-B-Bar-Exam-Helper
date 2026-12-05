@@ -234,7 +234,7 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 |---|---|---|---|
 | 1.IV.1 | Three-year bar and its exceptions (s 94 WC; *Ng Kee Shee*; *Tan Chew Kwee Jenn*) — FL-SYL [9]–[10]; FL3 s12–13 · SQ | — | pcp-w-1-10 |
 | 1.IV.2 | Sole ground, irretrievable breakdown; just and reasonable (s 95 WC; *William Cheng*; *Cheong Kim Seah*) — FL-SYL [11]–[12]; FL3 s14, s24–26 | — | pcp-w-1-11 |
-| 1.IV.3 | Adultery and the 6-month rule (s 95A(1)(a), (2); *Tan Meng Hock*); standard of proof (*WQX v WQW*) — FL3 s16–17; FL-QA p6–7 · PYP 2021, 2022, 2023, 2025, SQ | — | pcp-w-1-12 |
+| 1.IV.3 | Adultery and the 6-month rule (s 95A(1)(a), (2); *Tan Meng Heok*); standard of proof (*WQX v WQW*) — FL3 s16–17; FL-QA p6–7 · PYP 2021, 2022, 2023, 2025, SQ | — | pcp-w-1-12 |
 | 1.IV.4 | Unreasonable behaviour (s 95A(1)(b), (3); *Wong Siew Boey*) — FL-SYL [15]; FL3 s18–19; FL-QA p5–6 · PYP 2021, 2022, 2023, 2025 | — | pcp-w-1-13 |
 | 1.IV.5 | Desertion for 2 years (s 95A(1)(c), (4); s 92) — FL3 s20 | — | pcp-w-1-14 |
 | 1.IV.6 | Separation for 3 years with consent or 4 years (s 95A(1)(d)–(e), (5), (7); *Leong Kwek Keong*; *Tan Lee Tiang*) — FL3 s21–22 · PYP 2023, 2025 | — | pcp-w-1-15 |

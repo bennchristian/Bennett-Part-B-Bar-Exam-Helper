@@ -136,7 +136,7 @@ B. I and II only
 C. I, II and III only
 D. I, II, III and IV
 
-**Answer: D.** I: invented words have high inherent distinctiveness (*Han's* at [61]–[64]). II: a mark refused under s 7(1)(b) or (c) is saved if it has in fact acquired distinctive character through use (s 7(2) TMA), and a registered one is saved by s 23(2). IV: the s 7(1)(c) objection is raised in examination on absolute grounds, and the grounds for opposition overlap with the absolute grounds. An absolute ground is also a ground for invalidation (s 23(1)). Since I, II and IV are each true, D is the only option that can be right. It treats III as true, in line with the course's use of *Marvelous* [2017] SGIPOS 3 (an application refused on s 7(1)(b) and (c) grounds) as its s 7(1)(c) example. The pack holds *Marvelous*'s principles at [29] but not its finding on the facts. Learn the principles, not the result. The earlier candidate's B leaves out IV, which is true.
+**Answer: D.** I: invented words have high inherent distinctiveness (*Han's* at [61]–[64]). II: a mark refused under s 7(1)(b) or (c) is saved if it has in fact acquired distinctive character through use (s 7(2) TMA), and a registered one is saved by s 23(2). IV: the s 7(1)(c) objection is raised in examination on absolute grounds, and the grounds for opposition overlap with the absolute grounds. An absolute ground is also a ground for invalidation (s 23(1)). Since I, II and IV are each true, D is the only option that can be right. III cannot be confirmed from the sources: the course and seniors' notes cite *Marvelous* [2017] SGIPOS 3 only for its s 7(1)(c) principles at [29], not its finding on the facts. Choose D because it is the only option containing I, II and IV. Learn the principles, not the result. The earlier candidate's B leaves out IV, which is true.
 *Cite: TMA ss 7(1)(b)–(c), 7(2), 23(1)–(2); IP1 s11–23, s57; `ccp-2-0-5`, `ccp-2-0-14`*
 
 See also QSQ-IP1 under 0.I.1 ("LOVE" for jewellery; s 7(1)(b) and (c) overlap).
@@ -1063,7 +1063,7 @@ B. made clear that the burden is on a claimant to prove that the defendant's con
 C. determined that equitable damages were the appropriate remedy and this would be the value of the claimant's confidential information to the defendant e.g. as assessed with regard to the reduction in time taken to set up the defendant's business.
 D. clarified it was not needed to establish that the information in question has the necessary quality of confidence.
 
-**Answer: C.** The sources contradict A, B and D. A: *I-Admin* is the case that protects the "wrongful loss" interest; *Lim Oon Kuin* confines its test to wrongful loss cases. B: after the first two elements are shown, the burden shifts to the defendant to show his conscience was not affected. D: the claimant must still show the information has the quality of confidence. C is the only option consistent with the sources. In *I-Admin* the defendants used the claimant's compiled materials to save themselves time and expense (springboarding). The bases of damages include the cost of obtaining the information and its market value, measured as a benefit to the defendant. The pack does not hold *I-Admin*'s remedy ruling in terms, so learn C from this question.
+**Answer: C.** The sources contradict A, B and D. A: *I-Admin* is the case that protects the "wrongful loss" interest; *Lim Oon Kuin* confines its test to wrongful loss cases. B: after the first two elements are shown, the burden shifts to the defendant to show his conscience was not affected. D: the claimant must still show the information has the quality of confidence. C is the only option consistent with the sources. In *I-Admin* the defendants used the claimant's compiled materials to save themselves time and expense (springboarding). The sources do not state *I-Admin*'s remedy ruling, so C is chosen by elimination, not learned as a rule.
 *Cite: IP7 s9–15; Cyril-IP §5.2–5.3; `ccp-2-0-49`, `ccp-2-0-50`*
 
 ### 0.XII.3 — Damages for breach of confidence; Wrotham Park
@@ -2272,7 +2272,7 @@ B. Remain in the meeting but subsequently not act on the information received.
 C. Leave the meeting quietly when no-one is noticing.
 D. Leave the meeting while expressing manifest opposition to the other participants and publicly distance themselves from the anticompetitive conduct discussed at the meeting.
 
-**Answer: D.** Attending a meeting with an anti-competitive purpose, without manifest opposition or public distancing, is treated as tacit approval (CCS 500/001/11, as summarised by Cyril). A participant must object openly and distance itself. A, B and C each leave it looking like a party to the arrangement: there is no public distancing, and a recipient of sensitive information is presumed to take it into account.
+**Answer: D.** Attending a meeting with an anti-competitive purpose, without manifest opposition or public distancing, is treated as tacit approval (*Indonesian Foreign Domestic Workers*, CCS 500/001/11). A participant must object openly and distance itself. A, B and C each leave it looking like a party to the arrangement: there is no public distancing, and a recipient of sensitive information is presumed to take it into account.
 *Cite: CL2 s6–7; Cyril-CL §2.1; `ccp-2-2-4`*
 
 **Q2-3** · `2.II.1` · own question · `ccp-2-2-4`
@@ -2464,7 +2464,7 @@ B. The supply of investment-linked insurance products.
 C. The supply of engine oil at petrol stations.
 D. The supply of tour packages targeted at families with children during the school holidays in June and December.
 
-**Answer: D.** A temporal market is one defined by the time at which a product is bought or supplied, where buyers cannot switch between periods: peak and off-peak services (the textbook names travel packages) and seasonal products. School-holiday family tour packages are a peak-period travel market. A is only a shop's opening hours: the vegetables sold are the same product whenever bought, so there is no separate period market. B is an ordinary product market. C is a secondary or aftermarket product (complements to cars), not a temporal one. The earlier candidate's selection on the screen (D) agrees. Earlier left out because no course material used the term; *Merger Control in Singapore* p93 now covers it.
+**Answer: D.** A temporal market is one defined by the time at which a product is bought or supplied, where buyers cannot switch between periods: peak and off-peak services (the textbook names travel packages) and seasonal products. School-holiday family tour packages are a peak-period travel market. A is only a shop's opening hours: the vegetables sold are the same product whenever bought, so there is no separate period market. B is an ordinary product market. C is a secondary or aftermarket product (complements to cars), not a temporal one. The earlier candidate's selection on the screen (D) agrees. Earlier left out because the slides do not use the term; the Competition Core Knowledge reading now covers it.
 *Cite: MCS p93; `ccp-2-2-27`*
 
 **Q2-22** · `2.III.3` · own question, not from a past paper (textbook only: MCS) · `ccp-2-2-27`
@@ -2574,8 +2574,8 @@ B. SISTIC's requirements that promoters presenting events at Esplanade and SIS s
 C. SISTIC's prohibition on all promoters it worked with to use any other ticketing service provider even when presenting at venues other than Esplanade and SIS.
 D. SISTIC sale of 50% of tickets to scalpers who could increase prices as they wished.
 
-**Answer: B.** The CCS built a circular theory of harm: exclusive agreements with venues and promoters, secured with discounts, artificially perpetuated SISTIC's dominance and let it reap monopoly benefits from ticket buyers. The CAB upheld the decision (CAB 1/2010). B is the option that describes the exclusive agreements as the harm. A describes a consequence of dominance (higher booking fees), not the theory of harm. C overstates the exclusivity: the pack ties it to the venues and promoters. D has no basis. The pack does not hold the case's venue-by-venue detail, but the exclusivity theory picks B.
-*Cite: CL3 s11–14; Cyril-CL §3.1 (case studies); `ccp-2-2-13`*
+**Answer: B.** The CCS built a circular theory of harm: exclusive agreements with venues and promoters, secured with discounts, artificially perpetuated SISTIC's dominance and let it reap monopoly benefits from ticket buyers. The CAB upheld the decision (CAB 1/2010). B is the option that describes the exclusive agreements as the harm. A describes a consequence of dominance (higher booking fees), not the theory of harm. C overstates the exclusivity: the pack ties it to the venues and promoters. D has no basis. The exclusive agreements were with the Esplanade and the Singapore Indoor Stadium (all events there to use SISTIC) and with 17 named promoters, and the 2008 booking-fee rise was a symptom of the harm (CCS media release, 4 Jun 2010).
+*Cite: CL3 s11–14; Cyril-CL §3.1 (case studies); CCS media release 4 Jun 2010 (Nic's `4. CCCS Cases/SISTIC`); `ccp-2-2-13`*
 
 **Q2-10** · `2.IV.3` · own question · `ccp-2-2-13`
 
@@ -3394,8 +3394,8 @@ B. If withholding tax applies on the royalty payment, it is the obligation of th
 C. Late payment of the withholding tax to the Inland Revenue Authority of Singapore is subject to penalties.
 D. It is possible that the Singapore payor bears the withholding tax on behalf of the non-resident recipient of the royalty, if this is provided in the contractual agreement between the two parties.
 
-**Answer: B.** The obligation to withhold and pay the tax to IRAS falls on the payer, not the non-resident payee. A states the 10% gross rule (s 43(3A)). D is correct: the economic burden can be shifted by contract (e.g. a gross-up). C is not contradicted by the sources, and B is plainly wrong.
-*Cite: ITA ss 12(7), 43(3A); TX2 s22–23; `ccp-2-3-15`*
+**Answer: B.** The obligation to withhold and pay the tax to IRAS falls on the payer, not the non-resident payee. A states the 10% gross rule (s 43(3A)). D is correct: the economic burden can be shifted by contract (e.g. a gross-up). C is correct: late payment attracts a 5% penalty plus 1% for each further completed month unpaid, capped at 15% (ITA s 45(4), applied to royalties by s 45A(1)).
+*Cite: ITA ss 12(7), 43(3A), 45(4), 45A(1); TX2 s22–23; `ccp-2-3-15`*
 
 ### 3.V Corporate restructurings
 

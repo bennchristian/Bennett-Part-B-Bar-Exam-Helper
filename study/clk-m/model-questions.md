@@ -53,8 +53,8 @@ B. Personal data of an individual can include the personal data of another indiv
 C. Personal data only relates to information about living individuals.
 D. Personal data only relates to information about individuals who can be identified from the data (on its own or in combination with other information).
 
-**Answer: C.** Data about a person dead 10 years or less is still partly covered (disclosure provisions and s 24), so personal data is not limited to the living. A: personal data is data "whether true or not". D: it must identify an individual alone or with other information the organisation has or is likely to access. B: not the false statement (official key is C).
-*Cite: PDPA p11 (s 2(1)), p14 (s 4(4)); DP-1 p17; SampleQs p89 Q1, key p130*
+**Answer: C.** Data about a person dead 10 years or less is still partly covered (disclosure provisions and s 24), so personal data is not limited to the living. A: personal data is data "whether true or not". D: it must identify an individual alone or with other information the organisation has or is likely to access. B: true, because information about one individual may contain information about another, so the same information can be personal data of both (PDPC Advisory Guidelines on Key Concepts in the PDPA).
+*Cite: PDPA p11 (s 2(1)), p14 (s 4(4)); DP-1 p17; KC p16; SampleQs p89 Q1, key p130*
 
 **Q0-2** · `0.I.2` · New · `clk-m-0-2`
 
@@ -3170,7 +3170,7 @@ B. As an in-house counsel in Thailand, you cannot claim privilege over your work
 C. Because you practiced in a Thai law firm, you can claim privilege over your work product, but the investigators can override this claim if they obtain a court order.
 D. As an in-house counsel in Thailand, you cannot claim privilege over your work product, but the investigators need a court order to access the documents.
 
-**Answer: B.** Thailand has no legal professional privilege, and in-house lawyers are generally not bound by the confidentiality obligation, so per the official key the police can access the documents. A and C: no privilege can be claimed, and past private practice does not change that. D: the key says no court order is needed.
+**Answer: B.** Thailand has no legal professional privilege, and in-house lawyers are generally not bound by the confidentiality obligation, so per the official key the police can access the documents. A and C: no privilege can be claimed, and past private practice does not change that. D: the official key is B, not D, and on the slides in-house lawyers are generally not bound by the confidentiality obligation, so there is no protection for a court order to override.
 *Cite: Cmp-4 p9; Guide p8-11; SampleQs p98 Q3, key p130; Cyril-Exam CMP §4.4.2. Conflict: the 2019 Guide says only a court can compel disclosure to enforcement authorities and that licensed in-house lawyers may arguably be protected; the slides and the official key say otherwise and are followed.*
 
 **Q2-47** · `2.VIII.7` · Official sample Comparative Q2 · `clk-m-2-45`
@@ -3263,7 +3263,7 @@ C. Y law, because it is the law of the place of performance.
 D. Y law, because it is the law identified in the express governing law clause.
 
 **Answer: D (official key); C on the slides.** The stem mentions no governing law clause, so D has no factual basis; on the slides the objective stage gives very heavy weight to the place of performance, which is Y (delivery and payment in Y), so C. A and B: residence is not the very important factor.
-*Cite: CoL-2 p10-11; SampleQs p102 Q1, key p131. Conflict: the official key says D but the slide rule points to C, so C is the answer the slides support; if the exam repeats this stem without a clause, answer C.*
+*Cite: CoL-2 p10-11; SampleQs p102 Q1, key p131. Conflict: the official key says D but the slide rule points to C, so C is the answer the slides support; in the exam, answer on the stem's facts: C if it gives no clause, D only if it names one. D rests on a fact the stem does not give, and the slides and Cyril-Exam CoL ("Importance of Factors") both make the place of performance very important (First Laser), so the key letter looks like an error.*
 
 **Q3-7** · `3.I.5` · Drill 4 CL2 · `clk-m-3-5`
 

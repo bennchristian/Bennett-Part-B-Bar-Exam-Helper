@@ -739,7 +739,7 @@ C. MAS only.
 D. SGX-ST and MAS.
 
 **Answer: D.** An offer of bonds to the public needs a prospectus lodged with and registered by MAS, and retail bonds are listed and traded on SGX-ST. A: ICMA is a market association, not a regulator. B and C each leave one out. (The candidate's selection, D, is right.)
-*Cite: BF2 s9, s15; RL-DCM p9–13, p18; `ccp-1-0-37`, `ccp-1-0-30`*
+*Cite: BF2 s9, s15; RL-DCM p2, p9–13, p18; RL-BondOv p4; `ccp-1-0-37`, `ccp-1-0-30`*
 
 See also Q23-13 under 0.IX.4 (prospectus is a disclosure document).
 
@@ -2722,8 +2722,8 @@ B. cannot do so unless the debtor consents.
 C. cannot do so and must appoint a private trustee, because the bank is an institutional creditor.
 D. can do so as there are no restrictions on who it can appoint.
 
-**Answer: C.** A creditor applying for a bankruptcy order must apply for a trustee other than the Official Assignee if it is an institutional creditor (s 36(2)(a)(i)). (The candidate's selection on the screenshot, A, is wrong; the candidate's own note cites s 36(2)(a)(i).)
-*Cite: IRDA-2018 s 36(2); INS-SYL p6; `ccp-1-2-28`*
+**Answer: C.** The bank cannot have the Official Assignee appointed; it must apply for a private trustee. The reason has changed since the 2021 paper: then, s 36(2)(a)(i) required an *institutional* creditor to apply for a private trustee; since 1 Nov 2023, s 36(2) requires *every* applicant for a bankruptcy order to apply for a trustee other than the OA unless the OA has consented to act. C is still the best option, though its "because the bank is an institutional creditor" reflects the old law. A, B and D have no basis. (The candidate's selection on the screenshot, A, is wrong.)
+*Cite: IRDA s 36(2) (as amended by Act 1 of 2023, wef 1 Nov 2023); INS2 s20; INS-SYL p6; `ccp-1-2-28`*
 
 ### 2.VII.5 — Duties of the bankrupt
 
