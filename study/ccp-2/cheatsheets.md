@@ -1473,9 +1473,12 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 
 **End point:** Abuse is conduct that has, or is likely to have, an adverse effect on the competitive process (a likely effect is enough). Examples (Annex C, s 47 Guidelines): predatory behaviour (pricing below average variable cost, or above AVC but below average total cost), fidelity discounts, price discrimination, refusal to supply and essential facilities, margin squeeze, vertical restraints (exclusive purchasing, quantity forcing, full-line forcing), tying and bundling, and leveraging market power.
 
-> **Foreclosure grid**
-> - Horizontal foreclosure, non-price: single branding, tying/bundling, line forcing, exclusive contracts. Price: loyalty rebates, predation.
-> - Vertical foreclosure, non-price: discrimination, constructive refusal. Price: margin squeeze, constructive refusal.
+**Foreclosure grid**
+
+| | Non-price | Price |
+|---|---|---|
+| **Horizontal foreclosure** | Single branding; tying / bundling; line forcing; exclusive contracts | Loyalty rebates; predation |
+| **Vertical foreclosure** | Discrimination; constructive refusal | Margin squeeze; constructive refusal |
 
 SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusive contracts after a rival enters may be an abuse if predatory and designed to eliminate the rival (key C). SQ p36 Q7: an 85–95% distributor's 3–5 year exclusive agreements with hospitals, clinics and manufacturers are likely an abuse by foreclosure — no need to prove intent, and market share alone is not abuse (key C).
 
