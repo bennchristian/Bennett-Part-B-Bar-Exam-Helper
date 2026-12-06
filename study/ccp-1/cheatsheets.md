@@ -2037,12 +2037,13 @@ Exam pattern (2023 Q60, C): cram-down needs a majority in number **and** three-q
 
 **End point:** Winding up is terminal: a liquidator replaces the directors, realises the assets, distributes pari passu by priority and dissolves the company; there is a statutory stay once an order is made. A scheme is a rescue tool in which management stays in control (debtor in possession); the moratorium is by application (automatic 30 days under s 64) and the scheme binds creditors once approved by a majority in number and 75% in value of each class (or crammed down) and sanctioned by the Court; it needs creditor support and court time. JM is also a rescue tool, but the directors are replaced by an independent judicial manager with all their powers; a statutory moratorium arises automatically on application (s 95) and expands on the order (s 96); it lasts 180 days (extendable) and is aimed at the s 89 purposes; a floating charge holder can block it unless the public interest requires otherwise.
 
-> **Comparison (from the course materials)**
-> - Who controls: winding up — liquidator; scheme — existing management; JM — judicial manager.
-> - Moratorium: winding up — s 129 discretionary stay on application, s 133 automatic on order; scheme — s 64 automatic 30 days on application, then by court order; JM — s 95 automatic on application, s 96 expanded on order.
-> - Creditor approval: winding up — none needed for an order; scheme — majority in number + 75% value per class (s 210(3AB)), cram-down (s 70); JM — creditors approve the JM's proposals (s 107) and may extend it (s 111(3)).
-> - Rescue financing priority: scheme — s 67; JM — s 101.
-> - Outcome: winding up — dissolution; scheme — binding compromise, company continues; JM — survival, scheme, or better realisation than winding up.
+| | Winding up | Scheme of arrangement | Judicial management |
+|---|---|---|---|
+| Who controls | Liquidator | Existing management (debtor in possession) | Judicial manager |
+| Moratorium | s 129 discretionary stay on application; s 133 automatic on order | s 64 automatic 30 days on application, then by court order | s 95 automatic on application; s 96 expanded on order |
+| Creditor approval | None needed for an order | Majority in number + 75% value per class (s 210(3AB)); cram-down (s 70) | Creditors approve the JM's proposals (s 107) and may extend it (s 111(3)) |
+| Rescue financing priority | — | s 67 | s 101 |
+| Outcome | Dissolution | Binding compromise; company continues | Survival, a scheme, or better realisation than winding up |
 
 *Source note: INS-LP p1 (objective 2: comparison); INS1 s20–21; INS3 s3–5, s18–21; INS5 s4–6; INS-CS1 p17, p36–38, p51–53. The comparison is assembled from these slides; the slides give no single table.*
 

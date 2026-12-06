@@ -757,14 +757,15 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 
 **End point:** In a share acquisition the buyer buys the target company's shares from its shareholders, takes the company with all its liabilities, and the business carries on undisturbed. In a business acquisition the buyer buys selected assets (and liabilities) from the target company itself. Questions that drive the choice: does the buyer want only some assets; which liabilities will it assume; what actual or contingent liabilities exist; the corporate structure; consents needed; execution risk.
 
-> **Comparison**
-> - Selecting assets/liabilities: share — no; business — yes.
-> - Disruption / loss of goodwill: share — minimal; business — probable (each asset and contract transferred).
-> - Proceeds go to: share — the shareholder(s); business — the company.
-> - Minority shareholder objections: share — cannot avoid (unless a drag-along right); business — can avoid.
-> - GST: share — no GST; business — possible exemption under the GST (Excluded Transactions) Order.
-> - Stamp duty: share — yes; business — depends on the assets.
-> - Employees: share — no change to the employment relationship; business — s 18A Employment Act 1968.
+| | Share acquisition | Business acquisition |
+|---|---|---|
+| Select assets / liabilities? | No | Yes |
+| Disruption / loss of goodwill | Minimal | Probable (each asset and contract transferred) |
+| Proceeds go to | The shareholder(s) | The company |
+| Minority shareholder objections | Cannot avoid (unless a drag-along right) | Can avoid |
+| GST | No GST | Possible exemption under the GST (Excluded Transactions) Order |
+| Stamp duty | Yes | Depends on the assets |
+| Employees | No change to the employment relationship | s 18A Employment Act 1968 |
 
 **Exam pattern — 2023 CCP 2 Q56 (share acquisition):** the buyer acquires the company with everything it owns, liabilities included (I true). The share purchase agreement is with the company's **shareholders**, not the company (II false). The company stays a party to its own contracts, so nothing has to be novated or assigned (III false); check change-of-control clauses instead ([1-17](#ccp-2-1-17)). Assignment and novation are business-sale steps ([1-13](#ccp-2-1-13)). Answer A. **2023 CCP 2 Q58 (asset acquisition):** the buyer identifies the assets (I), takes on only the liabilities agreed (II), and needs the company's shareholders' approval if buying all or substantially all its assets (III, s 160 CA, [1-7](#ccp-2-1-7)). Answer D.
 
@@ -1083,11 +1084,13 @@ So the offer document goes out no earlier than 14 days after the announcement, t
 
 **End point:**
 
-> **Approvals**
-> - Shareholder approval: general offer — no (but the offer must be conditional on >50% acceptances; a voluntary offer may set a higher level); scheme — yes; amalgamation — yes; delisting — yes.
-> - Court sanction: general offer — no; scheme — yes; amalgamation — no; delisting — no.
-> - SIC clearance: required for all four.
-> - Partial offer that could take the offeror above 50%: needs target shareholders' approval as a condition of SIC consent (Rule 16.4, [1-25](#ccp-2-1-25)); a voluntary general offer needs none.
+| Approval | General offer | Scheme | Amalgamation | Delisting |
+|---|---|---|---|---|
+| Shareholder approval | **No** (but the offer must be conditional on >50% acceptances; a voluntary offer may set a higher level) | **Yes** | **Yes** | **Yes** |
+| Court sanction | **No** | **Yes** | **No** | **No** |
+| SIC clearance | **Yes** | **Yes** | **Yes** | **Yes** |
+
+Partial offer that could take the offeror above 50%: needs target shareholders' approval as a condition of SIC consent (Rule 16.4, [1-25](#ccp-2-1-25)); a voluntary general offer needs none.
 
 2023 CCP 2 Q51: a partial offer for 51%, a scheme and a voluntary delisting each need shareholder approval; a voluntary general offer does not (D).
 
