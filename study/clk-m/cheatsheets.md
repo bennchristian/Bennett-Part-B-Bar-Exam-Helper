@@ -2685,6 +2685,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 ## 3.IV Jurisdiction — service in Singapore
 
+- **Four ways to establish jurisdiction (Methods A–D): which applies?**
+  - Method A — D served in Singapore (SCJA s 16(1)(a)(i)) → [3-16](#clk-m-3-16), then *Spiliada* [3-18](#clk-m-3-18)
+  - Method B — D served out of Singapore with Court approval (SCJA s 16(1)(a)(ii); O 8 r 1(1)–(2)) → [3-20](#clk-m-3-20)
+  - Method C — jurisdiction clause: service out without approval (O 8 r 1(3)) and nexus (PD 63(3)(d)(iv)); strong cause → [3-29](#clk-m-3-29), [3-25](#clk-m-3-25)
+  - Method D — submission by conduct, no service needed (SCJA s 16(1)(b)) → [3-31](#clk-m-3-31)
 - **Does jurisdiction exist? Who was served in Singapore?**
   - An individual: present even fleetingly → [3-16](#clk-m-3-16)
   - A company: Singapore-incorporated, or foreign with a place of business here → [3-17](#clk-m-3-17)
@@ -2693,7 +2698,7 @@ Negotiable instruments and bills of lading are no longer excluded under either v
   - Stage 2: the claimant shows a real risk of injustice abroad → [3-19](#clk-m-3-19)
 
 ### clk-m-3-16 — Individuals — present even fleetingly
-*Keywords: service in Singapore, presence, fleeting presence, Burgundy, SCJA s 16(1)(a)(i)*
+*Keywords: service in Singapore, presence, fleeting presence, Burgundy, SCJA s 16(1)(a)(i), Method A, served inside Singapore, establishing jurisdiction*
 
 **End point:** Jurisdiction exists if the defendant is served in Singapore (SCJA s 16(1)(a)(i)); an individual is present even if only fleetingly (Burgundy).
 
@@ -2733,7 +2738,7 @@ Negotiable instruments and bills of lading are no longer excluded under either v
   - Damage suffered in Singapore ((f)(ii)) → [3-24](#clk-m-3-24)
 
 ### clk-m-3-20 — The O 8 r 1 test and the burden on C
-*Keywords: service out, O 8 r 1(1), PD 63(2), good arguable case, sufficient nexus, forum conveniens, serious question, Spiliada*
+*Keywords: service out, O 8 r 1(1), PD 63(2), good arguable case, sufficient nexus, forum conveniens, serious question, Spiliada, Method B, served outside Singapore, establishing jurisdiction*
 
 **End point:** Service out needs the Court's approval (ROC 2021 O 8 r 1(1)) on a showing of a good arguable case of sufficient nexus, that Singapore is the forum conveniens, and a serious question on the merits (PD 63(2)); the claimant bears the burden on natural forum (Spiliada). More than one state may have a nexus.
 
@@ -2785,7 +2790,7 @@ Negotiable instruments and bills of lading are no longer excluded under either v
   - Enforcing a judgment of a chosen foreign court: the High Court must recognise it with no review of the merits; mandatory and discretionary refusal grounds (ss 13–16) → [3-30](#clk-m-3-30)
 
 ### clk-m-3-25 — Exclusive Singapore clause — strong cause
-*Keywords: exclusive jurisdiction clause, strong cause, Vinmar, abuse of process, party autonomy*
+*Keywords: exclusive jurisdiction clause, strong cause, Vinmar, abuse of process, party autonomy, Method C, jurisdiction clauses*
 
 **End point:** Singapore will not stay unless there is strong cause (Vinmar): the forum non conveniens factors plus substantial justice and abuse of process, with only factors unforeseeable when contracting carrying real weight — stricter than natural forum.
 
@@ -2815,7 +2820,7 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: CoL-3 p27; SampleQs p104 Q7, key p131*
 
 ### clk-m-3-29 — Clause providing for service out
-*Keywords: O 8 r 1(3), service out under contract, no approval, invariably exercise*
+*Keywords: O 8 r 1(3), service out under contract, no approval, invariably exercise, Method C, jurisdiction clauses, establishing jurisdiction*
 
 **End point:** Where a contract provides for service out in a particular manner, no Court approval is needed (O 8 r 1(3)) and the court will invariably exercise jurisdiction; the clause also supplies a nexus under PD 63(3)(d)(iv) and (r).
 
@@ -2882,7 +2887,7 @@ Negotiable instruments and bills of lading are no longer excluded under either v
   - No: a notice to contest, or challenging jurisdiction or the natural forum → [3-33](#clk-m-3-33)
 
 ### clk-m-3-31 — The test for submission
-*Keywords: submission by conduct, SCJA s 16(1)(b), clear and unequivocal step, Reputation Administration v Spamhaus*
+*Keywords: submission by conduct, SCJA s 16(1)(b), clear and unequivocal step, Reputation Administration v Spamhaus, Method D, submission by conduct, establishing jurisdiction*
 
 **End point:** Submission is its own head of jurisdiction (SCJA s 16(1)(b)) and cures defective service; it requires a clear and unequivocal step inconsistent with objecting to jurisdiction (Reputation Administration), and is distinct from submission by agreement.
 
