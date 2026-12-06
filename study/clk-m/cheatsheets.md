@@ -356,7 +356,7 @@ a `Conflict:` sentence.
 *Source note: DP-1 p32; PDPA legislative history, item 8 (Act 40/2020 commencement "1 February 2021 (except sections 14, 24, 39, 42, 44 and 45)", then "1 October 2022" for some of the excepted sections, which did not include Part 6B); Act 40/2020 s 14 ("New Part VIB"); SSO PDPA current version as at 6 Dec 2026 (no Part 6B text).*
 
 ### clk-m-0-33 — Private action under s 48O — which breaches
-*Keywords: s48O, s 48O, section 48O, right of private action, private action, sue the organisation, civil action, Part 4, Part 5, Part 6, Part 6A, Part 6B, not Part 3, Accountability Obligation, ss 11-12, Do Not Call, injunction, declaration, damages, PDPC decision final*
+*Keywords: s48O, s 48O, section 48O, right of private action, private action, sue the organisation, civil action, Part 4, Part 5, Part 6, Part 6A, Part 6B, not Part 3, Accountability Obligation, ss 11-12, Do Not Call, injunction, declaration, damages, PDPC decision final, who can sue, which obligations, data protection officer, DPO, s 11, policies and practices, s 12, protection obligation, reasonable security arrangements, s 24, consent, purpose, access, correction, accuracy, retention, transfer, data breach notification, dictionary attacks, s 48B*
 
 **End point:** Under s 48O, a person who suffers loss or damage directly from an organisation's breach of Parts 4, 5, 6, 6A or 6B (or from a person's breach of the Do Not Call provisions or s 48B(1)) may sue for an injunction, declaration or damages. Part 3, the Accountability Obligation (ss 11–12), is not listed, so a s 48O claim cannot rest on a breach of the accountability obligations. If the PDPC has decided on the breach, the claim must wait until that decision is final.
 
@@ -372,7 +372,29 @@ a `Conflict:` sentence.
 >   - (c) any other relief the court thinks fit.
 > - What counts as "loss or damage", and whether emotional distress does: clk-m-0-34.
 
-*Source note: PDPA p73 (s 48O), p19-20 (ss 11-12, Part 3), p44 (Part 9 Div 3); Drill 1 DP8*
+**Which obligation breached → can the person sue? (PDPA Parts, by section)**
+
+| Obligation breached | Section | Part | Sue under s 48O? |
+|---|---|---|---|
+| Designate a data protection officer ([0-21](#clk-m-0-21)) | s 11(3) | 3 | **No** |
+| Develop and publish policies and practices; complaints process ([0-21](#clk-m-0-21)) | s 12 | 3 | **No** |
+| Consent: obtain it, valid consent, deemed consent, withdrawal ([0-9](#clk-m-0-9), [0-13](#clk-m-0-13)) | ss 13–17 | 4 | Yes |
+| Purpose limitation; notification of purpose ([0-22](#clk-m-0-22), [0-23](#clk-m-0-23)) | ss 18–20 | 4 | Yes |
+| Access; correction; preserving copies ([0-28](#clk-m-0-28), [0-30](#clk-m-0-30)) | ss 21–22A | 5 | Yes |
+| Accuracy ([0-24](#clk-m-0-24)) | s 23 | 6 | Yes |
+| **Protection: reasonable security arrangements** ([0-40](#clk-m-0-40)) | **s 24** | **6** | **Yes** |
+| Retention limitation ([0-25](#clk-m-0-25)) | s 25 | 6 | Yes |
+| Transfer limitation ([0-26](#clk-m-0-26)) | s 26 | 6 | Yes |
+| Data breach assessment and notification ([0-43](#clk-m-0-43), [0-44](#clk-m-0-44)) | ss 26A–26E | 6A | Yes |
+| Data portability ([0-32](#clk-m-0-32)) | Part 6B | 6B | Yes, once in force (not yet) |
+| Do Not Call: check the register, contact information, caller ID, consent ([0-27](#clk-m-0-27)) | ss 43–48 | 9 Div 3 | Yes (against any person, not just an organisation) |
+| Dictionary attacks and address-harvesting software | s 48B(1) | 9A | Yes |
+
+Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more than Do Not Call.
+
+**Exam pattern (own question):** Dan (no DPO, s 11) and Eva (no policies, s 12) cannot sue: both are Part 3. Fay (no reasonable security arrangements, s 24) can, because s 24 is in Part 6. Answer C. D is wrong because s 48O covers Parts 4–6B too.
+
+*Source note: PDPA p73 (s 48O), p19-20 (ss 11-12, Part 3), p44 (Part 9 Div 3); Drill 1 DP8; Part and section map from the PDPA arrangement of sections (SSO, in force from 16 Oct 2026).*
 
 ### clk-m-0-34 — Private action — is emotional distress loss? (Reed v Bellingham)
 *Keywords: Reed v Bellingham, s48O, s 48O, loss or damage, emotional distress, is emotional distress loss, loss of control, loss of control of personal data, anxiety, ordinary vicissitudes of life, s 32(1)*
