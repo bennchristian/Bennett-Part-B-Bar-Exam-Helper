@@ -1712,7 +1712,7 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 ## 3.I Corporate income tax: charge, deductions, capital allowances
 
 - **What rate? Same for foreign companies? Which year's income is taxed in YA 2024 (FYE 30 June)?** 17%; preceding year basis → [3-1](#ccp-2-3-1)
-- **Is this income taxable in Singapore? Singapore-sourced (where the work was done) v foreign-sourced received/remitted (s 10(25)); royalties, rent, interest** → [3-2](#ccp-2-3-2)
+- **Is this income taxable in Singapore? Singapore-sourced (where the work was done) v foreign-sourced received/remitted; deemed receipt (s 10(25)): foreign income kept offshore but used to pay a Singapore trade's debts or to buy goods brought in; royalties, rent, interest** → [3-2](#ccp-2-3-2)
 - **Is the gain capital (not taxed) or income? badges of trade; shares held on revenue account** → [3-3](#ccp-2-3-3)
 - **Is the expense deductible? wholly and exclusively (s 14(1)); interest, rent, repairs, bad debts, CPF; capital expenditure barred (s 15(1)(c))** → [3-4](#ccp-2-3-4)
 - **Capital allowances: plant v building; goodwill; s 19 v s 19A (3 years); can the claim be deferred?** → [3-5](#ccp-2-3-5)
@@ -1725,13 +1725,24 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 *Source note: TX1 s3; Cyril-TX §1.1; SQ p39 Q2 (key C, p116). Rate current per IRAS (11 Nov 2026).*
 
 ### ccp-2-3-2 — What is chargeable: source and remittance
-*Keywords: s 10(1) Income Tax Act 1947, charging provision, accruing in or derived from Singapore, received in Singapore from outside Singapore, trade or business, employment, dividends interest discounts, rents royalties premiums, s 10(1)(g), Singapore-sourced income taxed regardless of receipt, source a question of fact, Comptroller of Income Tax v HY, operations test, foreign-sourced income, s 10(25) deemed received, remitted, applied to Singapore trade debt, movable property brought into Singapore, foreign-sourced income exemption, s 13(8), subject to tax, headline rate 15%, beneficial, foreign dividends, branch profits*
+*Keywords: s 10(1) Income Tax Act 1947, charging provision, accruing in or derived from Singapore, received in Singapore from outside Singapore, trade or business, employment, dividends interest discounts, rents royalties premiums, s 10(1)(g), Singapore-sourced income taxed regardless of receipt, source a question of fact, Comptroller of Income Tax v HY, operations test, foreign-sourced income, s 10(25) deemed received, deemed receipt, deemed remittance, remitted, transmitted, brought into Singapore, applied to Singapore trade debt, settle debts owed to suppliers, overseas bank account, London bank account, money kept offshore, foreign trade debt not caught, movable property brought into Singapore, 2023 Q20, foreign-sourced income exemption, s 13(8), subject to tax, headline rate 15%, beneficial, foreign dividends, branch profits*
 
-**End point:** Income tax is charged on income of any person accruing in or derived from Singapore, or received in Singapore from outside Singapore, in respect of (a) trade or business gains, (b) employment, (d) dividends, interest or discounts, (e) pensions and annuities, (f) rents, royalties, premiums and other profits from property, and (g) other gains of an income nature (s 10(1) ITA). Singapore-sourced income is taxed whether or not received; source is a question of fact — look at what the taxpayer did to earn the profit and where it did it (*Comptroller v HY* [2006] 2 SLR(R) 405). Foreign-sourced income is taxed only if received or deemed received in Singapore: (a) remitted or brought into Singapore, (b) applied to a debt of a Singapore trade or business, or (c) applied to buy movable property brought into Singapore (s 10(25)). SQ p39 Q1: I (only Singapore companies taxed), III (all gains taxed at 17%) and IV (royalties not from a Singapore trade not taxable) are incorrect (key A).
+**End point:** Income tax is charged on income of any person accruing in or derived from Singapore, or received in Singapore from outside Singapore, in respect of (a) trade or business gains, (b) employment, (d) dividends, interest or discounts, (e) pensions and annuities, (f) rents, royalties, premiums and other profits from property, and (g) other gains of an income nature (s 10(1) ITA). Singapore-sourced income is taxed whether or not received; source is a question of fact — look at what the taxpayer did to earn the profit and where it did it (*Comptroller v HY* [2006] 2 SLR(R) 405). Foreign-sourced income is taxed only if received or deemed received in Singapore (s 10(25)). SQ p39 Q1: I (only Singapore companies taxed), III (all gains taxed at 17%) and IV (royalties not from a Singapore trade not taxable) are incorrect (key A).
+
+> **Deemed receipt: when foreign-sourced income counts as "received in Singapore" (s 10(25) ITA)**
+>
+> Any amount from income derived from outside Singapore that is:
+> - (a) remitted to, transmitted or brought into Singapore;
+> - (b) applied in or towards satisfaction of any **debt incurred in respect of a trade or business carried on in Singapore**; or
+> - (c) applied to purchase any movable property that is brought into Singapore.
+>
+> This applies whether or not the source has ceased. Under (b) and (c) the money never has to reach Singapore: paying a Singapore trade's debts out of an overseas account is enough. Paying the debts of a trade carried on **outside** Singapore is not within (b), so it does not trigger tax unless (a) or (c) applies.
+
+**Exam pattern — 2023 CCP 2 Q20:** foreign interest kept in a London account and used to pay suppliers of the company's Singapore trade is deemed received under s 10(25)(b), so it is taxable (C). It is not saved by staying offshore (B and D wrong). A is wrong because using the money for a foreign trade's debts does not trigger tax.
 
 **Foreign-sourced income exemption (s 13(8)–(9))**: foreign dividends, foreign branch profits and foreign service income received in Singapore by a resident company are exempt if (a) the income was subject to tax of a similar character abroad (tax paid or payable; a tax-incentive exemption for substantive activities still counts), (b) the highest corporate tax rate there is at least 15% when received, and (c) the Comptroller is satisfied the exemption benefits the resident. Expenses relating to exempt income are not deductible.
 
-*Source note: TX1 s4–7; Cyril-TX §1.1.1; SQ p39 Q1 (key A, p116); ITA s 13(8)–(10); IRAS 'Companies receiving foreign income' (e-Tax Guide on Tax Exemption for Foreign-Sourced Income).*
+*Source note: TX1 s4–7; Cyril-TX §1.1.1; SQ p39 Q1 (key A, p116); ITA s 10(25)(a)–(c) (Nic's go-pack copy, in force from 30 Oct 2023), s 13(8)–(10); IRAS 'Companies receiving foreign income' (e-Tax Guide on Tax Exemption for Foreign-Sourced Income).*
 
 ### ccp-2-3-3 — Income v capital
 *Keywords: income v capital, no capital gains tax, capital gains not taxed, s 10L foreign assets exception, fact-specific, badges of trade, NP v Comptroller of Income Tax, trading gain, revenue account, trade of buying and selling shares, seven badges of trade, motive, subject matter, financing, multiplicity, holding period, supplementary work, reasons for realisation, BBO insurer shares capital, NP flats*
