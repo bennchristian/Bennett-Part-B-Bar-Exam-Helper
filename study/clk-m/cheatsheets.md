@@ -133,11 +133,11 @@ a `Conflict:` sentence.
 *Source note: PDPA p98 (First Sch Pt 3 para 1(4)), p103-105 (Pt 5); PDPR p15 (reg 13); SampleQs p90 Q5, key p130; PDPA p20 (s 13), p95 (First Sch Pt 1 para 1)*
 
 ### clk-m-0-9 — Valid consent
-*Keywords: consent, validity, false or misleading, beyond reasonable, PDPA s 13, s 14*
+*Keywords: consent, validity, false or misleading, beyond reasonable, PDPA s 13, s 14, s 20 purposes, notified purposes, informed consent, condition of providing a product or service, deceptive practices, consent by someone acting on the individual's behalf*
 
-**End point:** Consent is valid only if the s 20 purposes were notified first; it is invalid if required beyond what is reasonable to supply the product or service or obtained by deceptive practices, and may be given by an authorised person.
+**End point:** Consent is valid only if the individual was first told the organisation's purposes, as s 20 requires (see [0-23](#clk-m-0-23)), and consented for that purpose (s 14(1)). "The s 20 purposes" are not a statutory list: they are whatever purposes the organisation itself notified for collecting, using or disclosing the data. Consent is invalid if it was required as a condition of a product or service beyond what is reasonable to provide it, or obtained by false or misleading information or deceptive practices (s 14(2)–(3)). Consent may be given by a person validly acting on the individual's behalf (s 14(4)).
 
-*Source note: PDPA p20-21 (ss 13-14)*
+*Source note: PDPA p20-21 (ss 13-14), p27 (s 20)*
 
 ### clk-m-0-10 — Deemed consent by conduct
 *Keywords: deemed consent, conduct, voluntarily provides, onward disclosure, PDPA s 15(1), s 15(2)*
@@ -266,9 +266,15 @@ a `Conflict:` sentence.
 *Source note: PDPA p27 (s 18); DP-1 p26*
 
 ### clk-m-0-23 — Notification obligation
-*Keywords: notification, purposes, before collection, new purpose, PDPA s 20*
+*Keywords: notification, purposes, before collection, new purpose, PDPA s 20, s 20 purposes, notification of purpose, business contact information, collecting from another organisation, employment purposes, deemed consent exception, s 17 exceptions*
 
-**End point:** The organisation must tell the individual its purposes on or before collection and before any new use, and give a contact on request; this is not needed for deemed consent or s 17 exceptions, but is still needed for employment purposes.
+**End point:** The organisation must tell the individual its purposes on or before collection and before any new use, and give a contact on request; this is not needed for deemed consent or s 17 exceptions, but is still needed for employment purposes. Notification is what makes consent valid (s 14(1)(a), [0-9](#clk-m-0-9)).
+
+> **Rule in full (PDPA s 20)**
+> - s 20(1): the organisation must inform the individual of (a) the purposes of the collection, use or disclosure, **on or before collecting**; (b) any other purpose not already notified, **before** using or disclosing for it; (c) on request, the business contact information of a person who can answer questions on its behalf.
+> - s 20(2): collecting from another organisation without consent → give that organisation enough information about the purpose for it to decide whether disclosing is lawful.
+> - s 20(3): s 20(1) does not apply where consent is deemed (s 15 or 15A) or no consent is needed (s 17).
+> - s 20(4)–(5): even then, for entering into, managing or ending an employment relationship or office, tell the individual the purpose and, on request, a contact.
 
 *Source note: PDPA p27-29 (s 20)*
 
@@ -343,11 +349,11 @@ a `Conflict:` sentence.
 *Source note: DP-1 p31-32; SampleQs p92 Q9, key p130. Conflict: Cyril-Exam DP §1.3 and Nic-DP p4 list a right to erasure; the module and official key say there is none. Also DP-1 p31 (main rights).*
 
 ### clk-m-0-32 — Data portability
-*Keywords: data portability, porting, not in force*
+*Keywords: data portability, porting, not in force, Part 6B, Part VIB, commencement, when in force, Personal Data Protection (Amendment) Act 2020, Act 40 of 2020, s 14, no commencement date*
 
-**End point:** Data portability is legislated but not yet in force.
+**End point:** Data portability is legislated but not yet in force. It was added as Part 6B by s 14 of the Personal Data Protection (Amendment) Act 2020 (Act 40 of 2020). That Act came into force on 1 Feb 2021 **except** s 14 (and a few others), and no commencement date has been fixed for s 14: the consolidated PDPA current at 6 Dec 2026 still omits Part 6B. In the exam, list portability as a right that exists on the statute book but is not yet in force (SampleQs p92 Q9, [0-31](#clk-m-0-31)).
 
-*Source note: DP-1 p32*
+*Source note: DP-1 p32; PDPA legislative history, item 8 (Act 40/2020 commencement "1 February 2021 (except sections 14, 24, 39, 42, 44 and 45)", then "1 October 2022" for some of the excepted sections, which did not include Part 6B); Act 40/2020 s 14 ("New Part VIB"); SSO PDPA current version as at 6 Dec 2026 (no Part 6B text).*
 
 ### clk-m-0-33 — Private action under s 48O — which breaches
 *Keywords: s48O, s 48O, section 48O, right of private action, private action, sue the organisation, civil action, Part 4, Part 5, Part 6, Part 6A, Part 6B, not Part 3, Accountability Obligation, ss 11-12, Do Not Call, injunction, declaration, damages, PDPC decision final*
