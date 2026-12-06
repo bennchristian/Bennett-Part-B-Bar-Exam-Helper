@@ -1833,7 +1833,7 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 *Source note: TX2 s3–5; Cyril-TX §2.2.1–2.2.2; IRAS e-Tax Guide "Certainty of Non-taxation of Companies' Gains on Disposal of Equity Investments" (4th ed) via KPMG/EY summaries, checked 11 Nov 2026. Conflict: Cyril-TX §2.2.1 says s 13W covers disposals up to 31 Dec 2027; Budget 2025 removed that sunset for disposals from 1 Jan 2026, so the scheme no longer has an end date; ITA s 13W(1)–(9) (held consolidation to 1 Jan 2024); MOF Budget 2025 Annex H-2 and IRAS e-Tax Guide on certainty of non-taxation of companies' gains (4th ed, 30 Sep 2025), via firm summaries.*
 
 ### ccp-2-3-10 — Carry-over of tax attributes (ss 23, 37)
-*Keywords: tax attributes, unutilised losses, unabsorbed capital allowances, donations, carry forward, s 23 capital allowances, same business test, s 23(1), substantial shareholding test, 50% of issued shares held by same persons, last day of YA in which allowance arose, first day of YA of deduction, s 23(4), s 23(7), s 37 losses and donations, s 37(12), (14), last day of year loss incurred, Minister waiver, s 23(5), s 37(16), not for tax benefit, same business test still applies, s 23(6), s 37(17)*
+*Keywords: tax attributes, unutilised losses, unabsorbed capital allowances, donations, carry forward, s 23 capital allowances, same business test, s 23(1), substantial shareholding test, 50% of issued shares held by same persons, last day of YA in which allowance arose, first day of YA of deduction, s 23(4), s 23(7), s 37 losses and donations, s 37(12), (14), last day of year loss incurred, Minister waiver, s 23(5), s 37(16), not for tax benefit, same business test still applies, s 23(6), s 37(17), comparison dates, relevant dates, which dates, year of assessment, YA, basis year, preceding year, 31 December, 1 January, loss incurred in 2021, YA 2022 loss, YA 2023, 2023 Q24*
 
 **End point:** Tax attributes (unutilised losses, capital allowances, donations) can offset future income, so buyers want them preserved; the rules stop profitable companies buying loss-makers to cut tax.
 
@@ -1842,6 +1842,18 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 > - Losses and donations (s 37): substantial shareholding test on the last day of the year in which the loss was incurred / donation made and the first day of the YA of deduction (s 37(12), (14)).
 > - Note the different first dates: for losses, the year the loss was incurred; for capital allowances, the YA in which the allowance arose.
 > - Waiver: the Minister (or appointee) may waive the shareholding test if the change was not for a tax benefit (ss 23(5), 37(16)), but then the attribute may be used only against profits of the same trade or business (ss 23(6), 37(17)).
+
+**Worked dates (company with a 31 December year end).** A Year of Assessment (YA) taxes the income of the year before it: YA 2023 taxes the profits of 1 Jan – 31 Dec 2022. So a "YA 2022 loss" was **incurred in 2021**, but a "YA 2022 capital allowance" **arose in YA 2022** itself.
+
+| Attribute brought forward, used in YA 2023 | Date 1: shareholders on… | Date 2: shareholders on… | Why |
+|---|---|---|---|
+| **Trade loss** from YA 2022 (s 37(12)) | **31 Dec 2021**: last day of the year the loss was incurred | **1 Jan 2023**: first day of YA 2023 | The loss was made in the financial year 2021, which is assessed in YA 2022 |
+| **Donation** from YA 2022 (s 37(12)) | **31 Dec 2021**: last day of the year the donation was made | **1 Jan 2023** | Same as a loss: look at the year the gift was made |
+| **Capital allowance** from YA 2022 (s 23(4)) | **31 Dec 2022**: last day of the YA in which the allowance arose | **1 Jan 2023** | The allowance is made for the YA, so look at the YA itself |
+
+At least 50% of the issued shares must be held by or for the same persons on both dates (ss 23(7), 37(14)). Shareholdings in between do not matter.
+
+**Exam pattern — 2023 CCP 2 Q24:** Company T has trade losses from YA 2022 and wants to use them in YA 2023. The loss was incurred in 2021 (the basis year for YA 2022), so the dates are **31 Dec 2021 and 1 Jan 2023 (B)**. C (31 Dec 2022 and 1 Jan 2023) is the capital-allowance comparison. A and D are not last-day/first-day pairs at all.
 
 *Source note: TX2 s5–8; Cyril-TX §2.2.3.*
 

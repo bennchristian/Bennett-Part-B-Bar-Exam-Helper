@@ -3239,7 +3239,7 @@ B. 31 December 2021 and 1 January 2023
 C. 31 December 2022 and 1 January 2023
 D. 1 January 2021 and 31 December 2023
 
-**Answer: B.** For losses, the shareholders must be substantially the same (at least 50%) on the last day of the year in which the loss was incurred and on the first day of the YA in which it is to be deducted (s 37(12), (14) ITA). A loss brought forward from YA 2022 was incurred in its basis year, calendar 2021, so the dates are 31 December 2021 and 1 January 2023. C would be the capital-allowance style comparison using the YA (s 23(4): the last day of the YA in which the allowance arose). That is exactly the difference the course flags.
+**Answer: B.** Each YA taxes the previous year's income, so YA 2023 taxes 2022 profits and a YA 2022 loss was **incurred in 2021**. For losses, at least 50% of the shares must be held by the same persons on (1) the last day of the year in which the loss was incurred, **31 Dec 2021**, and (2) the first day of the YA in which it is deducted, **1 Jan 2023** (s 37(12), (14) ITA). C (31 Dec 2022 and 1 Jan 2023) is the capital-allowance test, which looks at the last day of the YA in which the allowance arose (s 23(4)). A and D are not last-day/first-day pairs.
 *Cite: ITA ss 23(4), 37(12), (14); TX2 s5–8; Cyril-TX §2.2.3; `ccp-2-3-10`*
 
 **Q3-5** · `3.III.2` · own question · `ccp-2-3-10`
