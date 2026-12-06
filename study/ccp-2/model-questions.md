@@ -958,7 +958,7 @@ B. An injunction and an account of profits.
 C. Damages under section 305(1)(b) of the Copyright Act and an account of profits insofar as the profits have not been taken into account in computing the damages.
 D. Damages under section 305(1)(b) of the Copyright Act and statutory damages.
 
-**Answer: D.** Damages, an account of profits and statutory damages are mutually exclusive (s 305(2) CA). The only exception is that with damages the court may order an account of profits not taken into account in computing the damages (s 305(3)), so C is available. An injunction may be combined with a monetary remedy (A, B).
+**Answer: D.** Damages (s 305(1)(b) CA), an account of profits (s 305(1)(c)) and statutory damages (s 305(1)(d), s 308) are mutually exclusive (s 305(2)). The only exception is that with damages the court may order an account of profits not taken into account in computing the damages (s 305(3)), so C is available. An injunction may be combined with a monetary remedy (A, B).
 *Cite: CA s 305(2)–(3); IP2 s10–13; `ccp-2-0-46`*
 
 **Q0-38** · `0.XI.3` · own question · `ccp-2-0-46`

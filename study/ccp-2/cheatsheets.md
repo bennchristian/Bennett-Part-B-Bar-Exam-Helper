@@ -186,9 +186,11 @@ read `<subject>.<Topic>`.
 *Source note: IP1 s48–49; TMA ss 15(2), 18; Cyril-IP §1.3.*
 
 ### ccp-2-0-11 — Exclusive rights; disclaimers and limitations
-*Keywords: exclusive rights, s 26 TMA, use the trade mark, authorise other persons, rights accrue from date of registration, no infringement proceedings before mark in fact registered, s 26(4)(a), disclaimer, limitation, s 30, non-distinctive device*
+*Keywords: why disclaim, purpose of disclaimer, non-distinctive element, chef's hat device, composite mark, overcome objection, exclusive rights, s 26 TMA, use the trade mark, authorise other persons, rights accrue from date of registration, no infringement proceedings before mark in fact registered, s 26(4)(a), disclaimer, limitation, s 30, non-distinctive device*
 
 **End point:** The proprietor has the exclusive rights to use the mark and to authorise others to use it, for the goods/services for which it is registered (s 26(1) TMA). The rights accrue from the date of registration (the application date), but no infringement proceedings may be begun before the mark is in fact registered (s 26(4)(a)). An applicant or proprietor may disclaim exclusive rights in a specified element, or accept a territorial or other limitation (s 30(1)); the s 26 rights are restricted accordingly (s 26(5), s 30(2)) — e.g. a composite mark registered with a disclaimer of its non-distinctive device.
+
+**Why disclaim:** an element that is non-distinctive or describes the goods or services (e.g. a plain chef's hat for restaurant services) cannot itself be monopolised (s 7(1)(b), (c)), so it may draw an objection in examination or opposition. Disclaiming exclusive rights in that element meets the objection, lets the mark as a whole be registered on the strength of its distinctive part (e.g. the word "KAPPA"), and shows that other traders remain free to use the element. The cost is that the proprietor cannot sue over the disclaimed element on its own.
 
 *Source note: IP1 s51–52; TMA ss 26, 30; Cyril-IP §1.4.*
 
@@ -635,9 +637,13 @@ Sound recording owners have a right to equitable remuneration for public perform
 *Source note: IP2 s8–9; CA ss 305(1), 307; TMA s 31(2); PA s 67(1); Cyril-IP §4.2–4.3.*
 
 ### ccp-2-0-46 — Election of remedies
-*Keywords: election of remedies, double recovery, mutually exclusive, damages, account of profits, statutory damages, s 305(2) CA, s 305(3), s 31(4) TMA, s 31(3), profits not taken into account in damages, patents s 67(2), Main-Line Corporate Holdings v UOB, First Currency Choice, separate causes of action, cumulative remedies*
+*Keywords: election of remedies, remedy NOT available, combination of remedies, s 305(1)(b) damages, s 305(1)(c) account of profits, s 305(1)(d) statutory damages, s 308, injunction and account of profits, injunction with damages, double recovery, mutually exclusive, damages, account of profits, statutory damages, s 305(2) CA, s 305(3), s 31(4) TMA, s 31(3), profits not taken into account in damages, patents s 67(2), Main-Line Corporate Holdings v UOB, First Currency Choice, separate causes of action, cumulative remedies*
 
 **End point:** To prevent double recovery: for copyright and trade marks, damages, account of profits and statutory damages are mutually exclusive (s 305(2) CA; s 31(4) TMA), except that with damages the court may also order an account of profits not taken into account in computing the damages (s 305(3) CA; s 31(3) TMA). For patents, the court must not award both damages and an account of profits for the same infringement (s 67(2) PA). But different remedies may be elected for separate causes of action: in *Main-Line v UOB* [2009] SGHC 232 at [44]–[45], [49] the claimant took an account of profits against UOB (using the system) and damages against FCC (creating it) because they were separately liable for different damage. SQ p25 Q7 D (both damages and statutory damages) is incorrect (key D).
+
+The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional damages, s 307); (c) account of profits; (d) statutory damages, on election (s 308); (e) delivery up; (f) disposal order ([0-58](#ccp-2-0-58)). Only (b), (c) and (d) are mutually exclusive; an injunction can be combined with any one of them.
+
+**Exam pattern — 2023 CCP 2 Q10 (which remedy or combination is NOT available for copyright infringement?):** D, damages under s 305(1)(b) plus statutory damages, is not available (s 305(2)). Available: A an injunction; B an injunction with an account of profits; C damages under s 305(1)(b) with an account of profits not taken into account in computing the damages (s 305(3)).
 
 *Source note: IP2 s10–13; CA s 305(2)–(3); TMA s 31(3)–(4); PA s 67(2); Cyril-IP §4.4; SQ p25 Q7.*
 
