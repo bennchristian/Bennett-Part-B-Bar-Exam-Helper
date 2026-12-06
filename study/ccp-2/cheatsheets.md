@@ -894,9 +894,22 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 *Source note: MA2 s17; Cyril-MA §2.3; Cyril-MA §2.3 (Step 3: summaries, redaction, counsel only, tiered release).*
 
 ### ccp-2-1-17 — The due diligence report
-*Keywords: due diligence report, profile of target, IP company, manufacturing, typical risk areas, asset sale v share sale, jurisdictions, time, budget, materiality, other advisers, corporate secretarial records, chain of title to shares, pre-emption, moratorium, material contracts, change of control clause, prohibition on assignment, onerous terms, restrictive covenants, finance documents, prepayment, land, licences, permits, insurance, employment, litigation, accounts, long form report, short form exceptions only, assumptions, exclusions*
+*Keywords: legal due diligence, acquisition of assets, asset sale checks, share sale checks, restrictions on transfer of contracts, title to real property, due diligence report, profile of target, IP company, manufacturing, typical risk areas, asset sale v share sale, jurisdictions, time, budget, materiality, other advisers, corporate secretarial records, chain of title to shares, pre-emption, moratorium, material contracts, change of control clause, prohibition on assignment, onerous terms, restrictive covenants, finance documents, prepayment, land, licences, permits, insurance, employment, litigation, accounts, long form report, short form exceptions only, assumptions, exclusions*
 
 **End point:** Scope depends on the target's profile (an IP company → IP and patents; a manufacturer → land, environment, HR), typical risk areas, deal structure (asset v share sale), the relative importance of jurisdictions, time, budget, materiality and the role of other advisers.
+
+**What the buyer checks depends on what it is buying:**
+
+| Asset (business) acquisition: buying things the company owns | Share acquisition: buying the company itself |
+|---|---|
+| Contracts being taken over: any prohibition on assignment, so counterparty consent to assign or novate is needed | Chain of title to the shares: every past share transfer valid, so the sellers really own the shares (corporate secretarial records) |
+| Title to the assets being bought, including land and buildings (title, encumbrances, third-party consents) | Restrictions on transferring the shares: pre-emption rights, moratorium |
+| Licences and permits attached to the assets or operations being taken over | Contracts and finance documents that stay with the company: change-of-control clauses (e.g. repayment on change of control) |
+| Employees transferring with the business (s 18A Employment Act; [1-2](#ccp-2-1-2)) | All the company's liabilities, since the buyer takes the company with them: litigation, insurance claims, accounts |
+
+Chain of title to the shares does not matter in an asset sale: the buyer is not buying shares.
+
+**Exam pattern — 2023 CCP 2 Q59 (legal due diligence for an acquisition of assets):** I true (contracts relating to the assets: restrictions on transfer). II false (chain of title to the shares is a share-sale check). III true (title to real property being acquired). Answer C.
 
 > **Documents and issues**
 > - Corporate secretarial records: validity and chain of title to shares; transfer restrictions (moratorium, pre-emption); minority protections; encumbrances; restrictions on granting security.
