@@ -9,3 +9,5 @@ study/*/model-questions.pdf
 study/*/.model-questions.pdf.part
 # Local snapshot of study/ (includes the git-ignored authorities PDFs); never push.
 study.zip
+# Bennett's own eth-w authorities copies (like study/<id>/authorities/); not tracked.
+study/eth-w/Materials for Ethics/
