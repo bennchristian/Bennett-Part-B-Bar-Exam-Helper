@@ -113,7 +113,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.I.1 | Why companies raise finance; factors in the choice of finance | — | ccp-1-0-1 |
+| 0.I.1 | Why companies raise finance; factors in the choice of finance | — | ccp-1-0-1, ccp-1-0-56 |
 | 0.I.2 | Types of finance (equity / debt, private / public); methods of raising debt | — | ccp-1-0-2 |
 | 0.I.3 | Equity v debt: key features (return, maturity, insolvency ranking) | — | ccp-1-0-3 |
 
@@ -215,7 +215,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 1.I.1 | What corporate governance is; principles of good governance | — | ccp-1-1-1 |
+| 1.I.1 | What corporate governance is; principles of good governance | — | ccp-1-1-1, ccp-1-1-60 |
 | 1.I.2 | Who is responsible: regulators, CGAC, the board (s 157A CA) and its dual role | — | ccp-1-1-2 |
 | 1.I.3 | Why corporate governance: principal–agent problem; benefits | — | ccp-1-1-3 |
 
@@ -346,7 +346,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 2.I.1 | What liquidation is; IRDA framework and transition; compulsory v voluntary (MVL / CVL) | — | ccp-1-2-1 |
+| 2.I.1 | What liquidation is; IRDA framework and transition; compulsory v voluntary (MVL / CVL) | — | ccp-1-2-1, ccp-1-2-76 |
 | 2.I.2 | When winding up commences (ss 126, 161(6)) | — | ccp-1-2-2 |
 
 ### 2.II Compulsory winding up: standing and grounds
@@ -493,7 +493,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 3.I.1 | Why use admiralty jurisdiction: action in rem, arrest for security | — | ccp-1-3-1 |
+| 3.I.1 | Why use admiralty jurisdiction: action in rem, arrest for security | — | ccp-1-3-1, ccp-1-3-24 |
 | 3.I.2 | Heads of claim in s 3(1)(a)–(r): finding the right head | — | ccp-1-3-2 |
 
 ### 3.II Liens and priorities

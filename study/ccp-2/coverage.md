@@ -107,7 +107,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.I.1 | Definition of trade mark and sign (s 2(1) TMA); graphical representation | — | ccp-2-0-1 |
+| 0.I.1 | Definition of trade mark and sign (s 2(1) TMA); graphical representation; glossary of terms | — | ccp-2-0-1, ccp-2-0-60 |
 | 0.I.2 | TM and ® symbols; offence of false representation of registration (s 51) | — | ccp-2-0-2 |
 | 0.I.3 | Benefits of registration: property right (s 4), register prima facie evidence, infringement, opposition, invalidation | — | ccp-2-0-3 |
 | 0.I.4 | Practical considerations before registering; registration and opposition process | — | ccp-2-0-4 |
@@ -236,7 +236,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 1.I.1 | M&A road map | — | ccp-2-1-1 |
+| 1.I.1 | M&A road map; glossary of terms | — | ccp-2-1-1, ccp-2-1-47 |
 | 1.I.2 | Share acquisition v business acquisition: factors and comparison (proceeds, minorities, GST, stamp duty, employees s 18A EA) | — | ccp-2-1-2 |
 | 1.I.3 | Confidentiality agreement | — | ccp-2-1-3 |
 | 1.I.4 | Memorandum of understanding / letter of intent; exclusivity, break fee | — | ccp-2-1-4 |
@@ -337,7 +337,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 2.I.1 | Objective of competition law; CCS; Act and Guidelines; consumer protection and sectoral regulators | — | ccp-2-2-1 |
+| 2.I.1 | Objective of competition law; CCS; Act and Guidelines; consumer protection and sectoral regulators; glossary of terms | — | ccp-2-2-1, ccp-2-2-36 |
 | 2.I.2 | "Undertaking"; government-owned companies; single economic unit; Government and statutory bodies | — | ccp-2-2-2 |
 | 2.I.3 | Three prohibitions (ss 34, 47, 54); statutory exclusions in Third and Fourth Schedules | — | ccp-2-2-3 |
 
@@ -411,7 +411,7 @@ The Learning Plan's case list (TX-LP pp4–5) is optional reading ("may read"); 
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 3.I.1 | Rate 17%; chargeable income; preceding year basis and year of assessment | — | ccp-2-3-1 |
+| 3.I.1 | Rate 17%; chargeable income; preceding year basis and year of assessment; glossary of terms | — | ccp-2-3-1, ccp-2-3-26 |
 | 3.I.2 | Charging provision s 10(1): Singapore-sourced income; foreign income received or deemed received (s 10(25)); source test (HY) | — | ccp-2-3-2 |
 | 3.I.3 | Income v capital; no capital gains tax; badges of trade (NP) | — | ccp-2-3-3 |
 | 3.I.4 | Deductions: s 14(1) general formula; specific deductions; s 15(1) prohibitions | — | ccp-2-3-4 |

@@ -18,6 +18,7 @@ read `<subject>.<Topic>`.
 
 ## 0.I Trade marks: what a mark is, why register, absolute grounds
 
+- **IP terms in plain English: what do TMA, Nice class, priority date, state of the art, authorial work, CMO, springboarding, sole licence mean? (glossary)** → [0-60](#ccp-2-0-60)
 - **Is this a trade mark? Word, numeral, label, shape, colour, sound?** Any sign capable of graphical representation and of distinguishing → [0-1](#ccp-2-0-1)
 - **Using ® on an unregistered mark; is ® compulsory?** Offence (s 51); ® not compulsory; TM means nothing legally → [0-2](#ccp-2-0-2)
 - **Why register? Is registration compulsory?** Property right (s 4), register prima facie evidence (s 101), infringement, opposition, invalidation; unregistered marks → passing off → [0-3](#ccp-2-0-3)
@@ -27,6 +28,106 @@ read `<subject>.<Topic>`.
   - Descriptive objection in examination, opposition or invalidity? "MARVELOUS!"; newly derived descriptive sign; decorative colour → [0-5](#ccp-2-0-5)
 - **Why do trade marks exist? How do trade marks, patents and copyright differ?** → [0-54](#ccp-2-0-54)
 - (non-core) **Certification v collective marks; who may file; any time limit; marks common to the trade, immoral or deceptive** → [0-55](#ccp-2-0-55)
+
+### ccp-2-0-60 — IP terms in English (glossary)
+*Keywords: glossary, IP terms, meaning, plain English, TMA, PA, CA, IPOS, sign, trade mark, ®, TM, Nice class, specification, absolute grounds, relative grounds, distinctive, descriptive, acquired distinctiveness, earlier trade mark, Staywell, average consumer, opposition, invalidation, revocation, non-use, disclaimer, recordal, certification mark, collective mark, passing off, patent, state of the art, novelty, priority date, Paris Convention, grace period, inventive step, Windsurfing, person skilled in the art, industrial application, sufficiency, specification, claims, purposive construction, doctrine of equivalents, mosaicking, first to file, patent pending, authorial work, non-authorial work, originality, material form, connecting factor, qualified individual, compilation, exclusive rights, substantial part, authorisation, secondary infringement, permitted use, fair use, CMO, COMPASS, equitable remuneration, account of profits, additional damages, statutory damages, election of remedies, delivery up, innocent infringer, quality of confidence, Coco v Clark, I-Admin, wrongful loss, wrongful gain, springboarding, reverse engineering, Wrotham Park damages, NDA, trade secret, SWOT, exclusive licence, sole licence, non-exclusive licence, cross-licensing, franchising, background IP, foreground IP, securitisation, collateralisation, IP due diligence*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Statutes and bodies**
+
+| Term | In English | See |
+|---|---|---|
+| TMA; PA; CA | Trade Marks Act 1998; Patents Act 1994; Copyright Act 2021 | [0-1](#ccp-2-0-1), [0-19](#ccp-2-0-19), [0-36](#ccp-2-0-36) |
+| IPOS | Intellectual Property Office of Singapore: registers marks and patents; hears oppositions and revocations | [0-35](#ccp-2-0-35) |
+
+**Trade marks**
+
+| Term | In English | See |
+|---|---|---|
+| Sign; trade mark | Any word, logo, shape, colour etc.; a trade mark is a sign that can be shown graphically and tells one trader's goods from another's (s 2(1)) | [0-1](#ccp-2-0-1) |
+| TM; ® | "TM" only claims use as a mark; "®" means registered, and using it on an unregistered mark is an offence (s 51) | [0-2](#ccp-2-0-2) |
+| Nice class; specification | The international class of goods/services; the list of goods/services the mark is registered for | [0-8](#ccp-2-0-8) |
+| Absolute grounds | Refusal because of the mark itself: not distinctive, descriptive (s 7) | [0-5](#ccp-2-0-5) |
+| Relative grounds | Refusal because of a clash with an earlier mark (s 8) | [0-6](#ccp-2-0-6) |
+| Acquired distinctiveness | A plain or descriptive mark that has come to mean one trader through use (s 7(2)) | [0-5](#ccp-2-0-5) |
+| Earlier trade mark | A registered or applied-for mark with an earlier date, or a well-known mark (s 2(1)) | [0-6](#ccp-2-0-6) |
+| *Staywell* test | Three steps: marks similar, goods similar, likelihood of confusion | [0-6](#ccp-2-0-6) |
+| Average consumer | The notional buyer who takes some care but has imperfect recollection | [0-7](#ccp-2-0-7) |
+| Opposition | Objecting to an application after publication, before registration | [0-4](#ccp-2-0-4) |
+| Invalidation | Cancelling a registration that should never have been made (s 23) | [0-14](#ccp-2-0-14) |
+| Revocation (TM) | Cancelling a registration, e.g. for 5 years' non-use (s 22) | [0-15](#ccp-2-0-15) |
+| Disclaimer | Giving up exclusive rights in one element of a mark (s 30) | [0-11](#ccp-2-0-11) |
+| Recordal | Registering an assignment or licence so it binds third parties (s 39) | [0-12](#ccp-2-0-12) |
+| (non-core) Certification mark; collective mark | Shows goods are certified by the owner; shows goods come from members of an association | [0-55](#ccp-2-0-55) |
+| Passing off | The protection an unregistered mark may still have outside the TMA (non-examinable) | [0-3](#ccp-2-0-3) |
+
+**Patents**
+
+| Term | In English | See |
+|---|---|---|
+| State of the art | Everything made public anywhere before the priority date | [0-21](#ccp-2-0-21) |
+| Novelty | The invention is not already in the state of the art (s 14) | [0-21](#ccp-2-0-21) |
+| Mosaicking | Combining several prior documents to attack novelty; not allowed | [0-21](#ccp-2-0-21) |
+| Priority date | The cut-off date for prior art: the filing date, or an earlier Paris Convention/WTO filing within 12 months (s 17) | [0-22](#ccp-2-0-22) |
+| Grace period | Disclosures in the 12 months before filing that are disregarded (s 14(4)) | [0-23](#ccp-2-0-23) |
+| Inventive step | Not obvious to a person skilled in the art (s 15); tested by *Windsurfing* | [0-24](#ccp-2-0-24) |
+| Person skilled in the art | The notional ordinary worker in the field, with common general knowledge | [0-26](#ccp-2-0-26) |
+| Industrial application | Can be made or used in any industry; excludes methods of treatment or diagnosis on the body (s 16) | [0-25](#ccp-2-0-25) |
+| Sufficiency | The specification teaches the skilled person to perform the invention (s 25(4)) | [0-26](#ccp-2-0-26) |
+| Specification; claims | The patent document; the numbered statements that define the monopoly (s 113) | [0-33](#ccp-2-0-33) |
+| Purposive construction | Reading claims as the skilled person would understand them | [0-33](#ccp-2-0-33) |
+| Doctrine of equivalents | Infringement by a functional equivalent; rejected in Singapore (*Maka*) | [0-33](#ccp-2-0-33) |
+| (non-core) First to file; patent pending | The earliest filing date wins; a product may be marked "patent pending" once filed | [0-56](#ccp-2-0-56) |
+| Revocation (patent) | Cancelling a granted patent on a s 80 ground; effective from grant | [0-35](#ccp-2-0-35) |
+
+**Copyright**
+
+| Term | In English | See |
+|---|---|---|
+| Authorial work | Literary, dramatic, musical or artistic work (s 9) | [0-36](#ccp-2-0-36) |
+| Non-authorial work | Sound recording, film (and broadcasts etc., non-examinable) | [0-36](#ccp-2-0-36) |
+| Compilation | A collection protected only for its original selection or arrangement (ss 13–14) | [0-36](#ccp-2-0-36) |
+| Originality; material form | The author's own intellectual effort; recorded in some form, not just an idea | [0-37](#ccp-2-0-37) |
+| Connecting factor; qualified individual | The link to Singapore that gives protection; a Singapore citizen or resident | [0-37](#ccp-2-0-37) |
+| Exclusive rights | The acts only the owner may do or authorise: reproduce, publish, communicate, perform, adapt | [0-40](#ccp-2-0-40) |
+| Substantial part | An important part of what is protected; copying it infringes | [0-42](#ccp-2-0-42) |
+| Authorisation | Authorising another to do an infringing act; itself infringes (s 146(1)(a)) | [0-42](#ccp-2-0-42) |
+| Secondary infringement | Importing or dealing in infringing copies, knowing they infringe (ss 147–148) | [0-42](#ccp-2-0-42) |
+| Permitted use; fair use | Acts that do not infringe (s 183); fair use is one, judged on four factors (s 191) | [0-43](#ccp-2-0-43) |
+| (non-core) CMO (e.g. COMPASS) | Collective management organisation: licenses works and collects royalties for many owners | [0-57](#ccp-2-0-57) |
+| Equitable remuneration | Sound recording owners' right to be paid for public performance (s 121(b)) | [0-57](#ccp-2-0-57) |
+
+**Remedies**
+
+| Term | In English | See |
+|---|---|---|
+| Account of profits | Handing over the infringer's actual profit from the infringement | [0-45](#ccp-2-0-45) |
+| Additional damages | Extra, punitive-type damages for flagrant copyright infringement (s 307) | [0-45](#ccp-2-0-45) |
+| Statutory damages | A sum fixed within statutory caps, without proving actual loss | [0-44](#ccp-2-0-44) |
+| Election of remedies | Choosing between damages, account of profits and statutory damages: no double recovery | [0-46](#ccp-2-0-46) |
+| Delivery up | Order to hand over infringing goods | [0-58](#ccp-2-0-58) |
+| Innocent infringer | A defendant who did not know of the right; damages may be barred | [0-58](#ccp-2-0-58) |
+| Defence and counterclaim | Defending an infringement claim and attacking the right's validity at the same time | [0-47](#ccp-2-0-47) |
+
+**Confidential information and IP in business**
+
+| Term | In English | See |
+|---|---|---|
+| Quality of confidence | The information is not public or trivial; first *Coco v Clark* element | [0-49](#ccp-2-0-49) |
+| Wrongful loss; wrongful gain | Loss of confidentiality itself (*I-Admin* test); profit from use or disclosure (full *Coco* test) | [0-49](#ccp-2-0-49) |
+| Springboarding | Using confidential information to get a head start; actionable | [0-49](#ccp-2-0-49) |
+| *Wrotham Park* damages | A notional fee in place of an injunction; the defendant is treated as having bought the information | [0-50](#ccp-2-0-50) |
+| NDA | Non-disclosure (confidentiality) agreement | [0-48](#ccp-2-0-48) |
+| (non-core) Trade secret | Secret, valuable because secret, and protected by reasonable steps | [0-59](#ccp-2-0-59) |
+| SWOT | Strengths and weaknesses (internal), opportunities and threats (external) | [0-51](#ccp-2-0-51) |
+| Exclusive; sole; non-exclusive licence | Licensee only, owner excluded; licensee and owner; owner may license others too | [0-52](#ccp-2-0-52) |
+| Cross-licensing; franchising | Swapping licences, usually of patents; licensing IP plus a business system | [0-52](#ccp-2-0-52) |
+| Background; foreground IP | IP each party brings to a collaboration; IP created in it | [0-52](#ccp-2-0-52) |
+| Collateralisation; securitisation | IP as loan security; royalty income turned into tradeable securities | [0-52](#ccp-2-0-52) |
+| IP due diligence | Checking ownership, validity, scope and encumbrances before an IP deal | [0-53](#ccp-2-0-53) |
+
+*Source note: compiled from the pack's own end points (ccp-2-0-1 to 0-59) and the Learning Plan reading list; IPOS from IP4 (Patents Part 2) and IP7. No new law.*
 
 ### ccp-2-0-1 — Definition of trade mark and sign
 *Keywords: trade mark definition, sign, s 2(1) TMA, capable of being represented graphically, capable of distinguishing, word mark, device mark, composite mark, letter, numeral, label, shape, colour, aspect of packaging, sound mark*
@@ -1210,10 +1311,118 @@ SQ p26 Q9: D is correct — demand in a foreign country with strong IP protectio
 
 ## 1.I Structuring a private acquisition and pre-acquisition steps
 
+- **M&A and JV terms in plain English: SPA, MOU/LOI, CPs, MAC, W&I, disclosure letter, locked box, earn-out, SIC, whitewash, squeeze-out, ROFR, tag-along, deadlock? (glossary)** → [1-47](#ccp-2-1-47)
 - **What are the stages of a deal?** Identify target → pre-acquisition (preliminary documents, due diligence) → negotiate/sign SPA and disclosure letter → completion → [1-1](#ccp-2-1-1)
 - **Buy the shares or the business/assets?** Selected assets/liabilities, disruption, who gets the money, minority objections, GST, stamp duty, employees; are contracts novated in a share deal? → [1-2](#ccp-2-1-2)
 - **Before sharing information: confidentiality agreement terms (use, term, permitted disclosure, return, no-hire)** → [1-3](#ccp-2-1-3)
 - **MOU / letter of intent / term sheet: binding? exclusivity / no-shop; break fee** → [1-4](#ccp-2-1-4)
+
+### ccp-2-1-47 — M&A and JV terms in English (glossary)
+*Keywords: glossary, M&A terms, corporate terms, meaning, plain English, CA, SFA, SGX-ST, ACRA, SIC, Take-over Code, Code on Take-overs and Mergers, share acquisition, business acquisition, asset sale, confidentiality agreement, NDA, MOU, LOI, letter of intent, exclusivity, no-shop, break fee, SPA, SPV, escrow, guarantor, completion accounts, locked box, leakage, earn-out, conditions precedent, CPs, long-stop date, pre-completion covenants, MAC, material adverse change, warranties, brought down, materiality, knowledge qualification, indemnity, specific indemnity, W&I insurance, disclosure letter, de minimis, basket, threshold, deductible, cap, completion, signing, novation, assignment, EROM, due diligence, data room, financial assistance, whitewash, s 161 mandate, general mandate, offeror, offeree, concert parties, mandatory offer, voluntary offer, partial offer, offer period, irrevocable undertaking, IFA, NTA, REIT, primary listing, secondary listing, scheme of arrangement, delisting, exit offer, amalgamation, short-form amalgamation, solvency statement, squeeze-out, sell-out, compulsory acquisition, free float, joint venture, JV, SHA, shareholders' agreement, constitution, special resolution, reserved matters, minority protection, pre-emption, right of first offer, ROFO, right of first refusal, ROFR, tag-along, drag-along, put option, call option, deadlock, casting vote, shoot-out, default*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Statutes and bodies**
+
+| Term | In English | See |
+|---|---|---|
+| CA; SFA | Companies Act 1967; Securities and Futures Act 2001 | [1-21](#ccp-2-1-21) |
+| SGX-ST | Singapore Exchange Securities Trading: the stock exchange; its Listing Manual binds listed companies | [1-21](#ccp-2-1-21) |
+| ACRA | Accounting and Corporate Regulatory Authority: keeps the company registers, including the EROM | [1-13](#ccp-2-1-13) |
+| SIC | Securities Industry Council: administers and enforces the Take-over Code (s 139 SFA) | [1-19](#ccp-2-1-19) |
+| Take-over Code | Singapore Code on Take-overs and Mergers: non-statutory rules for take-overs of listed and some unlisted companies | [1-19](#ccp-2-1-19) |
+
+**Private deals: structure and early documents**
+
+| Term | In English | See |
+|---|---|---|
+| Share acquisition | Buying the company's shares from its shareholders; the buyer takes the company with all its liabilities | [1-2](#ccp-2-1-2) |
+| Business (asset) acquisition | Buying chosen assets and liabilities from the company itself | [1-2](#ccp-2-1-2) |
+| Confidentiality agreement (NDA) | Signed before any information is shared: use only to evaluate the deal; return or destroy if no deal | [1-3](#ccp-2-1-3) |
+| MOU; LOI | Memorandum of understanding; letter of intent: non-binding agreement in principle on the main terms | [1-4](#ccp-2-1-4) |
+| Exclusivity (no-shop) | The seller will not deal with other buyers for a period; binding | [1-4](#ccp-2-1-4) |
+| Break fee | Paid if, e.g., the seller does the deal with someone else; binding | [1-4](#ccp-2-1-4) |
+
+**The SPA**
+
+| Term | In English | See |
+|---|---|---|
+| SPA | Sale and purchase agreement: the main contract for the sale | [1-1](#ccp-2-1-1) |
+| SPV | Special purpose vehicle: a shell company that may have no assets to meet claims | [1-5](#ccp-2-1-5) |
+| Escrow; holdback | Part of the price held back or with a third party to cover claims against the seller | [1-5](#ccp-2-1-5) |
+| Completion accounts | Price fixed on assets and liabilities at completion, adjusted after closing | [1-6](#ccp-2-1-6) |
+| Locked box; leakage | Price fixed at signing from a past balance sheet; no value may leak to the seller before completion | [1-6](#ccp-2-1-6) |
+| Earn-out | Part of the price depends on the business's future performance | [1-6](#ccp-2-1-6) |
+| CPs; long-stop date | Conditions precedent that must be met before completion; the date after which the SPA can be ended if they are not | [1-7](#ccp-2-1-7) |
+| Pre-completion covenants | Promises about how the target is run between signing and completion | [1-7](#ccp-2-1-7) |
+| MAC | Material adverse change: clause letting the buyer walk away if a serious adverse event occurs before completion | [1-8](#ccp-2-1-8) |
+| Warranties | Contractual statements about the target; breach gives damages | [1-9](#ccp-2-1-9) |
+| Brought down | Warranties repeated at completion, not just given at signing | [1-9](#ccp-2-1-9) |
+| Indemnity; specific indemnity | Promise to pay for a loss pound for pound; one aimed at a known problem found in due diligence | [1-10](#ccp-2-1-10) |
+| W&I insurance | Warranty and indemnity insurance: covers loss from breach of warranty or under an indemnity | [1-10](#ccp-2-1-10) |
+| Disclosure letter | The seller's list of exceptions; a fair disclosure stops a warranty claim | [1-11](#ccp-2-1-11) |
+| De minimis; basket | Small claims ignored; claims count only once they add up past a set amount | [1-12](#ccp-2-1-12) |
+| Threshold; deductible | Once the basket is passed: liable from the first dollar; liable only for the excess | [1-12](#ccp-2-1-12) |
+| Cap | Maximum total liability of the seller | [1-12](#ccp-2-1-12) |
+| Signing; completion | Entering the SPA; the legal transfer of the shares or business | [1-1](#ccp-2-1-1), [1-13](#ccp-2-1-13) |
+| Assignment; novation | How each contract is moved to the buyer in a business sale: assignment transfers the seller's rights (the benefit) only; novation replaces the contract with a new one in which the buyer takes over rights and obligations, and needs the counterparty's consent | [1-13](#ccp-2-1-13) |
+| EROM | Electronic register of members kept by ACRA; a share transfer takes legal effect when it is updated | [1-13](#ccp-2-1-13) |
+
+**Due diligence and company law**
+
+| Term | In English | See |
+|---|---|---|
+| Due diligence | Gathering and checking information about the target before the deal | [1-14](#ccp-2-1-14) |
+| Data room | Where the seller makes documents available for the buyer to review | [1-16](#ccp-2-1-16) |
+| Due diligence report | The buyer's advisers' report of findings | [1-17](#ccp-2-1-17) |
+| (non-core) Financial assistance | A public company (or public-group company) helping someone buy its own or its holding company's shares; prohibited (s 76) | [1-44](#ccp-2-1-44) |
+| (non-core) Whitewash (s 76) | The approval procedures that let a company give financial assistance | [1-44](#ccp-2-1-44) |
+| Share issue mandate | Shareholders' prior approval for directors to issue shares (s 161); general mandate lasts to the next AGM | [1-46](#ccp-2-1-46) |
+
+**Take-overs**
+
+| Term | In English | See |
+|---|---|---|
+| Offeror; offeree | The bidder; the target company | [1-22](#ccp-2-1-22) |
+| Concert parties | People who co-operate through buying shares to get or consolidate control; their holdings are added up | [1-32](#ccp-2-1-32) |
+| Mandatory offer | Required for all shares when 30% is crossed, or more than 1% bought in 6 months between 30% and 50% | [1-22](#ccp-2-1-22) |
+| Voluntary offer | A general offer not triggered by the mandatory rules; must be conditional on over 50% | [1-24](#ccp-2-1-24) |
+| Partial offer | An offer for only some of the shares; needs SIC consent | [1-25](#ccp-2-1-25) |
+| Whitewash (Rule 14) | Independent shareholders' vote that lets the SIC waive a mandatory offer | [1-22](#ccp-2-1-22) |
+| Offer period | From the announcement of an offer or possible offer until it closes, lapses or is withdrawn | [1-23](#ccp-2-1-23) |
+| Irrevocable undertaking | A shareholder's binding promise to accept the offer | [1-27](#ccp-2-1-27) |
+| IFA | Independent financial adviser appointed by the target to advise on the offer | [1-26](#ccp-2-1-26) |
+| NTA | Net tangible assets: one test (S$5m) for whether an unlisted company is under the Code | [1-19](#ccp-2-1-19) |
+| REIT | Real estate investment trust; under the Code | [1-19](#ccp-2-1-19) |
+| Primary v secondary listing | Main listing on SGX-ST (Code applies) v an additional listing here (Code does not) | [1-19](#ccp-2-1-19) |
+| Scheme of arrangement | Court-sanctioned process proposed by the target board; offeror ends with 100% (s 210) | [1-28](#ccp-2-1-28) |
+| Voluntary delisting; exit offer | Removing the company from SGX-ST; the offer to shareholders that must go with it | [1-29](#ccp-2-1-29) |
+| Amalgamation | Statutory merger of Singapore companies into one, no court approval (ss 215A–215J) | [1-30](#ccp-2-1-30) |
+| Short-form amalgamation | Simplified amalgamation within a wholly-owned group (s 215D) | [3-17](#ccp-2-3-17) |
+| Solvency statement | Directors' statement that the company can pay its debts; needed for amalgamation and some financial assistance | [1-30](#ccp-2-1-30) |
+| Squeeze-out; sell-out | Offeror with 90% acceptances can force out the rest; the rest can force it to buy them out (s 215) | [1-45](#ccp-2-1-45) |
+| Free float | The share of a listed company held by the public; SGX-ST requires 10% (r 723) | [1-21](#ccp-2-1-21) |
+
+**Joint ventures**
+
+| Term | In English | See |
+|---|---|---|
+| Joint venture (JV) | A collaborative business arrangement for a particular undertaking with a view to mutual profit | [1-33](#ccp-2-1-33) |
+| Corporate JV; contractual alliance | JV through a jointly owned company; JV under a contract with no separate entity | [1-34](#ccp-2-1-34) |
+| SHA | Shareholders' (JV) agreement: binds only its parties, unlike the constitution | [1-35](#ccp-2-1-35) |
+| Special resolution | Shareholders' resolution needing at least 75% of the votes (e.g. to amend the constitution) | [1-35](#ccp-2-1-35) |
+| Reserved matters | Decisions that need the minority's consent (a veto) | [1-37](#ccp-2-1-37) |
+| Pre-emption | Seller names a price; the other party may buy at it; otherwise sale to a third party at not less | [1-39](#ccp-2-1-39) |
+| ROFO | Right of first offer: the other party gets the first chance before the seller looks for a buyer | [1-39](#ccp-2-1-39) |
+| ROFR | Right of first refusal: the seller finds a buyer first; the other party may buy first on the notified terms, otherwise only that buyer may buy | [1-39](#ccp-2-1-39) |
+| Tag-along | A minority can join a sale to a third party on the same terms | [1-40](#ccp-2-1-40) |
+| Drag-along | The seller can force the others to sell to the third party at the same price | [1-40](#ccp-2-1-40) |
+| Put option; call option | Right to make the other party buy your shares; right to buy theirs | [1-41](#ccp-2-1-41), [1-43](#ccp-2-1-43) |
+| Deadlock | The parties cannot agree on strategy or important decisions | [1-42](#ccp-2-1-42) |
+| Casting vote; shoot-out | Additional vote that breaks a tie; a divorce procedure in which the parties bid for each other's shares | [1-42](#ccp-2-1-42) |
+| Default event | Insolvency, breach, cross-default or change of control of a party, triggering buy-out rights | [1-43](#ccp-2-1-43) |
+
+*Source note: compiled from the pack's own end points (ccp-2-1-1 to 1-46, and 3-17 for short-form amalgamation). Expansions of SGX-ST, ACRA, SIC and IFA follow MA3 and the Take-over Code; shoot-out from Cyril-MA (JV deadlock). No new law.*
 
 ### ccp-2-1-1 — M&A road map
 *Keywords: M&A road map, stages of acquisition, identify the target, pre-acquisition, preliminary documentation, due diligence, negotiations, definitive documentation, sale and purchase agreement, disclosure letter, completion, legal transfer of shares or business, signing and completion simultaneous*
@@ -1978,9 +2187,109 @@ SQ p29 Q3 and p32 Q10: reserved matters plus a board seat and information rights
 
 ## 2.I Overview: objective, CCS, the Act and its scope
 
+- **Competition terms in plain English: CCCS, SSNIP, hard-core, block exemption, SLC, failing firm, foreclosure, ancillary restriction, leniency? (glossary)** → [2-36](#ccp-2-2-36)
 - **Why have competition law? Who enforces it (CCS/CCCS)? What are the Act and Guidelines? Which sectors have their own regulator (EMA, IMDA; telecommunications, media, electricity, gas)?** → [2-1](#ccp-2-2-1)
 - **Is it an "undertaking"? Foreign company, individual, non-profit, government-linked company; parent and subsidiary (single economic unit); statutory board** → [2-2](#ccp-2-2-2)
 - **Which prohibition? Agreement (s 34) / unilateral conduct by a dominant firm (s 47) / merger (s 54); exclusions in Third and Fourth Schedules** → [2-3](#ccp-2-2-3)
+
+### ccp-2-2-36 — Competition terms in English (glossary)
+*Keywords: glossary, competition terms, antitrust terms, meaning, plain English, CCS, CCCS, Competition Act, CAB, Competition Appeal Board, MTI, Guidelines, s34G, s47G, MDG, MG, undertaking, single economic unit, s 34, s 47, s 54, Third Schedule, Fourth Schedule, agreement, concerted practice, decision of an association, cartel, hard-core restriction, object, effect, appreciable adverse effect, safe harbour, SME, information exchange, hub-and-spoke, vertical agreement, dual distribution, net economic benefit, block exemption, relevant market, product market, geographic market, SSNIP, hypothetical monopolist test, HMT, demand-side substitution, supply-side substitution, chain of substitution, captive sales, cellophane fallacy, multi-sided platform, zero-price market, dominance, dominant position, barriers to entry, collective dominance, abuse, predatory pricing, AVC, ATC, fidelity rebates, loyalty rebates, margin squeeze, refusal to supply, essential facility, tying, bundling, objective justification, merger, control, decisive influence, JV as a merger, SLC, substantial lessening of competition, counterfactual, failing firm, failing division, CR3, indicative thresholds, non-coordinated effects, unilateral effects, coordinated effects, maverick, diversion ratio, monopsony, foreclosure, input foreclosure, customer foreclosure, conglomerate merger, portfolio power, countervailing buyer power, rivalry-enhancing efficiencies, net economic efficiencies, ancillary restriction, non-compete, voluntary regime, non-suspensory, notification, confidential advice, s 55A, interim measures, structural remedy, behavioural remedy, commitments, monitoring trustee, leniency, immunity, financial penalty, infringement decision, private action*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Bodies and sources**
+
+| Term | In English | See |
+|---|---|---|
+| CCS; CCCS | Competition and Consumer Commission of Singapore, a statutory board under MTI; administers the Competition Act 2004 | [2-1](#ccp-2-2-1) |
+| CAB | Competition Appeal Board: hears appeals from CCCS decisions | [2-24](#ccp-2-2-24) |
+| s34G; s47G; MDG; MG | CCCS Guidelines on s 34, on s 47, on market definition, and on the substantive assessment of mergers | [2-1](#ccp-2-2-1) |
+| Undertaking | Any person or entity carrying on commercial or economic activity; the Government and statutory bodies are not covered | [2-2](#ccp-2-2-2) |
+| Single economic unit | A parent and subsidiary with no real independence: treated as one undertaking, so agreements between them are outside s 34 | [2-2](#ccp-2-2-2) |
+| s 34; s 47; s 54 | The three prohibitions: anti-competitive agreements; abuse of dominance; mergers that substantially lessen competition | [2-3](#ccp-2-2-3) |
+| Third; Fourth Schedule | Exclusions from ss 34 and 47; exclusions from s 54 | [2-3](#ccp-2-2-3), [2-16](#ccp-2-2-16) |
+
+**Section 34: agreements**
+
+| Term | In English | See |
+|---|---|---|
+| Agreement | Any meeting of minds, written or oral, formal or informal, enforceable or not | [2-4](#ccp-2-2-4) |
+| Concerted practice | Informal practical cooperation knowingly substituted for the risks of competition | [2-4](#ccp-2-2-4) |
+| Decision of an association | A trade body's rules, resolutions or even recommendations that coordinate members | [2-4](#ccp-2-2-4) |
+| Object v effect | Restriction by its very nature (no proof of effect needed) v restriction judged by its actual or likely effect | [2-5](#ccp-2-2-5) |
+| Hard-core restriction | Price-fixing, market sharing, bid-rigging, output limits, sharing sensitive information: always appreciable | [2-5](#ccp-2-2-5) |
+| Appreciable adverse effect | An effect on competition that is not trivial | [2-5](#ccp-2-2-5) |
+| Safe harbour; SME | Combined shares under 20% (competitors) or 25% (non-competitors), or agreements between SMEs (turnover ≤ S$100m or ≤ 200 staff) | [2-5](#ccp-2-2-5) |
+| Information exchange | Sharing data between competitors; future prices or output is hard-core | [2-6](#ccp-2-2-6) |
+| Vertical agreement | Agreement between firms at different levels of the supply chain; excluded from s 34 | [2-7](#ccp-2-2-7) |
+| Hub-and-spoke | Competitors coordinating through a common supplier or retailer | [2-7](#ccp-2-2-7) |
+| Net economic benefit | Exclusion for agreements that improve production or progress without unnecessary restrictions (Third Schedule para 9) | [2-8](#ccp-2-2-8) |
+| Block exemption | A Ministerial order exempting a whole category of agreements that meet the benefit criteria (s 41) | [2-8](#ccp-2-2-8) |
+
+**Market definition**
+
+| Term | In English | See |
+|---|---|---|
+| Relevant market | The products (product market) and area (geographic market) that compete with each other | [2-10](#ccp-2-2-10) |
+| SSNIP; HMT | Small but significant non-transitory increase in price; the hypothetical monopolist test that applies it | [2-10](#ccp-2-2-10) |
+| Demand-side substitution | Buyers switching to other products or areas if price rises | [2-26](#ccp-2-2-26) |
+| Supply-side substitution | Other suppliers switching production quickly, effectively and without big sunk costs | [2-26](#ccp-2-2-26) |
+| Chain of substitution | Products not direct substitutes linked in one market through intermediate products | [2-27](#ccp-2-2-27) |
+| Captive sales | Sales to related companies; generally left out of market shares | [2-27](#ccp-2-2-27) |
+| Cellophane fallacy | Defining the market at an already inflated price, which makes it too wide and understates dominance | [2-30](#ccp-2-2-30) |
+| Multi-sided platform; zero-price market | A business serving linked user groups (e.g. drivers and riders); a market where one side pays nothing | [2-30](#ccp-2-2-30) |
+
+**Section 47: dominance and abuse**
+
+| Term | In English | See |
+|---|---|---|
+| Dominance | Power to keep prices above, or output or quality below, competitive levels; 60% share indicative | [2-11](#ccp-2-2-11) |
+| Barriers to entry | What stops new firms entering: sunk costs, scale, network effects, regulation | [2-11](#ccp-2-2-11) |
+| Collective dominance | Two or more independent firms dominant together | [2-11](#ccp-2-2-11) |
+| Abuse | Conduct that has or is likely to have an adverse effect on the competitive process | [2-12](#ccp-2-2-12) |
+| Predatory pricing; AVC; ATC | Pricing to drive rivals out: below average variable cost, or above it but below average total cost | [2-12](#ccp-2-2-12) |
+| Fidelity (loyalty) rebates | Discounts that reward loyalty to the dominant firm, e.g. retroactive rebates on all units once a volume threshold is reached | [2-12](#ccp-2-2-12), [2-13](#ccp-2-2-13) |
+| Margin squeeze | A dominant supplier of a key input sets too low a margin between its wholesale and its own retail prices, forcing downstream rivals out | [2-12](#ccp-2-2-12) |
+| Refusal to supply; essential facility | Refusal to supply: a dominant undertaking stops supplying an existing buyer, withholds supply from a new one, or refuses access to key inputs; normally not an abuse unless it (likely) substantially harms competition and cannot be objectively justified (s 47 Guidelines paras 11.34–11.35). Essential facility: one access to which is indispensable to compete in a related market and which is impossible or extremely difficult to duplicate; rare in practice (para 10.13) | [2-12](#ccp-2-2-12) |
+| Tying; bundling | Tying: a buyer of one product must also buy another from the dominant undertaking (technically or by contract). Bundling: products offered as a package, either cheaper together (mixed) or only together (pure) (s 47 Guidelines paras 11.27–11.28) | [2-12](#ccp-2-2-12) |
+| Objective justification | The dominant firm's proportionate legitimate reason for its conduct; burden on it | [2-14](#ccp-2-2-14) |
+
+**Section 54: mergers**
+
+| Term | In English | See |
+|---|---|---|
+| Merger; control | Firms merging, or one acquiring decisive influence over another (s 54) | [2-15](#ccp-2-2-15) |
+| JV as a merger | A JV under joint control, operating as an autonomous business on a lasting basis (s 54(5)) | [2-15](#ccp-2-2-15) |
+| SLC | Substantial lessening of competition: the s 54 test | [2-18](#ccp-2-2-18) |
+| Counterfactual | What competition would look like without the merger | [2-31](#ccp-2-2-31) |
+| Failing firm; failing division | Counterfactual where the business would exit the market anyway and there is no less harmful buyer | [2-31](#ccp-2-2-31) |
+| Indicative thresholds; CR3 | Merged share 40%+, or 20–40% with the top three firms' combined share (CR3) 70%+ | [2-17](#ccp-2-2-17) |
+| Non-coordinated (unilateral) effects | The merged firm can raise prices on its own | [2-32](#ccp-2-2-32) |
+| Coordinated effects | The merger makes tacit or explicit collusion more likely | [2-32](#ccp-2-2-32) |
+| Maverick | A firm that does not join the coordination; its presence can make coordination impossible, so a merger removing it makes coordination more likely (Merger Guidelines paras 5.33–5.36, 5.44) | [2-32](#ccp-2-2-32) |
+| Diversion ratio | A measure of how closely two products substitute: the higher it is (with higher margins), the stronger the upward pricing pressure a merger creates (*Grab/Uber* (CCCS, 2018), used in the GUPPI test) | [2-32](#ccp-2-2-32) |
+| Monopsony | Power on the buying side that a merger of buyers may create | [2-32](#ccp-2-2-32) |
+| Foreclosure (input; customer) | Cutting rivals off from an input; or from customers by buying only in-house | [2-34](#ccp-2-2-34) |
+| Conglomerate merger; portfolio power | Merger in different but related markets; strength from a range of complementary brands | [2-34](#ccp-2-2-34) |
+| Countervailing buyer power | Buyers strong enough to resist price rises | [2-33](#ccp-2-2-33) |
+| Rivalry-enhancing efficiencies | Gains that make the merged firm a stronger rival; weighed inside the SLC test | [2-33](#ccp-2-2-33) |
+| Net economic efficiencies | Efficiencies outweighing an SLC; Fourth Schedule exclusion | [2-19](#ccp-2-2-19) |
+| Ancillary restriction | A restriction directly related and necessary to a merger (e.g. a non-compete); excluded from ss 34 and 47 | [2-16](#ccp-2-2-16) |
+| Voluntary; non-suspensory | Notifying is not compulsory; completion need not wait for clearance | [2-20](#ccp-2-2-20) |
+| Confidential advice (s 55A) | A non-binding confidential CCCS view on an anticipated merger | [2-35](#ccp-2-2-35) |
+| Interim measures | CCCS directions to stop action that would prejudice its review (s 58A) | [2-35](#ccp-2-2-35) |
+| Structural; behavioural remedy | Divestment; conduct undertakings | [2-21](#ccp-2-2-21) |
+| Commitments; monitoring trustee | Promises accepted by the CCCS to clear a merger; the person who oversees them | [2-21](#ccp-2-2-21) |
+
+**Enforcement**
+
+| Term | In English | See |
+|---|---|---|
+| Leniency; immunity | Reduced penalty for a cartel member that comes forward; total immunity for the first | [2-25](#ccp-2-2-25) |
+| Financial penalty | Up to 10% of Singapore turnover per year of infringement, for up to 3 years (s 69) | [2-24](#ccp-2-2-24) |
+| Private action | A claim for damages by a person who suffered loss, once the infringement is established | [2-24](#ccp-2-2-24) |
+
+*Source note: compiled from the pack's own end points (ccp-2-2-1 to 2-35); CCCS expansion from CL1 and the Competition Act; margin squeeze and constructive refusal from Cyril-CL (s 47 forms of abuse). No new law.*
 
 ### ccp-2-2-1 — Objective of competition law; CCS; the Act and Guidelines
 *Keywords: objective of competition law, perfect competition, efficient allocation of resources, market failure, collusive conduct, abuse of dominance, Competition and Consumer Commission of Singapore, CCS, CCCS, statutory board of MTI, Public Register, Competition Act 2004, CCS Guidelines, 12 sets of guidelines, consumer protection, fair trading, sector-specific regulators, Energy Market Authority, Infocomm Media Development Authority, 23 infringement decisions, no jail terms, telecommunications, media, electricity and gas, ride-hailing, freight-forwarding, credit cards, not all unfair competition, competitors and potential entrants, 2023 Q43, 2023 Q36*
@@ -2745,11 +3054,91 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 
 ## 3.I Corporate income tax: charge, deductions, capital allowances
 
+- **Tax terms in plain English: YA, TWDV, balancing charge, TOGC, OVR, reverse charge, ACD, s 13W, IIR, QDMTT? (glossary)** → [3-26](#ccp-2-3-26)
 - **What rate? Same for foreign companies? Which year's income is taxed in YA 2024 (FYE 30 June)?** 17%; preceding year basis → [3-1](#ccp-2-3-1)
 - **Is this income taxable in Singapore? Singapore-sourced (where the work was done) v foreign-sourced received/remitted; deemed receipt (s 10(25)): foreign income kept offshore but used to pay a Singapore trade's debts or to buy goods brought in; royalties, rent, interest** → [3-2](#ccp-2-3-2)
 - **Is the gain capital (not taxed) or income? badges of trade; shares held on revenue account** → [3-3](#ccp-2-3-3)
 - **Is the expense deductible? wholly and exclusively (s 14(1)); interest, rent, repairs, bad debts, CPF; capital expenditure barred (s 15(1)(c))** → [3-4](#ccp-2-3-4)
 - **Capital allowances: plant v building; goodwill; s 19 v s 19A (3 years); can the claim be deferred?** → [3-5](#ccp-2-3-5)
+
+### ccp-2-3-26 — Tax terms in English (glossary)
+*Keywords: glossary, tax terms, meaning, plain English, ITA, GSTA, SDA, IRAS, CIT, chargeable income, YA, year of assessment, preceding year basis, source, remittance, deemed received, foreign-sourced income exemption, FSIE, income v capital, badges of trade, revenue account, s 14 deduction, wholly and exclusively, capital allowances, plant or machinery, s 19, s 19A, s 19B, writing-down allowance, TWDV, tax written-down value, balancing charge, tax attributes, unutilised losses, same business test, shareholding test, GST, taxable supply, exempt supply, zero-rated supply, input tax, taxable person, GST registration, OVR, overseas vendor registration, remote services, distantly taxable goods, reverse charge, belonging, international services, CIF, TOGC, transfer of a business as a going concern, excluded transaction, share sale, asset sale, s 13W, safe harbour, stamp duty, chargeable property, ACD, additional conveyance duty, tax due diligence, tax indemnity, tax deed, indirect transfer, M&A allowance, s 37O, withholding tax, deemed sourced, PE, permanent establishment, gross-up, double tax treaty, liquidation, striking off, members' voluntary winding up, s 34C, amalgamation, qualifying amalgamation, Reconstruction Rules, APE Rules, interest deductibility, hybrid instruments, s 10L, relevant group, foreign assets, excluded entity, economic substance, Pillar One, Pillar Two, BEPS 2.0, MNE, UPE, GloBE, Net GloBE Income, ETR, top-up tax, IIR, MTT, QDMTT, DTT, UTPR, STTR*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Statutes, bodies and the basic charge**
+
+| Term | In English | See |
+|---|---|---|
+| ITA; GSTA; SDA | Income Tax Act 1947; Goods and Services Tax Act 1993; Stamp Duties Act 1929 | [3-2](#ccp-2-3-2), [3-6](#ccp-2-3-6), [3-12](#ccp-2-3-12) |
+| IRAS | Inland Revenue Authority of Singapore, the tax authority | [3-11](#ccp-2-3-11) |
+| CIT; chargeable income | Corporate income tax (17%); taxable income after allowable deductions | [3-1](#ccp-2-3-1) |
+| YA; preceding year basis | Year of assessment; a YA taxes the income of the previous financial year | [3-1](#ccp-2-3-1) |
+| Source; remittance | Singapore-sourced income is taxed whether or not received; foreign-sourced income only when received or deemed received here (s 10(25)) | [3-2](#ccp-2-3-2) |
+| Foreign-sourced income exemption | Exemption for foreign dividends, branch profits and service income taxed abroad where the highest corporate tax rate is at least 15% (s 13(8)) | [3-2](#ccp-2-3-2) |
+| Income v capital; badges of trade | Only income gains are taxed; factors that show whether a gain is a trading gain | [3-3](#ccp-2-3-3) |
+| Revenue account | Shares held as trading stock (e.g. by a dealer): gains are taxable income | [3-3](#ccp-2-3-3) |
+| Wholly and exclusively | The s 14(1) test for deducting an expense incurred in producing the income | [3-4](#ccp-2-3-4) |
+
+**Allowances and tax attributes**
+
+| Term | In English | See |
+|---|---|---|
+| Capital allowances | Tax depreciation for plant or machinery (s 19 over working life; s 19A over 3 years); not buildings | [3-5](#ccp-2-3-5) |
+| Writing-down allowance (s 19B) | Allowance for buying IP rights, claimed over 5, 10 or 15 years | [3-14](#ccp-2-3-14) |
+| TWDV | Tax written-down value: cost less allowances claimed | [3-11](#ccp-2-3-11) |
+| Balancing charge | Taxable clawback when an asset is sold for more than its TWDV | [3-11](#ccp-2-3-11) |
+| Tax attributes | Unutilised losses, capital allowances and donations that can offset future income | [3-10](#ccp-2-3-10) |
+| Same business test; shareholding test | Conditions for carrying tax attributes forward: same trade; substantially the same (50%) shareholders (ss 23, 37) | [3-10](#ccp-2-3-10) |
+| M&A allowance (s 37O) | 25% of a qualifying share acquisition's value (capped) over 5 years, plus 200% deduction of transaction costs | [3-24](#ccp-2-3-24) |
+
+**GST**
+
+| Term | In English | See |
+|---|---|---|
+| GST; taxable supply | Goods and services tax (9%); a supply that is not exempt, by a taxable person in the course of business | [3-6](#ccp-2-3-6) |
+| Exempt v zero-rated supply | No GST (e.g. financial services, residential property) v taxable at 0% (exports, international services) | [3-6](#ccp-2-3-6) |
+| Taxable person; registration | Registered or required to register: compulsory above S$1m taxable supplies | [3-7](#ccp-2-3-7) |
+| OVR | Overseas vendor registration: overseas suppliers of remote services or distantly taxable goods to Singapore consumers must register | [3-8](#ccp-2-3-8) |
+| Reverse charge | A Singapore GST-registered recipient of imported services accounts for the GST itself | [3-8](#ccp-2-3-8) |
+| Belonging | Where a supplier has its business or fixed establishment; decides place of supply (s 15) | [3-23](#ccp-2-3-23) |
+| International services | Services zero-rated under s 21(3) | [3-23](#ccp-2-3-23) |
+| CIF value | Cost, insurance and freight: the value of imported goods including insurance and freight to Singapore; import GST is charged on it plus duty and charges | [3-23](#ccp-2-3-23) |
+| Input tax credit | GST a registered business can claim back; full entitlement takes it out of the reverse charge | [3-8](#ccp-2-3-8) |
+
+**Deals and restructurings**
+
+| Term | In English | See |
+|---|---|---|
+| s 13W safe harbour | Exemption for gains on shares held at least 20% for at least 24 months | [3-9](#ccp-2-3-9) |
+| TOGC; excluded transaction | Transfer of a business as a going concern: an asset sale that is outside GST if the IRAS conditions are met | [3-11](#ccp-2-3-11) |
+| Stamp duty; chargeable property | Tax on instruments transferring Singapore shares or immovable property (0.2% for shares) | [3-12](#ccp-2-3-12) |
+| ACD | Additional conveyance duty: extra duty on transfers of interests in entities holding Singapore residential property | [3-12](#ccp-2-3-12) |
+| Tax indemnity (tax deed) | The seller pays the target's pre-completion tax liabilities pound for pound | [3-13](#ccp-2-3-13) |
+| Indirect transfer | A sale of a holding company taxed abroad as if it were a sale of the local subsidiary | [3-13](#ccp-2-3-13) |
+| Striking off; members' voluntary winding up | The two ways to end a solvent company; tax attributes are lost | [3-16](#ccp-2-3-16) |
+| s 34C election; qualifying amalgamation | Election that makes an amalgamation tax neutral; the amalgamations it covers | [3-17](#ccp-2-3-17) |
+| Reconstruction Rules; APE Rules | The rules giving stamp duty relief on reconstructions and on transfers between associated permitted entities (s 15 SDA) | [3-18](#ccp-2-3-18) |
+
+**Cross-border, financing and global minimum tax**
+
+| Term | In English | See |
+|---|---|---|
+| Withholding tax | Tax the payer deducts from payments to non-residents: 10% on royalties, 15% on interest | [3-15](#ccp-2-3-15), [3-20](#ccp-2-3-20) |
+| Deemed sourced; PE | Treated as Singapore income because borne by a resident or a Singapore permanent establishment (s 12(6)–(7)) | [3-15](#ccp-2-3-15) |
+| Gross-up | Contract term shifting the economic burden of withholding tax to the payer | [3-15](#ccp-2-3-15) |
+| Double tax treaty | A treaty that may reduce the withholding rate | [3-15](#ccp-2-3-15) |
+| Interest deductibility | Interest is deductible only with a direct link between the loan and the income (s 14(1)(a)) | [3-19](#ccp-2-3-19) |
+| Hybrid instrument | A security with debt and equity features (e.g. perpetual securities); payments are interest or dividends depending on its classification | [3-25](#ccp-2-3-25) |
+| (non-core) s 10L; relevant group; excluded entity | Taxes otherwise untaxed gains on foreign assets received in Singapore by members of an MNE group, unless the entity has adequate economic substance | [3-21](#ccp-2-3-21) |
+| (non-core) Pillar Two; BEPS 2.0 | 15% global minimum effective tax for MNE groups with revenue of EUR 750m+ | [3-22](#ccp-2-3-22) |
+| (non-core) MNE; UPE | Multinational enterprise group; ultimate parent entity | [3-22](#ccp-2-3-22) |
+| (non-core) GloBE; ETR | Global Anti-Base Erosion rules; effective tax rate | [3-22](#ccp-2-3-22) |
+| (non-core) IIR (MTT) | Income Inclusion Rule: top-up tax collected from the parent on low-taxed subsidiaries abroad | [3-22](#ccp-2-3-22) |
+| (non-core) QDMTT (DTT) | Qualified Domestic Minimum Top-up Tax: a country collects the top-up on its own group entities | [3-22](#ccp-2-3-22) |
+| (non-core) UTPR; STTR | Undertaxed Payments Rule; Subject to Tax Rule: the other two Pillar Two rules. Singapore has implemented only the IIR and QDMTT and reserved its position on the UTPR, so the course does not discuss how they work | [3-22](#ccp-2-3-22) |
+
+*Source note: compiled from the pack's own end points (ccp-2-3-1 to 3-25); expansions of GloBE, UPE, UTPR and STTR from TX4 (s 10L and Pillar Two); IRAS expansion from the ITA. No new law.*
 
 ### ccp-2-3-1 — Rate, chargeable income, preceding year basis
 *Keywords: corporate income tax rate 17%, local and foreign companies, chargeable income, taxable income after deductions, year of assessment, YA, preceding year basis, basis period, financial year end 30 June, Company Beta YA 2024*

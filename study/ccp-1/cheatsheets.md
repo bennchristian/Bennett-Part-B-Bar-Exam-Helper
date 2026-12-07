@@ -17,9 +17,132 @@ Topic headings read `<subject>.<Topic>`.
 
 ## 0.I Corporate finance: why raise funds, equity or debt
 
+- **What does this banking or fundraising term mean? (glossary: CPs, negative pledge, floating charge, MTN, PHS, ROFR, Catalist…)** → [0-56](#ccp-1-0-56)
 - **Why does the company need finance? What decides equity or debt?** Working capital, capex, acquisitions; credit quality, industry, tax, market conditions, flexibility, pricing → [0-1](#ccp-1-0-1)
 - **What kinds of finance are there? Private v public; loans, bonds, notes, commercial paper** → [0-2](#ccp-1-0-2)
 - **Shares or a loan — which gives what? Dividends, repayment, insolvency, profit from success** → shareholders paid last, dividends only from profits at directors' discretion (SQ p6 Q1 key A; SQ p9 Q6 key A) → [0-3](#ccp-1-0-3)
+
+### ccp-1-0-56 — Banking and fundraising terms in English (glossary)
+*Keywords: glossary, banking terms, fundraising terms, meaning, acronym, bilateral loan, syndicated loan, term loan, revolving credit facility, RCF, overdraft, swingline, committed facility, uncommitted facility, availability period, commitment fee, drawdown, conditions precedent, CPs, representations, material adverse change, MAC, covenants, negative pledge, quasi-security, pari passu, event of default, cross-default, acceleration, margin, SORA, default interest, prepayment fee, boilerplate, arranger, mandated lead arranger, bookrunner, information memorandum, IM, underwritten, best efforts, market flex, facility agent, security trustee, mortgage, equity of redemption, charge, fixed charge, floating charge, crystallisation, debenture, charge-back, financial assistance, whitewash, corporate benefit, receiver, foreclosure, bond, coupon, bullet, Eurobond, MTN, EMTN, standalone issue, base prospectus, pricing supplement, pricing statement, wholesale bonds, retail bonds, bearer bond, registered bond, global bond, definitive bond, clearing system, CDP, Euroclear, Clearstream, lead manager, paying agent, trustee, fiscal agent, deed of covenant, trust deed, subscription agreement, comfort letter, rating agency, ICMA, prescribed capital markets product, prospectus, product highlights sheet, PHS, OPERA, offer information statement, OIS, institutional investor, accredited investor, AI, small offer, private placement, Bond Seasoning Framework, Exempt Bond Issuer Framework, venture capital, VC, angel investor, preference shares, liquidation preference, anti-dilution, pre-emption rights, right of first refusal, ROFR, co-sale, tag-along, drag-along, lock-up, reserved matters, SSA, SHA, CARE, SAFE, variable capital company, VCC, IPO, SGX-ST, MAS, ACRA, Mainboard, Catalist, sponsor, Listing Admissions Pack, cornerstone investor, pre-IPO placement, roadshow, public float, general mandate*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Loans and facilities**
+
+| Term | In English | See |
+|---|---|---|
+| Bilateral loan | One lender lends to the borrower | [0-4](#ccp-1-0-4) |
+| Syndicated loan | Several lenders lend on the same terms under one agreement, each severally, through a facility agent | [0-4](#ccp-1-0-4) |
+| Term loan | A set amount for a set period; amounts repaid cannot be re-borrowed | [0-5](#ccp-1-0-5) |
+| Revolving credit facility (RCF) | The borrower can draw, repay and re-draw up to a maximum | [0-5](#ccp-1-0-5) |
+| Overdraft | Usually uncommitted and repayable on demand; interest only on the amount used | [0-5](#ccp-1-0-5) |
+| Swingline | A very short-term facility, part of an RCF | [0-5](#ccp-1-0-5) |
+| Committed / uncommitted facility | Committed: the lender must lend once the CPs are met; uncommitted: the lender has discretion | [0-6](#ccp-1-0-6) |
+| Availability period | The period in which drawdowns may be made, not the whole term | [0-6](#ccp-1-0-6) |
+| Commitment fee | A fee on the committed but undrawn amount during the availability period | [0-6](#ccp-1-0-6) |
+| Drawdown | Taking an advance under the facility | [0-11](#ccp-1-0-11) |
+| Conditions precedent (CPs) | Things that must be satisfied before the lender must lend | [0-11](#ccp-1-0-11) |
+| Representations | Statements of fact by the borrower; if untrue, an event of default; often repeated at each drawdown | [0-14](#ccp-1-0-14) |
+| Material adverse change (MAC) | A significant worsening since the original financial statements; the borrower confirms none on each advance | [0-11](#ccp-1-0-11) |
+| Covenants | Promises restricting what the borrower does during the loan; breach is an event of default | [0-15](#ccp-1-0-15) |
+| Negative pledge | A covenant not to give security (including quasi-security) to other creditors | [0-15](#ccp-1-0-15) |
+| Pari passu | Ranking equally with the borrower's other unsecured debt | [0-15](#ccp-1-0-15) |
+| Event of default | An event letting the lender cancel, demand immediate repayment and enforce security | [0-16](#ccp-1-0-16) |
+| Cross-default | A default under another financing is a default under this one | [0-16](#ccp-1-0-16) |
+| Acceleration | Demanding immediate repayment of the whole loan | [0-16](#ccp-1-0-16) |
+| Margin; SORA | Margin: the part of interest for credit risk; SORA: the Singapore benchmark rate that replaced SOR and SIBOR | [0-13](#ccp-1-0-13) |
+| Default interest | A higher rate on overdue sums; must not be a penalty | [0-13](#ccp-1-0-13) |
+| Prepayment fee | A fee for repaying early, compensating the lender for lost interest | [0-12](#ccp-1-0-12) |
+| Boilerplate | Standard clauses: transfer, amendments, set-off, notices, governing law, jurisdiction | [0-17](#ccp-1-0-17) |
+
+**Syndication**
+
+| Term | In English | See |
+|---|---|---|
+| Arranger (mandated lead arranger); bookrunner | Bank that prepares the IM, negotiates the documents and manages syndication | [0-9](#ccp-1-0-9) |
+| Information memorandum (IM) | The borrower's information document for potential lenders or wholesale investors; no prospectus liability | [0-9](#ccp-1-0-9), [0-39](#ccp-1-0-39) |
+| Underwritten / best efforts | Underwritten: the underwriters take up any shortfall; best efforts: the borrower bears it | [0-9](#ccp-1-0-9) |
+| Market flex | A clause letting the arranger change pricing or terms to syndicate the loan | [0-9](#ccp-1-0-9) |
+| Facility agent | Administers the loan for the lenders (notices, payments); no fiduciary duties | [0-9](#ccp-1-0-9) |
+| Security trustee | Holds the security on trust for all the lenders | [0-9](#ccp-1-0-9) |
+
+**Security and guarantees**
+
+| Term | In English | See |
+|---|---|---|
+| Mortgage; equity of redemption | Transfer of title to the creditor as security; under a legal mortgage the mortgagor keeps the equity of redemption | [0-19](#ccp-1-0-19) |
+| Charge | A right to have the asset applied to pay the debt, without transferring ownership | [0-20](#ccp-1-0-20) |
+| Fixed charge | Over specific assets the chargor cannot dispose of without consent | [0-20](#ccp-1-0-20) |
+| Floating charge | Over a changing class of assets the company may deal with in the ordinary course | [0-20](#ccp-1-0-20), [0-21](#ccp-1-0-21) |
+| Crystallisation | On default or insolvency a floating charge becomes fixed and dealing stops | [0-20](#ccp-1-0-20) |
+| Debenture | A single document that can combine fixed and floating charges over all present and future assets | [0-20](#ccp-1-0-20) |
+| Charge-back | A charge over a deposit in favour of the bank that holds the account | [0-24](#ccp-1-0-24) |
+| Receiver; foreclosure | Receiver: may be appointed by the creditor without a court order if the deed allows; foreclosure: needs a court order and is unusual | [0-25](#ccp-1-0-25) |
+| Corporate benefit | A company giving a guarantee or security must benefit from it | [0-26](#ccp-1-0-26) |
+| Financial assistance; whitewash | Help to buy the company's own (or holding company's) shares; whitewash: the procedure that allows it (s 76 CA) | [0-26](#ccp-1-0-26) |
+
+**Bonds**
+
+| Term | In English | See |
+|---|---|---|
+| Bond | An instrument evidencing a debt: principal repaid at maturity, with interest | [0-27](#ccp-1-0-27) |
+| Coupon; zero coupon | The bond's interest; fixed, floating and zero coupon are the interest options | [0-8](#ccp-1-0-8), [0-32](#ccp-1-0-32) |
+| Bullet | Repayment in one sum at maturity | [0-8](#ccp-1-0-8) |
+| Eurobond | A bond in a currency other than that of the country where it is sold ("Euro" means international) | [0-28](#ccp-1-0-28) |
+| MTN / EMTN programme | A framework for issuing many notes quickly; each issue needs only a pricing supplement | [0-29](#ccp-1-0-29) |
+| Base prospectus; pricing supplement (pricing statement) | The programme's main document; the short terms sheet for each issue under it | [0-29](#ccp-1-0-29) |
+| Wholesale / retail bonds | Wholesale: specified investors only, large denominations; retail: all investors, traded on the exchange | [0-30](#ccp-1-0-30) |
+| Bearer / registered bond | Bearer: title passes by delivery; registered: title passes by entry on a register | [0-31](#ccp-1-0-31) |
+| Global / definitive bond | Global: one document for the whole issue held in a clearing system; definitive: individual certificates | [0-31](#ccp-1-0-31) |
+| Clearing system (CDP, Euroclear, Clearstream) | Holds the global bond so interests pass by book entry | [0-31](#ccp-1-0-31) |
+| Lead manager; managers | Investment banks that advise the issuer, market the bonds and may underwrite them | [0-32](#ccp-1-0-32) |
+| Paying agent | Pays interest and principal to bondholders | [0-32](#ccp-1-0-32) |
+| Rating agency | Assesses the issuer's creditworthiness and rates the issue | [0-32](#ccp-1-0-32) |
+| Comfort letter | Auditors' letter to the managers at signing and closing | [0-32](#ccp-1-0-32) |
+| Trustee / fiscal agent | Trustee: represents and enforces for all bondholders; fiscal agent: the issuer's agent, no bondholder representative | [0-33](#ccp-1-0-33) |
+| Deed of covenant; trust deed | Deed of covenant: direct enforcement rights for holders without a trustee; trust deed: constitutes the bonds and appoints the trustee | [0-35](#ccp-1-0-35) |
+| Subscription agreement | The issuer agrees to issue and the managers agree to subscribe | [0-35](#ccp-1-0-35) |
+| ICMA | The trade association for investment banks and securities firms; not a regulator | [0-37](#ccp-1-0-37) |
+
+**Offers and exemptions (SFA)**
+
+| Term | In English | See |
+|---|---|---|
+| Prescribed capital markets product | A simple product (e.g. plain vanilla bonds); the issuer must classify the product and notify it (s 309B SFA) | [0-36](#ccp-1-0-36) |
+| Prospectus; PHS; OPERA | The main offering document; the product highlights sheet that goes with it; MAS's lodgement database | [0-37](#ccp-1-0-37) |
+| Offer information statement (OIS) | A lighter document for an issuer already listed on SGX (s 277 SFA) | [0-41](#ccp-1-0-41) |
+| Institutional / accredited investor (AI) | Investors to whom offers need no prospectus (ss 274, 275 SFA); an AI meets wealth or income tests and opts in | [0-39](#ccp-1-0-39) |
+| Small offer; private placement | Up to S$5m in 12 months (s 272A); to no more than 50 persons in 12 months (s 272B) | [0-40](#ccp-1-0-40) |
+| Bond Seasoning / Exempt Bond Issuer Frameworks | Ways for established issuers to reach retail investors without a full prospectus | [0-42](#ccp-1-0-42) |
+
+**Equity and IPOs**
+
+| Term | In English | See |
+|---|---|---|
+| Venture capital (VC); angel investor | Minority investment in early-stage, high-growth companies; angel investors are one source of private equity | [0-44](#ccp-1-0-44), [0-48](#ccp-1-0-48) |
+| Preference shares | Shares with priority on liquidation and dividends, often convertible | [0-48](#ccp-1-0-48) |
+| Liquidation preference | The amount paid to preference shareholders before ordinary shareholders on a liquidation event | [0-48](#ccp-1-0-48) |
+| Anti-dilution | Mechanisms protecting the value or influence of an investor's shares against new issues | [0-48](#ccp-1-0-48) |
+| Pre-emption rights | Existing shareholders get the first chance to take new shares | [0-46](#ccp-1-0-46), [0-48](#ccp-1-0-48) |
+| Right of first refusal (ROFR) | A selling shareholder must first offer the shares to the existing shareholders | [0-48](#ccp-1-0-48) |
+| Co-sale (tag-along) | A minority investor may sell a pro rata part of its shares to the buyer alongside the seller | [0-48](#ccp-1-0-48) |
+| Drag-along | The selling (usually majority) party's right to oblige the other shareholders to sell to a third party at the same price it negotiated, so the buyer gets the whole company | [0-48](#ccp-1-0-48) |
+| Lock-up | A period in which shares cannot be transferred (often for founders) | [0-48](#ccp-1-0-48) |
+| Reserved matters | Decisions needing the investor's consent | [0-48](#ccp-1-0-48) |
+| SSA; SHA | Share subscription agreement (terms of the investment, warranties); shareholders' agreement (governance, protections, exits) | [0-47](#ccp-1-0-47) |
+| CARE | The Singapore template modelled on the US SAFE | [0-48](#ccp-1-0-48) |
+| Variable capital company (VCC) | With the limited partnership, a usual structure for a VC fund | [0-48](#ccp-1-0-48) |
+| IPO | Initial public offer: a company offers its shares to the public and lists | [0-43](#ccp-1-0-43), [0-51](#ccp-1-0-51) |
+| SGX-ST; MAS; ACRA | The exchange (listing regulator); the securities regulator (registers prospectuses); the companies registry (registers charges) | [0-37](#ccp-1-0-37), [0-22](#ccp-1-0-22) |
+| Mainboard / Catalist | SGX-ST's two boards: established companies / smaller, fast-growing ones | [0-49](#ccp-1-0-49) |
+| Sponsor | On Catalist, the approved sponsor assesses suitability instead of SGX entry criteria | [0-49](#ccp-1-0-49) |
+| Listing Admissions Pack | The listing application to SGX-ST, sent with the draft prospectus | [0-51](#ccp-1-0-51) |
+| Cornerstone investor | Takes shares at the IPO price, placed alongside but separately from the IPO, giving certainty | [0-53](#ccp-1-0-53) |
+| Roadshow | Marketing to institutional and accredited investors after lodgement | [0-53](#ccp-1-0-53) |
+| Public float | The shares held by the public (12–25% for the Mainboard, depending on size) | [0-50](#ccp-1-0-50) |
+| General mandate | Shareholders' advance approval to issue shares (Mainboard: up to 50%, 20% non pro rata) | [0-54](#ccp-1-0-54) |
+
+*Source note: compiled from the blocks linked in the See column. Pre-emption, ROFR and co-sale wording: RL-VC p16–17 (Q19–20), Cyril-BF §3.2; liquidation preference: RL-VC p21 (Q26). Drag-along appears as a heading only in RL-VC p16 (Q19), with no definition in the 2026 materials or Cyril-BF.*
 
 ### ccp-1-0-1 — Why companies raise finance; factors in the choice
 *Keywords: why raise finance, working capital, capital expenditure, capex, investments, acquisitions, credit quality, industry, tax, available sources, market conditions, flexibility, pricing, choice of finance*
@@ -905,9 +1028,94 @@ Exam pattern (2023 Q17, D): the draft prospectus goes to **SGX-ST** with the Lis
 
 ## 1.I Introduction to corporate governance
 
+- **What does this governance or listing term mean? (glossary: comply or explain, IPT, entity at risk, AC / NC / RC, KMP, black-out period, insider…)** → [1-60](#ccp-1-1-60)
 - **What is corporate governance? Which principles?** Code 2018 definition; transparency, accountability, integrity, fairness, sustainability, diversity, capability, leadership → [1-1](#ccp-1-1-1)
 - **Who is responsible for corporate governance? Who regulates? What is the CGAC?** ACRA, MAS, SGX RegCo; the Board is central (s 157A CA); dual role → [1-2](#ccp-1-1-2)
 - **Why does corporate governance matter? Agency problem; benefits** → [1-3](#ccp-1-1-3)
+
+### ccp-1-1-60 — Corporate governance and listing terms in English (glossary)
+*Keywords: glossary, corporate governance terms, listing terms, meaning, acronym, corporate governance, CG, principal-agent problem, agency theory, Code of Corporate Governance 2018, Principles, Provisions, Practice Guidance, comply or explain, CGAC, SGX RegCo, Listing Manual, Listing Rules, disclosure-based regime, continuous disclosure, material information, false market, SGXNET, selective disclosure, trading halt, profit guidance, key persons, executive officer, half-yearly reporting, quarterly reporting, going concern, sustainability report, ESG, IPT, interested person transaction, interested person, entity at risk, controlling shareholder, associate, immediate family, NTA, net tangible assets, general mandate, IFA, independent financial adviser, recurrent transactions, Board, executive director, non-executive director, independent director, ID, lead independent director, substantial shareholder, related corporation, nine-year rule, KMP, key management personnel, AC, audit committee, NC, nominating committee, RC, remuneration committee, Board Risk Committee, internal audit, whistleblowing, absentia voting, bundled resolutions, circular, annual report, black-out period, insider trading, connected person, generally available, material effect, tipping, procuring, Chinese wall, parity of information, false trading, market rigging, market manipulation, civil penalty*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Framework**
+
+| Term | In English | See |
+|---|---|---|
+| Corporate governance (CG) | Having the right people, processes and structures to direct and manage the company for long-term shareholder value, considering other stakeholders | [1-1](#ccp-1-1-1) |
+| Principal–agent problem | The Board (agent of shareholders) or management (agent of the Board) acts in its own interest | [1-3](#ccp-1-1-3) |
+| Code of Corporate Governance 2018 (the Code) | MAS's governance code; not law, applied by Rule 710 | [1-34](#ccp-1-1-34) |
+| Principles / Provisions / Practice Guidance | Principles: must comply; Provisions: comply or explain; Practice Guidance: voluntary | [1-34](#ccp-1-1-34) |
+| Comply or explain | Follow a Provision or say which one, why not, and how the practice meets the Principle | [1-34](#ccp-1-1-34) |
+| CGAC | Corporate Governance Advisory Committee: industry body that promotes good practice and advises regulators | [1-2](#ccp-1-1-2) |
+| SGX RegCo | SGX's regulatory arm, which regulates listed issuers with ACRA and MAS | [1-2](#ccp-1-1-2) |
+| Listing Manual (Listing Rules) | SGX's rules for listed issuers; given force of law by s 203 SFA | [1-5](#ccp-1-1-5) |
+| Disclosure-based regime | Investors decide on disclosed information, rather than the regulator vetting merit | [1-4](#ccp-1-1-4) |
+
+**Disclosure**
+
+| Term | In English | See |
+|---|---|---|
+| Continuous disclosure | Announcing material information as and when it arises (Rule 703; s 203 SFA) | [1-5](#ccp-1-1-5), [1-8](#ccp-1-1-8) |
+| Material information; false market | Information needed to avoid a false market in the shares, or likely to materially affect their price | [1-8](#ccp-1-1-8) |
+| SGXNET | SGX's announcement system; material information goes there first | [1-11](#ccp-1-1-11) |
+| Selective disclosure | Giving information to some people (media, analysts) ahead of the market; forbidden | [1-14](#ccp-1-1-14) |
+| Trading halt | A pause in trading so price-sensitive information can be properly disseminated | [1-13](#ccp-1-1-13) |
+| Profit guidance | A warning that publicly disclosed performance targets are unlikely to be met | [1-14](#ccp-1-1-14) |
+| Key persons; executive officer | Directors, CEO, CFO, COO and other officers of equivalent authority, whose appointment or cessation must be announced | [1-15](#ccp-1-1-15) |
+| Half-yearly / quarterly reporting | Half-yearly for most issuers; quarterly only after an adverse or qualified audit opinion or going-concern doubt | [1-17](#ccp-1-1-17) |
+| Going concern | The company's ability to keep operating; a material uncertainty about it triggers quarterly reporting | [1-17](#ccp-1-1-17) |
+| Sustainability report; ESG | Annual report on environmental, social and governance factors (non-core) | [1-20](#ccp-1-1-20) |
+| Circular | A document sent to shareholders about a transaction or issue; reviewed by SGX first | [1-52](#ccp-1-1-52) |
+| Black-out period | A period before results announcements in which the issuer and officers should not deal in its shares | [1-54](#ccp-1-1-54) |
+| Absentia voting; bundled resolutions | Voting without attending the meeting; several issues put in one resolution (reasons must be given) | [1-58](#ccp-1-1-58) |
+
+**Interested person transactions (Chapter 9)**
+
+| Term | In English | See |
+|---|---|---|
+| IPT | A transaction between an entity at risk and an interested person | [1-22](#ccp-1-1-22) |
+| Entity at risk | The issuer, or its unlisted subsidiary or controlled unlisted associated company | [1-22](#ccp-1-1-22) |
+| Interested person | A director, CEO or controlling shareholder of the issuer, or an associate of one | [1-23](#ccp-1-1-23) |
+| Controlling shareholder | Holds 15% or more of the voting shares, or in fact controls | [1-23](#ccp-1-1-23) |
+| Associate; immediate family | Immediate family (spouse, child, adopted or step-child, sibling, parent), family trusts and 30%-owned companies | [1-23](#ccp-1-1-23) |
+| NTA | Net tangible assets of the group; the 3% and 5% thresholds are measured against it | [1-26](#ccp-1-1-26) |
+| IFA | Independent financial adviser, who opines on whether terms are normal commercial terms | [1-28](#ccp-1-1-28), [1-33](#ccp-1-1-33) |
+| General mandate (IPTs) | Shareholders' advance approval for recurrent revenue or trading transactions, renewed yearly | [1-33](#ccp-1-1-33) |
+
+**Board and committees**
+
+| Term | In English | See |
+|---|---|---|
+| Executive / non-executive director | Executive: a director who is also in management, such as the CEO; non-executive: one who is not | [1-38](#ccp-1-1-38) |
+| Independent director (ID) | No relationship with the company, its related corporations, substantial shareholders or officers that could affect his judgement | [1-36](#ccp-1-1-36) |
+| Lead independent director | An ID who leads where the Chairman is conflicted or not independent | [1-38](#ccp-1-1-38) |
+| Substantial shareholder | Holds 5% or more of the voting shares | [1-36](#ccp-1-1-36) |
+| Related corporation | The holding company, a subsidiary or a fellow subsidiary | [1-36](#ccp-1-1-36) |
+| Nine-year rule | A director who has served more than nine years in aggregate is not independent | [1-37](#ccp-1-1-37) |
+| KMP | Key management personnel: senior managers who are not directors or the CEO | [1-45](#ccp-1-1-45) |
+| AC | Audit Committee: all non-executive, majority independent; reviews audit, controls and whistle-blowing; the only one required by law | [1-40](#ccp-1-1-40), [1-41](#ccp-1-1-41) |
+| NC | Nominating Committee: board appointments, independence, evaluation; may include executive directors | [1-43](#ccp-1-1-43) |
+| RC | Remuneration Committee: all non-executive; recommends pay for directors and KMP | [1-42](#ccp-1-1-42) |
+| Board Risk Committee | Optional committee to help set the risks the issuer will take | [1-44](#ccp-1-1-44) |
+| Whistleblowing policy | Lets staff raise concerns; the annual report must say one is in place | [1-41](#ccp-1-1-41), [1-53](#ccp-1-1-53) |
+
+**Market misconduct (SFA Part 12)**
+
+| Term | In English | See |
+|---|---|---|
+| Insider trading | Dealing, procuring or tipping off on information that is not generally available and price-sensitive | [1-49](#ccp-1-1-49) |
+| Connected person | An officer, substantial shareholder or adviser of the company; knowledge is presumed | [1-49](#ccp-1-1-49) |
+| Generally available | Readily observable, or made known to investors with time to disseminate, or deduced from such information | [1-49](#ccp-1-1-49) |
+| Material effect | Would influence investors deciding whether to buy or sell | [1-49](#ccp-1-1-49) |
+| Procuring; tipping (communicating) | Getting another to deal; passing the information to someone likely to deal | [1-49](#ccp-1-1-49) |
+| Chinese wall | Information barriers within a corporation or partnership, relevant to whether its knowledge is attributed (ss 226–227) | [1-50](#ccp-1-1-50) |
+| Parity of information | Defence that the other party knew, or ought to have known, the information | [1-50](#ccp-1-1-50) |
+| False trading; market rigging | Creating a false or misleading appearance of active trading or of the price (s 197) | [1-47](#ccp-1-1-47) |
+| Market manipulation | Two or more transactions to move the price, to induce others to deal (s 198) | [1-47](#ccp-1-1-47) |
+| Civil penalty | MAS's civil action for up to 3 times the profit or S$2m (s 232) | [1-51](#ccp-1-1-51) |
+
+*Source note: compiled from the blocks linked in the See column.*
 
 ### ccp-1-1-1 — What corporate governance is; principles of good governance
 *Keywords: corporate governance definition, Code of Corporate Governance 2018, long-term shareholder value, stakeholders, transparency, accountability, integrity, fairness, sustainability, diversity, capability, leadership*
@@ -1960,9 +2168,105 @@ Dealing on inside information is a separate offence under SFA s 218 (see [1-49](
 
 ## 2.I Liquidation: overview
 
+- **What does this insolvency term mean? (glossary: MVL, CVL, OR, OA, JM, IJM, cram-down, pre-pack, ipso facto, COMI…)** → [2-76](#ccp-1-2-76)
 - **What is liquidation? Which Act — IRDA or Companies Act? Old proceedings?** → [2-1](#ccp-1-2-1)
   - Compulsory (court) v members' voluntary (solvent) v creditors' voluntary (insolvent) → [2-1](#ccp-1-2-1)
 - **When is the winding up deemed to commence? Application date or order date? Voluntary: resolution date** → [2-2](#ccp-1-2-2)
+
+### ccp-1-2-76 — Insolvency and restructuring terms in English (glossary)
+*Keywords: glossary, insolvency terms, restructuring terms, meaning, acronym, IRDA, liquidation, winding up, compulsory winding up, MVL, members' voluntary winding up, CVL, creditors' voluntary winding up, declaration of solvency, statutory declaration, provisional liquidator, liquidator, Official Receiver, OR, licensed insolvency practitioner, committee of inspection, contributory, contingent creditor, prospective creditor, statutory demand, cash-flow insolvency, functus officio, void disposition, proof of debt, provable debt, insolvency set-off, mutuality, pari passu, preferential debts, subordinated creditors, estate costs rule, dissolution, bankruptcy, bankrupt, Official Assignee, OA, private trustee, discharge, annulment, target contribution, IVA, individual voluntary arrangement, DRS, debt repayment scheme, JM, judicial management, judicial manager, IJM, interim judicial manager, moratorium, unfair preference, desire to prefer, transaction at an undervalue, relevant time, connected person, associate, floating charge for no value, fraudulent trading, wrongful trading, scheme of arrangement, debtor in possession, classes, dissimilarity principle, statutory majority, cram-down, pre-pack, sanction, rescue financing, super priority, ipso facto clause, simplified debt restructuring programme, Model Law, UNCITRAL, COMI, centre of main interests, foreign main proceeding, foreign non-main proceeding, recognition, substantial connection, ring-fencing, relevant companies*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Liquidation**
+
+| Term | In English | See |
+|---|---|---|
+| IRDA | Insolvency, Restructuring and Dissolution Act 2018 (in force 30 July 2020): corporate and personal insolvency in one Act | [2-1](#ccp-1-2-1) |
+| Liquidation (winding up) | Collecting and selling a company's assets to pay its debts, then ending the company | [2-1](#ccp-1-2-1) |
+| Compulsory winding up | Winding up by the Court, usually on a creditor's application | [2-1](#ccp-1-2-1), [2-5](#ccp-1-2-5) |
+| MVL | Members' voluntary winding up: of a solvent company, after the directors' declaration of solvency | [2-11](#ccp-1-2-11) |
+| CVL | Creditors' voluntary winding up: an insolvent company puts itself into liquidation; creditors choose the liquidator | [2-12](#ccp-1-2-12) |
+| Declaration of solvency | Directors' declaration that the company will pay its debts in full within 12 months (s 163) | [2-11](#ccp-1-2-11) |
+| Provisional liquidator | An interim liquidator: appointed by the directors at the start of a CVL (s 161), or before a winding-up order | [2-12](#ccp-1-2-12), [2-14](#ccp-1-2-14) |
+| Liquidator | An officer of the Court who realises the assets, adjudicates proofs and distributes (non-core) | [2-17](#ccp-1-2-17) |
+| Official Receiver (OR) | The public officer who may act as liquidator | [2-17](#ccp-1-2-17) |
+| Licensed insolvency practitioner | The private professional who may be liquidator, judicial manager or trustee | [2-17](#ccp-1-2-17), [2-71](#ccp-1-2-71) |
+| Committee of inspection | A creditors' committee that the creditors' meeting may nominate in a CVL | [2-12](#ccp-1-2-12) |
+| Contributory | A person liable to contribute to the company's assets in a winding up, including a holder of fully paid shares (CA s 4(1), applied by IRDA s 2; from the Act); may apply to wind up | [2-3](#ccp-1-2-3) |
+| Contingent or prospective creditor | One to whom the company may or will owe money on a future event or date, under an existing obligation | [2-3](#ccp-1-2-3) |
+| Statutory demand | A creditor's written demand; unpaid for 3 weeks (company, over S$15,000) or 21 days (individual), it presumes inability to pay | [2-6](#ccp-1-2-6), [2-27](#ccp-1-2-27) |
+| Cash-flow insolvency | Unable to meet debts as they fall due within about 12 months: the test of inability to pay | [2-7](#ccp-1-2-7) |
+| Functus officio | Having no further powers: the directors' position on a winding-up order | [2-15](#ccp-1-2-15) |
+| Void disposition | A transfer of company property after the winding-up application, void unless the Court orders otherwise (s 130) | [2-15](#ccp-1-2-15), [2-49](#ccp-1-2-49) |
+| Proof of debt; provable debt | A creditor's claim lodged with the liquidator; debts that may be claimed (s 218) | [2-22](#ccp-1-2-22) |
+| Insolvency set-off | Mutual debts are netted and only the balance is provable; mandatory (s 219) | [2-23](#ccp-1-2-23) |
+| Pari passu | Like creditors are paid alike, by rank; cannot be contracted out of | [2-20](#ccp-1-2-20) |
+| Preferential debts | Debts paid before ordinary unsecured debts, in the s 203(1) order (costs, wages, CPF, tax) | [2-21](#ccp-1-2-21) |
+| Subordinated creditors | Creditors paid after the ordinary unsecured creditors | [2-21](#ccp-1-2-21) |
+| Estate costs rule | Adverse costs against the company in a liquidator's action rank ahead of other expenses (non-core) | [2-18](#ccp-1-2-18) |
+| Dissolution | The end of the company's existence after the winding up (non-core) | [2-19](#ccp-1-2-19) |
+
+**Bankruptcy (individuals)**
+
+| Term | In English | See |
+|---|---|---|
+| Bankruptcy; bankrupt | The personal insolvency process; the individual made bankrupt | [2-26](#ccp-1-2-26) |
+| Official Assignee (OA) | The public officer in whom the bankrupt's property vests | [2-28](#ccp-1-2-28) |
+| Private trustee | A private trustee in bankruptcy, appointed in all cases unless the OA consents to act (non-core) | [2-28](#ccp-1-2-28) |
+| Discharge | Release from bankruptcy and from provable debts, with exceptions | [2-33](#ccp-1-2-33), [2-35](#ccp-1-2-35) |
+| Target contribution | The amount a bankrupt is to pay for discharge by the OA's certificate | [2-34](#ccp-1-2-34) |
+| Annulment | Setting the bankruptcy order aside (wrongly made, or debts paid) | [2-32](#ccp-1-2-32) |
+| IVA | Individual voluntary arrangement: a binding deal with creditors that avoids bankruptcy | [2-36](#ccp-1-2-36) |
+| DRS | Debt repayment scheme: repayment under an OA plan instead of bankruptcy, debts up to S$150,000 | [2-37](#ccp-1-2-37) |
+
+**Judicial management**
+
+| Term | In English | See |
+|---|---|---|
+| JM; judicial manager | A rescue process in which an independent judicial manager replaces the directors | [2-38](#ccp-1-2-38) |
+| IJM | Interim judicial manager: appointed pending the JM hearing, or by the company before a creditors' JM | [2-40](#ccp-1-2-40), [2-42](#ccp-1-2-42) |
+| Moratorium | A statutory freeze on proceedings and enforcement against the company | [2-43](#ccp-1-2-43), [2-55](#ccp-1-2-55) |
+| The three purposes | Survival as a going concern; a scheme; or a better realisation than in a winding up (s 89(1)) | [2-39](#ccp-1-2-39) |
+
+**Avoidance and officers' liability**
+
+| Term | In English | See |
+|---|---|---|
+| Unfair preference | Putting a creditor or surety in a better position in liquidation, influenced by a desire to prefer (s 225) | [2-45](#ccp-1-2-45), [2-47](#ccp-1-2-47) |
+| Transaction at an undervalue | A gift, no consideration, or consideration significantly less than the value given (s 224) | [2-48](#ccp-1-2-48) |
+| Relevant time | The look-back period: 1 year (2 if connected) for preferences; 3 years for undervalues | [2-46](#ccp-1-2-46), [2-48](#ccp-1-2-48) |
+| Connected person; associate | A director, a director's associate, or an associate of the company (e.g. a related company) | [2-46](#ccp-1-2-46) |
+| Floating charge for no value | A floating charge created shortly before winding up, invalid except for new value (s 229) | [2-50](#ccp-1-2-50) |
+| Fraudulent trading | Carrying on business to defraud creditors; personal liability (s 238) | [2-52](#ccp-1-2-52) |
+| Wrongful trading | Incurring debts while insolvent with no reasonable prospect of paying; no fraud needed (s 239) | [2-53](#ccp-1-2-53) |
+
+**Schemes and restructuring**
+
+| Term | In English | See |
+|---|---|---|
+| Scheme of arrangement | A compromise with creditors that binds all once approved by the majorities and sanctioned by the Court | [2-54](#ccp-1-2-54) |
+| Debtor in possession | Management stays in control during the restructuring | [2-54](#ccp-1-2-54) |
+| Classes; dissimilarity principle | Creditors are split into classes where their rights are too dissimilar to consult together | [2-58](#ccp-1-2-58) |
+| Statutory majority | A majority in number and three-fourths in value of each class present and voting | [2-59](#ccp-1-2-59) |
+| Cram-down | Court sanction despite a dissenting class (s 70) (non-core) | [2-60](#ccp-1-2-60) |
+| Pre-pack | A scheme approved without a creditors' meeting (s 71) (non-core) | [2-60](#ccp-1-2-60) |
+| Sanction | The Court's approval that makes the scheme binding | [2-61](#ccp-1-2-61) |
+| Rescue financing; super priority | New money needed for survival; the Court may rank it ahead of other debts | [2-62](#ccp-1-2-62) |
+| Ipso facto clause | A clause letting a counterparty terminate only because restructuring proceedings began or the company is insolvent; restricted (s 440) | [2-63](#ccp-1-2-63) |
+| Simplified debt restructuring programme | From 29 Jan 2026, entering it is also covered by the s 440 restriction | [2-63](#ccp-1-2-63) |
+
+**Cross-border**
+
+| Term | In English | See |
+|---|---|---|
+| Model Law (UNCITRAL) | The international framework for recognising foreign insolvency proceedings (IRDA Third Schedule) | [2-65](#ccp-1-2-65) |
+| COMI | Centre of main interests; presumed to be the registered office | [2-65](#ccp-1-2-65) |
+| Foreign main / non-main proceeding | Main: in the COMI, automatic relief on recognition; non-main: relief at the Court's discretion | [2-65](#ccp-1-2-65) |
+| Substantial connection | The link with Singapore a foreign company needs to be wound up, or use a scheme or JM, here (s 246) | [2-66](#ccp-1-2-66), [2-68](#ccp-1-2-68) |
+| Ring-fencing | Paying local creditors from Singapore assets first; generally not allowed, except for "relevant companies" | [2-67](#ccp-1-2-67) |
+
+*Source note: compiled from the blocks linked in the See column. Contributory: Companies Act s 4(1) (SSO, in force from 20 Oct 2026, in the authorities folder), applied by IRDA s 2.*
 
 ### ccp-1-2-1 — What liquidation is; IRDA framework; types of winding up
 *Keywords: liquidation, winding up, IRDA, Insolvency Restructuring and Dissolution Act 2018, commenced 30 July 2020, Bankruptcy Act repealed, Companies Act insolvency provisions, transitional, compulsory winding up, members' voluntary winding up, MVL, creditors' voluntary winding up, CVL, solvent, insolvent*
@@ -3163,8 +3467,72 @@ Exam pattern (2021 INS Q13, C): foreign administrators may apply for recognition
 
 ## 3.I Admiralty jurisdiction (s 3 HCAJA)
 
+- **What does this admiralty term mean? (glossary: in rem, arrest, maritime lien, demise charter, sister ship, LOU, caveat…)** → [3-24](#ccp-1-3-24)
 - **Why arrest a ship? In rem v in personam** → [3-1](#ccp-1-3-1)
 - **Which s 3(1) head? Crew wages (n); cargo lost / damaged / misdelivered (g); charterparty or time charter dispute (h); bunkers, supplies (l); repairs (m); mortgage (c); collision (d); master's or agent's disbursements (o)** (SQ p43 Q1 key C; p44 Q3 key D; p45 Q6 key C; p47 Q9 key B) → [3-2](#ccp-1-3-2)
+
+### ccp-1-3-24 — Admiralty terms in English (glossary)
+*Keywords: glossary, admiralty terms, shipping terms, meaning, HCAJA, admiralty jurisdiction, action in rem, in personam, arrest, warrant of arrest, Sheriff, Duty Registrar, maritime lien, statutory lien, possessory lien, repairer's lien, salvage, bunkers, charterparty, demise charter, bareboat charter, demise charterer, time charter, time charterer, relevant person, beneficial owner, sister ship, one-ship company, Bunga Melati 5, caveat against arrest, caveat against release, solicitor's undertaking, full and frank disclosure, port limits, security, bank guarantee, letter of undertaking, LOU, P&I Club, bail bond, payment into court, security under protest, instrument of release, appraisement, judicial sale, wrongful arrest, mala fides, crassa negligentia, Mareva injunction*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Jurisdiction and claims**
+
+| Term | In English | See |
+|---|---|---|
+| HCAJA | High Court (Admiralty Jurisdiction) Act: s 3 lists the claims, s 4 how to bring them | [3-2](#ccp-1-3-2) |
+| Admiralty jurisdiction | Lets a maritime claimant get security before judgment by arresting the ship | [3-1](#ccp-1-3-1) |
+| Action in rem / in personam | In rem: against the ship itself (so it can be arrested); in personam: against the person liable | [3-1](#ccp-1-3-1) |
+| Arrest; warrant of arrest | Detaining the ship under a court warrant until security is given, the claim settles or the ship is sold | [3-1](#ccp-1-3-1), [3-16](#ccp-1-3-16) |
+| Sheriff | Serves the arrest and keeps the ship; the arresting party's solicitors undertake to pay his expenses | [3-16](#ccp-1-3-16), [3-17](#ccp-1-3-17) |
+| Duty Registrar | The court officer before whom the claimant attends to get the warrant | [3-16](#ccp-1-3-16) |
+| Salvage; bunkers | Salvage: a maritime lien claim; bunkers: ship's fuel, a s 3(1)(l) supplies claim | [3-4](#ccp-1-3-4), [3-2](#ccp-1-3-2) |
+| Charterparty | The contract hiring a ship; disputes fall under s 3(1)(h) | [3-2](#ccp-1-3-2) |
+
+**Liens and priorities**
+
+| Term | In English | See |
+|---|---|---|
+| Maritime lien | Arises automatically with the event (salvage, collision, crew wages) and follows the ship to a new owner | [3-4](#ccp-1-3-4) |
+| Statutory lien | Created when an in rem claim is issued; then survives a change of ownership | [3-3](#ccp-1-3-3) |
+| Possessory (repairer's) lien | A repairer's right to keep the ship until paid; lost with possession | [3-5](#ccp-1-3-5) |
+| Priorities | The order of payment from sale proceeds: Sheriff, arrest costs, maritime liens, possessory liens, mortgages, statutory liens | [3-6](#ccp-1-3-6) |
+
+**Whose ship can be arrested (s 4(4))**
+
+| Term | In English | See |
+|---|---|---|
+| Relevant person | The person who would be liable in personam on the claim | [3-9](#ccp-1-3-9) |
+| Beneficial owner | Owner of all the shares in the ship when the action is brought | [3-9](#ccp-1-3-9) |
+| Demise (bareboat) charterer | If it is the relevant person when the action is brought, counts like the owner for arresting that ship (s 4(4)(c)) | [3-9](#ccp-1-3-9) |
+| Time charterer | Unlike a demise charterer, not enough for s 4(4)(c); its own claim (s 3(1)(h)) carries no maritime lien | [3-12](#ccp-1-3-12) |
+| Sister ship | Another ship beneficially owned by the relevant person (s 4(4)(d)) | [3-10](#ccp-1-3-10) |
+| One-ship company | A company owning a single ship; a separate owner from others in the same group or managed fleet | [3-10](#ccp-1-3-10) |
+| Bunga Melati 5 test | The five steps a claimant must prove to invoke s 4(4) | [3-11](#ccp-1-3-11) |
+
+**Arrest procedure**
+
+| Term | In English | See |
+|---|---|---|
+| Caveat against arrest | Owner's undertaking to give security, which makes a warrant unlikely | [3-15](#ccp-1-3-15) |
+| Solicitor's undertaking | The claimant's solicitors' promise to the Sheriff to pay the arrest expenses | [3-16](#ccp-1-3-16) |
+| Full and frank disclosure | The claimant's duty, on an ex parte arrest, to disclose all material facts, including adverse ones | [3-14](#ccp-1-3-14) |
+| Port limits | An arrest outside them (even within territorial waters) without authority is set aside | [3-17](#ccp-1-3-17) |
+| Mareva injunction | A freezing injunction stopping a defendant from dissipating its assets before judgment (needs a good arguable case and a real risk of dissipation); named by the course as an alternative to arrest | [3-13](#ccp-1-3-13) |
+
+**Security and release**
+
+| Term | In English | See |
+|---|---|---|
+| Security | What the owner gives to free the ship: claim, interest and costs, capped by the ship's value | [3-18](#ccp-1-3-18) |
+| Bank guarantee; LOU; bail bond; payment into court | The forms of security; a letter of undertaking (LOU) usually comes from a P&I Club | [3-19](#ccp-1-3-19) |
+| P&I Club | Gives letters of undertaking; a reputable club's LOU is acceptable, check its ratings if in doubt (P&I = Protection and Indemnity) | [3-19](#ccp-1-3-19) |
+| Security under protest | Security given while reserving the right to challenge it and claim damages | [3-20](#ccp-1-3-20) |
+| Instrument of release; caveat against release | The document releasing the ship; a caveat requiring notice before release | [3-21](#ccp-1-3-21) |
+| Appraisement and judicial sale | Court-ordered valuation and sale of the ship if no security is given | [3-21](#ccp-1-3-21) |
+| Wrongful arrest; mala fides; crassa negligentia | Damages only for bad faith or gross negligence implying malice | [3-23](#ccp-1-3-23) |
+
+*Source note: compiled from the blocks linked in the See column.*
 
 ### ccp-1-3-1 — Why use admiralty jurisdiction: action in rem, arrest for security
 *Keywords: admiralty jurisdiction, High Court (Admiralty Jurisdiction) Act, HCAJA, action in rem, action in personam, ship arrest, security before judgment, detain ship, s 4(1), General Division of the High Court*
