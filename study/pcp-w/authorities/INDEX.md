@@ -117,6 +117,9 @@ Four 2023 MOM web-page printouts (FCF, the IR guide, "What is tripartism" and a 
 |---|---|---|---|
 | Limitation Act 1959 (SSO, in force from 1 Apr 2022).pdf | SSO `/Act/LA1959` | 1 Apr 2022 | s 24A. Unchanged since the library copy |
 | State Courts Practice Directions 2021 (judiciary, updated 1 Dec 2026).md | https://epd2021-statecourts.judiciary.gov.sg/llms-full.txt | last updated 1 Dec 2026 | Whole PDs with Appendices (App B PI/NIMA pre-action protocol, App D). Replaced Nic's SCPD and Cyril's appendices print |
+| State Courts PD 2021 Appendix B - PI and NIMA pre-action protocol (judiciary, updated 1 Dec 2026).md | Extracted from the whole-PD file above | last updated 1 Dec 2026 | Appendix B on its own, for quick search (PI-PD) |
+| State Courts PD 2021 Appendix C - CDR CC guidelines for PI and NIMA claims (judiciary, updated 1 Dec 2026).md | Extracted from the whole-PD file above | last updated 1 Dec 2026 | Appendix C on its own |
+| State Courts PD 2021 Appendix D v3 - Benchmark rates for rental and loss of use (judiciary, 21 Aug 2024).pdf | github.com/opendocsg/opendoc-state-courts-practice-directions-2021 `Forms/Appendix_D_v3.pdf` (linked from the whole-PD file) | v3, 21 Aug 2024 | The whole-PD file only links to App D; rates match Nic's Mar 2022 print |
 | Motor Vehicles (Third-Party Risks and Compensation) Act 1960 (SSO, in force from 1 Dec 2026).pdf | SSO `/Act/MVTPRCA1960` | 1 Dec 2026 | New |
 | Protection from Harassment Act 2014 (SSO, in force from 17 Aug 2026).pdf | SSO `/Act/PHA2014` | 17 Aug 2026 | New |
 | State Courts Act 1970 (SSO, in force from 1 Dec 2023).pdf | SSO `/Act/SCA1970` | 1 Dec 2023 | New |
