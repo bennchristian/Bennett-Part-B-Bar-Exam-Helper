@@ -3013,7 +3013,7 @@ Negotiable instruments and bills of lading are no longer excluded under either v
   - Fraud from outside the trial: a defence even if the evidence was considered → [3-43](#clk-m-3-43)
   - Fundamental public policy, including an egregious error of Singapore law → [3-44](#clk-m-3-44)
 - **What follows recognition?**
-  - Enforce a money judgment by an action for the debt → [3-45](#clk-m-3-45)
+  - Enforce a money judgment by an action for the debt; a non-money judgment (e.g. specific performance) cannot be enforced but can still found an estoppel → [3-45](#clk-m-3-45)
   - Issue estoppel and Henderson estoppel → [3-46](#clk-m-3-46)
 
 ### clk-m-3-41 — Breach of natural justice
@@ -3047,11 +3047,16 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 *Source note: CoL-5 p15*
 
 ### clk-m-3-45 — Enforcing money judgments
-*Keywords: enforcement, action on the judgment debt, summary judgment, definite sum, PD 63(3)(m), Desert Palace*
+*Keywords: enforcement, action on the judgment debt, summary judgment, definite sum, PD 63(3)(m), Desert Palace, specific performance, injunction, non-money judgment, estoppel, two uses of a recognised judgment*
 
-**End point:** A recognised money judgment is enforced by an action for the debt, usually by summary judgment (nexus PD 63(3)(m); Singapore is the natural forum if the debtor has assets here); only definite-sum judgments qualify, not liability findings, injunctions, specific performance or proprietary relief (Desert Palace).
+**End point:** A recognised money judgment is enforced by an action for the debt, usually by summary judgment (nexus PD 63(3)(m); Singapore is the natural forum if the debtor has assets here); only definite-sum judgments qualify, not liability findings, injunctions, specific performance or proprietary relief (Desert Palace). **A non-money judgment is not useless:** if recognised, it can still found an estoppel in Singapore proceedings, if the estoppel requirements are met → [3-46](#clk-m-3-46).
 
-*Source note: CoL-5 p17-18*
+| Recognised foreign judgment | Enforce as a debt? | Found an estoppel? |
+|---|---|---|
+| Money judgment for a definite sum | Yes, by an action for the debt | Yes, if the estoppel requirements are met |
+| Specific performance, injunction, liability finding, proprietary relief | No (Desert Palace) | Yes, if the estoppel requirements are met |
+
+*Source note: CoL-5 p4, p17-18*
 
 ### clk-m-3-46 — Estoppel — issue and Henderson
 *Keywords: issue estoppel, Henderson, extended res judicata, Merck, Humpuss*
