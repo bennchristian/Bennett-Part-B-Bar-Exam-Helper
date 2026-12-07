@@ -362,7 +362,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 2.I.1 | AMLA and its institutions | — | pcp-m-2-1 |
+| 2.I.1 | AMLA and its institutions; glossary of Muslim law terms | — | pcp-m-2-1, pcp-m-2-46 |
 | 2.I.2 | Who is a Muslim; laws excluded for Muslims | — | pcp-m-2-2 |
 | 2.I.3 | Civil laws that apply to Muslims | — | pcp-m-2-3 |
 

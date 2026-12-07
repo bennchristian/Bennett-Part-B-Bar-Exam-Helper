@@ -2258,8 +2258,72 @@ The notice may be extended by agreement (15.13). SQ p79 Q8: I and II are correct
 ## 2.I Applicability of Muslim law and AMLA
 
 - **What is AMLA? What institutions does it set up? Is it a code?** MUIS, Syariah Court, ROMM; not a code → [2-1](#pcp-m-2-1)
+- **What does this Malay / Arabic term mean? (glossary: talak, iddah, mutaah, faraid, hibah…)** → [2-46](#pcp-m-2-46)
 - **Who is a Muslim? Which laws do not apply to Muslims?** WC Parts 2–6 (married under Muslim law), ISA, IFPA → [2-2](#pcp-m-2-2)
 - **Which civil laws still apply to Muslims?** WC maintenance and PPO, GIA, adoption, probate, Wills Act formalities, CPF and insurance nominations → [2-3](#pcp-m-2-3)
+
+### pcp-m-2-46 — Muslim law terms in English (glossary)
+*Keywords: glossary, Muslim law terms, Malay terms, Arabic terms, meaning, translation, AMLA, MUIS, Syariah Court, ROMM, Kadi, wali, emas kahwin, mas kahwin, mahr, hantaran belanja, taklik, talak, rujuk, talak tafwidh, cerai taklik, fasakh, khuluk, hakam, iddah, nafkah, nafkah iddah, mutaah, faraid, mazhab, Shafii, fatwa, Fatwa Committee, Baitulmal, hibah, hibah ruqba, nuzriah, wakaf, harta sepencarian, Inheritance Certificate*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Institutions**
+
+| Term | In English | See |
+|---|---|---|
+| AMLA | Administration of Muslim Law Act 1966: regulates Muslim institutions; not a code of Muslim law | [2-1](#pcp-m-2-1) |
+| MUIS | Majlis Ugama Islam Singapura, the Islamic Religious Council | [2-1](#pcp-m-2-1) |
+| Syariah Court (SYC) | The court for Muslim marriage and divorce matters under AMLA | [2-4](#pcp-m-2-4) |
+| ROMM | Registry of Muslim Marriages | [2-1](#pcp-m-2-1) |
+| Kadi | The officer who solemnises Muslim marriages; a man already married may marry again only before a Kadi, or the wali with a Kadi's written consent (s 96) | [2-9](#pcp-m-2-9) |
+| Fatwa Committee; fatwa | MUIS's committee that issues religious rulings (fatwa); ordinarily follows the Shafii school | [2-33](#pcp-m-2-33), [2-44](#pcp-m-2-44) |
+
+**Marriage**
+
+| Term | In English | See |
+|---|---|---|
+| Wali | The bride's guardian; one of the five essentials of a valid marriage | [2-6](#pcp-m-2-6) |
+| Emas kahwin (mas kahwin, mahr) | The obligatory marriage payment the husband owes the wife when the marriage is solemnised; cash, kind or a debt (s 2) | [2-22](#pcp-m-2-22) |
+| Hantaran belanja | Marriage expenses (s 52(1)) | [2-22](#pcp-m-2-22) |
+| Taklik | Conditions in the marriage contract; the standard ROMM taklik is printed in the marriage certificate | [2-17](#pcp-m-2-17) |
+
+**Divorce**
+
+| Term | In English | See |
+|---|---|---|
+| Talak | Divorce pronounced by the husband (e.g. "I divorce you with one talak"); no fault needed | [2-16](#pcp-m-2-16) |
+| Rujuk | Reconciliation that revokes a first or second talak within 3 months | [2-16](#pcp-m-2-16) |
+| Third talak | Irrevocable: no remarriage unless the wife has married another man and been widowed or divorced | [2-16](#pcp-m-2-16) |
+| Talak tafwidh | The husband delegates the pronouncement of talak to the wife | [2-20](#pcp-m-2-20) |
+| Cerai taklik | Divorce on proof that the husband breached a taklik; she is divorced by one talak (s 48) | [2-17](#pcp-m-2-17) |
+| Fasakh | Dissolution by the court on the wife's application, on a s 49(1) ground (e.g. no maintenance for 3 months, cruelty) | [2-18](#pcp-m-2-18) |
+| Khuluk | Divorce by redemption: the wife pays, the husband pronounces; irrevocable (s 47) | [2-19](#pcp-m-2-19) |
+| Hakam | Marriage conciliators appointed when the husband will not pronounce talak; may pronounce the divorce (s 50) | [2-20](#pcp-m-2-20) |
+
+**Money on divorce**
+
+| Term | In English | See |
+|---|---|---|
+| Iddah | The waiting period after divorce (about 3 months) in which the wife may not remarry | [2-24](#pcp-m-2-24) |
+| Nafkah | Maintenance | [2-23](#pcp-m-2-23) |
+| Nafkah iddah | Maintenance the husband pays the divorced wife during her iddah (s 51) | [2-24](#pcp-m-2-24) |
+| Mutaah | A consolatory gift from the husband to help the wife with the hardship of divorce (s 52(3)(b)) | [2-25](#pcp-m-2-25) |
+
+**Inheritance**
+
+| Term | In English | See |
+|---|---|---|
+| Faraid | The Islamic inheritance system of shares fixed in the Quran | [2-32](#pcp-m-2-32) |
+| Mazhab | School of law; Singapore Muslims are mainly Sunni, and the Shafii school is the default (s 33) | [2-33](#pcp-m-2-33) |
+| Baitulmal | The General Endowment Fund administered by MUIS; takes a share where there is no rightful heir (s 57) | [2-34](#pcp-m-2-34) |
+| Inheritance Certificate | The SYC certificate of the heirs and their shares, needed before a grant (s 115) | [2-35](#pcp-m-2-35) |
+| Hibah | A gift | [2-45](#pcp-m-2-45) |
+| Hibah ruqba | A gift conditional on death: "if you die before me, the property is mine; if I die before you, it is yours" | [2-45](#pcp-m-2-45) |
+| Nuzriah | A vow; filed with the grant papers like a will or hibah | [2-35](#pcp-m-2-35) |
+| Wakaf | Property dedicated in perpetuity for charitable or religious purposes; decided by Muslim law, not the common law of trusts | [2-40](#pcp-m-2-40) |
+| Harta sepencarian | Jointly acquired property; for a Malay dying intestate, the court may divide it as it thinks fit (s 112(3)) | [2-31](#pcp-m-2-31) |
+
+*Source note: terms as defined in the blocks linked; AMLA ss 2, 33, 47–52, 57, 96, 112, 115; MU3 (wakaf; hibah ruqba); MU-CS1 (talak tafwidh); Cyril-MU (nuzriah = vow; the course materials name nuzriah but do not define it).*
 
 ### pcp-m-2-1 — AMLA and its institutions
 *Keywords: Administration of Muslim Law Act 1966, AMLA, came into force 1968, MUIS, Majlis Ugama Islam Singapura, Islamic Religious Council, Syariah Court, SYC, Registry of Muslim Marriages, ROMM, not a codified law, Shafeeq bin Salim Talib, Second Charter of Justice, Mohammedan Marriage Ordinance 1880, Muslim Ordinance 1957*
