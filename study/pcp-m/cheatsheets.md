@@ -49,7 +49,20 @@ not yet confirmed against the current statute or an authoritative source.
 ### pcp-m-0-3 — Joint tenancy: survivorship, severance
 *Keywords: joint tenancy, joint tenants, right of survivorship, jus accrescendi, severance, deed of declaration, instrument of declaration, s 66A(3) CLPA, s 53(5) Land Titles Act, Lau Siew Kim v Yeo Guan Chye, Chan Yuen Lan v See Fong Mun, Ong Chai Soon v Ong Chai Koon, tenancy in common, last survivor, beneficial interest, legal title, resulting trust, unequal contributions, presumption of advancement, common intention constructive trust, cannot impute intention, declaration of trust, HDB protected property, s 51(10) HDA, eligibility interpretation*
 
-**End point:** Survivorship applies to joint tenancy property, so it passes to the surviving joint tenant and not under the deceased's will. A will cannot sever a joint tenancy. Without prejudice to the general law on severance, a joint tenant may sever by a deed of declaration (unregistered land, s 66A(3) CLPA) or an instrument of declaration in the approved form (registered land, s 53(5) LTA), served personally or by registered post on the other joint tenants. On registration the severing tenant holds as tenant in common with the others (s 53(6) LTA). The ultimate survivor can dispose of the asset by will, e.g. "If I outlive my husband, I give [property] to my son" (*Lau Siew Kim v Yeo Guan Chye*). Joint tenancy property is not normally listed in the Schedule of Assets.
+**End point:** **Joint tenancy property passes by survivorship to the surviving joint tenant, not under the deceased's will.** A will cannot sever a joint tenancy.
+
+**Severance.** Without prejudice to the general law on severance, a joint tenant may sever by:
+
+| Land | Instrument |
+|---|---|
+| Unregistered | Deed of declaration (s 66A(3) CLPA) |
+| Registered | Instrument of declaration in the approved form (s 53(5) LTA) |
+
+Serve it personally or by registered post on the other joint tenants. On registration the severing tenant holds as tenant in common with the others (s 53(6) LTA).
+
+**The ultimate survivor** can dispose of the asset by will, e.g. "If I outlive my husband, I give [property] to my son" (*Lau Siew Kim v Yeo Guan Chye*).
+
+Joint tenancy property is not normally listed in the Schedule of Assets.
 
 > **Severance (course summary)**
 > - A will cannot sever a joint tenancy.
@@ -77,14 +90,22 @@ not yet confirmed against the current statute or an authoritative source.
 ### pcp-m-0-4 — Joint bank accounts
 *Keywords: joint bank account, joint account, survivorship, presumption of resulting trust, presumption of advancement, Estate of Yang Chun v Yang Chia-Yin, Lim Chen Yeow Kelvin v Goh Chin Peng, Chye Seng Kait v Chye Seng Fong, gift to survivor*
 
-**End point:** The starting point is survivorship: the surviving holder takes the balance. A presumption of resulting trust (unequal contributions, no clear evidence of a gift) can displace it, so the survivor holds for the deceased's estate (*Estate of Yang Chun*). A presumption of advancement (spouse, parent–child) can in turn displace the resulting trust. Evidence of intention includes who contributed, how the account was run, who declared the interest for tax, and the bank's joint-account documents (*Lim Chen Yeow Kelvin*).
+**End point:** **The starting point is survivorship: the surviving holder takes the balance.** Two presumptions can change that:
+- **Resulting trust** (unequal contributions, no clear evidence of a gift): displaces survivorship, so the survivor holds for the deceased's estate (*Estate of Yang Chun*).
+- **Advancement** (spouse, parent–child): can in turn displace the resulting trust.
+
+**Evidence of intention:** who contributed, how the account was run, who declared the interest for tax, and the bank's joint-account documents (*Lim Chen Yeow Kelvin*).
 
 *Source note: PR-SYL p3 item 6(c) (Lim Chen Yeow Kelvin [2008] 4 SLR(R) 783; Estate of Yang Chun [2019] 5 SLR 593; Chye Seng Kait [2021] 2 SLR 1131 CA); Cyril-PR §1.5.3. The Course Materials list the cases without summarising them; the propositions follow Cyril.*
 
 ### pcp-m-0-5 — CPF monies: nomination only
 *Keywords: CPF, Central Provident Fund, CPF nomination, s 25 CPF Act, Public Trustee, nomination revoked by marriage, divorce does not revoke, will cannot dispose CPF, CPF memorandum*
 
-**End point:** CPF monies can be dealt with only by a CPF nomination, not by will (CPF Act s 25). A member aged 16 or above may nominate (s 25(1)). With no nomination, CPF Board transfers the savings to the Public Trustee's Office, which distributes them to the family under the intestacy laws (or, for a Muslim, per the inheritance certificate). A nomination is revoked by the member's marriage (s 25(5)(a)); divorce is not a statutory ground of revocation. An LPA donee or a deputy cannot make or revoke a CPF nomination for P (see [0-80](#pcp-m-0-80), [0-86](#pcp-m-0-86)).
+**End point:** **CPF monies can be dealt with only by a CPF nomination, not by will** (CPF Act s 25).
+- **Who may nominate:** a member aged 16 or above (s 25(1)).
+- **No nomination:** CPF Board transfers the savings to the Public Trustee's Office, which distributes them to the family under the intestacy laws (or, for a Muslim, per the inheritance certificate).
+- **Revocation:** by the member's marriage (s 25(5)(a)); divorce is not a statutory ground of revocation.
+- **LPA donee or deputy:** cannot make or revoke a CPF nomination for P (see [0-80](#pcp-m-0-80), [0-86](#pcp-m-0-86)).
 
 *Source note: PR1 s19; PR-6a p9; PR-SYL p3 item 6(d); CPF Act s 25(1), (5) (SSO, current at 10 Nov 2026); CPF Board FAQ "If I have not made a CPF nomination…" (cpf.gov.sg, Nov 2026) for distribution through the Public Trustee's Office. Conflict: Cyril-PR §1.5.4 cites s 25(2)(a) for the Public Trustee rule; s 25(2) was deleted by Act 39 of 2021 wef 18 Jun 2022, so the block relies on the CPF Board's statement of current practice.*
 
@@ -98,7 +119,13 @@ not yet confirmed against the current statute or an authoritative source.
 ### pcp-m-0-7 — Landed property, HDB flats and mortgaged property
 *Keywords: Residential Property Act, RPA s 3, s 25(5), s 3(4), foreign person, landed property, Land Dealings Approval Unit, LDAU, proceeds of sale, HDB flat, Housing and Development Act s 59, s 50, s 58, mortgaged property, s 26 Civil Law Act, mortgage debt, exoneration*
 
-**End point:** Before gifting immovable property, check the beneficiary. A foreign person cannot take restricted residential (landed) property under the RPA without approval of the Land Dealings Approval Unit (s 25(5) RPA). Otherwise the executors sell and give the proceeds instead of the property in specie (s 3(4) RPA). An HDB flat needs HDB's consent (s 59 HDA). A beneficiary of mortgaged land takes it subject to the mortgage debt. The debt is not paid from the personal estate unless the will says so expressly; a general direction to pay debts is not enough (s 26 CLA).
+**End point:** **Before gifting immovable property, check the beneficiary.**
+
+| Property | Rule |
+|---|---|
+| Restricted residential (landed), beneficiary a foreign person | Cannot take it under the RPA without approval of the Land Dealings Approval Unit (s 25(5) RPA). Otherwise the executors sell and give the proceeds instead of the property in specie (s 3(4) RPA) |
+| HDB flat | Needs HDB's consent (s 59 HDA) |
+| Mortgaged land | The beneficiary takes it subject to the mortgage debt. The debt is not paid from the personal estate unless the will says so expressly; a general direction to pay debts is not enough (s 26 CLA) |
 
 > **Rule in full**
 > - RPA s 3(3)–(4): no residential property passes to a foreign beneficiary; the PRs must sell to a citizen or approved purchaser within 5 years of death and pay him the proceeds (see [1-31](#pcp-m-1-31)).
@@ -217,7 +244,16 @@ If the will was executed outside Singapore, the Court may require an affidavit o
 ### pcp-m-0-14 — Who can witness a will (ss 9–12 WA)
 *Keywords: attesting witness, s 10 Wills Act, beneficiary as witness, spouse of beneficiary witness, gift void, will still valid, supernumerary witness, s 10(3), s 9 incompetent witness, s 11 creditor witness, s 12 executor as witness, blind witness, Ross v Caunters, witness later marries beneficiary, witness age*
 
-**End point:** If a beneficiary, or a beneficiary's spouse, attests, the will stays valid. Only that beneficiary's gift is void (s 10(1)), and the witness can still prove the will (s 10(2)). The gift is saved if the will was duly executed without that attestation, e.g. by two other independent witnesses (s 10(3)). A witness who marries the beneficiary after execution does not void the gift. An executor (s 12) or a creditor (s 11) may witness. Later incompetence of a witness does not invalidate the will (s 9). A witness can be deaf or mute but must be able to see. No minimum age is set; choose credible, traceable witnesses.
+**End point:** **If a beneficiary, or a beneficiary's spouse, attests, the will stays valid; only that beneficiary's gift is void** (s 10(1)).
+- The witness can still prove the will (s 10(2)).
+- The gift is saved if the will was duly executed without that attestation, e.g. by two other independent witnesses (s 10(3)).
+- A witness who marries the beneficiary after execution does not void the gift.
+
+**Who else may witness:**
+- an executor (s 12) or a creditor (s 11);
+- a witness who later becomes incompetent: the will stays valid (s 9);
+- a deaf or mute witness, but a witness must be able to see;
+- no minimum age is set; choose credible, traceable witnesses.
 
 > **WA s 10**
 > - (1) If a person attests a will under which any beneficial devise, legacy, estate, interest, gift or appointment is given to him or to his wife or husband (other than charges and directions for payment of debts), that gift, so far as it concerns the witness or spouse or anyone claiming under them, is utterly null and void.
@@ -292,14 +328,29 @@ P 6 r 10 lets the Registrar call for any such affidavit. If no witness affidavit
 ### pcp-m-0-17 — Principles of construction; precatory words (non-core)
 *Keywords: construction of wills, testamentary intention, Foo Jee Seng v Foo Jhee Tuang, Zhao Hui Fang v Commissioner of Stamp Duties, Goh Nellie v Goh Lian Teck, a testator does not will in vain, purposive interpretation, armchair, surrounding circumstances, Lau Tyng Tyng v Lau Boon Wee, precatory words, wish and strong desire, evidence of drafting lawyer*
 
-**End point:** The court's overriding aim is to find and give effect to the testator's intention as expressed. It derives that intention mainly from the words of the will, and may consider the circumstances when the will was executed. A literal reading clearly out of step with the will as a whole gives way to a purposive one. Effect is given to every word where possible ("a testator does not will in vain") (*Foo Jee Seng* [17]; *Zhao Hui Fang* [46]–[54]). Precatory words such as "my wish and strong desire" only express a hope. They are not binding and the court will not strain to make them imperative (*Lau Tyng Tyng*). The drafting lawyer's evidence and attendance notes may be relevant.
+**End point:** **The court's overriding aim is to find and give effect to the testator's intention as expressed.**
+- It derives that intention mainly from the words of the will, and may consider the circumstances when the will was executed.
+- A literal reading clearly out of step with the will as a whole gives way to a purposive one.
+- Effect is given to every word where possible ("a testator does not will in vain") (*Foo Jee Seng* [17]; *Zhao Hui Fang* [46]–[54]).
+- The drafting lawyer's evidence and attendance notes may be relevant.
+
+**Precatory words** such as "my wish and strong desire" only express a hope. They are not binding and the court will not strain to make them imperative (*Lau Tyng Tyng*).
 
 *Source note: PR-6a p8–9 (para 2(3)(f)–(g), Foo Jee Seng [17] and Lau Tyng Tyng quoted); PR-SYL p3 item 7(a)–(b); Cyril-PR §1.6.1.*
 
 ### pcp-m-0-18 — Trust for sale v power of sale; executor's power of sale
 *Keywords: trust for sale, power of sale, doctrine of conversion, power to postpone sale, Foo Jee Seng, personalty, realty, executor statutory power of sale, executor v trustee, Trustees Act Part 3, s 35(1) CLPA, implied powers*
 
-**End point:** A trust for sale imposes a duty to sell. It converts land notionally into money (personalty) from the testator's death, even if the trustees have power to postpone sale. A power of sale is a discretion, and the property changes character only on actual sale (*Foo Jee Seng* [22]–[23]). An executor has a statutory power of sale for administration. Once administration ends he holds as trustee, so when selling he should sell "as executor" unless the will gives trustees an express power of sale. The syllabus points to the implied powers in Trustees Act 1967 Part 3 and s 35(1) CLPA (devolution of land to personal representatives, with power to deal with it); draft express powers where more is needed.
+**End point:**
+
+| | Trust for sale | Power of sale |
+|---|---|---|
+| Nature | **A duty to sell** | **A discretion** |
+| When land becomes money | Notionally from the testator's death (personalty), even if the trustees may postpone sale | Only on actual sale (*Foo Jee Seng* [22]–[23]) |
+
+**Executor's power of sale.** An executor has a statutory power of sale for administration. Once administration ends he holds as trustee, so when selling he should sell "as executor" unless the will gives trustees an express power of sale.
+
+The syllabus points to the implied powers in Trustees Act 1967 Part 3 and s 35(1) CLPA (devolution of land to personal representatives, with power to deal with it); draft express powers where more is needed.
 
 *Source note: PR-6a p16–18 (paras 7.4(1)–(12)); PR-SYL p4 item 8(h); CLPA s 35(1) (SSO, current at 10 Nov 2026).*
 
@@ -351,7 +402,11 @@ A devise is a gift of land; a bequest is a gift of personalty. Only specific gif
 ### pcp-m-0-22 — s 26 WA: gifts to children or issue; class gifts (Re Loke Soh Lui)
 *Keywords: s 26 Wills Act, gift to child predeceases leaving issue, does not lapse, goes to child's estate, Re Will of Loke Soh Lui, class gift, my children living at my death, named child, contrary intention, grandchildren, gift over, In re Hurd*
 
-**End point:** A gift to a child or other issue of the testator does not lapse if that child dies before the testator leaving issue alive at the testator's death. The gift takes effect as if the child had died immediately after the testator, unless the will shows a contrary intention (s 26). The gift goes into the predeceased child's estate, passing under his will or intestacy, which may benefit his spouse. It does not go directly to the grandchildren (*Re Loke Soh Lui*). s 26 does not apply to:
+**End point:** **A gift to a child or other issue of the testator does not lapse if that child dies before the testator leaving issue alive at the testator's death.** The gift takes effect as if the child had died immediately after the testator, unless the will shows a contrary intention (s 26).
+
+**Where it goes:** into the predeceased child's estate, passing under his will or intestacy, which may benefit his spouse. It does not go directly to the grandchildren (*Re Loke Soh Lui*).
+
+s 26 does not apply to:
 - a class gift ("my children as are living at my death"): the dead member's share lapses and the survivors share it;
 - a gift to named persons who are not the testator's issue: it lapses into residue.
 
@@ -398,7 +453,18 @@ To send the share elsewhere, or to the dead child's issue, say so expressly.
 ### pcp-m-0-25 — Abatement
 *Keywords: abatement, insufficient assets, legacies reduced, pari passu, proportionate reduction, insolvent estate, fund insufficient, Second Schedule Probate and Administration Act, order of resort to assets*
 
-**End point:** If the assets (or a named fund) cannot pay all debts and legacies, the legacies abate: they are reduced proportionately and beneficiaries take pari passu. Where a legacy has no named fund, the trustee pays it from available assets in the order in the Second Schedule to the PAA. Under the Second Schedule, assets are applied in this order: (1) property undisposed of by will; (2) residue; (3) property appropriated for debts; (4) property charged with debts; (5) the fund retained for pecuniary legacies; (6) specifically devised or bequeathed property, rateably; (7) property appointed under a general power. So general (pecuniary) legacies are used up before specific gifts. The will may vary the order.
+**End point:** **If the assets (or a named fund) cannot pay all debts and legacies, the legacies abate:** they are reduced proportionately and beneficiaries take pari passu.
+
+**Order of application (Second Schedule to the PAA).** Where a legacy has no named fund, the trustee pays it from available assets in this order:
+1. property undisposed of by will;
+2. residue;
+3. property appropriated for debts;
+4. property charged with debts;
+5. the fund retained for pecuniary legacies;
+6. specifically devised or bequeathed property, rateably;
+7. property appointed under a general power.
+
+So general (pecuniary) legacies are used up before specific gifts. The will may vary the order.
 
 *Source note: PR1 s20; PR-6a p22 (para 8.4); PR-6d p1; PR-SYL p4 item 7(h); Cyril-PR §1.6.7; PAA Second Schedule (s 57(4)) (SSO, current at 10 Nov 2026).*
 
@@ -436,7 +502,11 @@ A disclaimed gift goes to a gift over if there is one. Otherwise it follows the 
 ### pcp-m-0-28 — Alterations after execution (s 16 WA)
 *Keywords: s 16 Wills Act, alteration, obliteration, interlineation, handwritten amendment after signing, initials in margin, memorandum, re-execute, apparent, fresh will*
 
-**End point:** An obliteration, interlineation or other alteration made after execution has no effect unless executed like a will. The exception is where it makes the original words no longer apparent, in which case those words are lost. An alteration is duly executed if the testator signs and the witnesses subscribe in the margin or near it, or at the end opposite a memorandum referring to it (s 16(2)). Alterations made before execution should be referred to in the will, or initialled by the testator and witnesses. Best practice is to engross and execute a fresh will.
+**End point:** **An obliteration, interlineation or other alteration made after execution has no effect unless executed like a will.** The exception: where it makes the original words no longer apparent, those words are lost.
+
+**Due execution of an alteration (s 16(2)):** the testator signs and the witnesses subscribe in the margin or near it, or at the end opposite a memorandum referring to it.
+
+**Before execution:** refer to alterations in the will, or have them initialled by the testator and witnesses. Best practice is to engross and execute a fresh will.
 
 *Source note: PR-6a p6–7 (s 16 quoted), p24 (para 11); PR5 s19 (P 6 r 8 affidavit for non-compliant changes); Cyril-PR §1.9.3. WA current per SSO listing.*
 
@@ -536,7 +606,11 @@ Always name a substitute executor, choosing someone likely to accept.
 ### pcp-m-0-36 — Conflicts of interest and ethics in will work
 *Keywords: conflict of interest, significant gift, rule 25 PCR, Legal Profession (Professional Conduct) Rules 2015, independent legal advice, Lee Suet Fern, Mahidon Nichiar, Kuek Siang Wei, solicitor as executor, acting for several beneficiaries, Law Society Guidance Note*
 
-**End point:** If a client intends a significant gift (by will or otherwise) to the lawyer, the law practice, any of its partners, directors, consultants or employees, or their immediate family, the lawyer must not act on that gift and must advise the client to get independent advice (r 25 PCR; *Law Society v Lee Suet Fern* [2020] SGDT 1: one-third of the estate to the lawyer's husband). A lawyer who drafts the will may be executor if not a beneficiary. Acting for several family members or beneficiaries:
+**End point:** **Significant gift to the lawyer's side: the lawyer must not act on that gift and must advise the client to get independent advice** (r 25 PCR). This applies where a client intends a significant gift (by will or otherwise) to the lawyer, the law practice, any of its partners, directors, consultants or employees, or their immediate family (*Law Society v Lee Suet Fern* [2020] SGDT 1: one-third of the estate to the lawyer's husband).
+
+A lawyer who drafts the will may be executor if not a beneficiary.
+
+Acting for several family members or beneficiaries:
 - *Mahidon Nichiar* [2015] 5 SLR 62: explain documents properly to each; beware the one who pays and instructs for the group.
 - *Kuek Siang Wei* [2015] 5 SLR 357: a lawyer advising an executor may owe duties to beneficiaries; identify each one's interest, get informed consent if acting for all, or make clear whom he does not act for.
 
@@ -720,7 +794,13 @@ A delay of more than 6 months must be explained in both probate and administrati
 ### pcp-m-0-50 — What the court may order; the two-thirds exception; lump sum (non-core)
 *Keywords: reasonable provision for maintenance, periodical payments, s 3(2) IFPA, termination remarriage, daughter marries, infant son 21, disability ceases, two-thirds of income, s 3(1) proviso, lump sum, net estate not exceeding $50,000, s 3(4), APZ v AQA, s 3(3) annual income cap, Soh Siew Yok*
 
-**End point:** The court may order reasonable provision out of the net estate for the dependant's maintenance (s 3(1)). The claim fails where the surviving spouse gets at least two-thirds of the income of the net estate and the only other dependants are children of that spouse (s 3(1) proviso; *Soh Siew Yok*). The order is by periodical payments (s 3(2)), not exceeding the annual income of the net estate (s 3(3)). A lump sum is possible only if the net estate does not exceed $50,000 (s 3(4); *APZ v AQA* [2011] 3 SLR 1110).
+**End point:** **The court may order reasonable provision out of the net estate for the dependant's maintenance** (s 3(1)).
+
+**Bar:** the claim fails where the surviving spouse gets at least two-thirds of the income of the net estate and the only other dependants are children of that spouse (s 3(1) proviso; *Soh Siew Yok*).
+
+**Form of order:**
+- periodical payments (s 3(2)), not exceeding the annual income of the net estate (s 3(3));
+- a lump sum only if the net estate does not exceed $50,000 (s 3(4); *APZ v AQA* [2011] 3 SLR 1110).
 
 > **IFPA s 3(2): periodical payments must end no later than**
 > - (a) spouse: remarriage;
@@ -766,7 +846,19 @@ So advise a testator who leaves out a dependant to record dated reasons. An orde
 ### pcp-m-0-54 — Maintenance of Parents Act
 *Keywords: Maintenance of Parents Act, MPA s 3, parent aged 60, unable to maintain himself, Tribunal for the Maintenance of Parents, s 5 just and equitable, child's ability to pay, s 7 expiry on death, s 11 application on behalf, caregiver*
 
-**End point:** A parent aged 60 or above, domiciled and resident in Singapore and unable to maintain himself adequately, may apply to the Tribunal for an order that one or more children pay a monthly allowance, other periodical payment or lump sum (s 3(1)); a caring organisation may also apply (s 3(2)). The claim must first be referred to the Commissioner (s 3(3)). The Tribunal orders it if just and equitable, where the child can pay after meeting his own family's needs and the parent cannot maintain himself despite efforts (s 5). An unsecured order ends on the death of the parent or the child; a secured one on the parent's death (s 7). Where there are several respondents, one's death does not end the others' liability (s 7(2)).
+**End point:** **A parent aged 60 or above, domiciled and resident in Singapore and unable to maintain himself adequately, may apply to the Tribunal for maintenance from one or more children** (s 3(1)): a monthly allowance, other periodical payment or lump sum.
+- **Who else may apply:** a caring organisation (s 3(2)).
+- **First step:** the claim must be referred to the Commissioner (s 3(3)).
+- **When ordered:** if just and equitable, where the child can pay after meeting his own family's needs and the parent cannot maintain himself despite efforts (s 5).
+
+**When the order ends (s 7):**
+
+| Order | Ends on |
+|---|---|
+| Unsecured | Death of the parent or the child |
+| Secured | Death of the parent |
+
+Where there are several respondents, one's death does not end the others' liability (s 7(2)).
 
 *Source note: PR-SYL p14 (MPA ss 3, 5, 7, 11, additional reference); Cyril-PR §3.2; MPA ss 3, 5, 7 (SSO, current at 10 Nov 2026) (as amended by Act 22 of 2023 wef 1 Jul 2024). Cyril's under-60 infirmity limb and the s 11 point were not re-checked and have been left out.*
 
@@ -867,14 +959,23 @@ If the named executor is alive but lacks mental capacity, the grant goes for his
 
 In SQ p73 Q6, Terrence's will names no executor and the residuary legatee (sister Daisy) predeceased him, so Daisy's personal representative has the prior right, ahead of the wife and parents (specific legatees) and the creditor (key B).
 
-PR-PP1 Q6 (Andrew's executors: his wife Julie, who died with him, and Thomas, an undischarged bankrupt): there is a failure of executors, so administration with the will annexed goes to the residuary legatee or his legal personal representative (A). Thomas cannot act without the court's permission (s 400 IRDA; [0-34](#pcp-m-0-34)). Julie's executor cannot take through the chain of executorship, which needs an executor who proved the will (s 25 CLA; [0-31](#pcp-m-0-31)). ISA s 7 priority governs administration on intestacy, not where there is a will.
+**PR-PP1 Q6** (Andrew's executors: his wife Julie, who died with him, and Thomas, an undischarged bankrupt): **there is a failure of executors, so administration with the will annexed goes to the residuary legatee or his legal personal representative (A).**
+- Thomas cannot act without the court's permission (s 400 IRDA; [0-34](#pcp-m-0-34)).
+- Julie's executor cannot take through the chain of executorship, which needs an executor who proved the will (s 25 CLA; [0-31](#pcp-m-0-31)).
+- ISA s 7 priority governs administration on intestacy, not where there is a will.
 
 *Source note: PR5 s4, s35; PR3 s5; Cyril-PR §1.4.2, §4.4; SQ p73 Q6 (key p128: B); PR-PP1 Q6 (no official answer; the application is the drafter's).*
 
 ### pcp-m-0-61 — Letters of administration: who may apply (s 18 PAA)
 *Keywords: letters of administration, who can apply, s 18 PAA, next of kin, spouse, Toh Seok Kheng v Huang Huiqun, ISA priority, creditor, same degree, Tan Hui Cheng Lily, renunciation not needed same class, s 18(2), s 18(4), relationship documents, marriage certificate*
 
-**End point:** The court grants administration having regard to the rights of everyone interested (s 18(2)): the spouse, next of kin, or one or more of them, and failing them a creditor (s 18(4)). The most suitable applicant is found by the order of entitlement under s 7 ISA (*Toh Seok Kheng v Huang Huiqun* [2011] 1 SLR 737 at [23]). Persons in the same class need not join or renounce (*Tan Hui Cheng Lily*), so SQ p73 Q7 option A is wrong. The application must give the deceased's nationality, religion and marital status, relationships, and particulars of beneficiaries, minors, persons lacking capacity, dead next of kin and persons with prior or equal rights (Form 162). The rules do not require marriage or birth certificates to be produced to prove the relationships, so SQ p73 Q7 option C is wrong (FJ(PAOM)R 2024 P 6 r 3(3), (7)).
+**End point:** **The court grants administration having regard to the rights of everyone interested** (s 18(2)): the spouse, next of kin, or one or more of them, and failing them a creditor (s 18(4)).
+- **Who is most suitable:** found by the order of entitlement under s 7 ISA (*Toh Seok Kheng v Huang Huiqun* [2011] 1 SLR 737 at [23]).
+- **Same class:** persons in the same class need not join or renounce (*Tan Hui Cheng Lily*), so SQ p73 Q7 option A is wrong.
+
+**What the application must give (Form 162):** the deceased's nationality, religion and marital status, relationships, and particulars of beneficiaries, minors, persons lacking capacity, dead next of kin and persons with prior or equal rights.
+
+The rules do not require marriage or birth certificates to be produced to prove the relationships, so SQ p73 Q7 option C is wrong (FJ(PAOM)R 2024 P 6 r 3(3), (7)).
 
 *Source note: PR5 s34, s36, s38; Cyril-PR §4.4 (Step 0); SQ p73 Q7 (key p128: B). FJ(PAOM)R 2024 P 6 r 3(3), (7) (SSO, current at 10 Nov 2026): the application must state how prior rights were cleared off, any minority or life interest, how each person is related and by what law or custom they are entitled. The rules do not themselves require marriage or birth certificates to be produced; the SQ key treats option C as wrong.*
 
@@ -915,7 +1016,16 @@ In SQ p71 Q1 (mother died in Dubai), only the original will is needed: the Arabi
 - B: the will and death certificate;
 - C: the Schedule of Assets (Form 177), if available.
 
-List assets at market value at the date of death. Joint assets pass by survivorship and are usually left out. Zero-balance accounts need a reason. The affidavit includes the "true and accurate to the best of my knowledge" averment and undertaking to amend (FJC PD 212(5)). If banks will not disclose until the application is sealed, file the Schedule later with a supplementary affidavit. It may be amended without leave by a supplementary affidavit. The grant issues automatically, as a digital copy (a printed grant must be asked for when filing), with no request to extract.
+**Schedule of Assets:**
+- list assets at market value at the date of death;
+- joint assets pass by survivorship and are usually left out;
+- zero-balance accounts need a reason.
+
+The affidavit includes the "true and accurate to the best of my knowledge" averment and undertaking to amend (FJC PD 212(5)).
+
+**Late or changed figures:** if banks will not disclose until the application is sealed, file the Schedule later with a supplementary affidavit. It may be amended without leave by a supplementary affidavit.
+
+**Issue:** the grant issues automatically, as a digital copy (a printed grant must be asked for when filing), with no request to extract.
 
 > **Exam pattern: the sequence (PR-PP1 Q5, answer A)**
 > 1. File the originating application (Form 162) with a certified true copy of the will and the death certificate.
@@ -946,7 +1056,19 @@ The Public Trustee gives no security (s 29(4)). Sureties may ordinarily be dispe
 ### pcp-m-0-67 — Resealing a foreign grant (ss 47–49 PAA)
 *Keywords: resealing, reseal, foreign grant, Commonwealth, Hong Kong, s 47 PAA, s 47(2) same effect, s 47(4) domicile, s 49, P 3 r 13, FJC PD 211, WKR v WKQ, Vanuatu grant, discretion to refuse resealing, caveat against resealing, summary disposal, serious question to be tried, fraud, extrinsic fraud, intrinsic fraud, burden of proving domicile, memorandum of resealing, sealed certified true copy of foreign grant, non-Commonwealth grant fresh application*
 
-**End point:** A grant by a court of a Commonwealth country or Hong Kong may be resealed in Singapore (ss 47–49). Once resealed it has the same effect as a Singapore grant (s 47(2)). If the deceased was not domiciled within that court's jurisdiction, it is resealed only if it is a grant the High Court would have made (s 47(4)). File the sealed or certified foreign grant (or a digitally verifiable one with a solicitor's certificate) with an originating application. It must give domicile, the grant particulars, whether the deceased lived or did business in Singapore in the last 12 months, Singapore creditors, and Singapore property. The court issues a Memorandum of Resealing. A grant from elsewhere needs a fresh Singapore application. Resealing is discretionary and can be opposed by caveat (*WKR v WKQ* [2023] SGHC(A) 35).
+**End point:** **A grant by a court of a Commonwealth country or Hong Kong may be resealed in Singapore** (ss 47–49). Once resealed it has the same effect as a Singapore grant (s 47(2)).
+- If the deceased was not domiciled within that court's jurisdiction, it is resealed only if it is a grant the High Court would have made (s 47(4)).
+- A grant from elsewhere needs a fresh Singapore application.
+- Resealing is discretionary and can be opposed by caveat (*WKR v WKQ* [2023] SGHC(A) 35).
+
+**Procedure:** file the sealed or certified foreign grant (or a digitally verifiable one with a solicitor's certificate) with an originating application. It must give:
+- domicile;
+- the grant particulars;
+- whether the deceased lived or did business in Singapore in the last 12 months;
+- Singapore creditors;
+- Singapore property.
+
+The court issues a Memorandum of Resealing.
 
 > **WKR v WKQ [2023] SGHC(A) 35: resealing principles**
 > - Apply by ex parte originating application. The applicant must prove the deceased was domiciled in the jurisdiction of the grant (s 47(4)); if not, the court reseals only a grant it would itself have made. Domicile = residence plus intention to reside permanently or indefinitely.
@@ -1083,7 +1205,17 @@ Anyone other than the court complies if, having done this, he reasonably believe
 ### pcp-m-0-75 — Acts in connection with care or treatment (ss 7–10) (non-core)
 *Keywords: s 7 MCA, protection from liability, care or treatment, reasonable steps to establish lack of capacity, reasonable belief, best interests, s 8 restraint, necessary to prevent harm, proportionate, s 9 necessaries reasonable price, s 10 use P's money, reimbursement, negligence not excluded*
 
-**End point:** A person (D) doing an act in connection with P's care or treatment is not liable beyond what he would be if P had consented, if D first took reasonable steps to establish P's lack of capacity and reasonably believed P lacked capacity and the act was in P's best interests (s 7). Liability for negligence remains. Restraint is also covered only if D reasonably believes it is needed to prevent harm to P and it is proportionate (s 8). P must pay a reasonable price for necessaries (s 9). D may use P's money for the expense, or be reimbursed (s 10). Section 7 does not authorise acts against a donee's or deputy's decision.
+**End point:** **A person (D) doing an act in connection with P's care or treatment is not liable beyond what he would be if P had consented** (s 7), if D:
+- first took reasonable steps to establish P's lack of capacity; and
+- reasonably believed P lacked capacity and the act was in P's best interests.
+
+Liability for negligence remains. Section 7 does not authorise acts against a donee's or deputy's decision.
+
+| Matter | Rule |
+|---|---|
+| Restraint (s 8) | Covered only if D reasonably believes it is needed to prevent harm to P and it is proportionate |
+| Necessaries (s 9) | P must pay a reasonable price |
+| Expenses (s 10) | D may use P's money for the expense, or be reimbursed |
 
 *Source note: PR-SYL p11 item 3(a); Cyril-PR §5.3; MCA ss 7–10 (SSO, current at 10 Nov 2026) (s 7(3) also excludes clinical trials and human biomedical research; s 8(5) bars acts inconsistent with a donee's or deputy's decision).*
 
@@ -1226,7 +1358,9 @@ Professional deputies must register with the Public Guardian (s 25A). The court 
 - **Originating application:** states welfare and/or property, joint or joint-and-several deputies, and the powers sought.
 - **Supporting affidavit** (Form 60; Form 63 for direct payment of hospital or nursing home charges without a deputy): one affidavit for all applicants, exhibiting OPG searches (LPA, past MCA orders) and a Wills Registry search.
 - **Medical report:** not more than 6 months old when filed, from an examination less than 12 months before the report, with a clear opinion on incapacity and prognosis, exhibited to the doctor's affidavit (Form 61). It must match the application on welfare or property.
-- **Relevant persons:** spouse, children and siblings 21 and above, parents, and others likely to have an interest, including other relatives or friends with a close relationship with P and anyone caring for him (FJC PD 2024 para 74). PR-PP2 Q4: Victor's mistress of 10 years is a relevant person to be informed, and his estranged wife Janet is one too and needs no permission to apply (related by marriage). Serve them, or file their consents (Form 108B). Serve a care home within 1 week. An objector applies to be joined.
+- **Relevant persons:** spouse, children and siblings 21 and above, parents, and others likely to have an interest, including other relatives or friends with a close relationship with P and anyone caring for him (FJC PD 2024 para 74).
+  - Serve them, or file their consents (Form 108B). Serve a care home within 1 week. An objector applies to be joined.
+  - PR-PP2 Q4: Victor's mistress of 10 years is a relevant person to be informed, and his estranged wife Janet is one too and needs no permission to apply (related by marriage).
 - **Notify P** in a suitable way (P 7 r 22; Form 81).
 - (non-core) **Third-party intervention:** the court has a discretion to join a person as a party (P 6 r 6), weighing the advantages and disadvantages of joinder. An alleged tortfeasor liable to P who wants to be joined to dispute P's capacity generally should not be joined: the disadvantages (delay, cost, access to P's information) outweigh the advantages (*TWD v UQE* [2019] 3 SLR 662 at [56]–[84]).
 - (non-core) **Litigation representative for P** (where there is no deputy or donee): see the box.
@@ -1423,7 +1557,11 @@ Age runs from the latest TOP (or CSC if no TOP) for any building (new s 84FE). I
 ### pcp-m-1-10 — Title deeds, solicitor's undertakings and documents of title
 *Keywords: title deeds, solicitor's undertaking, return on demand without claim or lien, professional undertaking, professional misconduct, Condition 3 LSCS, documents of title one month before completion, deemed notice, suppressed title, Authorisation Form, electronic title deed*
 
-**End point:** After the contract, title deeds go to the purchaser's solicitor for investigation of title, on the undertaking "to return the same to us on demand without any claim or lien thereon whatsoever". A solicitor must honour a professional undertaking to another solicitor, so breach may be professional misconduct. The vendor must give the title documents (or copies) for inspection at least 1 month before the scheduled completion date. The purchaser is treated as having notice of them whether or not he inspects (LSCS Condition 3.1). Where the SLA holds the title for a bank or CPF Board, the bank signs an "Authorisation Form – Suppressed Title" instead.
+**End point:** **After the contract, title deeds go to the purchaser's solicitor for investigation of title**, on the undertaking "to return the same to us on demand without any claim or lien thereon whatsoever". A solicitor must honour a professional undertaking to another solicitor, so breach may be professional misconduct.
+
+**Inspection (LSCS Condition 3.1):** the vendor must give the title documents (or copies) for inspection at least 1 month before the scheduled completion date. The purchaser is treated as having notice of them whether or not he inspects.
+
+**Suppressed title:** where the SLA holds the title for a bank or CPF Board, the bank signs an "Authorisation Form – Suppressed Title" instead.
 
 *Source note: RE2 s12; RE4 s31–32; LSCS 2020 Conditions 3.1–3.3.*
 
@@ -1441,9 +1579,15 @@ Under the Torrens system, an indefeasible (unqualified) title is the mirror of t
 ### pcp-m-1-12 — Legal requisitions
 *Keywords: legal requisitions, LRs, nine government departments, Chu Yik Man v Rajagopal, BCA, IRAS, LTA, NEA, PUB, URA, road line plan, road reserve, landlocked, Management Corporation 10th question, s 47(1)(c) BMSMA, unsatisfactory reply, rescind, Soo Nam Thoong v Phang Song Hua, objective test, s 43 BMSMA charge for arrears, unpaid property tax, State land encroachment, 6 months before completion*
 
-**End point:** Legal requisitions are questions to nine government departments and statutory boards (BCA, IRAS, LTA (cross-border rail, RTS, street works), NEA, PUB, URA) (*Chu Yik Man v Rajagopal*). For a strata unit, a 10th goes to the Management Corporation (s 47(1)(c) BMSMA). Replies reveal charges, fees, notices, and road widening or road lines. Non-compliance may give the authority a charge with power of sale (e.g. an MCST for maintenance arrears, s 43 BMSMA), and the authority pursues the current owner.
+**End point:** **Legal requisitions are questions to nine government departments and statutory boards** (BCA, IRAS, LTA (cross-border rail, RTS, street works), NEA, PUB, URA) (*Chu Yik Man v Rajagopal*). For a strata unit, a 10th goes to the Management Corporation (s 47(1)(c) BMSMA).
 
-Subject to the contract's wording, the purchaser may rescind if a reply is unsatisfactory, judged objectively by a reasonable purchaser (*Soo Nam Thoong v Phang Song Hua* [2011] SGHC 159: an LTA reply was unsatisfactory and the standard proviso did not save the vendor). Define "unsatisfactory" clearly in the contract. Banks usually want LRs made no more than 6 months before completion. For a road line, ask for the architect's confirmation and a valuer's view, and check the property is not landlocked.
+**What replies reveal:** charges, fees, notices, and road widening or road lines. Non-compliance may give the authority a charge with power of sale (e.g. an MCST for maintenance arrears, s 43 BMSMA), and the authority pursues the current owner.
+
+**Unsatisfactory reply:** subject to the contract's wording, the purchaser may rescind if a reply is unsatisfactory, judged objectively by a reasonable purchaser (*Soo Nam Thoong v Phang Song Hua* [2011] SGHC 159: an LTA reply was unsatisfactory and the standard proviso did not save the vendor). Define "unsatisfactory" clearly in the contract.
+
+**Practice points:**
+- banks usually want LRs made no more than 6 months before completion;
+- for a road line, ask for the architect's confirmation and a valuer's view, and check the property is not landlocked.
 
 *Source note: RE2 s18–24; RE4 s23; RE-CS1 s28; Cyril-RE §3.4 (objective test).*
 
@@ -1461,7 +1605,12 @@ Subject to the contract's wording, the purchaser may rescind if a reply is unsat
 ### pcp-m-1-13 — Granting and exercising an option to purchase
 *Keywords: option to purchase, OTP, option fee 1%, option money, grant of option, exercise period 14 days, 2 weeks, Acceptance Copy, original OTP, sign acceptance copy, balance deposit 4%, 5% deposit, unqualified acceptance, cleared cheques, Vendor's solicitors CVY account, paying option money before legal advice*
 
-**End point:** The vendor's solicitor drafts the OTP, the purchaser's solicitor reviews it, and the parties agree terms. The vendor signs and grants the OTP in exchange for the option fee (usually 1%). The purchaser usually has 2 weeks (14 days) to exercise. He exercises by signing the Acceptance Copy on the original OTP and delivering it with the balance deposit (usually 4%, making 5%) to the vendor's solicitors, often to their conveyancing account. Acceptance must be unqualified and cheques must clear. Once the option money is paid, the vendor need not amend any term, so advise before the fee is paid.
+**End point:**
+1. **Grant.** The vendor's solicitor drafts the OTP, the purchaser's solicitor reviews it, and the parties agree terms. The vendor signs and grants the OTP in exchange for the option fee (usually 1%).
+2. **Option period.** The purchaser usually has 2 weeks (14 days) to exercise.
+3. **Exercise.** **The purchaser signs the Acceptance Copy on the original OTP** and delivers it with the balance deposit (usually 4%, making 5%) to the vendor's solicitors, often to their conveyancing account. Acceptance must be unqualified and cheques must clear.
+
+**Advise early:** once the option money is paid, the vendor need not amend any term, so advise before the fee is paid.
 
 SQ p78 Q3: Mr Tan (purchaser) must sign the Acceptance Copy on the original OTP, not a photocopy (key B).
 
@@ -1477,7 +1626,17 @@ SQ p78 Q3: Mr Tan (purchaser) must sign the Acceptance Copy on the original OTP,
 ### pcp-m-1-15 — OTP v sale and purchase agreement; vendor as trustee
 *Keywords: sale and purchase agreement, S&P, SPA, both bound, deposit, breach of contract, vendor wants certainty, vendor trustee, constructive trust, fiduciary duty to consult purchaser, en bloc, EOGM vote, completion 8 to 10 weeks, when is the contract constituted, contract formed on exercise of option*
 
-**End point:** Under an OTP, the purchaser has a choice until exercise. The contract of sale is constituted when the option is validly exercised: the purchaser signs the Acceptance Copy on the original OTP and delivers it, with the exercise money, to the vendor's solicitors within the option period and as the OTP requires ([1-13](#pcp-m-1-13); PYP 2021 REP Q1.3.1). Stamp duty runs from the date of exercise ([1-21](#pcp-m-1-21)). Under an S&P agreement, both sign and are bound at once: the purchaser pays a deposit, and either side that does not proceed is in breach and liable. A vendor who wants no chance of the buyer walking away uses an S&P. Completion is usually 8 to 10 weeks after the contract. Once the contract is concluded, the vendor holds the property as trustee for the purchaser and must consult him. For example, on an en bloc proposal before completion, the vendor votes as the purchaser wishes.
+**End point:**
+
+| | OTP | S&P agreement |
+|---|---|---|
+| Who is bound | **The purchaser has a choice until exercise** | **Both sign and are bound at once** |
+| When the contract is made | When the option is validly exercised: the purchaser signs the Acceptance Copy on the original OTP and delivers it, with the exercise money, to the vendor's solicitors within the option period and as the OTP requires ([1-13](#pcp-m-1-13); PYP 2021 REP Q1.3.1) | On signing; the purchaser pays a deposit |
+| Not proceeding | The purchaser may let the option lapse ([1-14](#pcp-m-1-14)) | Either side that does not proceed is in breach and liable |
+
+Stamp duty runs from the date of exercise ([1-21](#pcp-m-1-21)). A vendor who wants no chance of the buyer walking away uses an S&P. Completion is usually 8 to 10 weeks after the contract.
+
+**Vendor as trustee:** once the contract is concluded, the vendor holds the property as trustee for the purchaser and must consult him. For example, on an en bloc proposal before completion, the vendor votes as the purchaser wishes.
 
 *Source note: RE3 s4–7; RE4 s14–17, s28; Cyril-RE (Sale and Purchase Agreement).*
 
@@ -1503,7 +1662,14 @@ SQ p78 Q3: Mr Tan (purchaser) must sign the Acceptance Copy on the original OTP,
 ### pcp-m-1-17 — Stakeholding of the option exercise monies
 *Keywords: stakeholder, stakeholding clause, deposit held by vendor's solicitors, CVY account, conveyancing account, Singapore Academy of Law, SAL Conveyancing Money Service, release deposit to vendor, purchaser consent, vendor insolvency, encumbrances, refund of deposit, non-stakeholding, release monies early, seller needs money urgently, redeem personal loan, purchaser has not consented, option exercise monies*
 
-**End point:** The 4% exercise money is usually held by the vendor's solicitors (in their conveyancing account) or by SAL as stakeholders until completion, and then released to the vendor through the completion account. Purchaser: stakeholding makes a refund easier if the vendor defaults or becomes insolvent, and helps ensure the encumbrances can be discharged. Vendor: he would rather have it directly. If the purchaser agrees to non-stakeholding, his solicitor should check the encumbrances, or that the balance price comfortably covers them. Whether to stakehold is a commercial term.
+**End point:** **The 4% exercise money is usually held by the vendor's solicitors (in their conveyancing account) or by SAL as stakeholders until completion**, and then released to the vendor through the completion account.
+
+| Party | View |
+|---|---|
+| Purchaser | Stakeholding makes a refund easier if the vendor defaults or becomes insolvent, and helps ensure the encumbrances can be discharged |
+| Vendor | He would rather have it directly |
+
+If the purchaser agrees to non-stakeholding, his solicitor should check the encumbrances, or that the balance price comfortably covers them. Whether to stakehold is a commercial term.
 
 A stakeholder must not release the money early just because the vendor needs it. It may release only as the contract allows or with the purchaser's consent (SQ p80 Q10, key A).
 
@@ -1708,7 +1874,14 @@ Deficient or unpaid duty (including SSD and ABSD) may attract a penalty of up to
 - association premises, workers' dormitories and boarding houses;
 - places of worship.
 
-Under s 4(1) the Act does not apply to a flat in a residential development that is not a landed dwelling house, a unit in an approved "condominium" development, or an executive condominium unit, but a foreign person needs the Minister's approval to buy all the flats or units in such a development (s 4(2)). Land or premises zoned or used solely for industrial or commercial purposes, and registered hotels, are not "residential property" (s 2). SLA considers approval case by case: an individual applicant should have been a PR for at least 5 years and make an exceptional economic contribution, and an approved individual may not dispose of the property within 5 years of completion.
+**Outside the Act (s 4(1)):** the Act does not apply to:
+- a flat in a residential development that is not a landed dwelling house;
+- a unit in an approved "condominium" development;
+- an executive condominium unit.
+
+But a foreign person needs the Minister's approval to buy all the flats or units in such a development (s 4(2)). Land or premises zoned or used solely for industrial or commercial purposes, and registered hotels, are not "residential property" (s 2).
+
+**SLA approval** is case by case: an individual applicant should have been a PR for at least 5 years and make an exceptional economic contribution, and an approved individual may not dispose of the property within 5 years of completion.
 
 SQ p77 Q2: a foreigner may buy the condominium unit (key C).
 
@@ -1794,7 +1967,13 @@ The bank's solicitor delivers the cashier's order to the bank by 10am the next w
 ### pcp-m-1-36 — Buying from a developer: progress payments and defects liability (non-core)
 *Keywords: building under construction, BUC, progressive payments, Housing Developers Rules Form 5, booking fee 5%, S&P within 8 weeks, 15%, foundation 10%, TOP 25%, CSC 15%, project account, late payment interest, repudiation 21 days notice, forfeit 20%, defects liability period 12 months, rectify within one month, 14 days further notice, non-examinable*
 
-**End point:** (Non-examinable.) Developer sales use the prescribed Form 5 S&P. The price is paid in stages into a project account: 5% booking fee, 15% on signing the S&P (within 8 weeks of the option), then construction stages, 25% on TOP and 15% on CSC and title. Late payment attracts interest. Persistent default lets the developer annul after 21 days' notice and forfeit 20%. The defects liability period is 12 months from vacant possession (or the 15th day after TOP or CSC notice, if earlier). The developer has 1 month to rectify after notice, then a further 14 days, after which the buyer may rectify and recover the cost.
+**End point:** (Non-examinable.) **Developer sales use the prescribed Form 5 S&P.**
+
+**Payment** is in stages into a project account: 5% booking fee, 15% on signing the S&P (within 8 weeks of the option), then construction stages, 25% on TOP and 15% on CSC and title.
+- Late payment attracts interest.
+- Persistent default lets the developer annul after 21 days' notice and forfeit 20%.
+
+**Defects:** the defects liability period is 12 months from vacant possession (or the 15th day after TOP or CSC notice, if earlier). The developer has 1 month to rectify after notice, then a further 14 days, after which the buyer may rectify and recover the cost.
 
 *Source note: RE-LP Schedule 1 A(vi)–(vii) (non-examinable); Cyril-RE §1.6.1–1.6.3 (Form 5 clauses 5, 7, 17).*
 
@@ -1809,7 +1988,17 @@ The bank's solicitor delivers the cashier's order to the bank by 10am the next w
 ### pcp-m-1-37 — Financing and parties to a mortgage
 *Keywords: financing purchase, purchase price, CPF money, own funds, bank loan, mortgagor, borrower, mortgagee, direct mortgage, indirect mortgage, MAS Notice 632, paragraph 25, residential property loans, third-party mortgage*
 
-**End point:** The price is funded by the purchaser's cash, CPF money (secured by CPF Board's charge) and a bank loan (secured by a mortgage). The mortgagor gives the security, the borrower takes the loan, and the mortgagee lends. In a direct mortgage the mortgagor and borrower are the same; in an indirect mortgage they differ. For residential property loans, a bank must not grant a purchase facility (and certain other facilities secured by residential property) to a borrower who is not a mortgagor of the property, alone or jointly (MAS Notice 632 para 25), save the para 26 exceptions (facility not secured by the property; non-individual borrower for some facilities).
+**End point:** **The price is funded by the purchaser's cash, CPF money (secured by CPF Board's charge) and a bank loan (secured by a mortgage).**
+
+| Party | Role |
+|---|---|
+| Mortgagor | Gives the security |
+| Borrower | Takes the loan |
+| Mortgagee | Lends |
+
+In a direct mortgage the mortgagor and borrower are the same; in an indirect mortgage they differ.
+
+**Residential property loans:** a bank must not grant a purchase facility (and certain other facilities secured by residential property) to a borrower who is not a mortgagor of the property, alone or jointly (MAS Notice 632 para 25), save the para 26 exceptions (facility not secured by the property; non-individual borrower for some facilities).
 
 *Source note: RE5 s3–5; MAS Notice 632 paras 25–26 (mas.gov.sg; as amended by MAS Notice 632 (Amendment) 2025, 21 Aug 2025).*
 
@@ -1851,14 +2040,24 @@ The bank's solicitor must read the letter of offer and terms and use the correct
 ### pcp-m-1-40 — Using CPF monies for a purchase
 *Keywords: CPF monies, residential property only, not commercial, letter of authorisation declaration and consent, not a bankrupt declaration, withdrawal towards purchase price, stamp duty reimbursement, monthly instalments, valuation limit, withdrawal limit, apply 6 to 8 weeks before completion, letter of approval, CPF Board's solicitor conveyancing account*
 
-**End point:** CPF money may be used only for residential property, not commercial property. The member signs a letter of authorisation, declaration (including that he is not bankrupt) and consent, authorising his solicitor to apply to withdraw CPF towards the price, stamp duty reimbursement and monthly loan instalments. Use is capped by the valuation limit and withdrawal limit. Apply online about 6–8 weeks before completion. CPF Board issues a letter of approval, and at completion the money comes from the CPF Board's solicitor's conveyancing account by cashier's order.
+**End point:** **CPF money may be used only for residential property, not commercial property.**
+- **Authority:** the member signs a letter of authorisation, declaration (including that he is not bankrupt) and consent, authorising his solicitor to apply to withdraw CPF towards the price, stamp duty reimbursement and monthly loan instalments.
+- **Caps:** the valuation limit and withdrawal limit.
+- **Timing:** apply online about 6–8 weeks before completion; CPF Board issues a letter of approval.
+- **At completion:** the money comes from the CPF Board's solicitor's conveyancing account by cashier's order.
 
 *Source note: RE5 s15; RE1 s8; Cyril-RE §1.7.4.*
 
 ### pcp-m-1-41 — CPF Board's statutory charge and priorities
 *Keywords: CPF statutory charge, s 21B CPF Act, Application to Notify Charge, Letter of Confirmation of Priority Arrangements, Memorandum IA/991901M, Instrument of Postponement, mortgage and CPF charge co-exist, priority of sale proceeds, mortgagee's first outstandings, CPF first outstandings, CPF second outstandings, refinancing, CPF consent, new letter of confirmation*
 
-**End point:** Using CPF creates a statutory charge in favour of CPF Board (s 21B CPF Act), notified to the SLA by an Application to Notify Charge. Other documents are the Letter of Confirmation of Priority Arrangements, Memorandum IA/991901M, and an Instrument of Postponement where needed. A bank mortgage and the CPF charge co-exist (SQ p79 Q7, key C). CPF Board's guidance (ask.gov.sg, CPF) for properties bought or refinanced on or after 1 Sep 2002: sale proceeds go first to the outstanding housing loan, then the required CPF refund, then other sale expenses; a shortfall is shared as agreed between the owner, the bank and the Board. Where the proceeds of sale (by the bank, by CPF Board or otherwise, or compulsory-acquisition compensation) cannot pay both in full, Memorandum IA/991901M cl 8.1 fixes the order, regardless of which mortgage was created or registered first. First the costs and expenses incurred by the Board and/or the bank directly in connection with the sale are deducted. Then:
+**End point:** **Using CPF creates a statutory charge in favour of CPF Board (s 21B CPF Act), and a bank mortgage and the CPF charge co-exist** (SQ p79 Q7, key C).
+
+**Documents:** an Application to Notify Charge (notifying the SLA); the Letter of Confirmation of Priority Arrangements; Memorandum IA/991901M; an Instrument of Postponement where needed.
+
+**CPF Board's guidance** (ask.gov.sg, CPF), for properties bought or refinanced on or after 1 Sep 2002: sale proceeds go first to the outstanding housing loan, then the required CPF refund, then other sale expenses; a shortfall is shared as agreed between the owner, the bank and the Board.
+
+**Order when proceeds cannot pay both in full (Memorandum IA/991901M cl 8.1).** This applies to proceeds of sale (by the bank, by CPF Board or otherwise) or compulsory-acquisition compensation, regardless of which mortgage was created or registered first. First the costs and expenses incurred by the Board and/or the bank directly in connection with the sale are deducted. Then:
 1. **Firstly**, the bank's First Outstandings: loan principal and interest unpaid as at the Date of Default (cl 9.1(n));
 2. **Secondly**, the Board's First Outstandings: CPF used for stamp duty, valuation/survey fees, charges and legal costs of the purchase and the mortgages, plus CPF principal withdrawn up to 100% of the Ascribed Value (cl 9.1(b));
 3. **Thirdly**, shared pro rata between the Board's Second Outstandings (CPF withdrawn beyond the First Outstandings, plus all accrued interest under the Board's mortgage; cl 9.1(c)) and the bank's balance of loan interest;
@@ -2039,7 +2238,16 @@ If the title has not issued, completion is at the developer's solicitors.
 ### pcp-m-1-52 — Notice to complete (Condition 15)
 *Keywords: notice to complete, Condition 15, time not of the essence, either party may serve, after scheduled completion date, vendor wait 5 clear business days after mode of payment, ready able and willing, 21 days, time of the essence, forfeit deposit, resell within one year, liquidated damages for loss on resale, purchaser rescind refund of deposit, extend notice, failure to complete does not end contract*
 
-**End point:** Unless the contract makes time of the essence for the completion date, failing to complete on that date does not end the contract. Either party may then serve a notice to complete at any time after the scheduled date (15.3–15.4). The vendor must first wait 5 clear business days after delivering the mode of payment (15.5). The server must be ready, able and willing, or prevented only by the other's default (15.6). The parties must then complete within 21 days of service, excluding the day of service, and time becomes of the essence (15.7).
+**End point:** **Unless the contract makes time of the essence for the completion date, failing to complete on that date does not end the contract.**
+
+**Serving a notice to complete:**
+- either party may serve one at any time after the scheduled date (15.3–15.4);
+- the vendor must first wait 5 clear business days after delivering the mode of payment (15.5);
+- the server must be ready, able and willing, or prevented only by the other's default (15.6).
+
+**Effect:** the parties must complete within 21 days of service, excluding the day of service, and time becomes of the essence (15.7).
+
+**If the other party still fails:**
 - **Purchaser fails:** he returns the title deeds and cancels register entries. The vendor may forfeit the deposit and resell. On a resale within 1 year at a loss, the purchaser pays the loss and costs as liquidated damages, credit given for the deposit; the vendor keeps any surplus (15.9–15.10).
 - **Vendor fails:** the purchaser may enforce his rights or demand the deposit back, with damages. If he takes the refund, he gives up specific performance (15.11–15.12).
 
@@ -2056,7 +2264,15 @@ The notice may be extended by agreement (15.13). SQ p79 Q8: I and II are correct
 ### pcp-m-2-1 — AMLA and its institutions
 *Keywords: Administration of Muslim Law Act 1966, AMLA, came into force 1968, MUIS, Majlis Ugama Islam Singapura, Islamic Religious Council, Syariah Court, SYC, Registry of Muslim Marriages, ROMM, not a codified law, Shafeeq bin Salim Talib, Second Charter of Justice, Mohammedan Marriage Ordinance 1880, Muslim Ordinance 1957*
 
-**End point:** AMLA was enacted in 1966 and came into force in 1968. It is not a codified set of substantive Muslim law. It regulates Muslim religious institutions and sets up MUIS (the Islamic Religious Council), the Syariah Court and the Registry of Muslim Marriages (ROMM). Background: the Second Charter of Justice 1826 received English law subject to the inhabitants' personal laws (*Shafeeq bin Salim Talib v Fatimah bte Abud bin Taib* [2010] 2 SLR 1123 at [19]–[20]). The Mohammedan Marriage Ordinance 1880 first recognised Muslim personal law, and the Muslim Ordinance 1957 set up the Syariah Court.
+**End point:** **AMLA (enacted 1966, in force 1968) is not a codified set of substantive Muslim law.** It regulates Muslim religious institutions and sets up:
+- MUIS (the Islamic Religious Council);
+- the Syariah Court;
+- the Registry of Muslim Marriages (ROMM).
+
+**Background:**
+- the Second Charter of Justice 1826 received English law subject to the inhabitants' personal laws (*Shafeeq bin Salim Talib v Fatimah bte Abud bin Taib* [2010] 2 SLR 1123 at [19]–[20]);
+- the Mohammedan Marriage Ordinance 1880 first recognised Muslim personal law;
+- the Muslim Ordinance 1957 set up the Syariah Court.
 
 *Source note: MU1 s5–8.*
 
@@ -2115,7 +2331,14 @@ The notice may be extended by agreement (15.13). SQ p79 Q8: I and II are correct
 ### pcp-m-2-5 — Personal jurisdiction: Muslims married under Muslim law
 *Keywords: personal jurisdiction, all parties Muslims, married under Muslim law, valid Muslim marriage required, Yeo Pei Chern v Seow Zheng Xin Isa, conversion certificate unsigned, MUIS Appeal Board set aside decree, Noor Azizan bte Colony v Tan Lip Chin, ROM marriage then ROMM marriage, SYC decree dissolves civil marriage too, BO v BP, converted to Islam, civil marriage then converted, converted after Women's Charter marriage, can only be divorced at Syariah Court*
 
-**End point:** Section 35(2) reads disjunctively ("all the parties are Muslims or … married under Muslim law"), but in practice a valid Muslim marriage is required (*Yeo Pei Chern v Seow Zheng Xin* (2007) 4 SSAR 146). There the wife's conversion certificate was unsigned, so there was no Muslim marriage, and the Appeal Board set aside the SYC divorce. If parties married civilly (ROM) and later, after conversion, also under Muslim law (ROMM), an SYC decree dissolves the whole marriage, civil included (*Noor Azizan bte Colony v Tan Lip Chin* [2006] 3 SLR(R) 707; *BO v BP* [2015] 7 SSAR 19). So SQ p68 Q6 option C (Muslim man, non-Muslim wife married abroad, wife consents) is wrong: consent cannot create jurisdiction. Option B (FJC or SYC at the parties' election) is wrong too: a ROMM marriage can be dissolved only at the SYC. A couple who married under the WC and later converted come to the SYC in practice only if they also went through a Muslim marriage registered at ROMM, so "a WC marriage of a later convert can only be dissolved at the SYC" is wrong (SQ p67 Q1 B).
+**End point:** **Section 35(2) reads disjunctively ("all the parties are Muslims or … married under Muslim law"), but in practice a valid Muslim marriage is required** (*Yeo Pei Chern v Seow Zheng Xin* (2007) 4 SSAR 146). There the wife's conversion certificate was unsigned, so there was no Muslim marriage, and the Appeal Board set aside the SYC divorce.
+
+**Civil marriage, then a Muslim marriage:** if parties married civilly (ROM) and later, after conversion, also under Muslim law (ROMM), an SYC decree dissolves the whole marriage, civil included (*Noor Azizan bte Colony v Tan Lip Chin* [2006] 3 SLR(R) 707; *BO v BP* [2015] 7 SSAR 19).
+
+**Exam patterns:**
+- SQ p68 Q6 option C (Muslim man, non-Muslim wife married abroad, wife consents) is wrong: consent cannot create jurisdiction.
+- SQ p68 Q6 option B (FJC or SYC at the parties' election) is wrong: a ROMM marriage can be dissolved only at the SYC.
+- SQ p67 Q1 B: a couple who married under the WC and later converted come to the SYC in practice only if they also went through a Muslim marriage registered at ROMM, so "a WC marriage of a later convert can only be dissolved at the SYC" is wrong.
 
 *Source note: MU1 s16–24 (s23: civil marriages at the SYC only after Islamic solemnisation registered at ROMM); MU2 s7; SQ p68 Q6, p67 Q1 (key p128: D, D).*
 
@@ -2143,7 +2366,11 @@ Location does not matter (*Yeo Pei Chern* at [30]). The SYC accepts a ROMM regis
 ### pcp-m-2-8 — Parties already divorced overseas
 *Keywords: foreign divorce, overseas divorce, recognised divorce, Syariah Court Johore Malaysia, TMO v TMP, ED v EE, no SYC jurisdiction over divorce, nafkah iddah and mutaah only, children and assets after overseas divorce, s 121B Women's Charter financial relief after overseas divorce, 2026 AMLA amendment proposal*
 
-**End point:** Once there is a recognised overseas divorce by a competent court, the SYC has no jurisdiction over the divorce, and can deal only with nafkah iddah and mutaah (*ED v EE* (2021) 8 SSAR 292; *TMO v TMP* [2017] 1 SLR 585). It cannot make orders on children or matrimonial assets. Those go to the civil courts under their residual jurisdiction, e.g. an application for financial relief after an overseas divorce (WC s 121B; see [2-12](#pcp-m-2-12)). A May 2026 MCCY consultation proposes giving the SYC these powers; not yet law (as at the course materials). SQ p67 Q2(III) and p68 Q8(C): a divorce application after a Johore SYC divorce cannot be heard.
+**End point:** **Once there is a recognised overseas divorce by a competent court, the SYC has no jurisdiction over the divorce, and can deal only with nafkah iddah and mutaah** (*ED v EE* (2021) 8 SSAR 292; *TMO v TMP* [2017] 1 SLR 585).
+
+**Children and matrimonial assets:** the SYC cannot make orders on them. Those go to the civil courts under their residual jurisdiction, e.g. an application for financial relief after an overseas divorce (WC s 121B; see [2-12](#pcp-m-2-12)). A May 2026 MCCY consultation proposes giving the SYC these powers; not yet law (as at the course materials).
+
+SQ p67 Q2(III) and p68 Q8(C): a divorce application after a Johore SYC divorce cannot be heard.
 
 *Source note: MU1 s26, s36; MU2 s50; SQ p67 Q2, p69 Q8 (key p128: D, A).*
 
@@ -2199,14 +2426,24 @@ No undue burden is placed on an applicant. Parties may instead consent to the FJ
 ### pcp-m-2-12 — Residual jurisdiction of the civil courts
 *Keywords: residual jurisdiction, TMO v TMP, must-read, no specific exclusion, no separate Muslim law, overseas divorce, application for financial relief after overseas divorce, s 121B Women's Charter, UJM v UJL, GIA application without SYC divorce, ss 16 17 SCJA*
 
-**End point:** Where there is no specific exclusion and no separate Muslim law, the civil courts have residual jurisdiction over Muslims (*TMO v TMP* [2017] SGCA 14). The SYC can make ancillary orders only with a divorce application before it. So if a Muslim couple were divorced overseas, either may apply for financial relief after an overseas divorce (WC s 121B; *UJM v UJL* [2021] 2 SLR 1467). Children issues go to the FJC under the GIA. Do not confuse this with concurrent jurisdiction (an SYC divorce is running).
+**End point:** **Where there is no specific exclusion and no separate Muslim law, the civil courts have residual jurisdiction over Muslims** (*TMO v TMP* [2017] SGCA 14). The SYC can make ancillary orders only with a divorce application before it.
+
+**Muslim couple divorced overseas:**
+- financial relief: either may apply after an overseas divorce (WC s 121B; *UJM v UJL* [2021] 2 SLR 1467);
+- children issues: the FJC under the GIA.
+
+Do not confuse this with concurrent jurisdiction (an SYC divorce is running).
 
 *Source note: MU1 s36; MU-CS1 s14–15.*
 
 ### pcp-m-2-13 — Finality of SYC and Appeal Board decisions (s 56A)
 *Keywords: s 56A AMLA, decision final, no appeal to civil courts, no judicial review, quashing order, prohibiting order, mandatory order, injunction, Mohamed Yusoff bin Mohd Haniff v Umi Kalsom, Qureshi Mohamed Aslam v MUIS 2026 SGCA 19*
 
-**End point:** A decision of the SYC or the Appeal Board is final. It cannot be challenged, appealed, reviewed, quashed or questioned in any court, nor be subject to a quashing, prohibiting or mandatory order or injunction (s 56A). The High Court dismissed a judicial review application in *Mohamed Yusoff bin Mohd Haniff v Umi Kalsom bte Abas* [2010] 3 SLR 481. In *Qureshi Mohamed Aslam v MUIS* [2026] SGCA 19 (17 Apr 2026), the Court of Appeal refused permission for judicial review of an Appeal Board decision that gave no reasons: the threshold was not met.
+**End point:** **A decision of the SYC or the Appeal Board is final** (s 56A). It cannot be challenged, appealed, reviewed, quashed or questioned in any court, nor be subject to a quashing, prohibiting or mandatory order or injunction.
+
+**Cases:**
+- *Mohamed Yusoff bin Mohd Haniff v Umi Kalsom bte Abas* [2010] 3 SLR 481: the High Court dismissed a judicial review application.
+- *Qureshi Mohamed Aslam v MUIS* [2026] SGCA 19 (17 Apr 2026): the Court of Appeal refused permission for judicial review of an Appeal Board decision that gave no reasons; the threshold was not met.
 
 *Source note: MU2 s62; MU-CS1 s11.*
 
@@ -2252,7 +2489,13 @@ The husband applies by talak. The wife may apply to register a talak or ask the 
 ### pcp-m-2-16 — Talak
 *Keywords: talak, talaq, pronouncement by husband, husband wants divorce, wife refuses divorce, wife objects, wife does not agree, I divorce you with one talak, s 46B AMLA, no need to prove fault, disputed pronouncement, wife denies talak, evidence of parties and witnesses, Mohamed Salleh v Habibah, AM v AN, certainty of words, BQ v BR, registration of divorce, s 46, valid only after registration by SYC, rujuk, revocation within 3 months, re-solemnise, third talak, cannot remarry unless wife marries another, 2008 amendments all divorces registered in court*
 
-**End point:** The most common divorce is talak, pronounced by the husband (e.g. "I divorce you with one talak") (s 46B). No fault need be proved. If the wife disputes it, the SYC gets the husband to confirm what he said and when, hears the evidence of the parties and witnesses (*Mohamed Salleh v Habibah* (1997) 1 SSAR 84; *AM v AN* [2012] 6 SSAR 202), and decides whether the words were certain and unequivocal (*BQ v BR* [2016] 7 SSAR 36). A talak pronounced outside court is valid only once registered by the SYC on either party's application (ss 46, 46B). Since the 2008 amendments, all divorces are registered at the SYC.
+**End point:** **The most common divorce is talak, pronounced by the husband** (e.g. "I divorce you with one talak") (s 46B). No fault need be proved.
+
+**Wife disputes the talak:** the SYC gets the husband to confirm what he said and when, hears the evidence of the parties and witnesses (*Mohamed Salleh v Habibah* (1997) 1 SSAR 84; *AM v AN* [2012] 6 SSAR 202), and decides whether the words were certain and unequivocal (*BQ v BR* [2016] 7 SSAR 36).
+
+**Registration:** a talak pronounced outside court is valid only once registered by the SYC on either party's application (ss 46, 46B). Since the 2008 amendments, all divorces are registered at the SYC.
+
+**Effect:**
 - First or second talak: revocable by reconciliation (rujuk) within 3 months; after that, the parties must re-solemnise.
 - Third talak: the parties cannot remarry unless the wife has married another man and been widowed or divorced.
 
@@ -2300,7 +2543,14 @@ she may complain to the SYC, and if proved she is divorced by one talak (s 48). 
 ### pcp-m-2-20 — Hakam (marriage conciliators)
 *Keywords: hakam, marriage conciliators, arbitrators renamed 2022, s 50 AMLA, husband refuses to pronounce talak, each party appoints hakam, reconciliation, full authority, pronounce divorce on husband's behalf, AW v AX, wife will get divorce, talak tafwidh, 2026 proposal*
 
-**End point:** If the husband refuses to pronounce talak, hakam may be appointed whatever the ground (s 50(1)). Each party appoints one from the SYC's list. The hakam try to reconcile the parties, and with full authority may pronounce a divorce and report it for registration. The SYC may direct the husband to pronounce talak, or the hakam do so for him (*AW v AX* [2013] 6 SSAR 309). In practice the wife will get her divorce: the SYC does not dismiss her application because the husband refuses, or because she failed to prove taklik or fasakh (SQ p69 Q7, key D). The 2022 amendments replaced "arbitrators" with hakam. A 2026 proposal would dispense with hakam where the husband delegates talak to the wife (talak tafwidh).
+**End point:** **If the husband refuses to pronounce talak, hakam may be appointed whatever the ground** (s 50(1)).
+- Each party appoints one from the SYC's list.
+- The hakam try to reconcile the parties, and with full authority may pronounce a divorce and report it for registration.
+- The SYC may direct the husband to pronounce talak, or the hakam do so for him (*AW v AX* [2013] 6 SSAR 309).
+
+**In practice the wife will get her divorce:** the SYC does not dismiss her application because the husband refuses, or because she failed to prove taklik or fasakh (SQ p69 Q7, key D).
+
+**Changes:** the 2022 amendments replaced "arbitrators" with hakam. A 2026 proposal would dispense with hakam where the husband delegates talak to the wife (talak tafwidh).
 
 *Source note: MU2 s32; MU-CS1 s21; SQ p69 Q7 (key p128: D).*
 
@@ -2343,7 +2593,11 @@ The common orders are dissolution (confirmation of talak), nafkah iddah, mutaah,
 ### pcp-m-2-23 — Wife's maintenance during marriage
 *Keywords: wife maintenance during marriage, s 69 Women's Charter, FJC, s 51(1) AMLA not invoked, Chaytor Alan James v Zaleha Rahman, talak pronounced but no divorce certificate, still married woman, maintenance order lapses on divorce certificate, arrears*
 
-**End point:** During the marriage, a Muslim wife claims maintenance at the FJC under WC s 69, applying civil law. The SYC's s 51(1) power is not used in practice. A husband who has pronounced talak must still pay until the SYC issues the divorce certificate. Until then she is a "married woman" under s 69 (*Chaytor Alan James v Zaleha Rahman* [2001] 1 SLR(R) 504). On the certificate, the WC maintenance order lapses, though arrears can still be claimed. Her post-divorce claim is to nafkah iddah and mutaah at the SYC.
+**End point:** **During the marriage, a Muslim wife claims maintenance at the FJC under WC s 69, applying civil law.** The SYC's s 51(1) power is not used in practice.
+
+**After talak, before the divorce certificate:** the husband must still pay. Until the SYC issues the certificate she is a "married woman" under s 69 (*Chaytor Alan James v Zaleha Rahman* [2001] 1 SLR(R) 504).
+
+**On the certificate:** the WC maintenance order lapses, though arrears can still be claimed. Her post-divorce claim is to nafkah iddah and mutaah at the SYC.
 
 *Source note: MU1 s42–43; MU-CS1 s5.*
 
@@ -2398,14 +2652,30 @@ SQ: p68 Q5 (key B: no order for grandparents); p70 Q10 (key B: interview above 7
 - any asset acquired before marriage and substantially improved during it by the other or both; and
 - any other asset acquired during the marriage by either or both,
 
-but not a gift or inheritance (other than the matrimonial home) not substantially improved. The SYC divides in such proportions as are just and equitable (s 52(7)), guided by the non-exhaustive factors in s 52(8)(a)–(m), like WC s 112(2). It applies the *ANJ v ANK* [2015] 4 SLR 1043 structured approach for dual-income marriages (*CY v CZ* [2020] 8 SSAR 38; *DZ v EA* [2021] 8 SSAR 241). It also applies the single-income approach in *TNL v TNK* [2017] 1 SLR 609 and the broad-brush approach where suitable (*DR v DS* [2021] 8 SSAR). So a homemaker's indirect contributions count. There is no automatic transfer to the High Court for large estates (SQ p68 Q3 A and B wrong).
+but not a gift or inheritance (other than the matrimonial home) not substantially improved.
+
+**Division:** **in such proportions as are just and equitable** (s 52(7)), guided by the non-exhaustive factors in s 52(8)(a)–(m), like WC s 112(2).
+
+| Marriage | Approach |
+|---|---|
+| Dual-income | *ANJ v ANK* [2015] 4 SLR 1043 structured approach (*CY v CZ* [2020] 8 SSAR 38; *DZ v EA* [2021] 8 SSAR 241) |
+| Single-income | *TNL v TNK* [2017] 1 SLR 609 |
+| Where suitable | Broad brush (*DR v DS* [2021] 8 SSAR) |
+
+So a homemaker's indirect contributions count. There is no automatic transfer to the High Court for large estates (SQ p68 Q3 A and B wrong).
 
 *Source note: MU2 s52–58; SQ p68 Q3 (key p128: C).*
 
 ### pcp-m-2-28 — Third-party claims to matrimonial assets
 *Keywords: third party, intervener, co-owner, wife's mother, stay of divorce proceedings, UDA v UDB, DA v DC, Safie bin Jantan v Zaiton bte Adom, DD v DF, EB v EC, no jurisdiction over third parties, HDB regulations, CPF regulations*
 
-**End point:** Where a third party claims an interest in a matrimonial asset, the divorce proceedings must be stayed (*UDA v UDB* [2018] SGCA 20). AMLA gives the SYC no jurisdiction or power to decide the substantive rights of anyone but the husband and wife (*DA v DC* [2020] 8 SSAR 72; *Safie bin Jantan v Zaiton bte Adom* [2023] SGHC(A) 8). An intervener may be heard but no order is made for or against him. So the SYC cannot make orders against the wife's mother as co-owner (SQ p68 Q3, key C). Option D (orders on property or CPF "regardless of the HDB and CPF regulations") is marked wrong by the key; other laws still govern how property is dealt with (compare *Haja Maideen*: an HDB transfer without HDB consent is void, [2-45](#pcp-m-2-45)).
+**End point:** **Where a third party claims an interest in a matrimonial asset, the divorce proceedings must be stayed** (*UDA v UDB* [2018] SGCA 20).
+- AMLA gives the SYC no jurisdiction or power to decide the substantive rights of anyone but the husband and wife (*DA v DC* [2020] 8 SSAR 72; *Safie bin Jantan v Zaiton bte Adom* [2023] SGHC(A) 8).
+- An intervener may be heard but no order is made for or against him.
+
+**SQ p68 Q3:**
+- the SYC cannot make orders against the wife's mother as co-owner (key C);
+- option D (orders on property or CPF "regardless of the HDB and CPF regulations") is marked wrong by the key; other laws still govern how property is dealt with (compare *Haja Maideen*: an HDB transfer without HDB consent is void, [2-45](#pcp-m-2-45)).
 
 *Source note: MU2 s47, s60; SQ p68 Q3 (key p128: C). Option D: key p128 (C correct); MU3 s42 (Haja Maideen).*
 
@@ -2417,7 +2687,11 @@ but not a gift or inheritance (other than the matrimonial home) not substantiall
 ### pcp-m-2-29 — Enforcing nafkah iddah and mutaah (s 53(1))
 *Keywords: enforcement, s 53(1) AMLA, nafkah iddah and mutaah treated as maintenance orders, Women's Charter enforcement, FJC, no leave required, no commencement certificate, Maintenance Enforcement Process, Family Justice Reform Act 2024, variation*
 
-**End point:** Orders for nafkah iddah and mutaah are treated as WC maintenance orders for enforcement (s 53(1), from the 2008 amendments). The party files enforcement proceedings separately at the FJC, with no SYC leave or certificate needed, since the SYC does not enforce financial orders. All WC enforcement tools, including the Maintenance Enforcement Process under the Family Justice Reform Act 2024, are available (SQ p70 Q9, key D; p68 Q4 C wrong). The key also marks wrong option C (parties may choose the FJC or the SYC to vary a mutaah order).
+**End point:** **Orders for nafkah iddah and mutaah are treated as WC maintenance orders for enforcement** (s 53(1), from the 2008 amendments).
+- The party files enforcement proceedings separately at the FJC, with no SYC leave or certificate needed, since the SYC does not enforce financial orders.
+- All WC enforcement tools, including the Maintenance Enforcement Process under the Family Justice Reform Act 2024, are available (SQ p70 Q9, key D; p68 Q4 C wrong).
+
+The key also marks wrong option C (parties may choose the FJC or the SYC to vary a mutaah order).
 
 *Source note: MU1 s43, s46; AMLA s 53(1) (SSO, current at 10 Nov 2026): orders under s 51 (maintenance incl. nafkah iddah), s 52(2) or (3)(b) (mutaah) and s 52(3)(c) (child maintenance) are treated as Part 9 WC maintenance orders for enforcement by the Family Court; SQ p68 Q4, p70 Q9 (key p128: B, D).*
 
@@ -2462,14 +2736,22 @@ The SYC itself cannot imprison a husband who refuses access (SQ p70 Q9 B wrong).
 ### pcp-m-2-32 — Faraid: the basics
 *Keywords: faraid, hukum faraid, Quranic shares, fixed shares, estate after funeral expenses debts and valid bequests, son receives double daughter, male responsibility to maintain, renunciation of share, redistribution, Fatwa Committee, deed of family arrangement, Syariah Court online inheritance calculator, calculation not examinable, husband wife parents inherit*
 
-**End point:** Faraid is the Islamic inheritance system of shares fixed in the Quran. It distributes the estate left after funeral expenses, debts and valid bequests. Spouses, females and parents all inherit. The general rule is that a daughter takes half a son's share, reflecting the male heir's duty to maintain female relatives. Heirs may by consensus renounce and redistribute their shares (allowed by MUIS's Fatwa Committee), usually by a deed of family arrangement. **The course does not require calculating individual shares or knowing the differences between the schools.** Shares come from the SYC Inheritance Certificate or its online calculator.
+**End point:** **Faraid is the Islamic inheritance system of shares fixed in the Quran.** It distributes the estate left after funeral expenses, debts and valid bequests.
+- Spouses, females and parents all inherit.
+- The general rule is that a daughter takes half a son's share, reflecting the male heir's duty to maintain female relatives.
+- Heirs may by consensus renounce and redistribute their shares (allowed by MUIS's Fatwa Committee), usually by a deed of family arrangement.
+
+**The course does not require calculating individual shares or knowing the differences between the schools.** Shares come from the SYC Inheritance Certificate or its online calculator.
 
 *Source note: MU3 s3, s11–18; MU-CS1 s29. No share table is given here because MU3 s3 and MU-CS1 s29 say calculations are not examinable.*
 
 ### pcp-m-2-33 — School of law (mazhab)
 *Keywords: Sunni, Shia, Shafii, Hanafi, Maliki, Hambali, s 33 AMLA, Fatwa Committee follows Shafii, s 33(2) other schools, s 113 AMLA school of law stated in probate affidavit, Inheritance Certificate based on deceased's school, Fauziyah Mohd Ahbidin v MUIS 2026 SGHC 104, documentary evidence*
 
-**End point:** Singapore Muslims are mainly Sunni. The Fatwa Committee ordinarily follows the Shafii school (s 33), though others may be followed where appropriate (s 33(2)). The Inheritance Certificate follows the deceased's school at death. A probate or administration affidavit for a Muslim must state the school (mazhab) he professed (s 113). Where the school is disputed, it is decided on documents and the best evidence available, not witnesses' assumptions (*Fauziyah Mohd Ahbidin v MUIS* [2026] SGHC 104 at [42]–[53]).
+**End point:** **Singapore Muslims are mainly Sunni; the Fatwa Committee ordinarily follows the Shafii school** (s 33), though others may be followed where appropriate (s 33(2)).
+- The Inheritance Certificate follows the deceased's school at death.
+- A probate or administration affidavit for a Muslim must state the school (mazhab) he professed (s 113).
+- Where the school is disputed, it is decided on documents and the best evidence available, not witnesses' assumptions (*Fauziyah Mohd Ahbidin v MUIS* [2026] SGHC 104 at [42]–[53]).
 
 *Source note: MU3 s14–15.*
 
@@ -2483,7 +2765,13 @@ The SYC itself cannot imprison a husband who refuses access (SQ p70 Q9 B wrong).
 ### pcp-m-2-35 — Grants for Muslim estates: Inheritance Certificate first
 *Keywords: Inheritance Certificate, s 115 AMLA, Syariah Court issues, before applying for probate or letters of administration, grants issued by FJC or High Court not Syariah Court, estate above $5 million High Court, resealing, file will hibah nuzriah deed of family arrangement, schedule of assets excludes joint tenancy and nominated CPF*
 
-**End point:** All grants for Muslim estates are issued by the FJC or the High Court (over $5m), not the SYC. Before applying, obtain an Inheritance Certificate from the SYC (s 115). It lists the faraid beneficiaries and their shares under the deceased's school. It is needed even if there is a will or deed of family arrangement, and must be filed with the papers. Also file any will, hibah, nuzriah or deed of family arrangement. Leave joint tenancy property and nominated CPF out of the Schedule of Assets.
+**End point:** **All grants for Muslim estates are issued by the FJC or the High Court (over $5m), not the SYC.**
+
+**Inheritance Certificate (s 115):** obtain it from the SYC before applying.
+- It lists the faraid beneficiaries and their shares under the deceased's school.
+- It is needed even if there is a will or deed of family arrangement, and must be filed with the papers.
+
+**Also file** any will, hibah, nuzriah or deed of family arrangement. Leave joint tenancy property and nominated CPF out of the Schedule of Assets.
 
 *Source note: MU1 s10; MU3 s28–29; Cyril-MU (nuzriah).*
 
@@ -2578,7 +2866,11 @@ Maxims: an intention that breaks Muslim law (the one-third rule) fails. An instr
 ### pcp-m-2-43 — Joint tenancy and survivorship (Shafeeq)
 *Keywords: joint tenancy, right of survivorship, Shafeeq bin Salim Talib v Fatimah bte Abud bin Talib, Land Titles Act, property not part of estate, morphed into sole ownership, nothing to distribute, s 112 AMLA, assets of estate determined by personal law, 2007 fatwa, 2019 fatwa joint tenancy religiously valid*
 
-**End point:** A house held by husband and wife as joint tenants passed to the wife by survivorship. Faraid did not apply because the property was not part of the husband's estate: it "morphed" into her sole ownership, so nothing passed (*Shafeeq bin Salim Talib v Fatimah bte Abud bin Talib* [2010] SGCA 11). The court of appeal added that what makes up a deceased Muslim's estate is decided first by his personal law, so Muslim law is not irrelevant. A 2019 fatwa now treats joint tenancy as a religiously valid contract, so civil and Muslim law are harmonised.
+**End point:** **A house held by husband and wife as joint tenants passed to the wife by survivorship; faraid did not apply** because the property was not part of the husband's estate: it "morphed" into her sole ownership, so nothing passed (*Shafeeq bin Salim Talib v Fatimah bte Abud bin Talib* [2010] SGCA 11).
+
+The Court of Appeal added that what makes up a deceased Muslim's estate is decided first by his personal law, so Muslim law is not irrelevant.
+
+A 2019 fatwa now treats joint tenancy as a religiously valid contract, so civil and Muslim law are harmonised.
 
 *Source note: MU3 s44–47.*
 
@@ -2740,7 +3032,15 @@ Hospitalisation leave is the lesser of the cap and the outpatient days plus the 
 ### pcp-m-3-11 — Retirement, re-employment and the EAP
 *Keywords: Retirement and Re-employment Act, RRA, minimum retirement age 64, from 1 July 2026, raised from 63, re-employment up to 69, eligibility, Employment Assistance Payment, EAP, no suitable vacancy, s 8 RRA, dismissal on grounds of age prohibited, EAP is not retrenchment benefit, retrenching a re-employed employee, Tripartite Guidelines for Re-employment of Older Workers, TAFEP*
 
-**End point:** The minimum retirement age is 64, raised from 63 on 1 Jul 2026. Employers must offer re-employment to eligible employees reaching 64, up to age 69. If there is no suitable vacancy, they must pay an Employment Assistance Payment (EAP). An employee may not be dismissed on the ground of age before the minimum retirement age (RRA s 8). Retrenchment is a different matter: SQ p81 Q3 (Richard, 63, department made redundant): he can be retrenched and has no statutory retrenchment benefit. The EAP is not a retrenchment payment (key D). Had Richard been 64, the answer would be the same: a department-wide redundancy is not dismissal on the ground of age, and the EAP is due only where an eligible employee reaching retirement age cannot be offered re-employment. If a re-employed employee aged 64 or above is retrenched, the employer may follow the EAP recommendations in the Tripartite Guidelines for Re-employment of Older Workers instead of paying a retrenchment benefit, unless the collective agreement or contract provides retrenchment benefits (TAFEP). This is tripartite guidance, not a statutory entitlement.
+**End point:** **The minimum retirement age is 64 (raised from 63 on 1 Jul 2026); employers must offer re-employment to eligible employees reaching 64, up to age 69.**
+- **No suitable vacancy:** the employer must pay an Employment Assistance Payment (EAP).
+- **Age:** an employee may not be dismissed on the ground of age before the minimum retirement age (RRA s 8).
+
+**Retrenchment is a different matter.** SQ p81 Q3 (Richard, 63, department made redundant): he can be retrenched and has no statutory retrenchment benefit. The EAP is not a retrenchment payment (key D).
+
+Had Richard been 64, the answer would be the same: a department-wide redundancy is not dismissal on the ground of age, and the EAP is due only where an eligible employee reaching retirement age cannot be offered re-employment.
+
+**Retrenching a re-employed employee (64 or above):** the employer may follow the EAP recommendations in the Tripartite Guidelines for Re-employment of Older Workers instead of paying a retrenchment benefit, unless the collective agreement or contract provides retrenchment benefits (TAFEP). This is tripartite guidance, not a statutory entitlement.
 
 *Source note: EM1 s15, EM-CS1 s10 (64 / 69 from 1 Jul 2026); EM2 s25 (s 8 RRA); SQ p81 Q3 (key p129: D); TAFEP, "Responsible Retrenchment Practices" FAQ on EAP for re-employed employees (tal.sg, read 18 Nov 2026; its "until the age of 68" predates the 1 Jul 2026 rise to 69). Conflict: Cyril-EM §1.3.5 gives re-employment at 63 up to 68 (2025 law); the Course Materials (64 / 69 from 1 Jul 2026) are followed.*
 
@@ -2773,7 +3073,12 @@ Hospitalisation leave is the lesser of the cap and the outpatient days plus the 
 ### pcp-m-3-14 — Express terms and restrictive covenants
 *Keywords: express terms, letter of appointment, incorporation, company rules and regulations, handbook, implied incorporation, restrictive covenant, non-compete, non-solicitation, restraint of trade, prima facie void, legitimate business interest, reasonably necessary, public interest, trade secrets, trade connections, stability of workforce*
 
-**End point:** Express terms are interpreted by ordinary contract rules. They are usually in the letter of appointment, which may incorporate company rules or a handbook, expressly or impliedly. Restrictive covenants (non-compete, non-solicitation of clients, suppliers or staff after leaving) are restraints of trade and prima facie void. They are upheld only if they protect a legitimate business interest (e.g. trade secrets, trade connections, workforce stability) and go no further than reasonably necessary to protect it, and are in the public interest.
+**End point:** **Express terms are interpreted by ordinary contract rules.** They are usually in the letter of appointment, which may incorporate company rules or a handbook, expressly or impliedly.
+
+**Restrictive covenants** (non-compete, non-solicitation of clients, suppliers or staff after leaving) are restraints of trade and prima facie void. They are upheld only if they:
+- protect a legitimate business interest (e.g. trade secrets, trade connections, workforce stability);
+- go no further than reasonably necessary to protect it; and
+- are in the public interest.
 
 *Source note: EM1 s20; Cyril-EM §1.4 (examples of legitimate interests).*
 
@@ -2877,7 +3182,13 @@ Unionised employees are governed by both their contract and the agreement. A uni
 - race, religion and language;
 - disability and mental health.
 
-Discrimination is making an employment decision that adversely affects an individual on the ground of a protected characteristic, or of two or more reasons one of which is a protected characteristic (s 17(1)), subject to the exceptions in ss 20–24. It covers decisions at every stage: hiring, promotion and training, dismissal and retrenchment. It also covers discriminatory directions, instructions or policies (even if no decision follows) and job advertisements naming a protected characteristic. It does not cover indirect discrimination (e.g. a numeracy test that disadvantages older applicants), provision of benefits, or flexible work arrangements.
+**Discrimination** is making an employment decision that adversely affects an individual on the ground of a protected characteristic, or of two or more reasons one of which is a protected characteristic (s 17(1)), subject to the exceptions in ss 20–24.
+
+| Covered | Not covered |
+|---|---|
+| Decisions at every stage: hiring, promotion and training, dismissal and retrenchment | Indirect discrimination (e.g. a numeracy test that disadvantages older applicants) |
+| Discriminatory directions, instructions or policies (even if no decision follows) | Provision of benefits |
+| Job advertisements naming a protected characteristic | Flexible work arrangements |
 
 *Source note: EM2 s8–10; EM-LP p3 ("passed and pending Gazette notification"); WFA 2025 (Act 8 of 2025, Government Gazette 13 Feb 2025). Commencement: the course says "expected end-2027"; an SSO search of current (in-force) Acts on 10 Nov 2026 does not return the WFA, so it has not commenced.*
 
@@ -2983,7 +3294,10 @@ Redundancy is not a ground for termination without notice (SQ p84 Q10, key C). S
 ### pcp-m-3-32 — Retrenchment and redundancy
 *Keywords: retrenchment, redundancy, s 45 EA, less than 2 years' service no retrenchment benefit, disentitlement provision, no statutory retrenchment benefit, contractual or collective agreement benefit, Tripartite Advisory on Managing Excess Manpower and Responsible Retrenchment, prevailing norms, mandatory retrenchment notification, MOM, 10 or more employees, 5 working days*
 
-**End point:** Retrenchment is a form of termination, governed by the contract. An employee with less than 2 years' continuous service is not entitled to any retrenchment benefit (s 45). That is a disentitlement only: no one has a statutory right to retrenchment benefits unless the contract or a collective agreement gives one. Consider the Tripartite Advisory on Managing Excess Manpower and Responsible Retrenchment and its norms. An employer with at least 10 employees must notify MOM within 5 working days of telling the employee.
+**End point:** **Retrenchment is a form of termination, governed by the contract. No one has a statutory right to retrenchment benefits unless the contract or a collective agreement gives one.**
+- **Under 2 years' continuous service:** not entitled to any retrenchment benefit (s 45). That is a disentitlement only.
+- **Norms:** consider the Tripartite Advisory on Managing Excess Manpower and Responsible Retrenchment.
+- **Notification:** an employer with at least 10 employees must notify MOM within 5 working days of telling the employee.
 
 *Source note: EM1 s14; EM2 s24; SQ p81 Q3 (key p129: D).*
 
@@ -3022,7 +3336,11 @@ If the Tribunal agrees, it may order reinstatement with the wages lost, or compe
 ### pcp-m-3-35 — Constructive dismissal
 *Keywords: constructive dismissal, forced out, employer repudiatory breach, employee treats himself as discharged, dismissal includes constructive dismissal s 2 EA, Cheah Peng Hock v Luzhou Bio-Chem, Wee Kim San Lawrence Bernard v Robinson, no work assigned, resign, SQ Daniel*
 
-**End point:** Constructive dismissal is where the employer's repudiatory breach entitles the employee to treat himself as discharged. Although he resigns, he is treated as dismissed (*Wee Kim San Lawrence Bernard v Robinson & Co* [2014] 4 SLR 357). "Dismissal" in the EA includes constructive dismissal (s 2), and it can be wrongful dismissal (*Cheah Peng Hock v Luzhou Bio-Chem* [2013] 2 SLR 577). So resigning is no bar to a claim. In SQ p83 Q7, Daniel's ECT claim fails only because it is out of time: filed more than 1 month after the dismissal (his resignation), ECA s 3(2)(d) (key C).
+**End point:** **Constructive dismissal is where the employer's repudiatory breach entitles the employee to treat himself as discharged. Although he resigns, he is treated as dismissed** (*Wee Kim San Lawrence Bernard v Robinson & Co* [2014] 4 SLR 357).
+
+"Dismissal" in the EA includes constructive dismissal (s 2), and it can be wrongful dismissal (*Cheah Peng Hock v Luzhou Bio-Chem* [2013] 2 SLR 577). So resigning is no bar to a claim.
+
+SQ p83 Q7: Daniel's ECT claim fails only because it is out of time: filed more than 1 month after the dismissal (his resignation), ECA s 3(2)(d) (key C).
 
 *Source note: EM2 s28; SQ p83 Q7 (key p129: C).*
 
@@ -3047,7 +3365,9 @@ Discrimination claims are separate (WFA: [3-24](#pcp-m-3-24)). The mediation req
 ### pcp-m-3-37 — Claims in court; measure of damages
 *Keywords: wrongful dismissal in court, above ECA limits, limitation 6 years, higher costs, measure of damages, minimum obligation rule, least onerous obligation, notice period, Alexander Proudfoot Productivity Services v Sim Hua Ngee Alvin, Wee Kim San*
 
-**End point:** An employee may instead sue in court, e.g. to claim more than the ECA limits, within the usual 6-year limitation period. The TADM/ECT route is cheaper. Damages are limited by the "minimum obligation" (least onerous obligation) rule: the employer is assumed to have performed in the way least burdensome to it, typically by giving the contractual notice. So damages are usually the notice pay (*Alexander Proudfoot Productivity Services v Sim Hua Ngee Alvin* [1992] 3 SLR(R) 933; *Wee Kim San Lawrence Bernard v Robinson & Co* [2014] 4 SLR 357).
+**End point:** **An employee may instead sue in court**, e.g. to claim more than the ECA limits, within the usual 6-year limitation period. The TADM/ECT route is cheaper.
+
+**Damages: the "minimum obligation" (least onerous obligation) rule.** The employer is assumed to have performed in the way least burdensome to it, typically by giving the contractual notice. **So damages are usually the notice pay** (*Alexander Proudfoot Productivity Services v Sim Hua Ngee Alvin* [1992] 3 SLR(R) 933; *Wee Kim San Lawrence Bernard v Robinson & Co* [2014] 4 SLR 357).
 
 *Source note: EM2 s30.*
 
@@ -3160,7 +3480,14 @@ SQ p85 Q1: bringing the vehicle to a reporting centre or authorised workshop wit
 ### pcp-m-4-8 — Content of the accident report; police reports
 *Keywords: accident report details, date, time, location, road and weather conditions, visibility, speed, hazard lights, signal indicators, number of impacts, traffic light colour, lanes, injuries, offers made, intoxication, photographs, first account probative value, police report, no injuries, medical leave less than 3 days*
 
-**End point:** Advise the client to be as detailed as possible: date, time, place, road, weather and visibility, speeds, lights and indicators, number of impacts, traffic lights, relative positions, lanes, visible injuries, any offer by the other side, signs of intoxication, and photographs. It is the first account, so it carries high probative weight. A police report is generally not needed if no one is injured, nor if the injured person has under 3 days' medical leave. One may always be made for the record.
+**End point:** **Advise the client to be as detailed as possible.** It is the first account, so it carries high probative weight. Cover:
+- date, time, place, road, weather and visibility;
+- speeds, lights and indicators, number of impacts, traffic lights;
+- relative positions and lanes;
+- visible injuries, any offer by the other side, signs of intoxication;
+- photographs.
+
+**Police report:** generally not needed if no one is injured, nor if the injured person has under 3 days' medical leave. One may always be made for the record.
 
 *Source note: PI2 s10–11.*
 
@@ -3263,7 +3590,13 @@ The parties then negotiate the repair cost. If there is no agreement, the claima
 - (e) investigation case references and officers (police or MOM);
 - (f) results of any prosecution and, if the claimant has died, the State Coroner's verdict.
 
-For Magistrate's Court-value claims, he proposes experts (para 3.3). A non-resident claimant states his departure date (para 3.5). He encloses the documents listed in [4-4](#pcp-m-4-4): accident statements, police reports and sketch, photographs and video, medical reports and bills, income evidence, and for NIMA the repair bill, LTA search, excess, COE and PARF, and rental documents. The letter must give "the full particulars of his claim" (para 3.2), so the claimant's name, the facts, an estimate of damages and the witnesses are all required; a formal apology from the defendant is not (SQ p87 Q7, key D).
+**Other contents:**
+- for Magistrate's Court-value claims, he proposes experts (para 3.3);
+- a non-resident claimant states his departure date (para 3.5).
+
+**Enclosures:** the documents listed in [4-4](#pcp-m-4-4): accident statements, police reports and sketch, photographs and video, medical reports and bills, income evidence, and for NIMA the repair bill, LTA search, excess, COE and PARF, and rental documents.
+
+**SQ p87 Q7:** the letter must give "the full particulars of his claim" (para 3.2), so the claimant's name, the facts, an estimate of damages and the witnesses are all required; a formal apology from the defendant is not (key D).
 
 *Source note: PI-PD App B paras 3.1–3.6; PI3 s8–10; SQ p87 Q7 (key p129: D).*
 
@@ -3280,7 +3613,11 @@ For Magistrate's Court-value claims, he proposes experts (para 3.3). A non-resid
 ### pcp-m-4-17 — When the claimant may commence proceedings
 *Keywords: commence proceedings, 8 weeks from letter of claim, no reasonable prospect of settlement, 10 clear days' notice, notice of intention to proceed, e-mail fax certificate of posting, names of parties sued, final offer notice, limitation near expiry para 15.2, SQ Rachel, insurer's consent, mediation, police report, before commencing court proceedings*
 
-**End point:** If, after reasonable efforts and at least 8 weeks from receipt of the letter of claim, there is no reasonable prospect of settlement, the claimant may sue after giving **10 clear days' notice** of his intention to the potential defendant and insurer, naming everyone he will sue (para 11.2). No notice is needed if he had already said an offer was final and he would sue if it was not accepted in time. Near a limitation deadline, give as much notice as practicable and consider extending time for service or a stay (para 15.2). SQ p86 Q5 (key C, 10 days); p89 Q10 (key C: let the notice period expire). The defendant insurer's consent, State Courts mediation and a police report on fault are not pre-conditions to suing (p89 Q10 A, B, D wrong).
+**End point:** **If, after reasonable efforts and at least 8 weeks from receipt of the letter of claim, there is no reasonable prospect of settlement, the claimant may sue after giving 10 clear days' notice** of his intention to the potential defendant and insurer, naming everyone he will sue (para 11.2).
+- **No notice needed** if he had already said an offer was final and he would sue if it was not accepted in time.
+- **Near a limitation deadline:** give as much notice as practicable and consider extending time for service or a stay (para 15.2).
+
+**SQ:** p86 Q5 (key C, 10 days); p89 Q10 (key C: let the notice period expire). The defendant insurer's consent, State Courts mediation and a police report on fault are not pre-conditions to suing (p89 Q10 A, B, D wrong).
 
 *Source note: PI-PD App B paras 11.2, 15.2; PI3 s11; SQ p86 Q5, p89 Q10 (key p129: C, C).*
 
@@ -3301,7 +3638,14 @@ For Magistrate's Court-value claims, he proposes experts (para 3.3). A non-resid
 ### pcp-m-4-34 — State Courts PD 2014: Appendix C (NIMA) and Appendix E (PI)
 *Keywords: State Courts Practice Directions 2014, PD 2014, Appendix C, Pre-action Protocol for Non-Injury Motor Accident Cases, Appendix E, Pre-Action Protocol for Personal Injury Claims, Appendix B 2014 CDR guidelines, Appendix F benchmark rates, accidents on or after 1 April 2016, 1 December 2016 High Court transferred, at least 10 motor surveyors, notice of accident 3 working days, pre-repair survey, single joint expert, mixed claims, Motor Accident Guide, PD 2021 Appendix B merged protocol, 1 April 2022*
 
-**End point:** Before the 2021 Practice Directions, the pre-action rules sat in two appendices of the State Courts Practice Directions 2014: **Appendix C**, the Pre-action Protocol for Non-Injury Motor Accident Cases, and **Appendix E**, the Pre-Action Protocol for Personal Injury Claims. The 2021 PD merged them into one protocol, **Appendix B**, for actions contemplated from 1 Apr 2022 (→ [4-13](#pcp-m-4-13)). The steps are the same in substance, so an older-accident question is answered the same way, with the 2014 numbers.
+**End point:** **Before the 2021 Practice Directions, the pre-action rules sat in two appendices of the State Courts Practice Directions 2014:**
+
+| 2014 PD | Protocol |
+|---|---|
+| **Appendix C** | Pre-action Protocol for Non-Injury Motor Accident Cases |
+| **Appendix E** | Pre-Action Protocol for Personal Injury Claims |
+
+The 2021 PD merged them into one protocol, **Appendix B**, for actions contemplated from 1 Apr 2022 (→ [4-13](#pcp-m-4-13)). The steps are the same in substance, so an older-accident question is answered the same way, with the 2014 numbers.
 
 | | PD 2014 | PD 2021 |
 |---|---|---|
@@ -3417,7 +3761,13 @@ There are no sanctions for good reasons (para 19.2), and the court may stay the 
 ### pcp-m-4-25 — Deciding where to sue; the 2016 Transfer Order
 *Keywords: where to commence, Supreme Court of Judicature (Transfer of Specified Proceedings to District Court) Order 2016, automatic transfer, High Court to District Court, claims $250,000 to $500,000, same rules as District Court cases, appeal structure, unique to PIPD*
 
-**End point:** Under the Supreme Court of Judicature (Transfer of Specified Proceedings to District Court) Order 2016, specified PI actions started in the High Court are transferred automatically to the District Court. They then follow the same statutes, Rules of Court, Practice Directions, hearings and appeal structure as District Court cases. This is unique to PIPD work. It covers (a) any action arising out of a road accident involving a collision or apprehended collision with a motor vehicle (with or without a personal injury claim), and (b) any personal injury action arising out of an industrial accident, where the amount claimed does not exceed $500,000 (para 2A); the District Court has jurisdiction although that exceeds its ordinary $250,000 limit (para 3). So such claims between $250,000 and $500,000 are filed in the High Court and transferred down.
+**End point:** **Under the Supreme Court of Judicature (Transfer of Specified Proceedings to District Court) Order 2016, specified PI actions started in the High Court are transferred automatically to the District Court.** They then follow the same statutes, Rules of Court, Practice Directions, hearings and appeal structure as District Court cases. This is unique to PIPD work.
+
+**What it covers (para 2A),** where the amount claimed does not exceed $500,000:
+- (a) any action arising out of a road accident involving a collision or apprehended collision with a motor vehicle (with or without a personal injury claim);
+- (b) any personal injury action arising out of an industrial accident.
+
+The District Court has jurisdiction although that exceeds its ordinary $250,000 limit (para 3). **So such claims between $250,000 and $500,000 are filed in the High Court and transferred down.**
 
 *Source note: PI4 s4; PI-LP p4; Cyril-PI ("$250,000 and $500,000"). Court limits: Magistrate's Court $60,000, District Court $250,000 (SCA s 2 (SSO, current at 10 Nov 2026)). Transfer Order paras 2A, 3 (SSO, current at 10 Nov 2026) (as amended by S 1079/2020 wef 2 Jan 2021).*
 
@@ -3498,7 +3848,13 @@ State Courts wording: "By consent an interlocutory judgment is entered for the c
 - assessed costs, if there is no agreement; or
 - costs the Public Trustee determines, if the lawyer does not begin assessment within 3 months.
 
-The settlement or judgment sum is paid directly to the claimant; only the solicitor-and-client costs go to the lawyer. This prevents absconding and overcharging. The usual consequential order wording is in Form 7, App A1 of the State Courts PD 2021. Under Public Trustee Circular 1 of 2014, the insurer pays two cheques, one to the claimant and one (costs) to the lawyer. The Public Trustee process applies only where the judgment or settlement sum (excluding costs and interest) exceeds the "relevant amount", $5,000 (s 18(5); s 2). Breach of s 18 is an offence, and any other agreement to pay for such work is void (s 18(7)–(8)).
+**The money goes to the claimant:** the settlement or judgment sum is paid directly to the claimant; only the solicitor-and-client costs go to the lawyer. This prevents absconding and overcharging.
+- The usual consequential order wording is in Form 7, App A1 of the State Courts PD 2021.
+- Under Public Trustee Circular 1 of 2014, the insurer pays two cheques, one to the claimant and one (costs) to the lawyer.
+
+**Threshold:** the Public Trustee process applies only where the judgment or settlement sum (excluding costs and interest) exceeds the "relevant amount", $5,000 (s 18(5); s 2).
+
+**Breach:** breach of s 18 is an offence, and any other agreement to pay for such work is void (s 18(7)–(8)).
 
 *Source note: PI4 s15–17; MVA ss 2 ("relevant amount"), 18(3), (5), (7), (8) (SSO, current at 10 Nov 2026).*
 

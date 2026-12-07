@@ -31,7 +31,13 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-1 — Definition of trade mark and sign
 *Keywords: trade mark definition, sign, s 2(1) TMA, capable of being represented graphically, capable of distinguishing, word mark, device mark, composite mark, letter, numeral, label, shape, colour, aspect of packaging, sound mark*
 
-**End point:** A trade mark is any sign capable of being represented graphically and capable of distinguishing goods or services dealt with or provided in the course of trade by one person from those of others (s 2(1) TMA). "Sign" includes any letter, word, name, signature, numeral, device, brand, heading, label, ticket, shape, colour, aspect of packaging or any combination. Graphical representation lets the public know the exact scope of protection. Types: word, device and composite marks (sound marks are non-examinable). SQ p23 Q1 statement I ("a trade mark can be a word, numeral or label") is correct (key B).
+**End point:** A trade mark is **any sign capable of being represented graphically and capable of distinguishing** goods or services dealt with or provided in the course of trade by one person from those of others (s 2(1) TMA).
+
+**"Sign"** includes any letter, word, name, signature, numeral, device, brand, heading, label, ticket, shape, colour, aspect of packaging or any combination. Graphical representation lets the public know the exact scope of protection.
+
+**Types:** word, device and composite marks (sound marks are non-examinable).
+
+SQ p23 Q1 statement I ("a trade mark can be a word, numeral or label") is correct (key B).
 
 > **s 2(1) TMA**
 > - "trade mark": any sign capable of being represented graphically and capable of distinguishing goods or services dealt with or provided in the course of trade by a person from goods or services so dealt with or provided by any other person.
@@ -49,21 +55,43 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-3 — Benefits of registration
 *Keywords: benefits of registration, not compulsory to register, passing off, statutory property right, s 4(1) TMA, s 101(a) register prima facie evidence, statutory monopoly, infringement action, opposition, invalidation*
 
-**End point:** Registration is not compulsory; an unregistered mark may still be protected by passing off (non-examinable). Registration gives a statutory property right with the rights and remedies of the Act (s 4(1) TMA), and the register is prima facie evidence of anything in it, e.g. ownership (s 101(a)). The owner can (a) stop others using the mark in Singapore without consent (infringement), (b) stop a later identical/similar mark for same/similar goods from being registered (opposition), and (c) stop it remaining registered (invalidation).
+**End point:** **Registration is not compulsory**; an unregistered mark may still be protected by passing off (non-examinable).
+
+**What registration gives:** a statutory property right with the rights and remedies of the Act (s 4(1) TMA), and the register is prima facie evidence of anything in it, e.g. ownership (s 101(a)). The owner can:
+
+- (a) stop others using the mark in Singapore without consent (infringement);
+- (b) stop a later identical/similar mark for same/similar goods from being registered (opposition);
+- (c) stop it remaining registered (invalidation).
 
 *Source note: IP1 s8–10; TMA ss 4(1), 101(a); Cyril-IP §1.2.1.*
 
 ### ccp-2-0-4 — Practical considerations; registration and opposition process
 *Keywords: practical considerations, budget, mark variations, Nice classification, classes of goods and services, countries, jurisdictions, searches, earlier marks, use by licensees, records, revocation for non-use, formalities examination, substantive examination, Trade Marks Journal, publication, opposition period*
 
-**End point:** Before filing, consider: (1) budget (variations of the mark, classes, countries); (2) the mark (earlier identical/similar marks; registers in target countries); (3) goods and services (Nice classes, current goods, future expansion); (4) use of the mark by self or licensees, keeping records, and the risk of revocation for non-use; (5) countries (current and future markets). Process: application → formalities examination → substantive examination on absolute and relative grounds (objections may be overcome) → acceptance and publication in the Trade Marks Journal → if no opposition, or opposition fails, registration. During the opposition period anyone may oppose; the grounds overlap with the absolute and relative grounds. If established, the application is refused.
+**End point:** Before filing, consider five things:
+
+- **Budget:** variations of the mark, classes, countries.
+- **The mark:** earlier identical/similar marks; registers in target countries.
+- **Goods and services:** Nice classes, current goods, future expansion.
+- **Use:** use of the mark by self or licensees, keeping records, and the risk of revocation for non-use.
+- **Countries:** current and future markets.
+
+**Process:** application → formalities examination → substantive examination on absolute and relative grounds (objections may be overcome) → acceptance and publication in the Trade Marks Journal → if no opposition, or opposition fails, registration.
+
+**Opposition:** during the opposition period anyone may oppose; the grounds overlap with the absolute and relative grounds. If established, the application is refused.
 
 *Source note: IP1 s11–14; Cyril-IP §1.2.2–1.2.3.*
 
 ### ccp-2-0-5 — Absolute grounds: s 7(1)(b), (c) and s 7(2); spectrum of marks
 *Keywords: absolute grounds for refusal, s 7(1)(b) devoid of distinctive character, s 7(1)(c) descriptive, kind, quality, quantity, intended purpose, value, geographical origin, s 7(2) acquired distinctiveness, inherent distinctiveness, invented word, Han's (F & B) v Gusttimo, Love & Co v The Carat Club, LOVE, jewellery, Marvelous AQL, fanciful, arbitrary, suggestive, descriptive, generic, Kodak, Apple, Jaguar, newly derived sign, colour for aesthetic reasons, MARVELOUS!, computer games, arcade games, examination opposition invalidity, 2023 Q1, 2023 Q3*
 
-**End point:** A mark devoid of any distinctive character (s 7(1)(b)) or consisting exclusively of signs that may serve in trade to designate the kind, quality, quantity, intended purpose, value, geographical origin, time of production or other characteristics of the goods or services (s 7(1)(c)) is not registered. Each ground operates independently though they may overlap, and failing any one is enough; s 7(1)(b) is a catch-all that includes descriptive marks, but the converse is not necessarily true (*Love & Co* at [44]–[45]). "LOVE" for jewellery was both devoid of distinctive character (unimaginative design, widespread use in the trade) and descriptive of the intended purpose (s 7(1)(c)). A mark is not refused under s 7(1)(b) or (c) if before the application date it has in fact acquired distinctive character through use (s 7(2)). SQ p23 Q1: II correct; III and IV wrong (key B).
+**End point:** A mark is not registered if it is **devoid of any distinctive character** (s 7(1)(b)) or **consists exclusively of descriptive signs** (s 7(1)(c)): signs that may serve in trade to designate the kind, quality, quantity, intended purpose, value, geographical origin, time of production or other characteristics of the goods or services.
+
+**How the two grounds relate:** each ground operates independently though they may overlap, and failing any one is enough. s 7(1)(b) is a catch-all that includes descriptive marks, but the converse is not necessarily true (*Love & Co* at [44]–[45]). "LOVE" for jewellery was both devoid of distinctive character (unimaginative design, widespread use in the trade) and descriptive of the intended purpose (s 7(1)(c)).
+
+**Acquired distinctiveness:** a mark is not refused under s 7(1)(b) or (c) if before the application date it has in fact acquired distinctive character through use (s 7(2)).
+
+SQ p23 Q1: II correct; III and IV wrong (key B).
 
 > **Spectrum of marks**
 > - Fanciful (no meaning in common language): Kodak for anything — registrable.
@@ -84,9 +112,26 @@ read `<subject>.<Topic>`.
 > - High: invented words; words with little bearing on the product — understood as trade marks even before use.
 > - Low: partly descriptive, laudatory or mood words — may acquire distinctiveness through advertising and use.
 
-**Exam pattern — 2023 CCP 2 Q1 (pairs of statements):** both halves of D are true: a newly derived sign describing the characteristics of the goods cannot be registered (s 7(1)(c); a new sign has no use from which to acquire distinctiveness under s 7(2)), and copyright protects computer programs ([0-36](#ccp-2-0-36)). The wrong halves of the other pairs: confidential information **can** be protected by technical means (technical protection measures, data rooms, [0-48](#ccp-2-0-48)); patents protect processes as well as products ([0-19](#ccp-2-0-19)); a colour applied for aesthetic reasons that does not in fact designate trade origin is not capable of distinguishing, so it is not a trade mark (s 2(1), [0-1](#ccp-2-0-1)); and patents do not protect confidential information: a patent is granted in exchange for public disclosure ([0-19](#ccp-2-0-19)).
+**Exam pattern — 2023 CCP 2 Q1 (pairs of statements):** both halves of D are true:
 
-**Exam pattern — 2023 CCP 2 Q3:** I true (an invented word has high inherent distinctiveness, *Han's* at [61]–[64]). II true (a mark devoid of distinctive character can acquire it through use, s 7(2); after registration, s 23(2)). IV true: a s 7(1)(c) objection can be met in examination, in opposition (the absolute grounds are relevant in both examination and opposition, and the opposition grounds overlap with them) and in an application for a declaration of invalidity (s 23(1), [0-14](#ccp-2-0-14)). III ("MARVELOUS!" descriptive of computer and arcade games): the course and seniors' notes cite *Marvelous* only for its principles at [29] and do not give its finding on the facts, so III cannot be confirmed from the sources. **Choose D anyway:** I, II and IV are each true on the sources, and D is the only option that contains all three.
+- a newly derived sign describing the characteristics of the goods cannot be registered (s 7(1)(c); a new sign has no use from which to acquire distinctiveness under s 7(2));
+- copyright protects computer programs ([0-36](#ccp-2-0-36)).
+
+The wrong halves of the other pairs:
+
+- confidential information **can** be protected by technical means (technical protection measures, data rooms, [0-48](#ccp-2-0-48));
+- patents protect processes as well as products ([0-19](#ccp-2-0-19));
+- a colour applied for aesthetic reasons that does not in fact designate trade origin is not capable of distinguishing, so it is not a trade mark (s 2(1), [0-1](#ccp-2-0-1));
+- patents do not protect confidential information: a patent is granted in exchange for public disclosure ([0-19](#ccp-2-0-19)).
+
+**Exam pattern — 2023 CCP 2 Q3:**
+
+- **I true:** an invented word has high inherent distinctiveness (*Han's* at [61]–[64]).
+- **II true:** a mark devoid of distinctive character can acquire it through use (s 7(2); after registration, s 23(2)).
+- **IV true:** a s 7(1)(c) objection can be met in examination, in opposition (the absolute grounds are relevant in both examination and opposition, and the opposition grounds overlap with them) and in an application for a declaration of invalidity (s 23(1), [0-14](#ccp-2-0-14)).
+- **III** ("MARVELOUS!" descriptive of computer and arcade games): the course and seniors' notes cite *Marvelous* only for its principles at [29] and do not give its finding on the facts, so III cannot be confirmed from the sources.
+
+**Choose D anyway:** I, II and IV are each true on the sources, and D is the only option that contains all three.
 
 *Source note: IP1 s16–23; TMA s 7(1)(b)–(c), (2); Cyril-IP §1.2.4; SQ p23 Q1 (key B, p115); also IP1 s23; exam patterns: IP1 s14 (absolute and relative grounds relevant in both examination and opposition), IP7 s4–8 (technical protection measures); 2023 CCP 2 Q1, Q3.*
 
@@ -107,7 +152,24 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-55 — Certification and collective marks; filing; other unregistrable marks (TM Infopack) (non-core)
 *Keywords: certification mark, collective mark, association, members, regulations governing use, 9 months, Rule 13 government agency logos, who may file, intention to use, address for service in Singapore, no nationality requirement, no time limit to file, marks already in use, common to the trade, customary, escalator, contrary to public policy or morality, deceptive mark, geographical origin, s 7(1)(d), s 7(4)*
 
-**End point:** A **certification mark** shows that goods or services are certified by its owner (origin, material, quality, method, performance); authorised users, not the owner, use it, and the owner should not itself trade in the certified goods. A **collective mark** distinguishes the goods or services of members of an association from non-members. Applications for either must be followed by regulations governing use within 9 months of filing. Government agency logos are protected under Rule 13 (TM Infopack p6, p15). **Who may file:** any individual, firm or company claiming to own the mark that uses or intends to use it in business; no nationality or residence requirement, but an address for service in Singapore is needed. **No time limit:** a mark already in use may be registered at any time, but an infringement action needs registration, and rights run from the filing date (p8). **Also unregistrable** (p9): marks common to the trade (customary terms, e.g. "escalator"); marks contrary to public policy or morality; deceptive marks (misleading as to nature, quality or geographical origin).
+**End point:**
+
+| Mark | What it shows | Who uses it |
+|---|---|---|
+| **Certification mark** | Goods or services are certified by its owner (origin, material, quality, method, performance) | Authorised users, not the owner; the owner should not itself trade in the certified goods |
+| **Collective mark** | Goods or services of members of an association, distinguished from non-members | Members of the association |
+
+Applications for either must be followed by regulations governing use within 9 months of filing. Government agency logos are protected under Rule 13 (TM Infopack p6, p15).
+
+**Who may file:** any individual, firm or company claiming to own the mark that uses or intends to use it in business; no nationality or residence requirement, but an address for service in Singapore is needed.
+
+**No time limit:** a mark already in use may be registered at any time, but an infringement action needs registration, and rights run from the filing date (p8).
+
+**Also unregistrable** (p9):
+
+- marks common to the trade (customary terms, e.g. "escalator");
+- marks contrary to public policy or morality;
+- deceptive marks (misleading as to nature, quality or geographical origin).
 
 *Source note: TM Infopack pp 6, 8–9, 15 (optional guide, LP p6). The TMA reading list covers only s 7(1)(b)–(c); the statutory heads for these grounds (s 7(1)(d), s 7(4)) are not on the reading list.*
 
@@ -122,7 +184,16 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-6 — Relative grounds: earlier trade mark and s 8(2)
 *Keywords: relative grounds for refusal, earlier trade mark, s 2(1) TMA, s 8(2)(a), s 8(2)(b), identical mark similar goods, similar mark identical or similar goods, likelihood of confusion, Staywell three-step test, threshold requirements, step-by-step, opposition, most common objection*
 
-**End point:** A mark is not registered if (a) it is identical with an earlier trade mark and is for similar goods/services, or (b) it is similar to an earlier trade mark and is for identical or similar goods/services, and because of that there exists a likelihood of confusion on the part of the public (s 8(2) TMA). An "earlier trade mark" is a registered mark (or international mark) applied for earlier, taking account of priorities, or a mark well known at the later application's date, and includes a pending earlier application (s 2(1)). *Staywell* applies a three-step test: (1) marks-similarity, (2) goods/services similarity, (3) likelihood of confusion. Steps 1 and 2 are threshold requirements; if either fails there is no need to go to step 3 (*Staywell* at [55]). So the steps are not taken in any order, and high marks-similarity cannot make up for no goods-similarity (SQ p25 Q6: A and B wrong). Well-known marks (s 8(4)) and passing off (s 8(7)(a)) are non-examinable.
+**End point:** A mark is not registered if, **because of** one of the following, **there exists a likelihood of confusion** on the part of the public (s 8(2) TMA):
+
+- (a) it is identical with an earlier trade mark and is for similar goods/services; or
+- (b) it is similar to an earlier trade mark and is for identical or similar goods/services.
+
+**"Earlier trade mark":** a registered mark (or international mark) applied for earlier, taking account of priorities, or a mark well known at the later application's date, and includes a pending earlier application (s 2(1)).
+
+***Staywell* three-step test:** (1) marks-similarity, (2) goods/services similarity, (3) likelihood of confusion. Steps 1 and 2 are threshold requirements; if either fails there is no need to go to step 3 (*Staywell* at [55]). So the steps are not taken in any order, and high marks-similarity cannot make up for no goods-similarity (SQ p25 Q6: A and B wrong).
+
+Well-known marks (s 8(4)) and passing off (s 8(7)(a)) are non-examinable.
 
 > **s 8(2) TMA**
 > - A trade mark shall not be registered if because —
@@ -135,7 +206,13 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-7 — Staywell step 1: marks-similarity
 *Keywords: marks-similarity, visual similarity, aural similarity, conceptual similarity, mark-for-mark comparison, no external matter, trade-offs, technical distinctiveness, Nutella, Nutello, dominant and distinctive components, overall impression, more similar than dissimilar, average consumer, imperfect recollection, Hai Tong v Ventree, St Regis, Park Regis, syllables, qualitative, quantitative, composite mark, device*
 
-**End point:** Compare the marks mark-for-mark, without external matter (*Staywell* at [20]). Visual, aural and conceptual similarity guide the inquiry and can trade off against each other ([18]). A mark with greater technical distinctiveness has a high threshold before a competing sign is dissimilar ("Nutella"/"Nutello") ([25]). Judge the marks as a whole by overall impression, bearing in mind their distinctive and dominant components ([26]), and ask whether they are more similar than dissimilar ([17]). The viewpoint is the average consumer who exercises some care and good sense, with imperfect recollection, so the marks are not compared side by side (*Hai Tong* [2013] 2 SLR 941 at [40]).
+**End point:** Compare the marks **mark-for-mark, without external matter** (*Staywell* at [20]).
+
+- Visual, aural and conceptual similarity guide the inquiry and can trade off against each other ([18]).
+- A mark with greater technical distinctiveness has a high threshold before a competing sign is dissimilar ("Nutella"/"Nutello") ([25]).
+- Judge the marks as a whole by overall impression, bearing in mind their distinctive and dominant components ([26]), and ask whether they are more similar than dissimilar ([17]).
+
+**Viewpoint:** the average consumer who exercises some care and good sense, with imperfect recollection, so the marks are not compared side by side (*Hai Tong* [2013] 2 SLR 941 at [40]).
 
 > **Aspects of similarity**
 > - Visual, word marks: length, structure (number of words), overlap of letters, size of common elements.
@@ -163,7 +240,16 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-9 — Staywell step 3: likelihood of confusion; extraneous factors
 *Keywords: likelihood of confusion, step 3, notional fair use, actual use, opposition, infringement, permissible extraneous factors, impermissible extraneous factors, pricing differentials, packaging, marketing choices, differentiating steps, reputation, expensive goods, fastidiousness, specialist knowledge, Staywell [84]-[96]*
 
-**End point:** Once marks-similarity and goods-similarity are established, ask how these similarities affect the relevant consumers' ability to tell where the goods come from (*Staywell* at [64]); confusion is not automatic. In opposition, compare both parties' actual and notional fair uses (both specifications) ([60]); in infringement, compare the defendant's actual use against the claimant's actual and notional fair uses ([61]). Extraneous factors may be considered only to the extent they inform how the similarity of marks and goods will affect the consumer's perception of source ([83]) — they must be intrinsic to the goods or affect the impact of the similarity ([95]). Differences created by a trader's differentiating steps (pricing, packaging, superficial marketing) are impermissible ([95]). SQ p25 Q6: D correct; C wrong.
+**End point:** Once marks-similarity and goods-similarity are established, ask **how these similarities affect the relevant consumers' ability to tell where the goods come from** (*Staywell* at [64]); confusion is not automatic.
+
+| Proceeding | What is compared |
+|---|---|
+| Opposition | Both parties' actual and notional fair uses (both specifications) ([60]) |
+| Infringement | The defendant's actual use against the claimant's actual and notional fair uses ([61]) |
+
+**Extraneous factors** may be considered only to the extent they inform how the similarity of marks and goods will affect the consumer's perception of source ([83]) — they must be intrinsic to the goods or affect the impact of the similarity ([95]). Differences created by a trader's differentiating steps (pricing, packaging, superficial marketing) are impermissible ([95]).
+
+SQ p25 Q6: D correct; C wrong.
 
 > **Permissible factors (*Staywell* at [96])**
 > - (a) Impact of marks-similarity: degree of similarity; reputation (a strong reputation may make confusion less likely, not more); impression given; imperfect recollection.
@@ -188,16 +274,32 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-11 — Exclusive rights; disclaimers and limitations
 *Keywords: why disclaim, purpose of disclaimer, non-distinctive element, chef's hat device, composite mark, overcome objection, exclusive rights, s 26 TMA, use the trade mark, authorise other persons, rights accrue from date of registration, no infringement proceedings before mark in fact registered, s 26(4)(a), disclaimer, limitation, s 30, non-distinctive device*
 
-**End point:** The proprietor has the exclusive rights to use the mark and to authorise others to use it, for the goods/services for which it is registered (s 26(1) TMA). The rights accrue from the date of registration (the application date), but no infringement proceedings may be begun before the mark is in fact registered (s 26(4)(a)). An applicant or proprietor may disclaim exclusive rights in a specified element, or accept a territorial or other limitation (s 30(1)); the s 26 rights are restricted accordingly (s 26(5), s 30(2)) — e.g. a composite mark registered with a disclaimer of its non-distinctive device.
+**End point:** The proprietor has the **exclusive rights to use the mark and to authorise others to use it**, for the goods/services for which it is registered (s 26(1) TMA).
 
-**Why disclaim:** an element that is non-distinctive or describes the goods or services (e.g. a plain chef's hat for restaurant services) cannot itself be monopolised (s 7(1)(b), (c)), so it may draw an objection in examination or opposition. Disclaiming exclusive rights in that element meets the objection, lets the mark as a whole be registered on the strength of its distinctive part (e.g. the word "KAPPA"), and shows that other traders remain free to use the element. The cost is that the proprietor cannot sue over the disclaimed element on its own.
+**Timing:** the rights accrue from the date of registration (the application date), but no infringement proceedings may be begun before the mark is in fact registered (s 26(4)(a)).
+
+**Disclaimers and limitations:** an applicant or proprietor may disclaim exclusive rights in a specified element, or accept a territorial or other limitation (s 30(1)); the s 26 rights are restricted accordingly (s 26(5), s 30(2)) — e.g. a composite mark registered with a disclaimer of its non-distinctive device.
+
+**Why disclaim:** an element that is non-distinctive or describes the goods or services (e.g. a plain chef's hat for restaurant services) cannot itself be monopolised (s 7(1)(b), (c)), so it may draw an objection in examination or opposition.
+
+Disclaiming exclusive rights in that element meets the objection, lets the mark as a whole be registered on the strength of its distinctive part (e.g. the word "KAPPA"), and shows that other traders remain free to use the element. **The cost:** the proprietor cannot sue over the disclaimed element on its own.
 
 *Source note: IP1 s51–52; TMA ss 26, 30; Cyril-IP §1.4.*
 
 ### ccp-2-0-12 — Mark as property: assignment, licence, recordal
 *Keywords: personal property, s 36 TMA, assignment, s 38, partial assignment, in writing signed by assignor, licence, s 42, signed by grantor, registration of transactions, recordal, s 39(3) ineffective against person acquiring conflicting interest, s 39(4) no monetary remedies before application to register*
 
-**End point:** A registered mark is personal property (s 36 TMA), so it can be assigned or licensed (s 38(1)). An assignment may be full or partial (s 38(2)) and must be in writing signed by or on behalf of the assignor (s 38(3)). A licence may be full or limited (s 42(1)–(2)) and must be in writing signed by or on behalf of the grantor (s 42(3)). Record the transaction: until an application to register it is made, an assignment is ineffective against a person who acquires a conflicting interest in ignorance of it (s 39(3)), and a new proprietor gets no monetary remedies for infringements between the transaction and the application to register it (s 39(4)).
+**End point:** A registered mark is **personal property** (s 36 TMA), so it can be assigned or licensed (s 38(1)).
+
+| Transaction | Scope | Formality |
+|---|---|---|
+| Assignment | Full or partial (s 38(2)) | In writing signed by or on behalf of the assignor (s 38(3)) |
+| Licence | Full or limited (s 42(1)–(2)) | In writing signed by or on behalf of the grantor (s 42(3)) |
+
+**Record the transaction.** Until an application to register it is made:
+
+- an assignment is ineffective against a person who acquires a conflicting interest in ignorance of it (s 39(3));
+- a new proprietor gets no monetary remedies for infringements between the transaction and the application to register it (s 39(4)).
 
 *Source note: IP1 s53–54; TMA ss 36, 38, 39, 42; Cyril-IP §1.4.*
 
@@ -210,21 +312,54 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-13 — Post-registration challenges: why and where
 *Keywords: post-registration challenge, opposition before registration, invalidation, revocation, Registrar of Trade Marks, High Court, cited against later application, missed opposition deadline, counterclaim to infringement action, s 22(5), s 23(5)*
 
-**End point:** Before registration a mark is opposed; after registration it may be challenged by invalidation or revocation, before the Registrar or the High Court. If proceedings about the mark are pending in Court, the application must be made to the Court; otherwise the Registrar may refer it to the Court (ss 22(5), 23(5) TMA). Reasons: the registered mark has been cited under s 8 against the challenger's own later application; the challenger missed the opposition deadline; or as a counterclaim to an infringement action. SQ p23 Q2: a defendant cannot counterclaim by "opposition" to a mark already registered (C incorrect, key C); it may seek invalidation or revocation in the alternative.
+**End point:** **Before registration a mark is opposed; after registration it may be challenged by invalidation or revocation**, before the Registrar or the High Court.
+
+**Forum:** if proceedings about the mark are pending in Court, the application must be made to the Court; otherwise the Registrar may refer it to the Court (ss 22(5), 23(5) TMA).
+
+**Reasons to challenge:**
+
+- the registered mark has been cited under s 8 against the challenger's own later application;
+- the challenger missed the opposition deadline;
+- as a counterclaim to an infringement action.
+
+SQ p23 Q2: a defendant cannot counterclaim by "opposition" to a mark already registered (C incorrect, key C); it may seek invalidation or revocation in the alternative.
 
 *Source note: IP1 s56; IP2 s15–16; TMA ss 22(5), 23(5); Cyril-IP §1.5; SQ p23 Q2 (key C, p115).*
 
 ### ccp-2-0-14 — Invalidation (s 23)
 *Keywords: invalidation, declaration of invalidity, s 23 TMA, registered in breach of s 7, earlier trade mark s 8, acquired distinctiveness after registration s 23(2), fraud, misrepresentation s 23(4), deemed never made, s 23(10), transactions past and closed, partial invalidity s 23(9), Staywell in invalidation*
 
-**End point:** A registration may be declared invalid on the grounds that would have barred registration: an absolute ground under s 7 (s 23(1)) or a relative ground under s 8, e.g. s 8(2) (s 23(3)), or fraud or misrepresentation in the registration (s 23(4)). A mark registered in breach of s 7(1)(b)–(d) is not invalidated if it has since acquired distinctive character through use (s 23(2)). Effect: the registration is deemed never to have been made, but transactions past and closed are not affected (s 23(10)). Invalidation may be partial (s 23(9)). The *Staywell* test applies to an invalidation under s 8(2) as it does to infringement (SQ p23 Q2 B, correct).
+**End point:** A registration may be declared invalid on **the grounds that would have barred registration**:
+
+- an absolute ground under s 7 (s 23(1));
+- a relative ground under s 8, e.g. s 8(2) (s 23(3));
+- fraud or misrepresentation in the registration (s 23(4)).
+
+**Saving:** a mark registered in breach of s 7(1)(b)–(d) is not invalidated if it has since acquired distinctive character through use (s 23(2)).
+
+**Effect:** the registration is deemed never to have been made, but transactions past and closed are not affected (s 23(10)). Invalidation may be partial (s 23(9)).
+
+The *Staywell* test applies to an invalidation under s 8(2) as it does to infringement (SQ p23 Q2 B, correct).
 
 *Source note: IP1 s57; TMA s 23(1)–(4), (9)–(10); Cyril-IP §1.5.1; SQ p23 Q2.*
 
 ### ccp-2-0-15 — Revocation for non-use (s 22)
 *Keywords: revocation, non-use, s 22(1)(a), s 22(1)(b), 5 years, genuine use in the course of trade in Singapore, proper reasons for non-use, resumed use, s 22(3), 3 months before application, s 22(4), preparations before aware, use in differing form s 22(2), burden of proof s 105, effective date s 22(7), partial revocation s 22(6), worked example 2018 to 2023, common name, misleading*
 
-**End point:** A registration may be revoked if, within 5 years after completion of the registration procedure, the mark has not been put to genuine use in the course of trade in Singapore by the proprietor or with consent for the registered goods/services, or if such use has been suspended for an uninterrupted 5 years, with no proper reasons for non-use (s 22(1)(a)–(b) TMA). The burden of proving use is on the proprietor (s 105). Use after the 5 years but before the application saves the mark (s 22(3)), except that use begun or resumed within the 3 months before the application is disregarded unless preparations began before the proprietor became aware the application might be made (s 22(4)). Use includes use in a form differing in elements that do not alter the mark's distinctive character (s 22(2)). Revocation may be partial (s 22(6)) and takes effect from the application date or an earlier date when the grounds existed (s 22(7)). Example: non-use 1 Jan 2018–31 Dec 2023, application 5 May 2024, use resumed 4 Apr 2024 after the owner learned of the threat → disregarded; revoked from 1 Jan 2024.
+**End point:** A registration may be revoked for **5 years' non-use** with no proper reasons for non-use (s 22(1)(a)–(b) TMA):
+
+- (a) within 5 years after completion of the registration procedure, the mark has not been put to genuine use in the course of trade in Singapore by the proprietor or with consent for the registered goods/services; or
+- (b) such use has been suspended for an uninterrupted 5 years.
+
+**Burden:** proving use is on the proprietor (s 105).
+
+**Late use:** use after the 5 years but before the application saves the mark (s 22(3)), except that use begun or resumed within the 3 months before the application is disregarded unless preparations began before the proprietor became aware the application might be made (s 22(4)).
+
+**What counts as use:** use in a form differing in elements that do not alter the mark's distinctive character (s 22(2)).
+
+**Effect:** revocation may be partial (s 22(6)) and takes effect from the application date or an earlier date when the grounds existed (s 22(7)).
+
+**Example:** non-use 1 Jan 2018–31 Dec 2023, application 5 May 2024, use resumed 4 Apr 2024 after the owner learned of the threat → disregarded; revoked from 1 Jan 2024.
 
 > **s 22(1) TMA grounds (focus (a) and (b))**
 > - (a) no genuine use within 5 years after completion of registration, no proper reasons;
@@ -244,7 +379,17 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-16 — Infringement (s 27(1) and (2))
 *Keywords: trade mark infringement, s 27(1) TMA, identical sign identical goods, s 27(2)(a), s 27(2)(b), likelihood of confusion, without consent, in the course of trade, Staywell applies to infringement, notional fair use, actual use, Busy Bees*
 
-**End point:** A person infringes if, without the proprietor's consent, he uses in the course of trade a sign identical with the mark for identical goods/services (s 27(1) TMA, no confusion needed); or a sign identical with the mark for similar goods, or a sign similar to the mark for identical or similar goods, where there exists a likelihood of confusion (s 27(2)). The *Staywell* three-step test applies to infringement (*Staywell* at [15]), comparing the claimant's notional fair uses with the defendant's actual use ([56]–[62]), with the same permissible extraneous factors ([84]–[96]). SQ p25 Q7 A: offering skin care for sale under "Busy Bees" without consent infringes.
+**End point:** A person infringes if, **without the proprietor's consent, he uses in the course of trade**:
+
+| Sign | Goods/services | Confusion needed? | Section |
+|---|---|---|---|
+| Identical with the mark | Identical | No | s 27(1) TMA |
+| Identical with the mark | Similar | Yes — likelihood of confusion | s 27(2) |
+| Similar to the mark | Identical or similar | Yes — likelihood of confusion | s 27(2) |
+
+The *Staywell* three-step test applies to infringement (*Staywell* at [15]), comparing the claimant's notional fair uses with the defendant's actual use ([56]–[62]), with the same permissible extraneous factors ([84]–[96]).
+
+SQ p25 Q7 A: offering skin care for sale under "Busy Bees" without consent infringes.
 
 > **s 27 TMA**
 > - (1) Infringes if, without consent, uses in the course of trade a sign identical with the mark for goods/services identical with those registered.
@@ -258,7 +403,17 @@ read `<subject>.<Topic>`.
 ### ccp-2-0-17 — What counts as "use" (s 27(4), (5))
 *Keywords: use of a sign, s 27(4), applies to goods or packaging, offers or exposes for sale, puts on the market, stocks, imports, exports, invoice, wine list, catalogue, business paper, price list, advertising, s 27(5), labelling or packaging material, did not know or have reason to believe, no consent*
 
-**End point:** A person uses a sign if, in particular, he (a) applies it to goods or packaging; (b) offers or exposes goods for sale, puts them on the market or stocks them for those purposes, or offers or supplies services, under the sign; (c) imports or exports goods under it; (d) uses it on an invoice, wine list, catalogue, business letter or paper, price list or other commercial document; or (e) uses it in advertising (s 27(4)). But a person who applies the sign to labelling or packaging material, or uses it on such a document or in advertising, is deemed not to use it if he did not know or have reason to believe that the proprietor or licensee had not consented (s 27(5)). SQ p25 Q7 B: Brad, who applied "Busy Bees" to make-up labels not knowing there was no consent, does not infringe.
+**End point:** A person uses a sign if, in particular, he (s 27(4)):
+
+- (a) applies it to goods or packaging;
+- (b) offers or exposes goods for sale, puts them on the market or stocks them for those purposes, or offers or supplies services, under the sign;
+- (c) imports or exports goods under it;
+- (d) uses it on an invoice, wine list, catalogue, business letter or paper, price list or other commercial document; or
+- (e) uses it in advertising.
+
+**Innocent use exception (s 27(5)):** a person who applies the sign to labelling or packaging material, or uses it on such a document or in advertising, is deemed not to use it if he did not know or have reason to believe that the proprietor or licensee had not consented.
+
+SQ p25 Q7 B: Brad, who applied "Busy Bees" to make-up labels not knowing there was no consent, does not infringe.
 
 *Source note: IP1 s63–64; TMA s 27(4)–(5); Cyril-IP §1.6.1; SQ p25 Q7.*
 
@@ -292,21 +447,42 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-19 — What a patent is; rationale; territorial
 *Keywords: patent, monopoly, State grant, novel products or processes, inventive step, industrial application, 20 years, patent bargain, social contract, disclosure, Patents Register, territorial, separate protection each jurisdiction, contrast confidential information*
 
-**End point:** A patent is a monopoly granted by the State for a novel product or process that involves an inventive step and is capable of industrial application, generally for up to 20 years. The bargain: a limited monopoly in exchange for public disclosure in the specification, which must teach a skilled person to perform the invention; after expiry anyone may use it. The aims are to encourage innovation and add to public knowledge. Patents are territorial: protection must be sought in each jurisdiction, so one invention may have several grants with different validity and enforcement outcomes. Contrast confidential information, which protects only so long as the information is kept secret.
+**End point:** A patent is a **monopoly granted by the State** for a novel product or process that involves an inventive step and is capable of industrial application, generally for up to 20 years.
+
+**The bargain:** a limited monopoly in exchange for public disclosure in the specification, which must teach a skilled person to perform the invention; after expiry anyone may use it. The aims are to encourage innovation and add to public knowledge.
+
+**Territorial:** protection must be sought in each jurisdiction, so one invention may have several grants with different validity and enforcement outcomes.
+
+**Contrast** confidential information, which protects only so long as the information is kept secret.
 
 *Source note: IP3 s4, s8–9; Cyril-IP §2.1.*
 
 ### ccp-2-0-20 — Patentable invention: the requirements
 *Keywords: patentable invention, s 13(1) Patents Act, new, s 14, inventive step, s 15, capable of industrial application, s 16, sufficiency, s 25(4), offensive, immoral, anti-social behaviour, s 13(2), s 13(3), prohibited by law not enough*
 
-**End point:** A patentable invention must be (a) new (s 14), (b) involve an inventive step (s 15) and (c) be capable of industrial application (s 16) (s 13(1) PA); the specification must also be sufficient (s 25(4)). An invention whose publication or exploitation would generally be expected to encourage offensive, immoral or anti-social behaviour is not patentable (s 13(2)), but behaviour is not offensive, immoral or anti-social only because it is prohibited by law (s 13(3)). SQ p24 Q3 A ("patentable as long as novel and industrially applicable") is wrong: the inventive step is also required.
+**End point:** A patentable invention must (s 13(1) PA):
+
+- (a) be new (s 14);
+- (b) involve an inventive step (s 15); and
+- (c) be capable of industrial application (s 16).
+
+The specification must also be sufficient (s 25(4)).
+
+**Morality exclusion:** an invention whose publication or exploitation would generally be expected to encourage offensive, immoral or anti-social behaviour is not patentable (s 13(2)), but behaviour is not offensive, immoral or anti-social only because it is prohibited by law (s 13(3)).
+
+SQ p24 Q3 A ("patentable as long as novel and industrially applicable") is wrong: the inventive step is also required.
 
 *Source note: IP3 s11; IP4 s9; PA s 13; Cyril-IP §2.2; SQ p24 Q3 (key C, p115).*
 
 ### ccp-2-0-21 — Novelty: state of the art and how to assess it
 *Keywords: novelty, new, s 14(1), state of the art, s 14(2), made available to the public, whether in Singapore or elsewhere, written or oral description, use, prior art, single member of the public, unread library book, Institut Pasteur v Genelabs, First Currency Choice v Main-Line, mosaicking, Genelabs exception cross-referenced documents, enabling disclosure, Muhlbauer v Manufacturing Integration Technology, anticipate, person skilled in the art, skilled addressee, Lee Tat Cheng v Maka GPS, common general knowledge, unimaginative, Main-Line v UOB three steps, ex post facto, signpost, flag, s 14(10) new medical use, s 14(3), earlier application published later, whole contents, prior-filed unpublished application*
 
-**End point:** An invention is new if it does not form part of the state of the art (s 14(1) PA): all matter made available to the public anywhere, by written or oral description, by use or in any other way, before the priority date (s 14(2)). Disclosure to a single member of the public is enough (*Institut Pasteur v Genelabs* at [188]), and an unread book in a public library can anticipate (*First Currency Choice* [2008] 1 SLR(R) 335 at [38]). No mosaicking: compare a single prior art with the invention, unless documents expressly refer to each other, and then only the parts referred to (*Genelabs* [2000] 3 SLR(R) 530 at [26]–[28]). The prior disclosure must be enabling — following it would inevitably lead to the invention; vague disclosures and near misses do not anticipate (*Muhlbauer* [2010] 2 SLR 724 at [17]). A new medical use of a known substance may be new (s 14(10)).
+**End point:** An invention is new if it **does not form part of the state of the art** (s 14(1) PA): all matter made available to the public anywhere, by written or oral description, by use or in any other way, before the priority date (s 14(2)).
+
+- **One person is enough:** disclosure to a single member of the public anticipates (*Institut Pasteur v Genelabs* at [188]), and an unread book in a public library can anticipate (*First Currency Choice* [2008] 1 SLR(R) 335 at [38]).
+- **No mosaicking:** compare a single prior art with the invention, unless documents expressly refer to each other, and then only the parts referred to (*Genelabs* [2000] 3 SLR(R) 530 at [26]–[28]).
+- **Enabling disclosure:** following it would inevitably lead to the invention; vague disclosures and near misses do not anticipate (*Muhlbauer* [2010] 2 SLR 724 at [17]).
+- **New medical use:** a new medical use of a known substance may be new (s 14(10)).
 
 > **Assessment (*Main-Line v UOB* [2007] 1 SLR(R) 1021 at [54]–[55], [63])**
 > - (a) Identify the invention as claimed (claims construed through the eyes of the person skilled in the art).
@@ -324,16 +500,40 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-22 — Priority date and claiming priority
 *Keywords: priority date, s 17(1) date of filing, claiming priority, s 17(2), earlier application, Paris Convention country, WTO member, preceding 12 months, supports the invention, cut-off date for prior art, later application cannot found priority*
 
-**End point:** The priority date is generally the cut-off for the state of the art. It is the filing date of the application (s 17(1) PA), unless priority is claimed from an earlier application that (a) was filed in a Paris Convention country or WTO member, (b) was filed within the preceding 12 months and (c) discloses matter supporting the invention (s 17(2), (3), (9), (10)). A priority date earlier than the filing date excludes more prior art. SQ p24 Q3 B is wrong: priority comes from an earlier application, not a later one.
+**End point:** The priority date is generally **the cut-off for the state of the art**. It is the filing date of the application (s 17(1) PA), unless priority is claimed from an earlier application that (s 17(2), (3), (9), (10)):
+
+- (a) was filed in a Paris Convention country or WTO member;
+- (b) was filed within the preceding 12 months; and
+- (c) discloses matter supporting the invention.
+
+A priority date earlier than the filing date excludes more prior art.
+
+SQ p24 Q3 B is wrong: priority comes from an earlier application, not a later one.
 
 *Source note: IP3 s18–20; IP4 s12; PA s 17; Cyril-IP §2.2.1; SQ p24 Q3.*
 
 ### ccp-2-0-23 — Grace period: disclosures disregarded (s 14(4))
 *Keywords: grace period, s 14(4), 12 months before filing, disclosure disregarded, obtained unlawfully, breach of confidence, international exhibition, learned society paper, disclosure by inventor in other circumstances, s 14(4)(e), not all jurisdictions have grace period, international exhibition, learned society, s 14(4)(e) inventor disclosure, s 14(5), s 14(6)*
 
-**End point:** A disclosure of the invention in the 12 months before the filing date is disregarded for novelty (and so for inventive step) if (a) the matter was obtained unlawfully or in breach of confidence, (b) it was disclosed in breach of confidence, (c) the inventor displayed it at an international exhibition, (d) the inventor described it in a paper read before or published by a learned society, or (e) subject to s 14(6)–(7), it was disclosed by the inventor or someone who obtained it from the inventor in any other circumstances (s 14(4) PA). Caution: other jurisdictions have narrower grace periods, so disclosing before filing still carries risk. SQ p24 Q3 C (disclosure in breach of confidence 1 month before filing is disregarded) is correct (key C).
+**End point:** A disclosure of the invention **in the 12 months before the filing date is disregarded** for novelty (and so for inventive step) if (s 14(4) PA):
 
-**Full list (s 14(4)(a)–(e) PA), each disregarded only if within the 12 months before the filing date:** (a) disclosure of matter obtained unlawfully or in breach of confidence; (b) disclosure in breach of confidence by someone who got it in confidence; (c) the inventor displaying the invention at an international exhibition; (d) the inventor describing it in a paper read before a learned society, which includes any club or association promoting learning or science (s 14(5)); (e) any other disclosure by the inventor or someone who got the matter from the inventor (limits on publications by IP offices: s 14(6)).
+- (a) the matter was obtained unlawfully or in breach of confidence;
+- (b) it was disclosed in breach of confidence;
+- (c) the inventor displayed it at an international exhibition;
+- (d) the inventor described it in a paper read before or published by a learned society; or
+- (e) subject to s 14(6)–(7), it was disclosed by the inventor or someone who obtained it from the inventor in any other circumstances.
+
+**Caution:** other jurisdictions have narrower grace periods, so disclosing before filing still carries risk.
+
+SQ p24 Q3 C (disclosure in breach of confidence 1 month before filing is disregarded) is correct (key C).
+
+**Full list (s 14(4)(a)–(e) PA), each disregarded only if within the 12 months before the filing date:**
+
+- (a) disclosure of matter obtained unlawfully or in breach of confidence;
+- (b) disclosure in breach of confidence by someone who got it in confidence;
+- (c) the inventor displaying the invention at an international exhibition;
+- (d) the inventor describing it in a paper read before a learned society, which includes any club or association promoting learning or science (s 14(5));
+- (e) any other disclosure by the inventor or someone who got the matter from the inventor (limits on publications by IP offices: s 14(6)).
 
 *Source note: IP3 s31–34; IP4 s18; PA s 14(4); Cyril-IP §2.2.1 (exceptions); SQ p24 Q3 (key C, p115); PA s 14(4)–(6).*
 
@@ -365,7 +565,13 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-26 — Sufficiency (s 25(4))
 *Keywords: sufficiency, s 25(4), specification, clear and complete, performed by a person skilled in the art, not member of the public, patent bargain, Liardet v Johnson, Warner Lambert v Generics, two-step test, First Currency Choice [60]-[61], ground of revocation s 80(1)(c)*
 
-**End point:** The specification must disclose the invention clearly and completely enough for it to be performed by a person skilled in the art (s 25(4) PA) — the patent bargain. It is a question of fact; the test is (1) identify the invention and what it claims to enable the skilled person to do, then (2) ask whether the specification enables him to do it (*First Currency Choice* at [60]–[61]). Insufficiency is a ground of revocation (s 80(1)(c)). SQ p24 Q3 D is wrong: the test is the person skilled in the art, not a member of the public.
+**End point:** The specification must **disclose the invention clearly and completely enough for it to be performed by a person skilled in the art** (s 25(4) PA) — the patent bargain.
+
+**Test** (a question of fact, *First Currency Choice* at [60]–[61]): (1) identify the invention and what it claims to enable the skilled person to do, then (2) ask whether the specification enables him to do it.
+
+Insufficiency is a ground of revocation (s 80(1)(c)).
+
+SQ p24 Q3 D is wrong: the test is the person skilled in the art, not a member of the public.
 
 *Source note: IP4 s6–8; PA ss 25(4), 80(1)(c); Cyril-IP §2.2.4; SQ p24 Q3.*
 
@@ -381,7 +587,15 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-27 — Filing date, publication and its effect
 *Keywords: filing date, s 26 Patents Act, priority date, publication, 18 months, s 27, Patents Rule 29(1), early publication s 27(2), loss of confidential information, QB Net v Earnson, prior art worldwide, damages from date of publication, s 76, preliminary examination, search and examination, supplementary examination, notice of intention to refuse, examination review, notice of eligibility, certificate of grant, notice of refusal, appeal to High Court, divisional application*
 
-**End point:** The filing date (s 26 PA) matters because novelty and inventive step are judged at the priority date, usually the filing date (s 17(1) with ss 14–15). The application is published as soon as possible after 18 months from the filing or priority date (s 27 with Patents Rule 29(1)); the applicant may ask for early publication (s 27(2)), e.g. to expedite grant. Effects of publication: (a) the information loses protection as confidential information (*QB Net v Earnson* [2007] 1 SLR(R) 1 at [87]); (b) the application becomes prior art worldwide; (c) once the patent is granted, the applicant can recover damages for infringement dating back to publication (s 76).
+**End point:** The filing date (s 26 PA) matters because **novelty and inventive step are judged at the priority date**, usually the filing date (s 17(1) with ss 14–15).
+
+**Publication:** the application is published as soon as possible after 18 months from the filing or priority date (s 27 with Patents Rule 29(1)); the applicant may ask for early publication (s 27(2)), e.g. to expedite grant.
+
+**Effects of publication:**
+
+- (a) the information loses protection as confidential information (*QB Net v Earnson* [2007] 1 SLR(R) 1 at [87]);
+- (b) the application becomes prior art worldwide;
+- (c) once the patent is granted, the applicant can recover damages for infringement dating back to publication (s 76).
 
 > **Application and grant process (2 to 4 years on average)**
 > - 1. Applicant files the application. 2. Registrar does a Preliminary Examination.
@@ -398,7 +612,11 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 
 **End point:** A granted patent is in force from the date of issue of the certificate of grant until the end of 20 years from the filing date (s 36(1) PA). To keep it in force, the proprietor pays annual renewal fees from the end of the 4th year from the filing date, within the 3 months before each anniversary of filing (Patents Rule 51(1)).
 
-**Missed renewal fee:** the patent ceases to have effect at the end of the prescribed period if the fee is not paid within it (s 36(2)). If the fee plus an additional fee is paid in the prescribed period right after, the patent is treated as never having expired (s 36(3)). After that, the former proprietor may apply to restore a lapsed patent; the Registrar must restore it, on payment of the unpaid and additional fees, if satisfied the failure to pay was unintentional, and may impose conditions (s 39(1)–(6)).
+**Missed renewal fee:**
+
+1. The patent ceases to have effect at the end of the prescribed period if the fee is not paid within it (s 36(2)).
+2. If the fee plus an additional fee is paid in the prescribed period right after, the patent is treated as never having expired (s 36(3)).
+3. After that, the former proprietor may apply to restore a lapsed patent; the Registrar must restore it, on payment of the unpaid and additional fees, if satisfied the failure to pay was unintentional, and may impose conditions (s 39(1)–(6)).
 
 *Source note: IP4 s15; PA s 36(1); Cyril-IP §2.3 (Step 4); PA ss 36(2)–(3), 39.*
 
@@ -412,7 +630,14 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-30 — Employees' inventions (ss 49, 50)
 *Keywords: employee invention, s 49 Patents Act, belongs to employer, normal duties, specifically assigned duties, invention might reasonably be expected, special obligation to further employer's interests, senior employee, director, s 50(1), mainly employed in Singapore, s 50(4), contract prevails*
 
-**End point:** As between employer and employee, an employee's invention belongs to the employer if (a) it was made in the course of the employee's normal duties, or of duties specifically assigned outside them, in circumstances where an invention might reasonably be expected to result; or (b) it was made in the course of his duties and, because of their nature and his particular responsibilities, he had a special obligation to further the employer's undertaking (s 49(1) PA). Otherwise it belongs to the employee. These rules apply only if the employee was mainly employed in Singapore, or not mainly employed anywhere but attached to the employer's place of business in Singapore (s 50(1)). A contract on the right to the invention still operates (s 50(4)).
+**End point:** As between employer and employee, an employee's invention **belongs to the employer** if (s 49(1) PA):
+
+- (a) it was made in the course of the employee's normal duties, or of duties specifically assigned outside them, in circumstances where an invention might reasonably be expected to result; or
+- (b) it was made in the course of his duties and, because of their nature and his particular responsibilities, he had a special obligation to further the employer's undertaking.
+
+**Otherwise it belongs to the employee.**
+
+**Scope:** these rules apply only if the employee was mainly employed in Singapore, or not mainly employed anywhere but attached to the employer's place of business in Singapore (s 50(1)). A contract on the right to the invention still operates (s 50(4)).
 
 > **s 49(1) PA**
 > - (a) made in the course of the employee's normal duties, or of duties outside them but specifically assigned, and the circumstances were such that an invention might reasonably be expected to result from carrying out those duties; or
@@ -423,14 +648,28 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-31 — Patent dealings: assignment, licence, registration
 *Keywords: patent personal property, s 41 Patents Act, assignment, mortgage, licence, sub-licence, in writing signed, void unless in writing, s 41(6), registration of transactions, s 43, later purchaser without notice, unregistered transaction, s 75, exclusive licensee, damages, account of profits, register within 6 months*
 
-**End point:** A patent or application is personal property and may be assigned, mortgaged or licensed (s 41(1)–(4) PA). An assignment or mortgage is void unless in writing and signed by or on behalf of the assignor or mortgagor (s 41(6)). A person claiming under a later transaction takes priority over an earlier unregistered one if he did not know of it (s 43(1)). A new proprietor or exclusive licensee whose transaction is not registered gets no damages or account of profits for infringements before registration, unless it is registered within 6 months of the transaction, or as soon as practicable after if earlier registration was impracticable (s 75).
+**End point:** A patent or application is **personal property** and may be assigned, mortgaged or licensed (s 41(1)–(4) PA).
+
+**Formality:** an assignment or mortgage is void unless in writing and signed by or on behalf of the assignor or mortgagor (s 41(6)).
+
+**Priority:** a person claiming under a later transaction takes priority over an earlier unregistered one if he did not know of it (s 43(1)).
+
+**Register it:** a new proprietor or exclusive licensee whose transaction is not registered gets no damages or account of profits for infringements before registration, unless it is registered within 6 months of the transaction, or as soon as practicable after if earlier registration was impracticable (s 75).
 
 *Source note: IP-LP p5 (reading list ss 41, 43); PA ss 41, 43, 75 (course copy, SSO current at 6 Jan 2025). The slides do not cover these sections; the block states the statute.*
 
 ### ccp-2-0-56 — First to file; foreign-filing authorisation (s 34); application contents; "patent pending" (non-core)
 *Keywords: first-to-file system, date of filing priority, foreign filing licence, s 34 PA, Singapore resident, written authority of Registrar, file in Singapore 2 months before, criminal offence, application contents, Patents Form 1, description, claims within 12 months, abstract, drawings, declaration of priority at filing, patent pending, false claim patented offence, groundless threats*
 
-**End point:** Singapore is first to file: the earliest Date of Filing generally wins (Patents Infopack p8). A Singapore resident may not file abroad without the Registrar's written authority unless the same invention was filed in Singapore at least 2 months earlier and no secrecy direction under s 33 is in force (s 34(1) PA); breach is a criminal offence (Infopack p30). A filing date needs Form 1 and a description; claims and the abstract may follow, but claims must generally be filed within 12 months of the priority or filing date (or 2 months from filing, if later) or the application is treated as abandoned. A priority claim (within 12 months of an earlier Paris Convention or WTO filing) must be declared when the later application is filed (pp 13–15). Once a filing date is obtained, the product may be marked "patent pending"; falsely claiming that a product is patented or patent pending is an offence (pp 8, 12).
+**End point:** Singapore is **first to file**: the earliest Date of Filing generally wins (Patents Infopack p8).
+
+**Foreign filing:** a Singapore resident may not file abroad without the Registrar's written authority unless the same invention was filed in Singapore at least 2 months earlier and no secrecy direction under s 33 is in force (s 34(1) PA); breach is a criminal offence (Infopack p30).
+
+**Filing date:** needs Form 1 and a description; claims and the abstract may follow, but claims must generally be filed within 12 months of the priority or filing date (or 2 months from filing, if later) or the application is treated as abandoned.
+
+**Priority:** a priority claim (within 12 months of an earlier Paris Convention or WTO filing) must be declared when the later application is filed (pp 13–15).
+
+**"Patent pending":** once a filing date is obtained, the product may be marked "patent pending"; falsely claiming that a product is patented or patent pending is an offence (pp 8, 12).
 
 *Source note: PA s 34(1); Patents Infopack pp 7–8, 12–15, 30–31 (optional guide, LP p6).*
 
@@ -444,21 +683,35 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-32 — Acts of infringement (s 66(1))
 *Keywords: patent infringement, s 66(1), while the patent is in force, in Singapore, without consent, product patent, make, dispose of, offer to dispose of, use, import, keep, process patent, use the process, offer for use, knows or obvious, product obtained directly by the process*
 
-**End point:** A person infringes if, while the patent is in force, he does any of these things in Singapore without the proprietor's consent (s 66(1) PA): (a) for a product — makes, disposes of, offers to dispose of, uses, imports or keeps it; (b) for a process — uses it, or offers it for use in Singapore knowing (or it being obvious) that use without consent would infringe; (c) for a product obtained directly by a patented process — disposes of, offers to dispose of, uses, imports or keeps it.
+**End point:** A person infringes if, **while the patent is in force, he does any of these things in Singapore without the proprietor's consent** (s 66(1) PA):
+
+- (a) **for a product** — makes, disposes of, offers to dispose of, uses, imports or keeps it;
+- (b) **for a process** — uses it, or offers it for use in Singapore knowing (or it being obvious) that use without consent would infringe;
+- (c) **for a product obtained directly by a patented process** — disposes of, offers to dispose of, uses, imports or keeps it.
 
 *Source note: IP4 s24–26; PA s 66(1); Cyril-IP §2.5.1–2.5.2.*
 
 ### ccp-2-0-33 — Claim construction: purposive approach (Maka)
 *Keywords: extent of protection, s 113(1), claims interpreted by description and drawings, claim construction, literal construction, purposive approach, doctrine of equivalents rejected, Lee Tat Cheng v Maka GPS Technologies [2018] 1 SLR 856, immaterial variation, fair protection to patentee, certainty for third parties*
 
-**End point:** The invention is that specified in a claim, as interpreted by the description and drawings, and the extent of protection is determined accordingly (s 113(1) PA). Claims are construed purposively: what a person skilled in the art would have understood the patentee to mean by the claim language — fair protection for the patentee with certainty for third parties. Literalism would let imitators escape by immaterial variations. The doctrine of equivalents (infringement by a product performing substantially the same function in substantially the same way to the same result) was decisively rejected in *Lee Tat Cheng v Maka GPS* [2018] 1 SLR 856 (principles at [41]), though many major jurisdictions apply it.
+**End point:** The invention is **that specified in a claim**, as interpreted by the description and drawings, and the extent of protection is determined accordingly (s 113(1) PA).
+
+**Purposive construction:** claims are construed purposively — what a person skilled in the art would have understood the patentee to mean by the claim language — fair protection for the patentee with certainty for third parties. Literalism would let imitators escape by immaterial variations.
+
+**No doctrine of equivalents:** infringement by a product performing substantially the same function in substantially the same way to the same result was decisively rejected in *Lee Tat Cheng v Maka GPS* [2018] 1 SLR 856 (principles at [41]), though many major jurisdictions apply it.
 
 *Source note: IP4 s27–33; PA s 113(1); Cyril-IP §2.5.2.*
 
 ### ccp-2-0-34 — Defences and restriction on relief (ss 66(2), 69)
 *Keywords: defences to patent infringement, not in force, s 66(2)(a) privately and not commercial, s 66(2)(b) experimental purposes, extemporaneous medicine, parallel import s 66(2)(g), defence and counterclaim for revocation, innocent infringer, s 69(1), not aware no reasonable grounds, no damages, no account of profits, burden on defendant, s 69(2), word patented with patent number, extemporaneous medicine prescription, foreign vessels aircraft vehicles, parallel imports s 66(2)(g), exhaustion, marketing approval s 66(2)(h), Bolar, specific patient import s 66(2)(i)*
 
-**End point:** Defences: the act was not done while the patent was in force (s 66(1)); the act was done privately and for non-commercial purposes (s 66(2)(a)), or for experimental purposes relating to the invention (s 66(2)(b)), among others; or counterclaim that the patent should be revoked. Restriction on relief: no damages or account of profits against a defendant who proves he was not aware and had no reasonable grounds to suppose the patent existed at the date of infringement (s 69(1)). Marking a product "patent" or "patented" does not fix him with knowledge unless the patent number accompanies the word (s 69(2)), e.g. "Singapore Patent No. …". An injunction remains available.
+**End point:** **Defences:**
+
+- the act was not done while the patent was in force (s 66(1));
+- the act was done privately and for non-commercial purposes (s 66(2)(a)), or for experimental purposes relating to the invention (s 66(2)(b)), among others;
+- counterclaim that the patent should be revoked.
+
+**Restriction on relief:** no damages or account of profits against a defendant who proves he was not aware and had no reasonable grounds to suppose the patent existed at the date of infringement (s 69(1)). Marking a product "patent" or "patented" does not fix him with knowledge unless the patent number accompanies the word (s 69(2)), e.g. "Singapore Patent No. …". An injunction remains available.
 
 > **All s 66(2) PA exceptions — not infringement if:**
 > - (a) private and non-commercial; (b) experimental, relating to the subject matter of the invention;
@@ -473,7 +726,20 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-35 — Revocation of a patent (s 80)
 *Keywords: patent revocation, why revoke, cited against your application, sued for infringement, freedom to operate, s 80(1) grounds, not patentable, not novel, not inventive, not entitled to grant, insufficiency, added matter, High Court or Registrar, s 82(1)(d), Rule 80, counter-statement, amendment s 83, s 80(5)(a), s 80(5)(b), s 80(7) effect from date of grant, re-examination s 38A non-examinable, revoked in its entirety, all claims, partial revocation, Registrar of Patents, application in the High Court, 2023 Q8*
 
-**End point:** Revoke a patent when it is cited against your own application, when you are sued (defence and counterclaim), or when it blocks your freedom to operate. The court or Registrar may revoke on (only) the grounds in s 80(1) PA, including: (a) the invention is not patentable (e.g. not new, not inventive); (b) the patent was granted to a person not entitled to it; (c) insufficiency; (d) added matter. Process at IPOS (s 82(1)(d), Rule 80): application → counter-statement (amendment of the specification may be filed with it) → applicant's evidence → proprietor's evidence → evidence in reply. The patent may be revoked unconditionally (s 80(5)(a)), or, where a ground invalidates it only to a limited extent, the patentee may amend under s 83 to avoid revocation (s 80(5)(b)). Revocation takes effect from the date of grant (s 80(7)). Re-examination (s 38A) is non-examinable.
+**End point:** Revoke a patent when it is cited against your own application, when you are sued (defence and counterclaim), or when it blocks your freedom to operate.
+
+**Grounds:** the court or Registrar may revoke on (only) the grounds in s 80(1) PA, including:
+
+- (a) the invention is not patentable (e.g. not new, not inventive);
+- (b) the patent was granted to a person not entitled to it;
+- (c) insufficiency;
+- (d) added matter.
+
+**Process at IPOS** (s 82(1)(d), Rule 80): application → counter-statement (amendment of the specification may be filed with it) → applicant's evidence → proprietor's evidence → evidence in reply.
+
+**Outcome:** the patent may be revoked unconditionally (s 80(5)(a)), or, where a ground invalidates it only to a limited extent, the patentee may amend under s 83 to avoid revocation (s 80(5)(b)). Revocation takes effect from the date of grant (s 80(7)).
+
+Re-examination (s 38A) is non-examinable.
 
 > **Revocation v re-examination**
 > - Revocation (s 80; rr 80–84): High Court or Registrar; inter partes; both sides file evidence; longer, more expensive.
@@ -495,25 +761,73 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-36 — Works protected; what is not protected
 *Keywords: work, s 8 Copyright Act 2021, authorial work, literary work, compilation, computer program, database, dramatic work, mime, dance, film script, musical work, artistic work, painting, sculpture, photograph, building, non-authorial work, sound recording, film, broadcast, cable programme, published edition, ideas, concepts, discoveries, procedures, methods, fixation, rights subsist independently, compilation s 14 selection or arrangement, intellectual creation, sound recording definition s 21, excludes film soundtrack, maker owns first record s 23, film definition s 24, maker of film arrangements s 26, artistic craftsmanship s 20, designer furniture*
 
-**End point:** The Copyright Act 2021 protects "works" (s 8): authorial works and published editions of them, sound recordings, films, broadcasts and cable programmes. Authorial works (s 9; ss 10–20) are literary works (including compilations and computer programs), dramatic works (including dance and mime, s 15, and film scripts), musical works and artistic works (paintings, sculptures, photographs, buildings). Non-authorial works (ss 21–36) are sound recordings and films (broadcasts, cable programmes and published editions are non-examinable). Not protected: ideas, concepts, discoveries, procedures, methods. The work must be fixed in material form, which need not be permanent; deleting the copy does not destroy copyright. The rights in one product subsist independently (a film may carry film, sound recording, artistic, literary and dramatic copyrights). SQ p24 Q4: a compilation, a computer program, a work of mime and a film script are all protected (key D).
+**End point:** The Copyright Act 2021 protects **"works"** (s 8): authorial works and published editions of them, sound recordings, films, broadcasts and cable programmes.
 
-**Definitions:** a compilation is a literary work (s 13) only if it is an intellectual creation because of the selection or arrangement of its contents; its copyright is limited to that selection or arrangement and is separate from any copyright in the contents (s 14). A sound recording is the sounds embodied in a record, but not the sounds of a film (s 21); it is made when the first record is produced (s 22); its maker is the owner of that first record (s 23). A film is the visual images that can be shown as a moving picture, including its soundtrack (s 24); it is made when the first copy is produced (s 25); its maker is the person who undertakes the arrangements needed to make it (s 26). Artistic works include works of artistic craftsmanship, e.g. designer furniture that is not mass produced (s 20(1)(a)(iii)).
+| Category | What it covers |
+|---|---|
+| **Authorial works** (s 9; ss 10–20) | Literary works (including compilations and computer programs); dramatic works (including dance and mime, s 15, and film scripts); musical works; artistic works (paintings, sculptures, photographs, buildings) |
+| **Non-authorial works** (ss 21–36) | Sound recordings and films (broadcasts, cable programmes and published editions are non-examinable) |
+| **Not protected** | Ideas, concepts, discoveries, procedures, methods |
+
+**Fixation:** the work must be fixed in material form, which need not be permanent; deleting the copy does not destroy copyright.
+
+**Layered rights:** the rights in one product subsist independently (a film may carry film, sound recording, artistic, literary and dramatic copyrights).
+
+SQ p24 Q4: a compilation, a computer program, a work of mime and a film script are all protected (key D).
+
+**Definitions:**
+
+- **Compilation:** a literary work (s 13) only if it is an intellectual creation because of the selection or arrangement of its contents; its copyright is limited to that selection or arrangement and is separate from any copyright in the contents (s 14).
+- **Sound recording:** the sounds embodied in a record, but not the sounds of a film (s 21); made when the first record is produced (s 22); its maker is the owner of that first record (s 23).
+- **Film:** the visual images that can be shown as a moving picture, including its soundtrack (s 24); made when the first copy is produced (s 25); its maker is the person who undertakes the arrangements needed to make it (s 26).
+- **Artistic works** include works of artistic craftsmanship, e.g. designer furniture that is not mass produced (s 20(1)(a)(iii)).
 
 *Source note: IP5 s2–6; CA ss 8, 9, 15; Cyril-IP §3.1.1; SQ p24 Q4 (key D, p115); CA ss 13–14, 20–26; Copyright 101 Infopack p8.*
 
 ### ccp-2-0-37 — Criteria: automatic protection, originality, authorship, material form, connecting factors
 *Keywords: copyright subsists only by the Act, automatic protection, no registration, originality, Global Yellow Pages v Promedia, intellectual effort, authorial creation, fact and degree, PropertyGuru v 99, derived work, material alteration or embellishment, human author, Asia Pacific Publishing v Pioneers & Leaders, reduction to material form, s 16, s 20, connecting factor, qualified individual, Singapore citizen or resident, first published in Singapore, reciprocating country, Berne Convention, WTO, unpublished work s 109, qualified individual s 77, qualified person s 78, body corporate incorporated in Singapore, sound recording s 120, film s 123, Government works*
 
-**End point:** Copyright arises automatically under the Act; there is no registration. Requirements: (1) the subject matter falls in a recognised category and, for authorial works, is original; (2) there is a connecting factor with Singapore. Originality: the author applied intellectual effort, creativity, mental labour, skill or judgment to the authorial creation (not mere preparatory steps), a matter of fact and degree (*Global Yellow Pages* [2017] 2 SLR 185); the work must originate from the author, and a work derived from another needs material alteration or embellishment (*PropertyGuru v 99* [2018] SGHC 52). The author must be human: with no human author there is no original work (*Asia Pacific Publishing* [2011] 4 SLR 381). Literary, dramatic and musical works must be reduced to writing or other material form (s 16), artistic works implicitly (s 20); computer storage counts. A published authorial work qualifies if the author was a qualified individual (Singapore citizen or resident) at first publication, or it was first published in Singapore or in a reciprocating country (Berne or WTO). In practice, challenges are about originality, not connecting factors.
+**End point:** Copyright **arises automatically** under the Act; there is no registration. Requirements:
 
-**Other connecting factors:** an unpublished authorial work qualifies if the author was a qualified individual when it was made (or for a substantial part of the period of making), or it was made by or under the direction of the Government or a prescribed international organisation (s 109). A sound recording qualifies if its maker was a qualified person (a qualified individual or a Singapore-incorporated company, s 78) when it was made, or it was made or first published in Singapore (s 120). A film qualifies on the same lines (maker qualified for the whole or a substantial part of the making; made or first published in Singapore) (s 123).
+1. the subject matter falls in a recognised category and, for authorial works, is original;
+2. there is a connecting factor with Singapore.
+
+**Originality:**
+
+- The author applied intellectual effort, creativity, mental labour, skill or judgment to the authorial creation (not mere preparatory steps), a matter of fact and degree (*Global Yellow Pages* [2017] 2 SLR 185).
+- The work must originate from the author, and a work derived from another needs material alteration or embellishment (*PropertyGuru v 99* [2018] SGHC 52).
+- The author must be human: with no human author there is no original work (*Asia Pacific Publishing* [2011] 4 SLR 381).
+
+**Material form:** literary, dramatic and musical works must be reduced to writing or other material form (s 16), artistic works implicitly (s 20); computer storage counts.
+
+**Connecting factor:** a published authorial work qualifies if the author was a qualified individual (Singapore citizen or resident) at first publication, or it was first published in Singapore or in a reciprocating country (Berne or WTO). In practice, challenges are about originality, not connecting factors.
+
+**Other connecting factors:**
+
+| Work | Qualifies if | Section |
+|---|---|---|
+| Unpublished authorial work | The author was a qualified individual when it was made (or for a substantial part of the period of making), or it was made by or under the direction of the Government or a prescribed international organisation | s 109 |
+| Sound recording | Its maker was a qualified person (a qualified individual or a Singapore-incorporated company, s 78) when it was made, or it was made or first published in Singapore | s 120 |
+| Film | On the same lines: maker qualified for the whole or a substantial part of the making; made or first published in Singapore | s 123 |
 
 *Source note: IP5 s8–16; CA ss 16, 20; Cyril-IP §3.1; CA ss 77–78, 109, 120, 123.*
 
 ### ccp-2-0-38 — Ownership: author, contract, employees, commissioned works
 *Keywords: first owner, s 133(1)(a) author, s 133(3) contract, s 140 future copyright, employee, contract of service, course of employment, s 134(3) employer first owner, s 134(4) periodical newspaper magazine, s 134(5) written agreement, independent contractor, commissioned work, s 135, before 21 November 2021, appointed day, Employer J Employee K illustrations, joint authorship s 10, collaboration, contributions not separate, author means all authors s 11, identified author s 12, pseudonym*
 
-**End point:** The author of an authorial work is the first owner (s 133(1)(a) CA), with similar rules for non-authorial works; this can be varied by contract (s 133(3)), and future copyright can be contracted (s 140). A work made by an employee in the course of a contract of service belongs to the employer (s 134(3)), subject to any contrary intention in a written agreement made on or after 21 Nov 2021 (s 134(5)); whether the author is an employee or independent contractor is fact-specific. Exception: for a literary, dramatic or artistic work made for publication in a periodical owned by the employer, the employer owns only the right to publish it in a periodical and copy it for that purpose (s 134(4)). The old rule that the commissioning party owns certain commissioned works survives only for works commissioned before 21 Nov 2021 (s 135); for later commissions, the author owns unless the contract says otherwise (s 133). SQ p27 Q10: Employer J (a book publisher, not a periodical) owns all copyright in Employee K's illustrations, and a written agreement can change this, so II and III are incorrect (key C).
+**End point:** **The author is the first owner** of an authorial work (s 133(1)(a) CA), with similar rules for non-authorial works; this can be varied by contract (s 133(3)), and future copyright can be contracted (s 140).
+
+| Who made it | First owner | Authority |
+|---|---|---|
+| **Author** (default) | The author, unless varied by contract | s 133(1)(a), (3) |
+| **Employee**, in the course of a contract of service | The employer, subject to any contrary intention in a written agreement made on or after 21 Nov 2021 | s 134(3), (5) |
+| **Employee**, literary, dramatic or artistic work made for publication in a **periodical** owned by the employer | Employer owns only the right to publish it in a periodical and copy it for that purpose; the employee owns the rest | s 134(4) |
+| **Commissioned**, before 21 Nov 2021 | The old rule that the commissioning party owns certain commissioned works survives | s 135 |
+| **Commissioned**, on or after 21 Nov 2021 | The author, unless the contract says otherwise | s 133 |
+
+Whether the author is an employee or independent contractor is fact-specific.
+
+SQ p27 Q10: Employer J (a book publisher, not a periodical) owns all copyright in Employee K's illustrations, and a written agreement can change this, so II and III are incorrect (key C).
 
 > **s 134 CA**
 > - (3) Subject to (4), the employer is the first owner of any copyright in the relevant work.
@@ -527,7 +841,16 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ### ccp-2-0-39 — Assignment and licences
 *Keywords: assignment of copyright, s 138 in writing signed by assignor, partial assignment, s 139, limited by type of right, part of right, part of duration, jurisdiction, future copyright s 140, exclusive licence, s 142 in writing signed by licensor, licence binds successors in title, s 143, bona fide purchaser for value without notice, government or public body licence, s 137 transmission, testamentary disposition, operation of law, s 141 licence of future copyright*
 
-**End point:** An assignment must be in writing, signed by or on behalf of the assignor (s 138 CA). It may be partial — limited to some of the acts, a part of a right, or part of the duration (s 139); real-life assignments often also split by jurisdiction. Future copyright may be assigned (s 140). An exclusive licence must be in writing, signed by or on behalf of the licensor (s 142). A licence binds every successor in title, except a bona fide purchaser for value without actual or constructive notice of the licence and those deriving title from him (s 143(b)); a licence to the Government or a public body binds every successor (s 143(a)).
+**End point:**
+
+| Transaction | Rule | Section |
+|---|---|---|
+| Assignment | In writing, signed by or on behalf of the assignor | s 138 CA |
+| Partial assignment | May be limited to some of the acts, a part of a right, or part of the duration; real-life assignments often also split by jurisdiction | s 139 |
+| Future copyright | May be assigned | s 140 |
+| Exclusive licence | In writing, signed by or on behalf of the licensor | s 142 |
+
+**Licences bind successors:** a licence binds every successor in title, except a bona fide purchaser for value without actual or constructive notice of the licence and those deriving title from him (s 143(b)); a licence to the Government or a public body binds every successor (s 143(a)).
 
 Copyright passes as personal property by assignment, will or operation of law (s 137). A licence of future copyright may be granted by the person who will own it, and binds successors like any licence (s 141).
 
@@ -557,7 +880,14 @@ Copyright passes as personal property by assignment, will or operation of law (s
 > - Public performance (s 67): visual/aural presentation, delivering a lecture; for films, causing images/sounds to be seen/heard in public (s 124(b)–(c)).
 > - Adaptation (ss 17–19; s 112(1)(f)): e.g. translation, converting non-dramatic to dramatic form or vice versa, telling a story mainly in pictures; rights extend to the adaptation.
 
-**Copies and publication:** a copy of a sound recording is a record embodying it (or a substantial part) derived from the original record (s 44); a copy of a film is any article in which its images or sounds are embodied (s 45). A work is published only when copies are supplied to the public (s 53); merely colourable publication is ignored; a publication is still the first if all earlier publications were within 30 days of it; unauthorised acts are ignored in deciding whether and when a work was published (s 58); s 60 lists acts (e.g. by libraries and archives) that are not publication.
+**Copies:** a copy of a sound recording is a record embodying it (or a substantial part) derived from the original record (s 44); a copy of a film is any article in which its images or sounds are embodied (s 45).
+
+**Publication:** a work is published only when copies are supplied to the public (s 53).
+
+- Merely colourable publication is ignored.
+- A publication is still the first if all earlier publications were within 30 days of it.
+- Unauthorised acts are ignored in deciding whether and when a work was published (s 58).
+- s 60 lists acts (e.g. by libraries and archives) that are not publication.
 
 *Source note: IP6 s2–11; CA ss 108, 112–113, 121, 124; Cyril-IP §3.3; CA ss 44–45, 53, 58, 60; also IP6 s5–11.*
 
@@ -577,7 +907,19 @@ Copyright passes as personal property by assignment, will or operation of law (s
 ### ccp-2-0-42 — Infringement: three questions, substantial part, authorisation, commercial dealing, limitation
 *Keywords: copyright infringement, Global Yellow Pages v Promedia [2017] SGCA 28, three questions, subsistence, prima facie infringement, defences, expression not ideas, facts, data, selection and arrangement, thin protection, substantial part, s 146, causal connection, access, close similarity, independent creation, two photographs, authorisation, s 146(1)(a), RecordTV v MediaCorp, four authorisation factors, commercial dealing, s 73, ss 147, 148, import, sell, knows or ought reasonably to know, limitation 6 years, s 154*
 
-**End point:** Ask: (1) does copyright subsist? (2) has it prima facie been infringed? (3) does any defence or exception apply? (*Global Yellow Pages* [2017] SGCA 28 at [14]). Copyright protects expression, not ideas, facts or data; an original selection and arrangement of facts gets only "thin" protection, so more substantial copying is needed ([15]–[16]). Infringement is copying the whole or a substantial part of what attracts protection. Direct infringement (s 146) needs a causal link: independent creation (two near-identical photos of the same scene) does not infringe; copying can be inferred from access plus close similarity. A person also infringes by authorising an infringing act (s 146(1)(a)). Secondary infringement: importing (s 147) or commercially dealing in (s 148) an article — sell, hire, offer, distribute, exhibit by way of trade (s 73) — knowing or where he ought reasonably to know that it was made without consent or that making it infringed. No action after 6 years from the infringement (s 154).
+**End point:** Ask three questions (*Global Yellow Pages* [2017] SGCA 28 at [14]):
+
+1. Does copyright subsist?
+2. Has it prima facie been infringed?
+3. Does any defence or exception apply?
+
+**Expression, not ideas:** copyright protects expression, not ideas, facts or data; an original selection and arrangement of facts gets only "thin" protection, so more substantial copying is needed ([15]–[16]). Infringement is copying the whole or a substantial part of what attracts protection.
+
+**Direct infringement** (s 146) needs a causal link: independent creation (two near-identical photos of the same scene) does not infringe; copying can be inferred from access plus close similarity. A person also infringes by authorising an infringing act (s 146(1)(a)).
+
+**Secondary infringement:** importing (s 147) or commercially dealing in (s 148) an article — sell, hire, offer, distribute, exhibit by way of trade (s 73) — knowing or where he ought reasonably to know that it was made without consent or that making it infringed.
+
+**Limitation:** no action after 6 years from the infringement (s 154).
 
 > **Authorisation factors (*RecordTV v MediaCorp* [2011] 1 SLR 830 at [50])**
 > - Control over the means of infringement, and power to prevent it;
@@ -590,7 +932,18 @@ Copyright passes as personal property by assignment, will or operation of law (s
 ### ccp-2-0-43 — Permitted uses: fair use and others
 *Keywords: permitted use, s 183(1) not an infringement, s 184 independent, s 186 exclusion by contract, individually negotiated, fair and reasonable, s 187 cannot be excluded, computer programs, judicial proceedings, legal advice, public collections, computational data analysis, fair use, s 190(1), s 191 four factors, purpose and character, commercial, non-profit educational, nature of work, amount and substantiality, effect on market, examination s 202, judicial proceedings s 290, legal advice s 291*
 
-**End point:** A permitted use is not an infringement (s 183(1) CA), and the permitted uses are independent of each other (s 184). A rights owner may exclude or restrict a permitted use by contract only if the contract is individually negotiated and the term is fair and reasonable (s 186(1)–(3)); but terms excluding certain permitted uses are void — public collections (mostly), computer programs, computational data analysis, and judicial proceedings and legal advice (s 187). Fair use is a permitted use (s 190(1)); the four non-exhaustive factors are in s 191. Other examinable permitted uses: acts for examinations (s 202), judicial proceedings (s 290) and seeking or giving legal advice (s 291).
+**End point:** A **permitted use is not an infringement** (s 183(1) CA), and the permitted uses are independent of each other (s 184).
+
+**Contracting out:** a rights owner may exclude or restrict a permitted use by contract only if the contract is individually negotiated and the term is fair and reasonable (s 186(1)–(3)). But terms excluding certain permitted uses are void (s 187):
+
+- public collections (mostly);
+- computer programs;
+- computational data analysis;
+- judicial proceedings and legal advice.
+
+**Fair use** is a permitted use (s 190(1)); the four non-exhaustive factors are in s 191.
+
+**Other examinable permitted uses:** acts for examinations (s 202), judicial proceedings (s 290) and seeking or giving legal advice (s 291).
 
 > **s 191 fair use factors**
 > - (a) purpose and character of the use, including whether it is commercial or for non-profit educational purposes;
@@ -603,7 +956,14 @@ Copyright passes as personal property by assignment, will or operation of law (s
 ### ccp-2-0-57 — Collective management organisations; © symbol; equitable remuneration
 *Keywords: collective management organisation, CMO, COMPASS, MRSS, CLASS, MPLC, class licensing scheme, IPOS, copyright symbol, © not required, equitable remuneration, public performance of sound recordings, s 121(b), restaurants hotels shops, licence for musical works and sound recordings*
 
-**End point:** (non-core) Rights owners appoint CMOs to license and collect royalties at scale: **COMPASS** (copying and public performance of musical works and lyrics; karaoke), **MRSS** (copying and public performance of sound recordings and music videos), **CLASS** (copying literary works in books and journals), **MPLC** (public performance of films). A class licensing scheme for CMOs, run by IPOS, is not yet in force (Copyright 101 pp 6–7). The © symbol is not needed and does not create copyright; it signals the claimed owner and year (p12).
+**End point:** (non-core) Rights owners appoint CMOs to license and collect royalties at scale:
+
+- (non-core) **COMPASS** — copying and public performance of musical works and lyrics; karaoke.
+- (non-core) **MRSS** — copying and public performance of sound recordings and music videos.
+- (non-core) **CLASS** — copying literary works in books and journals.
+- (non-core) **MPLC** — public performance of films.
+
+(non-core) A class licensing scheme for CMOs, run by IPOS, is not yet in force (Copyright 101 pp 6–7). The © symbol is not needed and does not create copyright; it signals the claimed owner and year (p12).
 
 Sound recording owners have a right to equitable remuneration for public performance of their recordings (s 121(b) CA), so a shop or restaurant playing recorded music may need a licence for the sound recordings as well as for the underlying musical works and lyrics (p10).
 
@@ -620,7 +980,16 @@ Sound recording owners have a right to equitable remuneration for public perform
 ### ccp-2-0-44 — Statutory damages
 *Keywords: statutory damages, difficulty proving actual loss, PH Hydraulics v Intrepid Offshore, copyright s 308, $10,000 per work, $200,000 aggregate, actual loss exceeds $200,000, s 308(5) factors, trade marks s 31(5), counterfeit trade mark only, $100,000 for each type of goods or service, $1 million aggregate, s 31(6) factors, flagrancy, deterrence, Busy Bees*
 
-**End point:** Statutory damages help an owner who cannot easily prove actual loss (*PH Hydraulics* [2012] SGHC 133 at [81]). Copyright: if the claimant elects, up to $10,000 per work or performance, and $200,000 in aggregate for all works (and for all performances), unless actual loss is proved to exceed $200,000 (s 308(1)–(3) CA). Trade marks: only where the infringement involves a counterfeit trade mark — up to $100,000 for each type of goods or service and $1 million in aggregate unless actual loss exceeds $1 million (s 31(5)(c) TMA). The factors differ under each Act.
+**End point:** Statutory damages **help an owner who cannot easily prove actual loss** (*PH Hydraulics* [2012] SGHC 133 at [81]).
+
+| | Copyright | Trade marks |
+|---|---|---|
+| **When** | If the claimant elects | Only where the infringement involves a counterfeit trade mark |
+| **Cap** | Up to $10,000 per work or performance | Up to $100,000 for each type of goods or service |
+| **Aggregate** | $200,000 for all works (and for all performances), unless actual loss is proved to exceed $200,000 | $1 million unless actual loss exceeds $1 million |
+| **Section** | s 308(1)–(3) CA | s 31(5)(c) TMA |
+
+The factors differ under each Act.
 
 > **Factors**
 > - Copyright s 308(5): nature and purpose of the act (commercial or not); flagrancy; bad faith; loss to claimant; benefit to defendant; conduct before and during proceedings; need to deter.
@@ -632,14 +1001,28 @@ Sound recording owners have a right to equitable remuneration for public perform
 ### ccp-2-0-45 — Additional damages and account of profits
 *Keywords: additional damages, copyright only, s 305(1)(b), s 307, flagrancy, benefit gained, punitive, New Line Productions v Aglow Video, deplorable conduct, anti-piracy stickers, account of profits, s 305(1)(c) CA, s 31(2)(c) TMA, s 67(1)(d) PA, Bosch v Wiedson, deduct costs, apportionment, chain of activities*
 
-**End point:** Additional damages (copyright only) form part of damages (s 305(1)(b) CA) and may be ordered having regard to the flagrancy of the infringement and the benefit gained by the defendant (s 307). They are punitive in nature but should not give the claimant an extraordinary profit; look for deplorable conduct, e.g. pirated goods advertised as original with anti-piracy stickers (*New Line Productions v Aglow* [2005] 3 SLR(R) 660). An account of profits (s 305(1)(c) CA; s 31(2)(c) TMA; s 67(1)(d) PA) recovers the actual profit the infringer derived from the infringement, reduced by (a) deducting costs and expenses and (b) apportionment where the infringing acts are only part of the chain generating the profit (*Bosch v Wiedson* [2015] SGHC 105).
+**End point:**
+
+**Additional damages (copyright only)** form part of damages (s 305(1)(b) CA) and may be ordered having regard to the flagrancy of the infringement and the benefit gained by the defendant (s 307). They are punitive in nature but should not give the claimant an extraordinary profit; look for deplorable conduct, e.g. pirated goods advertised as original with anti-piracy stickers (*New Line Productions v Aglow* [2005] 3 SLR(R) 660).
+
+**Account of profits** (s 305(1)(c) CA; s 31(2)(c) TMA; s 67(1)(d) PA) recovers the actual profit the infringer derived from the infringement, reduced by (a) deducting costs and expenses and (b) apportionment where the infringing acts are only part of the chain generating the profit (*Bosch v Wiedson* [2015] SGHC 105).
 
 *Source note: IP2 s8–9; CA ss 305(1), 307; TMA s 31(2); PA s 67(1); Cyril-IP §4.2–4.3.*
 
 ### ccp-2-0-46 — Election of remedies
 *Keywords: election of remedies, remedy NOT available, combination of remedies, s 305(1)(b) damages, s 305(1)(c) account of profits, s 305(1)(d) statutory damages, s 308, injunction and account of profits, injunction with damages, double recovery, mutually exclusive, damages, account of profits, statutory damages, s 305(2) CA, s 305(3), s 31(4) TMA, s 31(3), profits not taken into account in damages, patents s 67(2), Main-Line Corporate Holdings v UOB, First Currency Choice, separate causes of action, cumulative remedies*
 
-**End point:** To prevent double recovery: for copyright and trade marks, damages, account of profits and statutory damages are mutually exclusive (s 305(2) CA; s 31(4) TMA), except that with damages the court may also order an account of profits not taken into account in computing the damages (s 305(3) CA; s 31(3) TMA). For patents, the court must not award both damages and an account of profits for the same infringement (s 67(2) PA). But different remedies may be elected for separate causes of action: in *Main-Line v UOB* [2009] SGHC 232 at [44]–[45], [49] the claimant took an account of profits against UOB (using the system) and damages against FCC (creating it) because they were separately liable for different damage. SQ p25 Q7 D (both damages and statutory damages) is incorrect (key D).
+**End point:** To prevent double recovery, **damages, account of profits and statutory damages are mutually exclusive** for copyright and trade marks.
+
+| IP right | Rule | Authority |
+|---|---|---|
+| Copyright, trade marks | Damages, account of profits and statutory damages are mutually exclusive | s 305(2) CA; s 31(4) TMA |
+| Copyright, trade marks | Exception: with damages the court may also order an account of profits not taken into account in computing the damages | s 305(3) CA; s 31(3) TMA |
+| Patents | The court must not award both damages and an account of profits for the same infringement | s 67(2) PA |
+
+**Separate causes of action:** different remedies may be elected for separate causes of action. In *Main-Line v UOB* [2009] SGHC 232 at [44]–[45], [49] the claimant took an account of profits against UOB (using the system) and damages against FCC (creating it) because they were separately liable for different damage.
+
+SQ p25 Q7 D (both damages and statutory damages) is incorrect (key D).
 
 The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional damages, s 307); (c) account of profits; (d) statutory damages, on election (s 308); (e) delivery up; (f) disposal order ([0-58](#ccp-2-0-58)). Only (b), (c) and (d) are mutually exclusive; an injunction can be combined with any one of them.
 
@@ -680,7 +1063,18 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 ### ccp-2-0-48 — Protecting confidential information
 *Keywords: confidential information, trade secrets, two-thirds of IP value, non-disclosure agreement, NDA, confidentiality clause, technical protection measures, encryption, data room, authorised persons, marking documents confidential, records, on-boarding, off-boarding, employees, return of documents, compelled disclosure, group companies, affiliates, litigation detrimental, arbitration, need-to-know basis, train employees, documents left unattended, protect it as a patent, 2023 Q12*
 
-**End point:** Protect confidential information (any non-trivial information that is not public) by (1) contract — a freestanding NDA or confidentiality clauses; (2) restricting access — technical measures, data rooms, authorised persons only; (3) raising awareness — marking documents, keeping access records, on-boarding and off-boarding employees. In drafting, consider: what happens to copies and documents after the project; how to handle compelled disclosure (court orders, regulators); disclosure to group companies, affiliates or third parties; and whether litigating the agreement would itself expose the information (consider private dispute resolution).
+**End point:** Protect confidential information (any non-trivial information that is not public) by:
+
+1. **Contract** — a freestanding NDA or confidentiality clauses;
+2. **Restricting access** — technical measures, data rooms, authorised persons only;
+3. **Raising awareness** — marking documents, keeping access records, on-boarding and off-boarding employees.
+
+**In drafting, consider:**
+
+- what happens to copies and documents after the project;
+- how to handle compelled disclosure (court orders, regulators);
+- disclosure to group companies, affiliates or third parties;
+- whether litigating the agreement would itself expose the information (consider private dispute resolution).
 
 **Exam pattern — 2023 CCP 2 Q12 (how can confidential information be protected?):** confidentiality clauses in contracts (I), restricting access on a need-to-know basis (II) and training employees to keep it confidential, e.g. not leaving confidential documents unattended (IV, raising awareness), all protect it. Protecting it as a patent (III) does not: a patent is granted in exchange for public disclosure of the invention, which ends its confidentiality ([0-19](#ccp-2-0-19)). Answer D.
 
@@ -689,23 +1083,62 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 ### ccp-2-0-49 — Breach of confidence: Coco v Clark and I-Admin
 *Keywords: breach of confidence, Coco v A N Clark, three elements, quality of confidence, obligation of confidence, unauthorised use or disclosure, I-Admin (Singapore) v Hong Ying Ting [2020] SGCA 32, wrongful loss, wrongful gain, Lim Oon Kuin v Rajah & Tann [2022] SGCA 29, information taken, burden shifts to defendant, conscience affected, accident, unaware, public interest, springboarding, reverse engineering, ex-employee copied server, Researcher M, equitable damages, value of the information to the defendant, time saved setting up business, what I-Admin decided, 2023 Q13*
 
-**End point:** The claimant must show (a) the information has the quality of confidence, (b) it was imparted in circumstances importing an obligation of confidence, and (c) unauthorised use or disclosure (*Coco v Clark*). Under *I-Admin* [2020] SGCA 32, once (a) and (b) are shown, the burden shifts to the defendant to show his conscience was not affected (e.g. he came across it by accident, did not know it was confidential, or there was a strong public interest in disclosure). *Lim Oon Kuin* [2022] SGCA 29 confines *I-Admin* to cases where the interest protected is the loss of confidentiality per se ("wrongful loss") and the defendant has taken the information. Where the claim is for a "wrongful gain" from use or disclosure, the full *Coco* test applies. Obligations of confidence arise in many relationships (doctor, lawyer, banker, employee) and where information is taken without consent (*I-Admin*). Unauthorised use includes springboarding, even from information that is public but laborious to compile; reverse engineering is not prevented. SQ p26 Q8: the employer must still prove the information was confidential — only the third element is reversed (key A); mere possession and referencing is not a defence (C wrong); there was no disclosure for profit (D wrong).
+**End point:** The claimant must show (*Coco v Clark*):
 
-**Exam pattern — 2023 CCP 2 Q13 (what did the Court of Appeal decide in *I-Admin*?):** A is false: *I-Admin* is the case that protects the wrongful loss interest (*Lim Oon Kuin* confines its test to wrongful loss cases). B is false: the burden shifts to the **defendant** to show its conscience was not affected. D is false: the claimant must still show the information has the quality of confidence. **Choose C by elimination:** A, B and D are each contradicted by the sources. The sources do not state *I-Admin*'s ruling on remedy, so do not treat C as a rule. They give only the springboarding facts (the defendants saved the expense of compiling the data themselves) and the general damages bases in [0-50](#ccp-2-0-50).
+- (a) the information has the quality of confidence;
+- (b) it was imparted in circumstances importing an obligation of confidence; and
+- (c) unauthorised use or disclosure.
+
+| Interest protected | Test | Burden on (c) |
+|---|---|---|
+| **Wrongful loss** — loss of confidentiality per se, and the defendant has taken the information | *I-Admin* [2020] SGCA 32, as confined by *Lim Oon Kuin* [2022] SGCA 29 | Once (a) and (b) are shown, shifts to the defendant to show his conscience was not affected (e.g. he came across it by accident, did not know it was confidential, or there was a strong public interest in disclosure) |
+| **Wrongful gain** — from use or disclosure | Full *Coco* test | Claimant |
+
+**Obligations of confidence** arise in many relationships (doctor, lawyer, banker, employee) and where information is taken without consent (*I-Admin*).
+
+**Unauthorised use** includes springboarding, even from information that is public but laborious to compile; reverse engineering is not prevented.
+
+SQ p26 Q8: the employer must still prove the information was confidential — only the third element is reversed (key A); mere possession and referencing is not a defence (C wrong); there was no disclosure for profit (D wrong).
+
+**Exam pattern — 2023 CCP 2 Q13 (what did the Court of Appeal decide in *I-Admin*?):**
+
+- **A is false:** *I-Admin* is the case that protects the wrongful loss interest (*Lim Oon Kuin* confines its test to wrongful loss cases).
+- **B is false:** the burden shifts to the **defendant** to show its conscience was not affected.
+- **D is false:** the claimant must still show the information has the quality of confidence.
+
+**Choose C by elimination:** A, B and D are each contradicted by the sources. The sources do not state *I-Admin*'s ruling on remedy, so do not treat C as a rule. They give only the springboarding facts (the defendants saved the expense of compiling the data themselves) and the general damages bases in [0-50](#ccp-2-0-50).
 
 *Source note: IP7 s9–13, s16; IP-LP p6 (I-Admin on reading list); Cyril-IP §5.2; SQ p26 Q8 (key A, p115).*
 
 ### ccp-2-0-50 — Damages for breach of confidence
 *Keywords: damages for breach of confidence, cost of obtaining the information, open market value, capitalised royalties, licence fee, lost profits, Wrotham Park damages, alternative to injunction, outright purchase, Clearlab, psychiatric injury, hurt feelings, mental distress, loss of dignity, private individual*
 
-**End point:** The aim is to put the claimant where it would have been but for the wrong. Bases: cost of obtaining the information; open market value; capitalised royalties; licence fees (if the claimant would have licensed it); lost profits (if it would not have licensed it); *Wrotham Park* damages as an alternative to an injunction — once paid, the defendant is treated as having bought the information outright (*Clearlab* at [335]); and, for private individuals only, psychiatric injury and (nominal) damages for hurt feelings, mental distress and loss of dignity.
+**End point:** The aim is to **put the claimant where it would have been but for the wrong.** Bases:
+
+- cost of obtaining the information;
+- open market value;
+- capitalised royalties;
+- licence fees (if the claimant would have licensed it);
+- lost profits (if it would not have licensed it);
+- *Wrotham Park* damages as an alternative to an injunction — once paid, the defendant is treated as having bought the information outright (*Clearlab* at [335]);
+- for private individuals only, psychiatric injury and (nominal) damages for hurt feelings, mental distress and loss of dignity.
 
 *Source note: IP7 s14–15; Cyril-IP §5.3.*
 
 ### ccp-2-0-59 — Trade secrets: qualities, confidentiality factors, employees, public interest, remedies (Trade Secrets Guide) (non-core)
 *Keywords: trade secret, secret, valuable because secret, reasonable steps, no registration, no expiry, reverse engineering, Computer Misuse Act s 3(1), unauthorised access to computer, factors confidential in nature, type of information, extent of disclosure, NDA, marked confidential, password, employee duties during employment, after employment, nature of employment, information isolated, public interest exception, police, Lion Laboratories v Evans, remedies for breach of confidence, injunction, damages, account of profits, delivery up or destruction, Adinop v Rovithai*
 
-**End point:** A trade secret is information that is (1) secret, (2) valuable because it is secret, and (3) protected by reasonable steps; it needs no registration and lasts as long as it stays secret and is not independently discovered or reverse engineered (Guide p2). Besides the law of confidence, contract and employment law, the Computer Misuse Act 1993 s 3(1) makes unauthorised access to computer data an offence (e.g. an ex-employee logging into the server) (p3). **Is it confidential?** Look at the type of information, how far it was disclosed (online, to whom, under an NDA), and the steps taken (marking, passwords, restricted access) (p4). **Employees:** while employed they may not use or disclose confidential information except in their duties; afterwards they must not use or disclose trade secrets. Factors: the nature of the job, the nature of the information, whether confidentiality was impressed on staff, and whether it can be isolated from other information (p5). **Public interest** can justify disclosure, e.g. reporting reasonable suspicion of crime to the police, or publishing that breath analysers gave false readings (*Lion Laboratories v Evans* [1985] QB 526) (p7). **Remedies:** injunction; damages or an account of profits; delivery up or destruction of copies (p7).
+**End point:** A trade secret is information that is (1) **secret**, (2) **valuable because it is secret**, and (3) **protected by reasonable steps**; it needs no registration and lasts as long as it stays secret and is not independently discovered or reverse engineered (Guide p2).
+
+**Other protection:** besides the law of confidence, contract and employment law, the Computer Misuse Act 1993 s 3(1) makes unauthorised access to computer data an offence (e.g. an ex-employee logging into the server) (p3).
+
+**Is it confidential?** Look at the type of information, how far it was disclosed (online, to whom, under an NDA), and the steps taken (marking, passwords, restricted access) (p4).
+
+**Employees:** while employed they may not use or disclose confidential information except in their duties; afterwards they must not use or disclose trade secrets. Factors: the nature of the job, the nature of the information, whether confidentiality was impressed on staff, and whether it can be isolated from other information (p5).
+
+**Public interest** can justify disclosure, e.g. reporting reasonable suspicion of crime to the police, or publishing that breath analysers gave false readings (*Lion Laboratories v Evans* [1985] QB 526) (p7).
+
+**Remedies:** injunction; damages or an account of profits; delivery up or destruction of copies (p7).
 
 *Source note: Trade Secrets Enterprise Guide printed pp 2–7 (PDF pp 4–9) (optional guide, LP p6). Damages bases: `ccp-2-0-50`.*
 
@@ -718,23 +1151,60 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 ### ccp-2-0-51 — SWOT analysis of IP position
 *Keywords: SWOT analysis, strengths, weaknesses, opportunities, threats, internal, external, positive, negative, IP position, expert staff, unprotected inventions, government tax rebates, confidential documents left around office, former employee no confidentiality undertaking, foreign country strong IP protection, strategy matrix*
 
-**End point:** SWOT evaluates a subject's competitive position. Strengths (what the company is good at; what sets it apart) and weaknesses (what holds it back) are internal; opportunities (favourable external factors) and threats (external factors that could harm it) are external. Each point can be weighted; follow-up strategies pair them (S-O, S-T, W-O, W-T). Tests: an internal matter is never an opportunity or threat; an external matter is never a strength or weakness; and it must relate to the IP position. SQ p24 Q5: D is incorrect — confidential documents left around the office is internal, so a weakness, not a threat (key D). SQ p26 Q9: D is correct — demand in a foreign country with strong IP protection is an opportunity; a former key employee with no confidentiality undertaking setting up a rival is a threat.
+**End point:** SWOT evaluates a subject's competitive position.
+
+| | Helpful | Harmful |
+|---|---|---|
+| **Internal** | Strengths (what the company is good at; what sets it apart) | Weaknesses (what holds it back) |
+| **External** | Opportunities (favourable external factors) | Threats (external factors that could harm it) |
+
+Each point can be weighted; follow-up strategies pair them (S-O, S-T, W-O, W-T).
+
+**Tests:** an internal matter is never an opportunity or threat; an external matter is never a strength or weakness; and it must relate to the IP position.
+
+SQ p24 Q5: D is incorrect — confidential documents left around the office is internal, so a weakness, not a threat (key D).
+
+SQ p26 Q9: D is correct — demand in a foreign country with strong IP protection is an opportunity; a former key employee with no confidentiality undertaking setting up a rival is a threat.
 
 *Source note: IP8 s5–13; Cyril-IP §6.1; SQ p24 Q5, p26 Q9 (keys D, D, p115).*
 
 ### ccp-2-0-52 — Extracting value from IP
 *Keywords: extracting value from IP, working the IP, licensing, non-exclusive licence, sole licence, exclusive licence, fully paid-up licence fee, running royalty, franchising, International Franchise Association, McDonald's, cross-licensing, Google Samsung, freedom to operate, collaboration, joint venture, background IP, foreground IP, sideground IP, postground IP, sale of non-core IP, Kodak, Yahoo Verizon, collateralisation, IP-backed loan, securitisation, Bowie bonds, exclusive licence definition, s 103 CA, to the exclusion of any other person, sole licence, owner and one licensee both use, mutual licences, 2023 Q15*
 
-**End point:** Five ways: (1) **working the IP** — apply it to your own goods/services for revenue, brand loyalty and barriers to entry; (2) **licensing** — non-exclusive, sole or exclusive; paid by a fully paid-up fee, running royalty or both; franchising (a licence of IP and a business system, with the franchisor keeping a continuing interest and the franchisee investing its own capital) and cross-licensing (mutual licences, usually patents, giving freedom to operate and avoiding litigation, e.g. Google–Samsung 2014); (3) **collaboration/joint venture** — each party contributes, possibly through a JV vehicle; deal with background, foreground, sideground and postground IP; (4) **sale** — immediate returns, usually of non-core IP or in distress (Kodak's patent sale); compare buying the IP with buying the company that owns it; (5) **collateralisation** (IP as security for a loan) and **securitisation** (royalty receivables transferred to an entity that issues securities, e.g. Bowie bonds).
+**End point:** Five ways:
 
-**Licence types:** an exclusive licence authorises the licensee, to the exclusion of any other person (the owner included), to do the licensed acts (CA s 103(1)). A sole licence has one licensee but the owner may still use the IP; a non-exclusive licence leaves the owner free to license others (general usage: the course lists the three types without defining them). **Exam pattern — 2023 CCP 2 Q15:** B is right (license an unused patent to others willing to pay). A describes a sole licence, not an exclusive one. C is wrong: returns may be a fully paid-up fee, a running royalty or both. D is wrong: cross-licensing is the exchange of mutual licences.
+1. **Working the IP** — apply it to your own goods/services for revenue, brand loyalty and barriers to entry.
+2. **Licensing** — non-exclusive, sole or exclusive; paid by a fully paid-up fee, running royalty or both. Includes franchising (a licence of IP and a business system, with the franchisor keeping a continuing interest and the franchisee investing its own capital) and cross-licensing (mutual licences, usually patents, giving freedom to operate and avoiding litigation, e.g. Google–Samsung 2014).
+3. **Collaboration/joint venture** — each party contributes, possibly through a JV vehicle; deal with background, foreground, sideground and postground IP.
+4. **Sale** — immediate returns, usually of non-core IP or in distress (Kodak's patent sale); compare buying the IP with buying the company that owns it.
+5. **Collateralisation** (IP as security for a loan) and **securitisation** (royalty receivables transferred to an entity that issues securities, e.g. Bowie bonds).
+
+**Licence types:**
+
+| Licence | Licensees | Can the owner use it? |
+|---|---|---|
+| **Exclusive** | One licensee, to the exclusion of any other person (the owner included), to do the licensed acts (CA s 103(1)) | No |
+| **Sole** | One licensee | Yes |
+| **Non-exclusive** | The owner is free to license others | Yes |
+
+(Sole and non-exclusive follow general usage: the course lists the three types without defining them.)
+
+**Exam pattern — 2023 CCP 2 Q15:** B is right (license an unused patent to others willing to pay). A describes a sole licence, not an exclusive one. C is wrong: returns may be a fully paid-up fee, a running royalty or both. D is wrong: cross-licensing is the exchange of mutual licences.
 
 *Source note: IP8 s14–28; Cyril-IP §6.2; CA s 103(1) (exclusive licence); Cyril-IP §3.2.3 (exclusive licence excludes others).*
 
 ### ccp-2-0-53 — Issues in IP deals and due diligence
 *Keywords: IP due diligence, identification, investigation, evaluation, Volkswagen, Rolls Royce, Bentley, BMW owned trade mark, patent sale agreement, no warranties and indemnities, seller name does not match register, governing law foreign country, existing licence recorded, expiry date, territory China, who what when where why how, licence negotiation, merger or acquisition, joint venture*
 
-**End point:** IP due diligence (in licence or sale negotiations, M&A or JVs) runs identification → investigation → evaluation, asking who, what, when, where, why and how. Check: who owns the IP (does the seller's name match the registered owner; did the seller have authority to sell); validity (is the patent valid to the seller's belief; warranties and indemnities); scope (territory — a Singapore patent does not cover China; term — when it expires against your plans); encumbrances (licences recorded on the register; would you have to compete with a licensee); and the governing law of the agreement (enforceability under foreign law). Lesson: Volkswagen bought Rolls-Royce's car assets for about US$900m but not the Rolls-Royce trade mark, which BMW owned.
+**End point:** IP due diligence (in licence or sale negotiations, M&A or JVs) runs **identification → investigation → evaluation**, asking who, what, when, where, why and how. Check:
+
+- **Ownership:** who owns the IP (does the seller's name match the registered owner; did the seller have authority to sell).
+- **Validity:** is the patent valid to the seller's belief; warranties and indemnities.
+- **Scope:** territory — a Singapore patent does not cover China; term — when it expires against your plans.
+- **Encumbrances:** licences recorded on the register; would you have to compete with a licensee.
+- **Governing law** of the agreement (enforceability under foreign law).
+
+**Lesson:** Volkswagen bought Rolls-Royce's car assets for about US$900m but not the Rolls-Royce trade mark, which BMW owned.
 
 *Source note: IP8 s29–37; Cyril-IP §6.3.*
 
@@ -755,7 +1225,15 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 ### ccp-2-1-2 — Share acquisition v business acquisition
 *Keywords: share acquisition, business acquisition, asset acquisition, selection of assets and liabilities, business disruption, goodwill, acquisition proceeds to shareholders, proceeds to company, minority shareholder objections, drag-along, GST Excluded Transactions Order, transfer of going concern, stamp duty, employees, s 18A Employment Act, s 160 Companies Act, deal structure, contingent liabilities, pending claims, product liability claims, litigation, leave the claims behind, avoid liabilities, unwanted liabilities, minority shareholder opposes sale, contracts novated, novation, share purchase agreement with the shareholders not the company, acquires everything including liabilities, 2023 Q56, 2023 Q58*
 
-**End point:** In a share acquisition the buyer buys the target company's shares from its shareholders, takes the company with all its liabilities, and the business carries on undisturbed. In a business acquisition the buyer buys selected assets (and liabilities) from the target company itself. Questions that drive the choice: does the buyer want only some assets; which liabilities will it assume; what actual or contingent liabilities exist; the corporate structure; consents needed; execution risk.
+**End point:**
+
+| | Share acquisition | Business acquisition |
+|---|---|---|
+| **What is bought** | The target company's shares, from its shareholders | Selected assets (and liabilities), from the target company itself |
+| **Liabilities** | The buyer takes the company with all its liabilities | Only those agreed |
+| **Business** | Carries on undisturbed | Transferred asset by asset |
+
+**Questions that drive the choice:** does the buyer want only some assets; which liabilities will it assume; what actual or contingent liabilities exist; the corporate structure; consents needed; execution risk.
 
 | | Share acquisition | Business acquisition |
 |---|---|---|
@@ -767,7 +1245,13 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 | Stamp duty | Yes | Depends on the assets |
 | Employees | No change to the employment relationship | s 18A Employment Act 1968 |
 
-**Exam pattern — 2023 CCP 2 Q56 (share acquisition):** the buyer acquires the company with everything it owns, liabilities included (I true). The share purchase agreement is with the company's **shareholders**, not the company (II false). The company stays a party to its own contracts, so nothing has to be novated or assigned (III false); check change-of-control clauses instead ([1-17](#ccp-2-1-17)). Assignment and novation are business-sale steps ([1-13](#ccp-2-1-13)). Answer A. **2023 CCP 2 Q58 (asset acquisition):** the buyer identifies the assets (I), takes on only the liabilities agreed (II), and needs the company's shareholders' approval if buying all or substantially all its assets (III, s 160 CA, [1-7](#ccp-2-1-7)). Answer D.
+**Exam pattern — 2023 CCP 2 Q56 (share acquisition):** answer A.
+
+- **I true:** the buyer acquires the company with everything it owns, liabilities included.
+- **II false:** the share purchase agreement is with the company's **shareholders**, not the company.
+- **III false:** the company stays a party to its own contracts, so nothing has to be novated or assigned; check change-of-control clauses instead ([1-17](#ccp-2-1-17)). Assignment and novation are business-sale steps ([1-13](#ccp-2-1-13)).
+
+**2023 CCP 2 Q58 (asset acquisition):** answer D. The buyer identifies the assets (I), takes on only the liabilities agreed (II), and needs the company's shareholders' approval if buying all or substantially all its assets (III, s 160 CA, [1-7](#ccp-2-1-7)).
 
 *Source note: MA1 s3–6; Cyril-MA §1.2–1.3. Cyril adds that a sale of the whole or substantially the whole of the undertaking needs shareholder approval (s 160 CA, see [1-7](#ccp-2-1-7)) and that share transfer duty is 0.2%; the slides say only "Yes" (see [3-12](#ccp-2-3-12) for stamp duty); also MA1 s6; MA2 s22 (change of control: share sale; prohibition on assignment: business sale).*
 
@@ -781,7 +1265,12 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 ### ccp-2-1-4 — MOU / letter of intent
 *Keywords: memorandum of understanding, MOU, letter of intent, LOI, term sheet, heads of agreement, non-binding, exclusivity, no-shop, break fee, boilerplate, advantages, disadvantages*
 
-**End point:** An MOU or letter of intent records the principal terms and the agreement in principle. It is non-binding, save for (i) exclusivity, (ii) the break fee and (iii) certain boilerplate (e.g. confidentiality, governing law). Advantages: moral/commercial commitment, agreed key terms, flushes out differences early. Disadvantages: delay and cost of an extra layer of negotiation; less flexibility as the deal evolves. Exclusivity/no-shop: the seller will not deal with others for a period. Break fee: payable if, e.g., the seller does the deal with another buyer.
+**End point:** An MOU or letter of intent records the principal terms and the agreement in principle. It is **non-binding, save for** (i) exclusivity, (ii) the break fee and (iii) certain boilerplate (e.g. confidentiality, governing law).
+
+- **Advantages:** moral/commercial commitment, agreed key terms, flushes out differences early.
+- **Disadvantages:** delay and cost of an extra layer of negotiation; less flexibility as the deal evolves.
+
+**Exclusivity/no-shop:** the seller will not deal with others for a period. **Break fee:** payable if, e.g., the seller does the deal with another buyer.
 
 *Source note: MA1 s10; Cyril-MA §1.4.3.*
 
@@ -807,14 +1296,32 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 ### ccp-2-1-6 — Consideration: completion accounts, locked box, earn-outs
 *Keywords: consideration, pricing methodology, fixed consideration, post-completion accounts, completion accounts, locked box, leakage protection, price certainty, contingent value rights, earn-out, valuation gap, share future performance risk*
 
-**End point:** Pricing may be a fixed amount, set by post-completion accounts or by a locked box. Earn-outs (contingent value rights) bridge a valuation gap: buyer and seller share the risk of the business's future performance. Completion accounts: the price is set on estimated assets and liabilities at completion and adjusted after closing; the economic risk passes at completion, but the final price is delayed and the accounts cost money and may be disputed. Locked box: the price is fixed at signing from a recent historical balance sheet, with leakage protection (no transfer of value to the seller or its connected parties); certain and simpler, but the buyer usually needs enhanced due diligence.
+**End point:** Pricing may be a fixed amount, set by post-completion accounts or by a locked box. **Earn-outs** (contingent value rights) bridge a valuation gap: buyer and seller share the risk of the business's future performance.
+
+| | Completion accounts | Locked box |
+|---|---|---|
+| **How the price is set** | On estimated assets and liabilities at completion, adjusted after closing | Fixed at signing from a recent historical balance sheet, with leakage protection (no transfer of value to the seller or its connected parties) |
+| **Pros** | The economic risk passes at completion | Certain and simpler |
+| **Cons** | The final price is delayed; the accounts cost money and may be disputed | The buyer usually needs enhanced due diligence |
 
 *Source note: MA1 s13–14; Cyril-MA §1.5.2.*
 
 ### ccp-2-1-7 — Conditions precedent and pre-completion covenants
 *Keywords: conditions precedent, CP, regulatory approvals, third party approvals, lenders, customers, suppliers, JV partners, right of first refusal, pre-emption waiver, shareholders' approval, s 160 Companies Act, whole or substantially the whole of undertaking, timing, long-stop date, termination, pre-completion covenants, ordinary course of business, negative covenants, dividends, capex, borrowings*
 
-**End point:** CPs must be satisfied before completion: regulatory approvals; third-party approvals (lenders, customers, suppliers, JV partners); waivers of rights of first refusal / pre-emption; shareholders' approval under s 160 Companies Act 1967 (disposal of the whole or substantially the whole of the company's undertaking or property — relevant to a business sale). CPs affect timing; if they are not satisfied by the long-stop date the SPA can be terminated. Pre-completion covenants preserve the target between signing and completion: positive (carry on business in the ordinary course) and negative (no change to the constitution or share capital, no dividends or returns of capital, no acquisitions or disposals, borrowings or capex without consent; tailored covenants on employees, IP, real property, insurance).
+**End point:** **CPs must be satisfied before completion:**
+
+- regulatory approvals;
+- third-party approvals (lenders, customers, suppliers, JV partners);
+- waivers of rights of first refusal / pre-emption;
+- shareholders' approval under s 160 Companies Act 1967 (disposal of the whole or substantially the whole of the company's undertaking or property — relevant to a business sale).
+
+CPs affect timing; if they are not satisfied by the long-stop date the SPA can be terminated.
+
+**Pre-completion covenants** preserve the target between signing and completion:
+
+- **Positive:** carry on business in the ordinary course.
+- **Negative:** no change to the constitution or share capital, no dividends or returns of capital, no acquisitions or disposals, borrowings or capex without consent; tailored covenants on employees, IP, real property, insurance.
 
 *Source note: MA1 s15–16; Cyril-MA §1.5.3–1.5.4.*
 
@@ -828,21 +1335,41 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 ### ccp-2-1-9 — Warranties
 *Keywords: warranties, contractual statements, state of affairs, discovery, prompts disclosure, risk allocation, materiality threshold, knowledge qualification, bring-down to completion, transaction warranties, due authorisation, title warranties, fully paid, free from encumbrances, business warranties, financial statements, no undisclosed liabilities, compliance with laws, tax, anti-bribery*
 
-**End point:** Warranties are contractual statements of a particular state of affairs of the target or business. Purposes: discovery (they prompt the seller to disclose) and risk allocation (the buyer claims for loss from a breach). Scope is limited by materiality thresholds, knowledge qualifications and whether they are brought down (repeated) at completion. Types: transaction (due authorisation, no breach, enforceability); title (shares duly authorised, validly issued, fully paid, free from encumbrances); business — overall (financial statements, no change since the last balance sheet date, no undisclosed liabilities, compliance with laws, data room information) and specific (indebtedness, security, contingent liabilities, real property, IP, IT, employees, customers and suppliers, environment, insurance, tax, anti-bribery, sanctions).
+**End point:** Warranties are **contractual statements of a particular state of affairs** of the target or business.
+
+**Purposes:** discovery (they prompt the seller to disclose) and risk allocation (the buyer claims for loss from a breach).
+
+**Scope** is limited by materiality thresholds, knowledge qualifications and whether they are brought down (repeated) at completion.
+
+**Types:**
+
+- **Transaction:** due authorisation, no breach, enforceability.
+- **Title:** shares duly authorised, validly issued, fully paid, free from encumbrances.
+- **Business — overall:** financial statements, no change since the last balance sheet date, no undisclosed liabilities, compliance with laws, data room information.
+- **Business — specific:** indebtedness, security, contingent liabilities, real property, IP, IT, employees, customers and suppliers, environment, insurance, tax, anti-bribery, sanctions.
 
 *Source note: MA1 s18–19; MA2 s12–13; Cyril-MA §1.5.6.*
 
 ### ccp-2-1-10 — Indemnities and W&I insurance
 *Keywords: indemnities, general indemnity, specific indemnity, negative revelations in due diligence, warranties and indemnities complementary, not a substitute for due diligence, W&I insurance, warranty and indemnity insurance, clean exit, buy-side policy, sell-side policy*
 
-**End point:** General indemnities differ from specific indemnities; a specific indemnity addresses a negative finding from due diligence (e.g. a known $100m claim). Warranties and indemnities do not replace due diligence; they complement it. W&I insurance covers losses from breach of warranty or under an indemnity, bridges risk allocation gaps and is common where the seller wants a clean exit. Buy-side: the buyer is insured and claims directly on the policy. Sell-side: the buyer claims against the seller, who claims on the policy.
+**End point:** General indemnities differ from specific indemnities; a **specific indemnity addresses a negative finding from due diligence** (e.g. a known $100m claim). Warranties and indemnities do not replace due diligence; they complement it.
+
+**W&I insurance** covers losses from breach of warranty or under an indemnity, bridges risk allocation gaps and is common where the seller wants a clean exit.
+
+- **Buy-side:** the buyer is insured and claims directly on the policy.
+- **Sell-side:** the buyer claims against the seller, who claims on the policy.
 
 *Source note: MA1 s20; MA2 s14–15; Cyril-MA §1.5.7.*
 
 ### ccp-2-1-11 — Disclosure letter
 *Keywords: disclosure letter, disclosure neutralises warranty, qualifies the warranties, no claim for breach of disclosed matter, general disclosure, data room, Q&A log, public searches, specific disclosure, fair disclosure, environmental investigation, litigation warranty, specific indemnity*
 
-**End point:** Disclosure "neutralises" a warranty: the buyer cannot claim for breach of a warranty against which the seller has disclosed. Disclosures may be general (the data room, Q&A log, public searches) or specific, and must be fair. So a buyer who learns of a disclosed problem should ask for a specific indemnity, a price cut or a different structure (e.g. a business sale leaving the liability behind). SQ p31 Q7: the disclosure letter qualifies the warranties by disclosing matters that would otherwise be a breach (key A); it does not terminate the warranties, replace the SPA or stop due diligence.
+**End point:** **Disclosure "neutralises" a warranty:** the buyer cannot claim for breach of a warranty against which the seller has disclosed. Disclosures may be general (the data room, Q&A log, public searches) or specific, and must be fair.
+
+So a buyer who learns of a disclosed problem should ask for a specific indemnity, a price cut or a different structure (e.g. a business sale leaving the liability behind).
+
+SQ p31 Q7: the disclosure letter qualifies the warranties by disclosing matters that would otherwise be a breach (key A); it does not terminate the warranties, replace the SPA or stop due diligence.
 
 *Source note: MA1 s21; MA2 s15; Cyril-MA §1.5.8; SQ p31 Q7 (key A, p115).*
 
@@ -874,14 +1401,32 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 ### ccp-2-1-14 — What due diligence is; types
 *Keywords: due diligence, gathering organising analysing verifying information, fact finding, freedom of contract, caveat emptor, legal due diligence, business due diligence, operational, financial due diligence, tax, environmental due diligence, contamination, joint ventures, IPO*
 
-**End point:** Due diligence is the gathering, organising, analysing and verifying of relevant information about a commercial transaction (acquisition, JV, IPO) — fact-finding that stems from freedom of contract and caveat emptor. Its extent varies with the transaction, the parties and the quality and quantity of data. Types: legal (legal affairs of the target); business/operational (industry, competitors, strengths and weaknesses, R&D); financial/tax (financial affairs material to the investment decision); environmental (contamination or pollution at sites).
+**End point:** Due diligence is **the gathering, organising, analysing and verifying of relevant information** about a commercial transaction (acquisition, JV, IPO) — fact-finding that stems from freedom of contract and caveat emptor. Its extent varies with the transaction, the parties and the quality and quantity of data.
+
+**Types:**
+
+- **Legal:** legal affairs of the target.
+- **Business/operational:** industry, competitors, strengths and weaknesses, R&D.
+- **Financial/tax:** financial affairs material to the investment decision.
+- **Environmental:** contamination or pollution at sites.
 
 *Source note: MA2 s4–8; Cyril-MA §2.1.*
 
 ### ccp-2-1-15 — Purpose of due diligence; link with warranties
 *Keywords: purpose of legal due diligence, seller's perspective, groom the target, information memorandum, disclosure against warranties, protect sensitive documents, buyer's perspective, check what it is buying, structure and negotiate, need for indemnity or warranty, ancillary documents, integration, avoid post-deal disputes, warranties complementary, qualified, subject to disclosure, creditworthiness of warrantor, $100m claim example*
 
-**End point:** Seller: to groom the target for sale, prepare an information memorandum, assist disclosure against the warranties, and keep commercially sensitive documents from bidders. Buyer: to check what it is buying, structure and negotiate the deal, see what warranty or indemnity protection it needs, identify ancillary documents, plan integration and avoid post-deal disputes. Warranties do not replace due diligence: their extent is uncertain until signing, they are often qualified, subject to disclosures and limitations, and only as good as the warrantor's creditworthiness. Example: seller warrants no litigation, DD finds a disputed $100m claim, seller discloses it — no warranty breach, so the buyer demands a specific indemnity or switches to an asset deal leaving the liability behind. SQ p31 Q6: I and II correct; DD does not end the need for warranties (key B).
+**End point:**
+
+| Party | Why it does due diligence |
+|---|---|
+| **Seller** | To groom the target for sale, prepare an information memorandum, assist disclosure against the warranties, and keep commercially sensitive documents from bidders |
+| **Buyer** | To check what it is buying, structure and negotiate the deal, see what warranty or indemnity protection it needs, identify ancillary documents, plan integration and avoid post-deal disputes |
+
+**Warranties do not replace due diligence:** their extent is uncertain until signing, they are often qualified, subject to disclosures and limitations, and only as good as the warrantor's creditworthiness.
+
+**Example:** seller warrants no litigation, DD finds a disputed $100m claim, seller discloses it — no warranty breach, so the buyer demands a specific indemnity or switches to an asset deal leaving the liability behind.
+
+SQ p31 Q6: I and II correct; DD does not end the need for warranties (key B).
 
 *Source note: MA2 s10–15; Cyril-MA §2.2; SQ p31 Q6 (key B, p115).*
 
@@ -890,7 +1435,14 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 
 **End point:** Eight steps: (1) protect the data to be disclosed (seller only); (2) acquire data; (3) vet and review it; (4) index, store and organise it; (5) distribute it; (6) collaborate with teams; (7) analyse it; (8) report it.
 
-**Step 3 (vet and review), sensitive information:** decide each document's suitability for disclosure, bearing in mind the stage of negotiations; releasing data at the wrong time can prejudice the seller's negotiating position. Options: give only a summary of material contracts; redact sensitive or confidential details; release contracts only to the buyer's counsel, to be anonymised or aggregated; or a tiered (staggered) release, with the most sensitive documents disclosed only when a deal is likely. Unlimited, unfettered access defeats the purpose. 2023 CCP 2 Q60: stagger and redact, not unlimited access (A).
+**Step 3 (vet and review), sensitive information:** decide each document's suitability for disclosure, bearing in mind the stage of negotiations; releasing data at the wrong time can prejudice the seller's negotiating position. Options:
+
+- give only a summary of material contracts;
+- redact sensitive or confidential details;
+- release contracts only to the buyer's counsel, to be anonymised or aggregated;
+- a tiered (staggered) release, with the most sensitive documents disclosed only when a deal is likely.
+
+Unlimited, unfettered access defeats the purpose. 2023 CCP 2 Q60: stagger and redact, not unlimited access (A).
 
 *Source note: MA2 s17; Cyril-MA §2.3; Cyril-MA §2.3 (Step 3: summaries, redaction, counsel only, tiered release).*
 
@@ -932,7 +1484,17 @@ Chain of title to the shares does not matter in an asset sale: the buyer is not 
 ### ccp-2-1-18 — Dealing with negative findings
 *Keywords: negative findings, adverse findings, adjust price, restructure transaction, business sale rather than share sale, concessions, condition for closing, condition precedent, performance related payment, earn-out, specific indemnity, reduce warranty limits, escrow, seller's credit risk, post-closing, walking away*
 
-**End point:** Options: adjust the price (if the cost can be quantified); restructure (e.g. a business sale instead of a share sale); take the risk for concessions elsewhere; make remedying it a condition of closing; performance-related payments (where financial information or projections are doubtful); specific indemnities and lower limits on warranty/indemnity claims; escrow part of the price to cover the seller's credit risk; deal with minor or administrative issues post-closing; or walk away where nothing else adequately addresses it.
+**End point:** Options:
+
+- adjust the price (if the cost can be quantified);
+- restructure (e.g. a business sale instead of a share sale);
+- take the risk for concessions elsewhere;
+- make remedying it a condition of closing;
+- performance-related payments (where financial information or projections are doubtful);
+- specific indemnities and lower limits on warranty/indemnity claims;
+- escrow part of the price to cover the seller's credit risk;
+- deal with minor or administrative issues post-closing;
+- walk away where nothing else adequately addresses it.
 
 *Source note: MA1 s9; MA2 s29–30; Cyril-MA §2.6.*
 
@@ -949,23 +1511,46 @@ Chain of title to the shares does not matter in an asset sale: the buyer is not 
 ### ccp-2-1-19 — Ambit of the Take-over Code; SIC waiver
 *Keywords: Singapore Code on Take-overs and Mergers, Take-over Code, non-statutory, Securities Industry Council, SIC, primary listing SGX-ST, foreign-incorporated company, business trust, unlisted public company, more than 50 shareholders, net tangible assets S$5 million, REIT, real estate investment trust, waiver, secondary listing, primary listing overseas, few Singapore shareholders, all offerors, acts in and outside Singapore, secondary listing not caught, Hong Kong company, Bermuda company, subscription for new shares, 2023 Q50*
 
-**End point:** The Take-over Code is a non-statutory set of rules administered by the SIC. It applies to take-overs of: corporations (including foreign-incorporated ones) and registered business trusts (including foreign-registered ones) with a primary listing on the SGX-ST; unlisted Singapore companies and unlisted business trusts with more than 50 shareholders/unitholders and net tangible assets of S$5 million or more; and REITs. It binds all offerors (individual or corporate, resident or not) and all acts done or omitted in and outside Singapore. The SIC may waive the Code for (a) foreign companies/trusts with a primary SGX-ST listing, (b) Singapore companies/trusts with a primary listing overseas, or (c) unlisted public companies/trusts otherwise caught. The applicant must show few affected Singapore-based holders, limited trading in Singapore, and protection under another jurisdiction's laws.
+**End point:** The Take-over Code is a **non-statutory set of rules administered by the SIC**. It applies to take-overs of:
 
-**Exam pattern — 2023 CCP 2 Q50:** governed by the Code: an offer for an unlisted Singapore public company with more than 50 shareholders and NTA over S$5 million (I); an offer for a Bermuda (foreign) company with a **primary** SGX-ST listing (III); a subscription for new shares in an SGX-listed Singapore company taking the subscriber above 30% (IV, the mandatory offer rule, [1-22](#ccp-2-1-22)). Not governed: a Hong Kong company with only a **secondary** SGX-ST listing (II), as the Code applies to corporations with a primary listing in Singapore. Answer C.
+- corporations (including foreign-incorporated ones) and registered business trusts (including foreign-registered ones) with a **primary listing** on the SGX-ST;
+- unlisted Singapore companies and unlisted business trusts with **more than 50 shareholders/unitholders and net tangible assets of S$5 million or more**;
+- REITs.
+
+It binds all offerors (individual or corporate, resident or not) and all acts done or omitted in and outside Singapore.
+
+**Waiver:** the SIC may waive the Code for (a) foreign companies/trusts with a primary SGX-ST listing, (b) Singapore companies/trusts with a primary listing overseas, or (c) unlisted public companies/trusts otherwise caught. The applicant must show few affected Singapore-based holders, limited trading in Singapore, and protection under another jurisdiction's laws.
+
+**Exam pattern — 2023 CCP 2 Q50:** answer C.
+
+- **Governed by the Code:** an offer for an unlisted Singapore public company with more than 50 shareholders and NTA over S$5 million (I); an offer for a Bermuda (foreign) company with a **primary** SGX-ST listing (III); a subscription for new shares in an SGX-listed Singapore company taking the subscriber above 30% (IV, the mandatory offer rule, [1-22](#ccp-2-1-22)).
+- **Not governed:** a Hong Kong company with only a **secondary** SGX-ST listing (II), as the Code applies to corporations with a primary listing in Singapore.
 
 *Source note: MA3 s4–8; Cyril-MA §3.1; Take-over Code (16 Jun 2026 ed), Introduction ("corporations with a primary listing of their equity securities ... in Singapore"), `study/ccp-1/authorities/ccp-2 1 M&A/`.*
 
 ### ccp-2-1-20 — Sanctions for breach of the Code
 *Keywords: breach of Take-over Code, sanctions, private reprimand, public censure, deprivation of securities market facilities, cold shoulder, advisers abstain from Code work, referral to authorities, criminal offence, ruling to pay holders, compensation, interest*
 
-**End point:** The SIC may impose a private reprimand, public censure or, in a flagrant case, further action, including depriving the offender of the facilities of the securities market; an adviser may be required to abstain from Code-related work for a period. It may refer criminal offences (Companies Act, SFA, criminal law) to the authorities. It may rule that the person pay holders or former holders what they would have received had the Rule been complied with, with simple or compound interest.
+**End point:** **SIC sanctions:**
+
+- a private reprimand, public censure or, in a flagrant case, further action, including depriving the offender of the facilities of the securities market;
+- an adviser may be required to abstain from Code-related work for a period;
+- referral of criminal offences (Companies Act, SFA, criminal law) to the authorities;
+- a ruling that the person pay holders or former holders what they would have received had the Rule been complied with, with simple or compound interest.
 
 *Source note: MA3 s9–10; Cyril-MA §3.1.*
 
 ### ccp-2-1-21 — Other sources of law and regulation
 *Keywords: Companies Act, s 210 scheme of arrangement, s 215 compulsory acquisition, ss 215A-215J amalgamation, ss 76 76A financial assistance, Securities and Futures Act, s 138 Securities Industry Council, s 139 SIC administer Take-over Code, s 140 offence no reasonable grounds to perform offer, s 295A REITs compulsory acquisition, insider trading Part VII, Business Trusts Act s 40A, SGX-ST Listing Manual, Rule 723 10% free float, Rule 1105 90% suspension, Rules 1307 1309 voluntary delisting*
 
-**End point:** Companies Act (Singapore target): s 210 schemes of arrangement; s 215 compulsory acquisition; ss 215A–215J amalgamations (also ss 76, 76A: financial assistance). SFA: s 139 — the SIC administers and enforces the Code; s 140 — an offence to make, give notice of or announce a take-over offer without reasonable grounds for believing one can perform the obligations if it is accepted; s 295A compulsory acquisition for REITs; Part VII insider trading. Business Trusts Act s 40A compulsory acquisition for business trusts. SGX-ST Listing Manual: r 723 (10% free float); r 1105 (trading suspended when the offeror and concert parties hold 90%); rr 1307, 1309 (voluntary delisting).
+**End point:**
+
+| Source | Provisions |
+|---|---|
+| **Companies Act** (Singapore target) | s 210 schemes of arrangement; s 215 compulsory acquisition; ss 215A–215J amalgamations (also ss 76, 76A: financial assistance) |
+| **SFA** | s 139 — the SIC administers and enforces the Code; s 140 — an offence to make, give notice of or announce a take-over offer without reasonable grounds for believing one can perform the obligations if it is accepted; s 295A compulsory acquisition for REITs; Part VII insider trading |
+| **Business Trusts Act** | s 40A compulsory acquisition for business trusts |
+| **SGX-ST Listing Manual** | r 723 (10% free float); r 1105 (trading suspended when the offeror and concert parties hold 90%); rr 1307, 1309 (voluntary delisting) |
 
 See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–212) and `ccp-2-1-46` (s 161).
 
@@ -974,7 +1559,17 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 ### ccp-2-1-44 — Financial assistance (ss 76, 76A CA) (non-core)
 *Keywords: financial assistance, s 76 Companies Act, public company, subsidiary of public company, holding company, acquisition of own shares, guarantee, security, charge over assets, loan, for the purpose of, substantial purpose, in connection with, exceptions s 76(8), dividends, capital reduction, ordinary course of business, employee share scheme, whitewash, s 76(9A) 10% board, solvency statement, s 76(9B) unanimous members, s 76(9BA) no material prejudice, s 76(10) special resolution, 21 days objection, s 76A void voidable, officers in default fine imprisonment, leveraged buyout*
 
-**End point:** A **public company**, or a company whose holding or ultimate holding company is public, must not give financial assistance, directly or indirectly, for or in connection with the acquisition (or proposed acquisition) of shares in itself or in its holding company (s 76(1)). A private company outside a public group is not caught (since 2016), but no company may buy its own shares or lend on their security except as the Act allows (s 76(1A)). Assistance includes a loan, guarantee, security, release of an obligation or debt (s 76(2)); "for the purpose of" means one substantial purpose (s 76(3)); "in connection with" means the company knew the assistance would help the acquisition (s 76(4)). Exceptions (s 76(8)–(9)) include lawful dividends, capital reductions, s 210 court orders, liabilities discharged in good faith on ordinary commercial terms, ordinary-course lending by banks, employee share schemes and buy-backs.
+**End point:** A **public company**, or a company whose holding or ultimate holding company is public, **must not give financial assistance**, directly or indirectly, for or in connection with the acquisition (or proposed acquisition) of shares in itself or in its holding company (s 76(1)).
+
+**Private companies:** a private company outside a public group is not caught (since 2016), but no company may buy its own shares or lend on their security except as the Act allows (s 76(1A)).
+
+**Definitions:**
+
+- **Assistance** includes a loan, guarantee, security, release of an obligation or debt (s 76(2)).
+- **"For the purpose of"** means one substantial purpose (s 76(3)).
+- **"In connection with"** means the company knew the assistance would help the acquisition (s 76(4)).
+
+**Exceptions** (s 76(8)–(9)) include lawful dividends, capital reductions, s 210 court orders, liabilities discharged in good faith on ordinary commercial terms, ordinary-course lending by banks, employee share schemes and buy-backs.
 
 > **Whitewash routes**
 > - s 76(9A): board resolution; assistance (with other such assistance) not over 10% of paid-up capital and reserves; fair value received; all directors' solvency statement; notice to members within 10 business days; lodge with the Registrar.
@@ -991,7 +1586,13 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 ### ccp-2-1-46 — Directors' power to issue shares needs prior approval (s 161 CA)
 *Keywords: s 161 Companies Act, issue of shares, prior approval in general meeting, general mandate, specific approval, until next AGM, ratification not allowed, issue void, consideration recoverable, director liable to compensate, 2 years*
 
-**End point:** Despite the constitution, directors must not issue shares without the **prior** approval of the company in general meeting (s 161(1)). The approval may be specific or general (a general mandate), conditional or not (s 161(2)), and lasts until the next AGM or the date by which it must be held, whichever is earlier, unless revoked or varied sooner (s 161(3)). Shares may still be issued after it lapses under an offer or agreement made while it was in force (s 161(4)). An issue in breach is **void** and the consideration recoverable; a director who knowingly contravenes must compensate the company and the allottee (claims within 2 years) (s 161(6)–(7)). So later ratification does not cure it. 2023 CCP 2 Q53: without a mandate, the company must get prior shareholder approval (III only).
+**End point:** Despite the constitution, directors **must not issue shares without the prior approval of the company in general meeting** (s 161(1)).
+
+**The approval** may be specific or general (a general mandate), conditional or not (s 161(2)), and lasts until the next AGM or the date by which it must be held, whichever is earlier, unless revoked or varied sooner (s 161(3)). Shares may still be issued after it lapses under an offer or agreement made while it was in force (s 161(4)).
+
+**Breach:** an issue in breach is **void** and the consideration recoverable; a director who knowingly contravenes must compensate the company and the allottee (claims within 2 years) (s 161(6)–(7)). So later ratification does not cure it.
+
+2023 CCP 2 Q53: without a mandate, the company must get prior shareholder approval (III only).
 
 *Source note: Companies Act 1967 (2020 Rev Ed) s 161. Not on MA-LP; included because the 2023 paper tested it.*
 
@@ -1007,7 +1608,18 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 ### ccp-2-1-22 — Mandatory offer triggers
 *Keywords: mandatory offer, mandatory general offer, MGO, Rule 14, 30% or more of voting rights, persons acting in concert, concert parties, creeping acquisition, between 30% and 50%, more than 1% in any 6-month period, rolling 6 months, general offer, voluntary offer, partial offer, subscription for new shares, issue of new shares, whitewash waiver, independent vote*
 
-**End point:** Types of offer: mandatory (required when Code thresholds are crossed; for all shares), voluntary (for all shares, not triggered by the mandatory rules), partial (for a specified number of shares, voluntary). A mandatory offer is triggered when the offeror acquires shares which, with shares held or acquired by its concert parties, carry 30% or more of the target's voting rights; or when the offeror and concert parties hold between 30% and 50% and acquire in aggregate more than 1% of the voting rights in any rolling 6-month period.
+**End point:** Types of offer:
+
+| Offer | When | For |
+|---|---|---|
+| **Mandatory** | Required when Code thresholds are crossed | All shares |
+| **Voluntary** | Not triggered by the mandatory rules | All shares |
+| **Partial** | Voluntary | A specified number of shares |
+
+**A mandatory offer is triggered when:**
+
+- the offeror acquires shares which, with shares held or acquired by its concert parties, carry **30% or more** of the target's voting rights; or
+- the offeror and concert parties hold **between 30% and 50%** and acquire in aggregate **more than 1%** of the voting rights in any rolling 6-month period.
 
 **New shares count:** the trigger applies however the shares are obtained, including a subscription for new shares. Where an issue of new securities (as consideration for an acquisition, a cash subscription or a scrip dividend) would otherwise oblige a general offer, the SIC normally waives the obligation only if there is an independent shareholders' vote (a "whitewash") (Code, Notes on Dispensation from Rule 14, Note 1).
 
@@ -1016,21 +1628,43 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 ### ccp-2-1-23 — Mandatory offer: conditions and price (Rule 14.3)
 *Keywords: mandatory offer conditions, more than 50% acceptances, mandatory unconditional offer, already hold more than 50%, no other conditions, merger control condition, offer price Rule 14.3, cash or cash alternative, highest price paid, offer period, 6 months before announcement, relevant MGO period, convertibles, options*
 
-**End point:** A mandatory offer must be conditional only on acceptances bringing the offeror and concert parties above 50% of the voting rights; if they already hold more than 50% it is unconditional. Generally no other condition is allowed except a merger-control condition. Price: in cash or with a cash alternative, at not less than the highest price paid by the offeror or any concert party for voting shares during the offer period and the 6 months before the announcement (Rule 14.3). Shares acquired by exercising convertibles, subscription rights or options count in finding that highest price. The offer period runs from the announcement of the offer or possible offer until it closes, lapses or is withdrawn.
+**End point:** A mandatory offer must be **conditional only on acceptances bringing the offeror and concert parties above 50%** of the voting rights; if they already hold more than 50% it is unconditional. Generally no other condition is allowed except a merger-control condition.
+
+**Price:** in cash or with a cash alternative, at not less than the **highest price paid** by the offeror or any concert party for voting shares **during the offer period and the 6 months before** the announcement (Rule 14.3). Shares acquired by exercising convertibles, subscription rights or options count in finding that highest price.
+
+**Offer period:** runs from the announcement of the offer or possible offer until it closes, lapses or is withdrawn.
 
 *Source note: MA3 s19–21; Cyril-MA §3.2.1.*
 
 ### ccp-2-1-24 — Voluntary offer: conditions and price
 *Keywords: voluntary offer, voluntary general offer, VGO, conditional on more than 50%, higher acceptance condition, 75%, 90%, other conditions, shareholders' approval, regulatory approval, no subjective conditions, offer price cash or securities, highest price paid 3 months before announcement, relevant VGO period*
 
-**End point:** A voluntary offer must always be conditional on the offeror and concert parties acquiring more than 50% of the voting rights; a higher acceptance level (e.g. 75% or 90%) may be set, and other conditions (e.g. shareholder or regulatory approvals) may be added, but conditions must not depend on the offeror's subjective judgment. Price: in cash, securities or both, at not less than the highest price paid by the offeror or concert parties during the offer period and the 3 months before the announcement (convertibles and options counted as for mandatory offers).
+**End point:** A voluntary offer must **always be conditional on the offeror and concert parties acquiring more than 50%** of the voting rights.
+
+**Other conditions:** a higher acceptance level (e.g. 75% or 90%) may be set, and other conditions (e.g. shareholder or regulatory approvals) may be added, but conditions must not depend on the offeror's subjective judgment.
+
+**Price:** in cash, securities or both, at not less than the **highest price paid** by the offeror or concert parties **during the offer period and the 3 months before** the announcement (convertibles and options counted as for mandatory offers).
 
 *Source note: MA3 s22–24; Cyril-MA §3.2.1.*
 
 ### ccp-2-1-25 — Partial offers (Rule 16)
 *Keywords: partial offer, SIC consent, Rule 16.2 less than 30%, Rule 16.3 30% to 50% not granted, Rule 16.4 more than 50%, no acquisitions 6 months before, during offer period, 6 months after close, shareholder approval, abstain, poll, tick the box, statutory control disclosure, free float, 90%, Rule 16.5 price cash or securities*
 
-**End point:** A partial offer needs the SIC's consent. Below 30% (not resulting in 30% or more): consent normally granted (Rule 16.2). 30% to 50%: consent not granted (Rule 16.3). Above 50%: granted only on conditions (Rule 16.4), including: no acquisitions of voting shares by the offeror and concert parties in the 6 months before the announcement, between the consent application and the announcement, during the offer period (except under the offer), or in the 6 months after close if the offer becomes unconditional as to acceptances; approval by target shareholders (offeror, concert parties and associates abstaining), at a general meeting on a poll or by "tick the box" on acceptance forms — needed even if they already hold more than 50% where the offer could take them above 90% or breach the free float; and disclosure that they can exercise statutory control and may buy more after 6 months without a general offer obligation. Price: cash, securities or both (Rule 16.5).
+**End point:** A partial offer **needs the SIC's consent.**
+
+| Resulting holding | SIC consent |
+|---|---|
+| Below 30% (not resulting in 30% or more) | Normally granted (Rule 16.2) |
+| 30% to 50% | Not granted (Rule 16.3) |
+| Above 50% | Granted only on conditions (Rule 16.4) |
+
+**Rule 16.4 conditions include:**
+
+- **No acquisitions** of voting shares by the offeror and concert parties in the 6 months before the announcement, between the consent application and the announcement, during the offer period (except under the offer), or in the 6 months after close if the offer becomes unconditional as to acceptances.
+- **Approval by target shareholders** (offeror, concert parties and associates abstaining), at a general meeting on a poll or by "tick the box" on acceptance forms — needed even if they already hold more than 50% where the offer could take them above 90% or breach the free float.
+- **Disclosure** that they can exercise statutory control and may buy more after 6 months without a general offer obligation.
+
+**Price:** cash, securities or both (Rule 16.5).
 
 *Source note: MA3 s25–30; Cyril-MA §3.2.1.*
 
@@ -1046,7 +1680,12 @@ So the offer document goes out no earlier than 14 days after the announcement, t
 ### ccp-2-1-27 — General points: irrevocables, equal treatment, cash and securities offers
 *Keywords: irrevocable undertakings, no special deals, equal treatment of shareholders, cash offer required, 10% or more bought for cash, 6 months before, securities offer required, more than 10% in exchange for securities, 3 months before*
 
-**End point:** The offeror may seek irrevocable undertakings from target shareholders to accept. No special deals: all shareholders are treated equally. A cash offer (or cash alternative) at not less than the highest price is required where the offeror and concert parties bought for cash shares carrying 10% or more of the voting rights of the class during the offer period and the 6 months before. Where they acquired 10% or more of the voting rights in exchange for securities during the offer period and the 3 months before, those securities must be offered to all other shareholders.
+**End point:** The offeror may seek irrevocable undertakings from target shareholders to accept. **No special deals:** all shareholders are treated equally.
+
+| Offeror and concert parties acquired | Period | Result |
+|---|---|---|
+| For cash, shares carrying 10% or more of the voting rights of the class | During the offer period and the 6 months before | A cash offer (or cash alternative) at not less than the highest price is required |
+| 10% or more of the voting rights in exchange for securities | During the offer period and the 3 months before | Those securities must be offered to all other shareholders |
 
 *Source note: MA3 s32–33; Cyril-MA §3.2.1.*
 
@@ -1061,14 +1700,28 @@ So the offer document goes out no earlier than 14 days after the announcement, t
 ### ccp-2-1-28 — Scheme of arrangement (s 210 CA)
 *Keywords: scheme of arrangement, s 210 Companies Act, court sanctioned, target implements, implementation agreement, target board proposes, 100%, Court Meeting, leave of High Court, majority in number, 75% in value, present and voting, proxy, offeror and concert parties abstain, Court sanction, SGX-ST clearance, scheme document, delisting, effective on lodgement with ACRA, SIC exemptions*
 
-**End point:** A court-sanctioned process under s 210 CA, implemented by the target, after which the offeror holds 100%. Only the target board can propose a scheme, so the offeror must engage with it (unlike a general offer). The scheme must comply with the Code, though the SIC exempts it from some rules on conditions. Approvals: (1) target shareholders at a meeting convened with the High Court's leave — a majority in number of those present and voting (in person or by proxy, unless the Court orders otherwise) holding at least 75% in value of the voting shares voted; the offeror and its concert parties abstain; (2) the Court — leave to convene the meeting and sanction of the scheme; (3) SGX-ST (if listed) — clearance of the scheme document and delisting. Effective when the Court order is lodged with ACRA.
+**End point:** A **court-sanctioned process under s 210 CA**, implemented by the target, after which the offeror holds 100%. Only the target board can propose a scheme, so the offeror must engage with it (unlike a general offer). The scheme must comply with the Code, though the SIC exempts it from some rules on conditions.
+
+**Approvals:**
+
+1. **Target shareholders** at a meeting convened with the High Court's leave — a majority in number of those present and voting (in person or by proxy, unless the Court orders otherwise) holding at least 75% in value of the voting shares voted; the offeror and its concert parties abstain.
+2. **The Court** — leave to convene the meeting and sanction of the scheme.
+3. **SGX-ST** (if listed) — clearance of the scheme document and delisting.
+
+Effective when the Court order is lodged with ACRA.
 
 *Source note: MA3 s34–37; Cyril-MA §3.2.2.*
 
 ### ccp-2-1-29 — Voluntary delisting (rr 1307, 1309)
 *Keywords: voluntary delisting, privatisation, Rule 1307, Rule 1309, SGX-ST Listing Manual, exit offer, target board proposes, general meeting, 75% of issued shares present and voting on a poll, offeror and concert parties abstain, SGX-ST approval, circular, fair and reasonable, cash alternative default, independent financial adviser, SIC practice statement, exit offer open 21 days, 14 days, no Court sanction*
 
-**End point:** Only the target board can propose a voluntary delisting. Approvals: (1) target shareholders in general meeting (r 1307(1)) — at least 75% of the issued shares (excluding treasury shares) held by shareholders present and voting, on a poll, with the offeror and concert parties abstaining (r 1307(2)); (2) SGX-ST — clearance of the circular, and delisting subject to an exit offer that is fair and reasonable with a cash default alternative (r 1309(1)) and an IFA opinion that it is fair and reasonable (r 1309(2)); (3) SIC — the exit offer must comply with the Code, though the SIC waives some rules (e.g. timetable), on conditions including that the exit offer stays open at least 21 days after despatch (if despatched after shareholder approval) or 14 days after announcing the approval (if despatched with the circular). No Court sanction. SQ p30 Q4: SIC, SGX-ST and shareholders — not the High Court (key C).
+**End point:** Only the target board can propose a voluntary delisting. **Approvals (no Court sanction):**
+
+1. **Target shareholders** in general meeting (r 1307(1)) — at least 75% of the issued shares (excluding treasury shares) held by shareholders present and voting, on a poll, with the offeror and concert parties abstaining (r 1307(2)).
+2. **SGX-ST** — clearance of the circular, and delisting subject to an exit offer that is fair and reasonable with a cash default alternative (r 1309(1)) and an IFA opinion that it is fair and reasonable (r 1309(2)).
+3. **SIC** — the exit offer must comply with the Code, though the SIC waives some rules (e.g. timetable), on conditions including that the exit offer stays open at least 21 days after despatch (if despatched after shareholder approval) or 14 days after announcing the approval (if despatched with the circular).
+
+SQ p30 Q4: SIC, SGX-ST and shareholders — not the High Court (key C).
 
 *Source note: MA3 s38–41; Cyril-MA §3.2.3; SQ p30 Q4 (key C, p115).*
 
@@ -1099,9 +1752,22 @@ Partial offer that could take the offeror above 50%: needs target shareholders' 
 ### ccp-2-1-45 — Compulsory acquisition (s 215) and schemes: ss 211–212 CA (non-core)
 *Keywords: compulsory acquisition, s 215 Companies Act, squeeze-out, 90% acceptances, 4 months, notice within 2 months, dissenting shareholder, apply to court within 1 month, statement of other dissenters, s 215(3) right to be bought out, 3 months, shares held by transferee excluded, related corporations, nominees, close family s 215(9A), s 211 explanatory statement, directors' interests, s 212 reconstruction amalgamation, transfer of undertaking, dissolution without winding up*
 
-**End point:** **Squeeze-out:** if an offer for all the shares (or a class) is accepted within 4 months by holders of at least 90% of them (excluding treasury shares and shares already held by the offeror, its nominees and related corporations — and, for offers from 1 Jul 2023, close family and persons acting on its instructions), the offeror may within 2 months give notice to acquire the dissenters' shares on the offer terms. A dissenter may apply to court within 1 month (or 14 days after receiving the list of other dissenters) and the court may order otherwise (s 215(1)–(2), (9)–(9A)). **Sell-out:** if the offeror ends up with 90% of the shares, it must notify the remaining holders within 1 month, and any of them may within 3 months require it to buy their shares on the offer terms (s 215(3)). The consideration is held on trust for dissenters who do not claim it (s 215(5)–(7)).
+**End point:**
 
-**Schemes (s 210):** a majority in number holding 75% in value of those voting, plus court approval (`ccp-2-1-28`). **s 211:** every notice of the scheme meeting must come with a statement explaining the scheme and disclosing directors' material interests; default is an offence. **s 212:** for a reconstruction or amalgamation, the court may order the transfer of the undertaking, property and liabilities, the allotment of shares, the continuation of proceedings, the dissolution of the transferor without winding up, and provision for dissentients.
+**Squeeze-out (s 215(1)–(2), (9)–(9A)):** if an offer for all the shares (or a class) is accepted within 4 months by holders of at least 90% of them, the offeror may within 2 months give notice to acquire the dissenters' shares on the offer terms.
+
+- The 90% excludes treasury shares and shares already held by the offeror, its nominees and related corporations — and, for offers from 1 Jul 2023, close family and persons acting on its instructions.
+- A dissenter may apply to court within 1 month (or 14 days after receiving the list of other dissenters) and the court may order otherwise.
+
+**Sell-out (s 215(3)):** if the offeror ends up with 90% of the shares, it must notify the remaining holders within 1 month, and any of them may within 3 months require it to buy their shares on the offer terms.
+
+The consideration is held on trust for dissenters who do not claim it (s 215(5)–(7)).
+
+**Schemes:**
+
+- **s 210:** a majority in number holding 75% in value of those voting, plus court approval (`ccp-2-1-28`).
+- **s 211:** every notice of the scheme meeting must come with a statement explaining the scheme and disclosing directors' material interests; default is an offence.
+- **s 212:** for a reconstruction or amalgamation, the court may order the transfer of the undertaking, property and liabilities, the allotment of shares, the continuation of proceedings, the dissolution of the transferor without winding up, and provision for dissentients.
 
 *Source note: Companies Act 1967 (2020 Rev Ed, consolidation in force 1 Jul 2023) ss 210–212, 215; MA-LP p5 (optional reading list).*
 
@@ -1114,7 +1780,11 @@ Partial offer that could take the offeror above 50%: needs target shareholders' 
 ### ccp-2-1-32 — Concert parties: definition and presumptions
 *Keywords: persons acting in concert, concert parties, agreement arrangement or understanding, formal or informal, obtain or consolidate effective control, presumed concert parties, parent, subsidiaries, fellow subsidiaries, associated company 20% to 50%, financial assistance, directors, close relatives, related trusts, pension funds, employee share schemes, fund managed on a discretionary basis, financial adviser, stockbroker, partners, accustomed to act on instructions, 15% shareholding, close relatives definition, cousins, uncles aunts, nephews nieces, grandchildren, grandparents, in-laws, de facto spouse, 2026 Code change, 16 Jul 2026, presumption (b) company and directors, (f) offeree directors, (h) individual and close relatives, rebut independent financial means*
 
-**End point:** Acquisitions by the offeror include those by persons acting in concert: individuals or companies who, under an agreement, arrangement or understanding (formal or informal), co-operate through acquiring shares to obtain or consolidate effective control. Certain persons are presumed to act in concert unless the contrary is established. An associated company is one in which 20% to 50% of the equity is owned or controlled. SQ p29 Q5: a company with a 15%-held corporation is not presumed; a company with its parent's subsidiaries and a person with a fund he manages on a discretionary basis are (key C).
+**End point:** Acquisitions by the offeror **include those by persons acting in concert**: individuals or companies who, under an agreement, arrangement or understanding (formal or informal), co-operate through acquiring shares to obtain or consolidate effective control. Certain persons are presumed to act in concert unless the contrary is established.
+
+An associated company is one in which 20% to 50% of the equity is owned or controlled.
+
+SQ p29 Q5: a company with a 15%-held corporation is not presumed; a company with its parent's subsidiaries and a person with a fund he manages on a discretionary basis are (key C).
 
 > **Presumed concert parties**
 > - A company, its parent, subsidiaries, fellow subsidiaries, their associated companies, companies of which they are associated companies, and anyone who gave financial assistance (other than a bank in the ordinary course) to any of them to buy voting rights.
@@ -1128,9 +1798,22 @@ Partial offer that could take the offeror above 50%: needs target shareholders' 
 
 **Close relatives** (Code, Definitions). Presumed concert parties that use the term: (b) a company with its directors, together with their close relatives, related trusts and companies they control; (f) directors of an offeree company (or one facing an imminent offer) with their close relatives; (h) an individual with their close relatives, related trusts, persons accustomed to act on their instructions and companies controlled by any of them.
 
-**What changed (Code in force from 16 Jul 2026):** the definition is wider. Close relatives now normally include (a) immediate family (parents, siblings, spouse and children); (b) **grandparents and grandchildren**; (c) uncles and aunts, **their spouses** and their children (cousins); (d) **the spouses of siblings** and their children (nephews and nieces); (e) **the spouses of children and grandchildren**; and (f) **in-laws** (the spouse's grandparents, parents and siblings). "Spouse" includes a de facto spouse, cohabitant and civil partner.
+**What changed (Code in force from 16 Jul 2026):** the definition is wider. Close relatives now normally include:
 
-**Before 16 Jul 2026** (the 2019 Code the course materials use): immediate family, uncles and aunts and their children (cousins), and nephews and nieces only. **Grandchildren were not listed.** So a director (or any individual) and their grandchildren are **not** presumed concert parties under the 2019 Code, but **are** under the 2026 Code (presumption (h), and (b)/(f) for directors). If a question turns on grandchildren, in-laws or spouses' relatives, give the 2026 answer and note the 2019 one.
+- (a) immediate family (parents, siblings, spouse and children);
+- (b) **grandparents and grandchildren**;
+- (c) uncles and aunts, **their spouses** and their children (cousins);
+- (d) **the spouses of siblings** and their children (nephews and nieces);
+- (e) **the spouses of children and grandchildren**;
+- (f) **in-laws** (the spouse's grandparents, parents and siblings).
+
+"Spouse" includes a de facto spouse, cohabitant and civil partner.
+
+**Before 16 Jul 2026** (the 2019 Code the course materials use): immediate family, uncles and aunts and their children (cousins), and nephews and nieces only. **Grandchildren were not listed.**
+
+So a director (or any individual) and their grandchildren are **not** presumed concert parties under the 2019 Code, but **are** under the 2026 Code (presumption (h), and (b)/(f) for directors).
+
+If a question turns on grandchildren, in-laws or spouses' relatives, give the 2026 answer and note the 2019 one.
 
 To rebut the close-relatives presumption the SIC looks at the pattern, volume, timing and price of purchases, voting, and whether the relatives have independent means (Note 1). Under Rule 14, concert parties who are close relatives are treated like unrelated concert parties.
 
@@ -1146,14 +1829,25 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ### ccp-2-1-33 — What a JV is; reasons; the lawyer's role
 *Keywords: joint venture, not legally defined, collaborative business arrangement, significant integration, United Dominions Corporation v Brian, mutual profit, contributing money property or skill, cost savings, risk savings, access to technology, customer base, new markets, developing economies, exit, role of lawyers, structure, due diligence, clearances and consents, documentation, establish vehicle*
 
-**End point:** "Joint venture" is not legally defined in Singapore: it is a collaborative business arrangement with significant integration between the parties — an association for a particular undertaking with a view to mutual profit, each usually contributing money, property or skill (*United Dominions Corp v Brian* (1985) 157 CLR 1). Reasons: cost and risk savings; access to technology; a wider customer base; entry into new or developing markets; a later exit. The lawyer alerts the client to business issues, structures the JV, does due diligence, obtains clearances and consents, documents it and sets up the vehicle.
+**End point:** **"Joint venture" is not legally defined in Singapore:** it is a collaborative business arrangement with significant integration between the parties — an association for a particular undertaking with a view to mutual profit, each usually contributing money, property or skill (*United Dominions Corp v Brian* (1985) 157 CLR 1).
+
+**Reasons:** cost and risk savings; access to technology; a wider customer base; entry into new or developing markets; a later exit.
+
+**The lawyer** alerts the client to business issues, structures the JV, does due diligence, obtains clearances and consents, documents it and sets up the vehicle.
 
 *Source note: MA4 s3–6; Cyril-MA §4.1.*
 
 ### ccp-2-1-34 — Forms of JV
 *Keywords: forms of joint venture, corporate joint venture, jointly owned corporate vehicle, holds business assets, equity joint venture, contractual alliance, unincorporated, simple contract, no separate legal entity, private company limited by shares, limited liability, company limited by guarantee, general partnership, limited liability partnership, sole proprietorship, real estate joint venture, no recourse, 2023 Q45, which vehicle, no contractual liability, borrow from a bank, contractor, manufacturing joint venture, separate legal entity, limited liability, unlimited liability, s 4(1) CA, s 19(5) CA, s 12 LLPA, s 9 Partnership Act, non-profit*
 
-**End point:** (1) Corporate JV: a jointly owned company holds the JV's business assets — the appropriate form for most equity JVs running a continuing business, available almost everywhere. (2) Contractual alliance: an unincorporated alliance under a simple contract, with no separate legal entity, so each party bears the liabilities it incurs. SQ p28 Q1 and p32 Q8: a client who wants a manufacturing JV that will borrow and contract with builders without its own contractual liability should use a private company limited by shares (key D) — a separate entity whose members' liability is limited to their shares and suited to equity investment and bank finance; a general partnership exposes partners to the firm's liabilities and a contractual alliance has no separate entity.
+**End point:**
+
+| Structure | What it is | Liability |
+|---|---|---|
+| **(1) Corporate JV** | A jointly owned company holds the JV's business assets — the appropriate form for most equity JVs running a continuing business, available almost everywhere | Separate legal entity |
+| **(2) Contractual alliance** | An unincorporated alliance under a simple contract | No separate legal entity, so each party bears the liabilities it incurs |
+
+SQ p28 Q1 and p32 Q8: a client who wants a manufacturing JV that will borrow and contract with builders without its own contractual liability should use a **private company limited by shares** (key D) — a separate entity whose members' liability is limited to their shares and suited to equity investment and bank finance. A general partnership exposes partners to the firm's liabilities and a contractual alliance has no separate entity.
 
 
 | Vehicle | Separate legal entity? | Owners liable for its contracts and debts? | Use it when the client… |
@@ -1172,7 +1866,15 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ### ccp-2-1-35 — Constitution v shareholders' agreement; key SHA issues
 *Keywords: constitution, shareholders' agreement, SHA, joint venture agreement, binds all shareholders including future shareholders, Companies Act, amended by special resolution 75%, contract law, binds only parties, amended with consent of parties, key issues, parties, purpose and scope, conditions precedent, share capital, governance, board, additional financing, financial matters, reporting, transfers of shares, insolvency, default, change of control, governing law, dispute resolution*
 
-**End point:** A JV company has a constitution and a JV/shareholders' agreement (the principal commercial agreement, supplementing the constitution). The constitution is regulated by the Companies Act, binds all shareholders including future ones, and can be amended by shareholders with at least 75% of the votes (special resolution). The SHA is governed solely by contract law and binds only its parties, so it is amended only with their consent. SQ p28 Q2 and p32 Q9: I and II correct; III wrong — not by ordinary resolution (key B).
+**End point:** A JV company has a constitution and a JV/shareholders' agreement (the principal commercial agreement, supplementing the constitution).
+
+| | Constitution | Shareholders' agreement |
+|---|---|---|
+| **Governed by** | The Companies Act | Contract law alone |
+| **Binds** | All shareholders, including future ones | Only its parties |
+| **Amended by** | Shareholders with at least 75% of the votes (special resolution) | Only with the parties' consent |
+
+SQ p28 Q2 and p32 Q9: I and II correct; III wrong — not by ordinary resolution (key B).
 
 > **Key issues in an SHA**
 > - Parties; purpose and scope; conditions precedent to formation; share capital and equity interests; governance (board and management); additional financing; financial matters; reporting and information; inter-party relationship issues; transfers of shares; insolvency, default and change of control; governing law; dispute resolution.
@@ -1195,7 +1897,20 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ### ccp-2-1-37 — Minority protection
 *Keywords: minority protection, statutory rights limited, more than 25% blocks special resolution 75%, requisition meetings, information, investigations, statutory derivative action, unfair prejudice, oppression, s 216, just and equitable winding up, negotiate, board representation, information rights, reserved matters, veto, anti-dilution, protection against dilution, safeguards against majority breaches, exit, 30% minority*
 
-**End point:** Underlying statutory and corporate rights are limited, so stronger rights must be negotiated; what can be obtained depends on the size of the minority stake, its role and whether the JV is multi-party. Under the Companies Act a minority with more than 25% can block decisions needing 75% approval; it has statutory rights to call meetings, obtain information or investigations, bring a statutory derivative action for directors' breaches, seek a remedy for unfairly prejudicial conduct, and seek winding up on just and equitable grounds. Negotiate for: board representation; information rights; a veto over major decisions (reserved matters); protection against dilution by later share issues; safeguards against the majority's breaches; and exit rights. SQ p29 Q3 and p32 Q10: reserved matters plus a board seat and information rights (key B); a call option or rights issue in the majority's favour does not protect the minority.
+**End point:** Underlying statutory and corporate rights are limited, so **stronger rights must be negotiated**; what can be obtained depends on the size of the minority stake, its role and whether the JV is multi-party.
+
+**Statutory rights under the Companies Act:** a minority with more than 25% can block decisions needing 75% approval. It also has statutory rights to call meetings, obtain information or investigations, bring a statutory derivative action for directors' breaches, seek a remedy for unfairly prejudicial conduct, and seek winding up on just and equitable grounds.
+
+**Negotiate for:**
+
+- board representation;
+- information rights;
+- a veto over major decisions (reserved matters);
+- protection against dilution by later share issues;
+- safeguards against the majority's breaches;
+- exit rights.
+
+SQ p29 Q3 and p32 Q10: reserved matters plus a board seat and information rights (key B); a call option or rights issue in the majority's favour does not protect the minority.
 
 *Source note: MA4 s16–19; Cyril-MA §4.3.3; SQ p29 Q3, p32 Q10 (key B, p115).*
 
@@ -1217,7 +1932,15 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ### ccp-2-1-39 — Transfer restrictions and pre-emption
 *Keywords: transfer of shares, transfer restrictions, free transferability, pre-emption, right of first offer, ROFO, right of first refusal, ROFR, transfer notice, bona fide third party purchaser, price not less than offered, prohibition on transfer, consent, absolute prohibition, transfer price, independent valuation, market value, fair value, net asset value, P/E ratio, discounted cash flow, dividend yield*
 
-**End point:** Restrictions range from completely free transfer, through free transfer with limited constraints, pre-emption, prohibition except in limited cases (usually with consent), to absolute prohibition. Pre-emption: the seller states a price in a transfer notice; the other party has time to buy on those terms; if not, the seller may sell to a third party at not less than that price. Right of first offer: the seller need not find a buyer first; the other party gets the first opportunity; if declined, the seller may usually sell to anyone at not less than the price offered. Right of first refusal: the seller must first find a bona fide third-party buyer; the other party gets the first opportunity; if not exercised, the seller may sell only to that buyer at the notified price. Price may be set by the seller, by a third party's offer, or by independent valuation (market value, fair value, net asset value, earnings basis such as P/E, discounted cash flow, start-up cost, dividend yield).
+**End point:** Restrictions range from **completely free transfer**, through free transfer with limited constraints, pre-emption, prohibition except in limited cases (usually with consent), to **absolute prohibition**.
+
+| Right | Must the seller find a buyer first? | Who gets the first opportunity | If not taken up, the seller may sell |
+|---|---|---|---|
+| **Pre-emption** | No — the seller states a price in a transfer notice | The other party, with time to buy on those terms | To a third party at not less than that price |
+| **Right of first offer** | No | The other party | Usually to anyone at not less than the price offered |
+| **Right of first refusal** | Yes — a bona fide third-party buyer | The other party | Only to that buyer at the notified price |
+
+**Price** may be set by the seller, by a third party's offer, or by independent valuation (market value, fair value, net asset value, earnings basis such as P/E, discounted cash flow, start-up cost, dividend yield).
 
 *Source note: MA4 s24–28; Cyril-MA §4.3.6.*
 
@@ -1238,7 +1961,11 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ### ccp-2-1-42 — Deadlock
 *Keywords: deadlock, inability to agree, genuine disagreement, breakdown in relationship, board level, shareholder level, boycott of meetings, avoid deadlock, clear voting control, area leadership, executive level decisions, limit reserved matters, continuity mechanisms, additional vote, casting vote, independent director swing vote, internal escalation, dispute review panel, mediation, expert determination, divorce mechanisms, winding up, sale, put and call options, shoot-out, Russian roulette, Texas shoot-out, multi-choice procedure*
 
-**End point:** Deadlock is the inability to agree on strategy or important decisions, from genuine disagreement or a breakdown in the relationship, arising at board or shareholder level or by boycotting meetings. Three ways to deal with it: (1) design the management structure to avoid it — one party has clear voting/management control, each party leads a particular area, most decisions taken at executive level, few matters reserved to the board or shareholders; (2) continuity mechanisms — an additional (casting) vote, an independent director's swing vote, internal escalation, a dispute review panel, mediation or expert determination; (3) "divorce" mechanisms — winding up, sale of the JV company, put/call options, "shoot-out" procedures and "multi-choice" procedures.
+**End point:** Deadlock is **the inability to agree on strategy or important decisions**, from genuine disagreement or a breakdown in the relationship, arising at board or shareholder level or by boycotting meetings. Three ways to deal with it:
+
+1. **Design the management structure to avoid it** — one party has clear voting/management control, each party leads a particular area, most decisions taken at executive level, few matters reserved to the board or shareholders.
+2. **Continuity mechanisms** — an additional (casting) vote, an independent director's swing vote, internal escalation, a dispute review panel, mediation or expert determination.
+3. **"Divorce" mechanisms** — winding up, sale of the JV company, put/call options, "shoot-out" procedures and "multi-choice" procedures.
 
 *Source note: MA4 s33–39; Cyril-MA §4.4.*
 
@@ -1258,7 +1985,13 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ### ccp-2-2-1 — Objective of competition law; CCS; the Act and Guidelines
 *Keywords: objective of competition law, perfect competition, efficient allocation of resources, market failure, collusive conduct, abuse of dominance, Competition and Consumer Commission of Singapore, CCS, CCCS, statutory board of MTI, Public Register, Competition Act 2004, CCS Guidelines, 12 sets of guidelines, consumer protection, fair trading, sector-specific regulators, Energy Market Authority, Infocomm Media Development Authority, 23 infringement decisions, no jail terms, telecommunications, media, electricity and gas, ride-hailing, freight-forwarding, credit cards, not all unfair competition, competitors and potential entrants, 2023 Q43, 2023 Q36*
 
-**End point:** Competition law assumes competition is good: it allocates resources efficiently and gives consumers more choice at lower prices. It corrects market failure caused by anti-competitive behaviour such as collusion or abuse of a dominant position. The CCS (a statutory board under MTI; "CCS" and "CCCS" are used interchangeably) administers the Competition Act 2004, which sets out the three prohibitions, gives investigation and enforcement powers and the statutory exclusions. The 12 sets of CCS Guidelines give the analytical framework and in practice are the basis of engagement between the CCS and the competition bar. The CCS also handles consumer protection (fair trading, product safety, weights and measures). Sectors carved out by the Third and Fourth Schedules are governed by sector regulators instead (e.g. EMA, IMDA). As of June 2026 the CCS had issued 23 infringement decisions; there have been no jail terms for anti-competitive conduct.
+**End point:** Competition law **assumes competition is good**: it allocates resources efficiently and gives consumers more choice at lower prices. It corrects market failure caused by anti-competitive behaviour such as collusion or abuse of a dominant position.
+
+**The CCS** (a statutory board under MTI; "CCS" and "CCCS" are used interchangeably) administers the Competition Act 2004, which sets out the three prohibitions, gives investigation and enforcement powers and the statutory exclusions. The 12 sets of CCS Guidelines give the analytical framework and in practice are the basis of engagement between the CCS and the competition bar. The CCS also handles consumer protection (fair trading, product safety, weights and measures).
+
+**Sector regulators:** sectors carved out by the Third and Fourth Schedules are governed by sector regulators instead (e.g. EMA, IMDA).
+
+As of June 2026 the CCS had issued 23 infringement decisions; there have been no jail terms for anti-competitive conduct.
 
 **Exam pattern — 2023 CCP 2 Q43:** the objective is to protect the process of competition and correct market failure caused by anti-competitive behaviour (A). Without it firms might eliminate or collude with competitors, which harms consumers, other competitors, potential entrants and the economy. The Act does not police all "unfair" competition, only the three prohibitions ([2-3](#ccp-2-2-3)), and it protects neither consumers only nor smaller competitors only.
 
@@ -1269,7 +2002,11 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ### ccp-2-2-2 — Undertakings; single economic unit
 *Keywords: undertaking, any person capable of commercial or economic activity, individual, body corporate, foreign-owned, Singapore-owned, government-owned companies, commercial activity, single economic unit, parent and subsidiary, economic independence, Government, statutory bodies excluded*
 
-**End point:** The Act applies to "undertakings": any person — individual, body corporate, unincorporated body or other entity — capable of commercial or economic activity, whether foreign- or Singapore-owned. Government-owned companies are covered when engaged in commercial and economic activity. Entities forming a single economic unit (e.g. a parent and a subsidiary with no real economic independence, judged by shareholding, board control and influence over commercial policy) are not separate undertakings, so agreements between them are outside s 34. The Act does not apply to the Government, statutory bodies or persons acting on their behalf.
+**End point:** The Act applies to **"undertakings"**: any person — individual, body corporate, unincorporated body or other entity — capable of commercial or economic activity, whether foreign- or Singapore-owned. Government-owned companies are covered when engaged in commercial and economic activity.
+
+**Single economic unit:** entities forming a single economic unit (e.g. a parent and a subsidiary with no real economic independence, judged by shareholding, board control and influence over commercial policy) are not separate undertakings, so agreements between them are outside s 34.
+
+**Not covered:** the Government, statutory bodies or persons acting on their behalf.
 
 *Source note: CL1 s8; Cyril-CL §1, §2.1.1.*
 
@@ -1294,16 +2031,31 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 ### ccp-2-2-4 — Agreements, decisions of associations, concerted practices
 *Keywords: section 34, agreement between undertakings, decision by association of undertakings, concerted practice, object or effect, prevention restriction or distortion of competition within Singapore, legally enforceable or not, written or oral, formal or informal, meeting, correspondence, calls, trade association, non-binding recommendation, practical cooperation, parallel behaviour, tacit approval, public distancing, agreement made outside Singapore, Indonesian Foreign Domestic Workers, CCS 500/001/11, employment agencies, mere participant, manifest opposition, leave the meeting, 2023 Q31*
 
-**End point:** Section 34 prohibits agreements between undertakings, decisions by associations of undertakings, and concerted practices which have as their object or effect the prevention, restriction or distortion of competition within Singapore. An agreement needs only a meeting of minds: it may be unenforceable, oral or written, formal or informal, reached at meetings, by correspondence or calls; limited or pressured participation still counts but may reduce the penalty. Decisions of associations include their rules, resolutions and even non-binding recommendations that coordinate members' conduct; members and the association can each be fined. A concerted practice is informal practical cooperation knowingly substituted for the risks of competition — look at contacts between the parties, parallel behaviour that departs from normal competitive conditions, and market structure (few firms, similar costs). Attending a meeting with an anti-competitive purpose without publicly distancing oneself is tacit approval. Agreements made outside Singapore are caught if they affect competition in Singapore.
+**End point:** Section 34 prohibits **agreements between undertakings, decisions by associations of undertakings, and concerted practices** which have as their object or effect the prevention, restriction or distortion of competition within Singapore.
 
-*Indonesian Foreign Domestic Workers* (CCS 500/001/11, employment agencies fixing the monthly salaries of new Indonesian domestic workers): mere participation in a meeting with an anti-competitive purpose, without manifest opposition or public distancing, is tacit approval. To avoid liability a participant must leave while openly objecting to the others and publicly distance itself from the conduct. Staying and taking notes, staying but not acting on the information, or leaving quietly are not enough (2023 CCP 2 Q31: D).
+- **Agreement:** needs only a meeting of minds. It may be unenforceable, oral or written, formal or informal, reached at meetings, by correspondence or calls; limited or pressured participation still counts but may reduce the penalty.
+- **Decisions of associations:** include their rules, resolutions and even non-binding recommendations that coordinate members' conduct; members and the association can each be fined.
+- **Concerted practice:** informal practical cooperation knowingly substituted for the risks of competition. Look at contacts between the parties, parallel behaviour that departs from normal competitive conditions, and market structure (few firms, similar costs).
+
+Attending a meeting with an anti-competitive purpose without publicly distancing oneself is tacit approval. Agreements made outside Singapore are caught if they affect competition in Singapore.
+
+*Indonesian Foreign Domestic Workers* (CCS 500/001/11, employment agencies fixing the monthly salaries of new Indonesian domestic workers): **mere participation in a meeting with an anti-competitive purpose, without manifest opposition or public distancing, is tacit approval.**
+
+To avoid liability a participant must leave while openly objecting to the others and publicly distance itself from the conduct. Staying and taking notes, staying but not acting on the information, or leaving quietly are not enough (2023 CCP 2 Q31: D).
 
 *Source note: CL2 s6–7; Cyril-CL §2.1, §2.1.2; CL-CS1 s14, s17; Cyril-CL §2.1.2 (CCS 500/001/11: no manifest opposition or public distancing = tacit approval); Nic's `4. CCCS Cases/Cases Relevant Portion Overview`.*
 
 ### ccp-2-2-5 — Object v effect; hard-core restrictions; appreciability
 *Keywords: by object, by effect, hard-core restrictions, price-fixing, pricing policy, promotions, maximum or minimum prices, market sharing, allocating territories or customers, bid-rigging, cover pricing, bid suppression, bid rotation, output limitation, quotas, information sharing on future prices output production, presumed appreciable adverse effect, appreciable adverse effect, market share thresholds, 20% competitors, 25% non-competitors, SMEs, standardisation agreements, joint purchasing, industry associations, gentlemen's agreement, SME definition S$100 million turnover 200 employees, 20% default where unclear competitors, group undertakings aggregated*
 
-**End point:** A restriction by object needs no proof of actual effect. Price-fixing, market sharing, bid-rigging, output limitation and sharing particularly sensitive information (price, cost, capacity, commercial plans, individual future prices, output or production) are hard-core: presumed always to have an appreciable adverse effect on competition, whatever the parties' subjective intent. Other agreements (other information sharing, standardisation agreements, conduct in industry associations, joint purchasing/selling) are assessed for an appreciable adverse effect. Generally not appreciable where the parties' combined market share (with their groups) is below 20% for competitors or 25% for non-competitors, or the agreement is between SMEs — though exceeding the thresholds does not itself prove an effect.
+**End point:** A **restriction by object needs no proof of actual effect.**
+
+| Type | Examples | Treatment |
+|---|---|---|
+| **Hard-core** | Price-fixing, market sharing, bid-rigging, output limitation, sharing particularly sensitive information (price, cost, capacity, commercial plans, individual future prices, output or production) | Presumed always to have an appreciable adverse effect on competition, whatever the parties' subjective intent |
+| **Other** | Other information sharing, standardisation agreements, conduct in industry associations, joint purchasing/selling | Assessed for an appreciable adverse effect |
+
+**Safe harbours:** generally not appreciable where the parties' combined market share (with their groups) is below **20% for competitors** or **25% for non-competitors**, or the agreement is between SMEs — though exceeding the thresholds does not itself prove an effect.
 
 > **Hard-core ("by object") list**
 > - 1. Price-fixing — incl. components of price (pricing policy, promotions), maximum or minimum prices.
@@ -1312,30 +2064,67 @@ To rebut the close-relatives presumption the SIC looks at the pattern, volume, t
 > - 4. Output limitation — fixing production levels or quotas.
 > - 5. Information sharing — particularly sensitive information: price, cost, capacity, proprietary data, commercial plans.
 
-**Fine print (s34G):** "agreement" includes gentlemen's agreements, written or oral, enforceable or not (para 2.10). In the safe harbours, where it is hard to tell whether the parties are competitors, the 20% threshold applies; an SME has annual turnover of not more than S$100m or not more than 200 employees (para 2.25 and fn 3). Shares include the parties' group undertakings (para 2.27). Exceeding a threshold does not by itself make the effect appreciable (para 2.26). Hard-core agreements are always appreciable, even between SMEs or below the thresholds (para 2.24).
+**Fine print (s34G):**
+
+- "Agreement" includes gentlemen's agreements, written or oral, enforceable or not (para 2.10).
+- In the safe harbours, where it is hard to tell whether the parties are competitors, the 20% threshold applies; an SME has annual turnover of not more than S$100m or not more than 200 employees (para 2.25 and fn 3).
+- Shares include the parties' group undertakings (para 2.27).
+- Exceeding a threshold does not by itself make the effect appreciable (para 2.26).
+- Hard-core agreements are always appreciable, even between SMEs or below the thresholds (para 2.24).
 
 *Source note: CL2 s7–8; CL-CS1 s5 (CCS Guidelines s 34 para 3.25); Cyril-CL §2.1.2 (appreciability thresholds and SMEs from the s 34 Guidelines as summarised by Cyril); s34G paras 2.10, 2.24–2.27; also CL2 s8.*
 
 ### ccp-2-2-6 — Information exchange
 *Keywords: information exchange, information sharing, reduce or remove uncertainty, publicly available, non-commercially sensitive, non-strategic, sufficiently historic, sufficiently aggregated, individualised future prices, intended future output, one-way disclosure, mere receipt, presumed to act on it, clear statement rejecting, Ferry Operators to Batam, Batam Fast, Penguin, concerted practice by object, hard-core v other risk areas*
 
-**End point:** Exchange of information may have an appreciable adverse effect where it reduces or removes the uncertainties inherent in competition. Exchange of an undertaking's individualised data on intended future prices, output or production is a restriction by object (hard-core); other sharing is a risk area assessed on effects. Generally acceptable: information that is publicly available, or non-commercially sensitive — non-strategic, sufficiently historic and sufficiently aggregated. Even one-way provision or mere receipt of information, without reciprocal exchange, raises the presumption that the recipient's future market behaviour will not be independent (*Ferry Operators to Batam*, CCS 500/006/09 — exchange of sensitive price information was a concerted practice with the anti-competitive object, para 68). A recipient should reply with a clear statement that it does not want the information.
+**End point:** Exchange of information may have an appreciable adverse effect where it **reduces or removes the uncertainties inherent in competition.**
+
+| Information | Treatment |
+|---|---|
+| An undertaking's individualised data on intended future prices, output or production | Restriction by object (hard-core) |
+| Other sharing | Risk area, assessed on effects |
+| Publicly available, or non-commercially sensitive — non-strategic, sufficiently historic and sufficiently aggregated | Generally acceptable |
+
+**One-way provision counts:** even one-way provision or mere receipt of information, without reciprocal exchange, raises the presumption that the recipient's future market behaviour will not be independent (*Ferry Operators to Batam*, CCS 500/006/09 — exchange of sensitive price information was a concerted practice with the anti-competitive object, para 68). A recipient should reply with a clear statement that it does not want the information.
 
 *Source note: CL2 s8–10, s13; CL-CS1 s4–7; Cyril-CL §2.1.2 (notes on sharing information).*
 
 ### ccp-2-2-7 — Vertical agreements exclusion; hub-and-spoke
 *Keywords: vertical agreements exclusion, Third Schedule, different levels of production or distribution chain, manufacturer and distributor, supplier and retailer, pro-competitive, nature of the agreement not relationship, horizontal agreement between parties in vertical relationship, hub-and-spoke, dual distribution, non-horizontal not necessarily excluded vertical, IP provisions ancillary, licensing agreements not excluded, diagonal agreements*
 
-**End point:** Vertical agreements — between undertakings at different levels of the production or distribution chain on the conditions for buying, selling or reselling goods or services — are excluded from s 34 (Third Schedule), because they are generally pro-competitive; the Minister may specify exceptions. But a vertical relationship does not preclude a horizontal agreement or concerted practice: the key is the nature of the agreement, not the relationship (e.g. hub-and-spoke practices through a common supplier or retailer; dual distribution). A non-horizontal agreement is not necessarily an excluded vertical agreement. Vertical agreements with IP provisions are excluded only if the IP is not the primary object and relates directly to the use, sale or resale of the goods; pure IP licensing agreements are not excluded.
+**End point:** **Vertical agreements are excluded from s 34** (Third Schedule) — agreements between undertakings at different levels of the production or distribution chain on the conditions for buying, selling or reselling goods or services — because they are generally pro-competitive; the Minister may specify exceptions.
+
+**Nature, not relationship:** a vertical relationship does not preclude a horizontal agreement or concerted practice (e.g. hub-and-spoke practices through a common supplier or retailer; dual distribution). A non-horizontal agreement is not necessarily an excluded vertical agreement.
+
+**IP provisions:** vertical agreements with IP provisions are excluded only if the IP is not the primary object and relates directly to the use, sale or resale of the goods; pure IP licensing agreements are not excluded.
 
 *Source note: CL2 s11; CL-CS1 s9, s12; Cyril-CL §2.1.2 (Element 1(A)), §2.2.*
 
 ### ccp-2-2-8 — Other exclusions; net economic benefit; block exemptions; guidance
 *Keywords: Third Schedule exclusions, services of general economic interest, revenue-producing monopoly, compliance with legal requirement, international obligations, public policy, other regulatory authority, specified activities, postal, piped water, bus, rail, cargo terminal, Automated Clearing House, net economic benefit exclusion, paragraph 9 Third Schedule, improve production or distribution, technical or economic progress, indispensable restrictions, eliminate competition, mergers, block exemption s 36 s 41, notification for guidance or decision, immunity from penalties, voluntary notification, exclusion self-executing, no prior CCCS decision, burden of proof on undertaking claiming exclusion, specified activities postal water wastewater bus rail cargo terminal, ancillary restrictions para 10, mergers para 11*
 
-**End point:** Section 34 does not apply to agreements with a net economic benefit (Third Schedule para 9): those that improve production or distribution or promote technical or economic progress, without imposing restrictions that are not indispensable or allowing competition to be eliminated for a substantial part of the goods/services. Other Third Schedule exclusions include: services of general economic interest / revenue-producing monopolies (so far as s 34 would obstruct their tasks); compliance with a legal requirement; international obligations and exceptional public policy (by Ministerial order); products regulated by another competition regulator; specified activities (postal, piped water, wastewater, bus and rail services, cargo terminals); clearing house activities; vertical agreements; and agreements directly related and necessary to a merger. The Minister may make block exemption orders for categories of agreements meeting the same benefit criteria (s 41); agreements within them need not be notified. Notification is voluntary; parties may seek CCS guidance or a decision, which can give immunity from penalties.
+**End point:** Section 34 **does not apply to agreements with a net economic benefit** (Third Schedule para 9): those that improve production or distribution or promote technical or economic progress, without imposing restrictions that are not indispensable or allowing competition to be eliminated for a substantial part of the goods/services.
 
-**No decision needed; burden on the claimant:** an agreement within a Third Schedule exclusion is excluded by s 35 itself, with no prior CCCS decision; if the CCCS investigates, the undertaking claiming the exclusion must prove it meets the requirements (s34G paras 2.29–2.30). Specified activities (para 6) are postal letter services, piped potable water, wastewater management, licensed bus services, rail services and licensed cargo terminal operations. Para 10 excludes provisions directly related and necessary to a merger; para 11 excludes agreements and conduct to the extent they result in a merger.
+**Other Third Schedule exclusions:**
+
+- services of general economic interest / revenue-producing monopolies (so far as s 34 would obstruct their tasks);
+- compliance with a legal requirement;
+- international obligations and exceptional public policy (by Ministerial order);
+- products regulated by another competition regulator;
+- specified activities (postal, piped water, wastewater, bus and rail services, cargo terminals);
+- clearing house activities;
+- vertical agreements;
+- agreements directly related and necessary to a merger.
+
+**Block exemptions:** the Minister may make block exemption orders for categories of agreements meeting the same benefit criteria (s 41); agreements within them need not be notified.
+
+**Notification** is voluntary; parties may seek CCS guidance or a decision, which can give immunity from penalties.
+
+**No decision needed; burden on the claimant:** an agreement within a Third Schedule exclusion is excluded by s 35 itself, with no prior CCCS decision; if the CCCS investigates, the undertaking claiming the exclusion must prove it meets the requirements (s34G paras 2.29–2.30).
+
+- **Para 6, specified activities:** postal letter services, piped potable water, wastewater management, licensed bus services, rail services and licensed cargo terminal operations.
+- **Para 10:** excludes provisions directly related and necessary to a merger.
+- **Para 11:** excludes agreements and conduct to the extent they result in a merger.
 
 *Source note: CL2 s15; Cyril-CL §2.2–2.4. The Third Schedule list and block exemption criteria follow Cyril; the slides cite only para 9; Act s 35, Third Schedule paras 6, 10–11; s34G paras 2.29–2.30.*
 
@@ -1359,7 +2148,15 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 ### ccp-2-2-28 — The s 34(2) list and the Guidelines' examples of restrictive agreements
 *Keywords: s 34(2) illustrative list, fix prices or trading conditions, limit production markets technical development investment, share markets or sources of supply, dissimilar conditions to equivalent transactions, supplementary obligations no connection, tying in agreements, void s 34(3), trade association price recommendations, posting prices, focal point, published price lists, indirect price fixing discounts credit terms, bid-rigging collusive tendering, specialisation agreements, future investment plans, fixing trading conditions, standard terms, joint purchasing, joint selling, boycott, restrictions on advertising, misleading advertising rules, standardisation, technical standards, loyalty schemes*
 
-**End point:** Section 34(2) lists agreements that "in particular" infringe: those that (a) directly or indirectly fix purchase or selling prices or other trading conditions; (b) limit or control production, markets, technical development or investment; (c) share markets or sources of supply; (d) apply dissimilar conditions to equivalent transactions with other trading parties, placing them at a competitive disadvantage; (e) make contracts subject to supplementary obligations with no connection to their subject. An infringing provision is void (s 34(3)).
+**End point:** Section 34(2) lists agreements that **"in particular" infringe**: those that
+
+- (a) directly or indirectly fix purchase or selling prices or other trading conditions;
+- (b) limit or control production, markets, technical development or investment;
+- (c) share markets or sources of supply;
+- (d) apply dissimilar conditions to equivalent transactions with other trading parties, placing them at a competitive disadvantage;
+- (e) make contracts subject to supplementary obligations with no connection to their subject.
+
+An infringing provision is void (s 34(3)).
 
 > **Guidelines examples (s34G Part 3)**
 > - The first four — price fixing, bid-rigging, market sharing, limiting output or investment — are appreciable by their very nature (para 3.2).
@@ -1384,7 +2181,13 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 ### ccp-2-2-10 — Market definition
 *Keywords: market definition, relevant product market, relevant geographic market, focal product, demand-side substitutability, supply-side substitutability, SSNIP test, small but significant non-transitory increase in price, hypothetical monopolist test, HMT, price-elevation test, supra-competitive prices, prevailing price benchmark, 10% SSNIP, 5% SSNIP, lower SSNIP, consumption basket, price points, zero-one approach, market need not be defined precisely, left open, CCS Guidelines on Market Definition para 2.7, SATS Singapore Food Industries, CCCS 100/1303/08, contract food services segments, healthcare, competition economist, geographic market beyond Singapore, Paradise Coast resorts*
 
-**End point:** Define the relevant product market — all products buyers regard as reasonable substitutes for the focal product (demand side), and suppliers who could switch production (supply side) — using the SSNIP (hypothetical monopolist) test: the smallest group of products and area in which a hypothetical monopolist could profitably sustain a small but significant non-transitory price increase. Then define the geographic market. The CCS need not accept the parties' definition: in *SATS/SFI* it split contract food services into business-industrial, education, healthcare and uniformed segments, as hospital catering needs dieticians and specific expertise. In practice economists are engaged. SQ p34 Q4: the CCS defines geographic markets flexibly, possibly beyond Singapore (key D). SQ p37 Q9: luxury resort accommodation on the Paradise Coast for corporate customers (key A).
+**End point:** **Define the relevant product market** — all products buyers regard as reasonable substitutes for the focal product (demand side), and suppliers who could switch production (supply side) — using the **SSNIP (hypothetical monopolist) test**: the smallest group of products and area in which a hypothetical monopolist could profitably sustain a small but significant non-transitory price increase. Then define the geographic market.
+
+**The CCS need not accept the parties' definition:** in *SATS/SFI* it split contract food services into business-industrial, education, healthcare and uniformed segments, as hospital catering needs dieticians and specific expertise. In practice economists are engaged.
+
+SQ p34 Q4: the CCS defines geographic markets flexibly, possibly beyond Singapore (key D).
+
+SQ p37 Q9: luxury resort accommodation on the Paradise Coast for corporate customers (key A).
 
 > **Market definition in detail**
 > - Market definition is the first step; market shares and the SLC analysis are done inside the market found.
@@ -1398,7 +2201,13 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 ### ccp-2-2-26 — Evidence of substitution; supply side; geographic market; CCS case examples
 *Keywords: evidence of substitution, customer surveys, selection bias, hostile take-over, leading questions, preference v ability to switch, sample size, diversion, scanner data, contemporaneous documents, internal documents, board minutes, product characteristics, packaged holidays, giffen goods, switching costs, switching within one year, own-price elasticity, cross-price elasticity, price trends, price correlation, critical loss analysis, price concentration, supply-side substitution, within one year, sunk investment, technical feasibility, spare capacity, buyer preference, potential entry, geographic market, travel, transport costs, national preferences, imports, small open economy, Computer Systems Holdings Singapore Computer Systems, CSH SCS, NCS Singtel, IT services, Gartner, verticals, Fresenius Asia Renal Care, haemodialysis, peritoneal dialysis, Wacker Chemie Air Products, VAE dispersions powders, Kraft Danone, biscuits, Dubai Drydocks Labroy Marine, shipbuilding ship repair, SATS SFI, Compass Sodexho, F&N King's Creameries, ice cream, national market, worldwide market*
 
-**End point:** Demand-side substitution turns on price, intended use and characteristics. Products may be in one market though they look different, or in different markets though they look alike. Products buyers would take more than a year to switch to, or switch to only at significant cost, are generally outside the market (shorter for frequent purchases). Supply-side substitution counts only if it is quick (generally under a year), effective (enough scale to affect price) and needs no substantial sunk investment. It turns on technical feasibility and economic incentives, and can be blocked by lack of spare capacity, inputs or distribution, or by buyer loyalty. Potential entry is weighed either here or later as a constraint in the SLC analysis. The geographic market is the area where competition conditions are similar enough and different from neighbouring areas, tested with the same 10% price rise. Significant imports, or the real prospect of them, point to a wider market, which matters in a small open economy like Singapore.
+**End point:**
+
+**Demand-side substitution** turns on price, intended use and characteristics. Products may be in one market though they look different, or in different markets though they look alike. Products buyers would take more than a year to switch to, or switch to only at significant cost, are generally outside the market (shorter for frequent purchases).
+
+**Supply-side substitution** counts only if it is **quick** (generally under a year), **effective** (enough scale to affect price) and needs **no substantial sunk investment**. It turns on technical feasibility and economic incentives, and can be blocked by lack of spare capacity, inputs or distribution, or by buyer loyalty. Potential entry is weighed either here or later as a constraint in the SLC analysis.
+
+**Geographic market:** the area where competition conditions are similar enough and different from neighbouring areas, tested with the same 10% price rise. Significant imports, or the real prospect of them, point to a wider market, which matters in a small open economy like Singapore.
 
 > **Evidence**
 > - Surveys: subjective. Watch for design bias, motives to block (e.g. a hostile take-over), leading questions, asking preference rather than ability to switch, only unhappy customers replying, and small samples.
@@ -1437,11 +2246,23 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 
 **End point:** **Asymmetric substitution:** substitution may run one way only (buyers move from a luxury brand to a mass-market product but not back); supply-side substitution can be one-way too (a producer can enter retail more easily than a retailer can start producing) (MDG para 3.22). If supply-side substitution is doubtful, define the market on demand alone and treat suppliers as potential entrants (para 3.21).
 
-**Which price?** The HMT starts from the competitive price (MDG 5.3). Under **s 34**, the price that would exist without the agreement can be the benchmark (5.4). Under **s 47**, the current price may already be inflated by the dominant firm, so close substitutes that only constrain it at that high price should be left out — including them is the **cellophane fallacy** and understates dominance (5.5–5.6); the price absent the conduct may be used (fn 5). For **mergers**, the relevant price is the current (prevailing) price (MG para 5.3). Market definitions in earlier cases are only informative (MDG 5.8–5.9).
+**Which price?** The HMT starts from the competitive price (MDG 5.3).
+
+| Context | Price to use |
+|---|---|
+| **s 34** | The price that would exist without the agreement can be the benchmark (5.4) |
+| **s 47** | The current price may already be inflated by the dominant firm, so close substitutes that only constrain it at that high price should be left out — including them is the **cellophane fallacy** and understates dominance (5.5–5.6); the price absent the conduct may be used (fn 5) |
+| **Mergers** | The current (prevailing) price (MG para 5.3) |
+
+Market definitions in earlier cases are only informative (MDG 5.8–5.9).
 
 **Differentiated products and bundles:** with differentiated products there may be no clear boundary (5.10); products sold as a bundle (bedroom sets, stationery) or adjacent products may form one market, judged on demand-side efficiencies of buying the package and supply-side economies of joint supply (5.11–5.12).
 
-**Multi-sided platforms:** the CCCS identifies the theory of harm, weighs interactions between the sides and decides case by case whether there is one multi-sided market (*Grab/Uber*: one market matching drivers and riders for booked chauffeured transport) or several linked one-sided markets (*Visa* MIF: issuing, acquiring, scheme) (5.14). Indirect network effects mean a price rise on one side can lose users on the other and defeat the rise; what matters is the total price level and its structure across sides (5.15–5.18). **Zero-price markets:** a free side still counts; look at non-price competition such as data security, privacy and sharing policies, speed, ease of use and innovation (5.19).
+**Multi-sided platforms:** the CCCS identifies the theory of harm, weighs interactions between the sides and decides case by case whether there is one multi-sided market (*Grab/Uber*: one market matching drivers and riders for booked chauffeured transport) or several linked one-sided markets (*Visa* MIF: issuing, acquiring, scheme) (5.14).
+
+Indirect network effects mean a price rise on one side can lose users on the other and defeat the rise; what matters is the total price level and its structure across sides (5.15–5.18).
+
+**Zero-price markets:** a free side still counts; look at non-price competition such as data security, privacy and sharing policies, speed, ease of use and innovation (5.19).
 
 *Source note: MDG (CCCS Guidelines on Market Definition, in force 1 Feb 2022) paras 3.21–3.22, 5.3–5.19; MG para 5.3; s47G para 3.3 (refers to MDG 5.14–5.19).*
 
@@ -1457,7 +2278,15 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 ### ccp-2-2-11 — Section 47: three-step test and dominance
 *Keywords: section 47, abuse of a dominant position, any market in Singapore, three-step test, relevant market, dominance, abuse, dominance not an offence, substantial market power, sustain prices above competitive levels, restrict output or quality, 60% market share presumption, indicative, barriers to entry, sunk costs, economies of scale, economies of scope, network effects, purchasing efficiencies, innovation, product differentiation, buyer power, regulation, collective dominance, dominance outside Singapore, market share history, volatile shares, SME unlikely dominant, key inputs and distribution outlets, exclusionary behaviour by incumbents, network effects, buyer power conditions, competitive tender, regulation, collective dominance three steps, oligopolistic interdependence*
 
-**End point:** Section 47(1) prohibits conduct by one or more undertakings amounting to an abuse of a dominant position in any market in Singapore (the dominant position may be held outside Singapore). Test: (1) define the relevant market; (2) is the undertaking dominant — able profitably to sustain prices above competitive levels or restrict output or quality below them; (3) has it abused that position? Dominance itself is not an offence. A market share of 60% is indicatively presumed dominant (dominance can exist below it). Other factors: barriers to entry (sunk costs, economies of scale and scope, network effects, purchasing efficiencies, innovation, product differentiation), the strength of existing and potential competitors, buyer power and regulation. Two or more independent undertakings may be collectively dominant.
+**End point:** Section 47(1) prohibits **conduct by one or more undertakings amounting to an abuse of a dominant position** in any market in Singapore (the dominant position may be held outside Singapore). Test:
+
+1. Define the relevant market.
+2. Is the undertaking dominant — able profitably to sustain prices above competitive levels or restrict output or quality below them?
+3. Has it abused that position?
+
+**Dominance itself is not an offence.** A market share of **60%** is indicatively presumed dominant (dominance can exist below it).
+
+**Other factors:** barriers to entry (sunk costs, economies of scale and scope, network effects, purchasing efficiencies, innovation, product differentiation), the strength of existing and potential competitors, buyer power and regulation. Two or more independent undertakings may be collectively dominant.
 
 > **Dominance in detail (s47G Part 3)**
 > - No share threshold; 60% is a starting point; history matters: persistently high shares with weak rivals point to dominance, volatile shares and fast-growing small rivals point the other way (paras 3.6–3.9).
@@ -1471,7 +2300,16 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 ### ccp-2-2-12 — Forms of abuse
 *Keywords: abuse, Annex C s 47 Guidelines, predatory behaviour, pricing below cost, below average variable cost AVC, above AVC below average total cost ATC, fidelity discounts, loyalty rebates, price discrimination, refusal to supply, essential facilities, vertical restraints, exclusive purchasing, quantity forcing, full-line forcing, tying and bundling, leveraging, margin squeeze, horizontal foreclosure, vertical foreclosure, single branding, constructive refusal, exclusive contracts, Company X food delivery 80%, MediLink exclusive agreements, s 47(2) list, limiting production markets technical development, dissimilar conditions, supplementary obligations*
 
-**End point:** Abuse is conduct that has, or is likely to have, an adverse effect on the competitive process (a likely effect is enough). Examples (Annex C, s 47 Guidelines): predatory behaviour (pricing below average variable cost, or above AVC but below average total cost), fidelity discounts, price discrimination, refusal to supply and essential facilities, margin squeeze, vertical restraints (exclusive purchasing, quantity forcing, full-line forcing), tying and bundling, and leveraging market power.
+**End point:** Abuse is conduct that **has, or is likely to have, an adverse effect on the competitive process** (a likely effect is enough). Examples (Annex C, s 47 Guidelines):
+
+- predatory behaviour (pricing below average variable cost, or above AVC but below average total cost);
+- fidelity discounts;
+- price discrimination;
+- refusal to supply and essential facilities;
+- margin squeeze;
+- vertical restraints (exclusive purchasing, quantity forcing, full-line forcing);
+- tying and bundling;
+- leveraging market power.
 
 **Foreclosure grid**
 
@@ -1482,23 +2320,50 @@ SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, deve
 
 SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusive contracts after a rival enters may be an abuse if predatory and designed to eliminate the rival (key C). SQ p36 Q7: an 85–95% distributor's 3–5 year exclusive agreements with hospitals, clinics and manufacturers are likely an abuse by foreclosure — no need to prove intent, and market share alone is not abuse (key C).
 
-**Statutory list (s 47(2)):** conduct may in particular be abuse if it consists in (a) predatory behaviour towards competitors; (b) limiting production, markets or technical development to the prejudice of consumers; (c) applying dissimilar conditions to equivalent transactions, placing trading parties at a competitive disadvantage; (d) making contracts subject to supplementary obligations with no connection to their subject. Legitimate exercise of IP rights is not generally abuse (s47G para 4.2).
+**Statutory list (s 47(2)):** conduct may in particular be abuse if it consists in:
+
+- (a) predatory behaviour towards competitors;
+- (b) limiting production, markets or technical development to the prejudice of consumers;
+- (c) applying dissimilar conditions to equivalent transactions, placing trading parties at a competitive disadvantage;
+- (d) making contracts subject to supplementary obligations with no connection to their subject.
+
+Legitimate exercise of IP rights is not generally abuse (s47G para 4.2).
 
 *Source note: CL3 s9–10; Cyril-CL §3.1 (Step 3); SQ p35 Q5, p36 Q7 (keys C, C, p115); Act s 47(2); s47G paras 4.1–4.5; also CL3 s10.*
 
 ### ccp-2-2-13 — SISTIC, Coca-Cola and loyalty rebates
 *Keywords: SISTIC.com, CCS 600/008/07, CAB 1/2010, Competition Appeal Board upheld, circular theory of harm, exclusive agreements with venues and promoters, discounts, booking fees, perpetuation of dominance, Coca-Cola Singapore Beverages, 2013, on-premise retailers, exclusivity, conditional rebates, undertaking, no right of first refusal, no loyalty-inducing rebates, no exclusive display space, 20% cooler space, retroactive rebate, loyalty-inducing rebates, Esplanade, Singapore Indoor Stadium, SIS, Singapore Sports Council, 17 promoters, sole ticketing service provider, booking fee 2008, S$989,000, theory of harm, 2023 Q34*
 
-**End point:** *SISTIC* (CCS 600/008/07; upheld by the CAB, 1/2010): the CCS built its own circular theory of harm — exclusive agreements with venues and promoters (secured with discounts) artificially perpetuated SISTIC's dominance, letting it reap monopoly benefits from ticket buyers. *Coca-Cola Singapore Beverages* (2013): after a complaint about exclusivity conditions and conditional rebates in supply agreements with on-premise retailers, Coca-Cola amended them and undertook: no exclusivity, no right of first refusal, no loyalty-inducing rebates, no exclusive use of display space (retailers may use up to 20% of Coca-Cola's cooler space for other brands). Loyalty rebates are generally pro-competitive but may exclude, depending on structure — e.g. retroactive rebates on all units once a volume threshold is reached.
+**End point:**
 
-**SISTIC facts (CCS media release, 4 Jun 2010):** the Exclusive Agreements were (i) with The Esplanade Co, requiring all events at the Esplanade venues to use SISTIC as sole ticketing service provider; (ii) with the Singapore Sports Council, requiring the same for all events at the Singapore Indoor Stadium (SIS); and (iii) 17 agreements requiring those particular promoters to use SISTIC for all their events. So promoters wishing to use the Esplanade or SIS, and ticket buyers, had no choice. SISTIC had a persistent [85–95]% share. The 2008 booking-fee increase was a **symptom** of the harm, not the theory of harm. The CCS rejected the claimed efficiencies, directed SISTIC to remove the exclusivity clauses and fined it S$989,000. 2023 CCP 2 Q34: B (exclusivity required at the Esplanade and SIS). A (booking fee) is a symptom; C overstates the case, which concerned 17 promoters, not every promoter at every venue.
+***SISTIC*** (CCS 600/008/07; upheld by the CAB, 1/2010): the CCS built its own circular theory of harm — exclusive agreements with venues and promoters (secured with discounts) artificially perpetuated SISTIC's dominance, letting it reap monopoly benefits from ticket buyers.
+
+***Coca-Cola Singapore Beverages*** (2013): after a complaint about exclusivity conditions and conditional rebates in supply agreements with on-premise retailers, Coca-Cola amended them and undertook: no exclusivity, no right of first refusal, no loyalty-inducing rebates, no exclusive use of display space (retailers may use up to 20% of Coca-Cola's cooler space for other brands).
+
+**Loyalty rebates** are generally pro-competitive but may exclude, depending on structure — e.g. retroactive rebates on all units once a volume threshold is reached.
+
+**SISTIC facts (CCS media release, 4 Jun 2010):** the Exclusive Agreements were:
+
+- (i) with The Esplanade Co, requiring all events at the Esplanade venues to use SISTIC as sole ticketing service provider;
+- (ii) with the Singapore Sports Council, requiring the same for all events at the Singapore Indoor Stadium (SIS);
+- (iii) 17 agreements requiring those particular promoters to use SISTIC for all their events.
+
+So promoters wishing to use the Esplanade or SIS, and ticket buyers, had no choice. SISTIC had a persistent [85–95]% share. The 2008 booking-fee increase was a **symptom** of the harm, not the theory of harm. The CCS rejected the claimed efficiencies, directed SISTIC to remove the exclusivity clauses and fined it S$989,000.
+
+2023 CCP 2 Q34: B (exclusivity required at the Esplanade and SIS). A (booking fee) is a symptom; C overstates the case, which concerned 17 promoters, not every promoter at every venue.
 
 *Source note: CL3 s11–14; Cyril-CL §3.1 (case studies); CCS media release 4 Jun 2010 and ID CCS 600/008/07 §7.4 (efficiencies rejected), Nic's `4. CCCS Cases/SISTIC`.*
 
 ### ccp-2-2-14 — Objective justification; non-abusive conduct; exclusions
 *Keywords: objective justification, burden on dominant undertaking, proportionality, Ramsey pricing, movie tickets, long-run incremental costs, LRIC, infrastructure, poor creditworthiness, efficiency, innovation, economies of scale, legitimate exercise of IP rights, Third Schedule exclusions s 48, guidance, decision, no immunity pending*
 
-**End point:** A dominant undertaking may show objective justification, with the burden on it, and must show its conduct was proportionate (no more restrictive than needed). Examples: "Ramsey pricing" (prices above marginal cost according to each service's price elasticity, e.g. movie tickets) and "long-run incremental costs" (judging cost over the long run, e.g. infrastructure sectors); refusing to supply a buyer with poor credit. Dominance gained or kept by efficiency (innovation, scale) is not abuse, nor is the legitimate exercise of IP rights. Third Schedule exclusions also apply to s 47. Notification for guidance or a decision is voluntary.
+**End point:** A dominant undertaking may show **objective justification**, with the burden on it, and must show its conduct was **proportionate** (no more restrictive than needed). Examples:
+
+- "Ramsey pricing" (prices above marginal cost according to each service's price elasticity, e.g. movie tickets);
+- "long-run incremental costs" (judging cost over the long run, e.g. infrastructure sectors);
+- refusing to supply a buyer with poor credit.
+
+Dominance gained or kept by efficiency (innovation, scale) is not abuse, nor is the legitimate exercise of IP rights. Third Schedule exclusions also apply to s 47. Notification for guidance or a decision is voluntary.
 
 *Source note: CL3 s15; Cyril-CL §3.1 (Step 3), §3.2–3.3.*
 
@@ -1533,7 +2398,18 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 ### ccp-2-2-15 — What is a merger
 *Keywords: merger, s 54(2), two independent undertakings merge, absorption, acquisition of control, s 54(3) decisive influence, legal control, more than 50% voting rights, 30% to 50% rebuttable presumption, de facto control, minority shareholding, veto rights over budget business plan senior management, effective majority at meetings, options likely to be exercised, joint venture, s 54(5), joint control, autonomous economic entity, full-function, lasting basis, R&D or production JV not autonomous, venture capital, private equity, portfolio companies coordination, MG 3.14, Annex C joint control examples, equality of voting, casting vote, veto rights, pooling agreement, changing coalitions*
 
-**End point:** A merger occurs where previously independent undertakings merge (or one absorbs another), or a person acquires direct or indirect control of another undertaking, or assets result in a joint venture (s 54(2)). Control means decisive influence through rights, contracts or other means (s 54(3)): legal control (more than 50% of voting rights; 30–50% raises a rebuttable presumption), de facto control (strategic or economic dependence, options likely to be exercised soon), including minority shareholdings that confer vetoes over strategic decisions (budget, business plan, major investments, senior management) or an effective majority at meetings. A JV is a merger if it is (a) under joint control (each parent can block strategic decisions), (b) an autonomous economic entity performing all functions of a stand-alone business with its own management and resources (not just R&D, production or a sales agency) and (c) on a lasting basis (s 54(5)).
+**End point:** A merger occurs where (s 54(2)):
+
+- previously independent undertakings merge (or one absorbs another);
+- a person acquires direct or indirect control of another undertaking; or
+- assets result in a joint venture.
+
+**Control** means decisive influence through rights, contracts or other means (s 54(3)):
+
+- **Legal control:** more than 50% of voting rights; 30–50% raises a rebuttable presumption.
+- **De facto control:** strategic or economic dependence, options likely to be exercised soon, including minority shareholdings that confer vetoes over strategic decisions (budget, business plan, major investments, senior management) or an effective majority at meetings.
+
+**A JV is a merger if it is** (s 54(5)): (a) under **joint control** (each parent can block strategic decisions), (b) an **autonomous economic entity** performing all functions of a stand-alone business with its own management and resources (not just R&D, production or a sales agency) and (c) on a **lasting basis**.
 
 **Private equity:** transactions by venture capital and private equity investors may raise concerns, especially if they lead to coordination among portfolio firms in a market where the investor holds stakes and can influence their conduct (MG para 3.14).
 
@@ -1544,23 +2420,63 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 ### ccp-2-2-16 — Excluded mergers
 *Keywords: s 54(7), not a merger, receiver, liquidator, underwriter, internal restructuring, same group, single economic unit, testamentary disposition, intestacy, survivorship, financial institution temporary holding, dispose within 12 months, Fourth Schedule exclusions, regulated sectors, Fourth Schedule para 1 approved by Minister regulator MAS, para 2 specified activities, para 3 efficiencies exclusion, ancillary restrictions, non-compete 2 to 5 years, directly related and necessary*
 
-**End point:** Not a merger under s 54(7): control acquired by a receiver, liquidator or underwriter acting as such; all undertakings already under the control of the same undertaking (intra-group restructuring); control acquired on death (will, intestacy or survivorship); and temporary holdings by financial institutions dealing in securities, where voting rights are exercised only to arrange disposal within 12 months. The Fourth Schedule also excludes certain mergers (e.g. those approved under other written law or regulated by sector regulators).
+**End point:** **Not a merger under s 54(7):**
 
-**Fourth Schedule in full:** s 54 does not apply to a merger (para 1) approved by a Minister or regulator other than the CCCS under written law, approved by the MAS under written law, or within another regulator's competition jurisdiction under written law or a code of practice; (para 2) involving an undertaking in a specified activity (postal letters, piped potable water, wastewater, licensed bus services, rail services, cargo terminal operations: Third Schedule para 6(2)); (para 3) whose economic efficiencies outweigh the adverse effects of the SLC in the relevant Singapore market (see `ccp-2-2-19`). The Minister may also exempt a merger on public-interest grounds (ss 57(3), 58(3); `ccp-2-2-35`). Ancillary restrictions directly related and necessary to the merger (e.g. non-competes of 2 to 5 years, transitional supply agreements) are excluded from ss 34 and 47 (Third Schedule para 10; MG paras 9.4–9.12).
+- control acquired by a receiver, liquidator or underwriter acting as such;
+- all undertakings already under the control of the same undertaking (intra-group restructuring);
+- control acquired on death (will, intestacy or survivorship);
+- temporary holdings by financial institutions dealing in securities, where voting rights are exercised only to arrange disposal within 12 months.
+
+The Fourth Schedule also excludes certain mergers (e.g. those approved under other written law or regulated by sector regulators).
+
+**Fourth Schedule in full:** s 54 does not apply to a merger:
+
+- **(para 1)** approved by a Minister or regulator other than the CCCS under written law, approved by the MAS under written law, or within another regulator's competition jurisdiction under written law or a code of practice;
+- **(para 2)** involving an undertaking in a specified activity (postal letters, piped potable water, wastewater, licensed bus services, rail services, cargo terminal operations: Third Schedule para 6(2));
+- **(para 3)** whose economic efficiencies outweigh the adverse effects of the SLC in the relevant Singapore market (see `ccp-2-2-19`).
+
+The Minister may also exempt a merger on public-interest grounds (ss 57(3), 58(3); `ccp-2-2-35`).
+
+**Ancillary restrictions** directly related and necessary to the merger (e.g. non-competes of 2 to 5 years, transitional supply agreements) are excluded from ss 34 and 47 (Third Schedule para 10; MG paras 9.4–9.12).
 
 *Source note: CL4 s5; Cyril-CL §4.2.2. The Fourth Schedule example follows Cyril's general description; the slides only name the Fourth Schedule; Act s 55, Fourth Schedule paras 1–3; MG paras 9.1–9.12.*
 
 ### ccp-2-2-17 — Indicative notification thresholds
 *Keywords: indicative thresholds, merged entity market share 40% or more, 20% to 40%, CR3 70% or more, concentration ratio of three largest firms, unlikely to raise concerns below, only indicative, market definition determines share*
 
-**End point:** The CCS is unlikely to be concerned unless (a) the merged entity will have a market share of 40% or more, or (b) the merged entity will have 20% to less than 40% and the three largest firms together (CR3) have 70% or more. The thresholds are indicative only, and the market share depends on how the market is defined. If a merger meets either threshold, the CCS is likely to look further before it is satisfied, so the parties are encouraged to notify for a decision under ss 57–58. An SLC can still be found below the thresholds if other factors give strong evidence of it. Shares over a period tell more than a snapshot: volatile shares suggest firms keep innovating (effective competition), and small firms that have grown fast, especially recent entrants, suggest low barriers to expansion (CCCS Guidelines on the Substantive Assessment of Mergers).
+**End point:** The CCS is **unlikely to be concerned unless**:
+
+- (a) the merged entity will have a market share of **40% or more**; or
+- (b) the merged entity will have **20% to less than 40%** and the three largest firms together (CR3) have **70% or more**.
+
+**Indicative only:** the market share depends on how the market is defined. If a merger meets either threshold, the CCS is likely to look further before it is satisfied, so the parties are encouraged to notify for a decision under ss 57–58. An SLC can still be found below the thresholds if other factors give strong evidence of it.
+
+**Shares over time:** shares over a period tell more than a snapshot. Volatile shares suggest firms keep innovating (effective competition), and small firms that have grown fast, especially recent entrants, suggest low barriers to expansion (CCCS Guidelines on the Substantive Assessment of Mergers).
 
 *Source note: CL4 s5, s8; Cyril-CL §4.2.3; MCS p69 (citing the CCS Guidelines on the Substantive Assessment of Mergers p15).*
 
 ### ccp-2-2-18 — Substantial lessening of competition
 *Keywords: substantial lessening of competition, SLC, s 54(1), counterfactual, with and without the merger, prevailing conditions, failing firm, likely and imminent changes, theories of harm, non-coordinated effects, unilateral effects, coordinated effects, foreclosure, horizontal merger, vertical merger, conglomerate merger, closeness of competition, switching, capacity constraints, buyer power, barriers to entry, homogeneity, stability of demand and costs, countervailing buyer power, potential competition, ShopEase QuickCart, closest rivals, closeness of competition, market transparency, potential competition not yet in Singapore, timely and sufficient entry, 2023 Q39, 2023 Q40*
 
-**End point:** Section 54 prohibits mergers that have resulted, or may be expected to result, in a substantial lessening of competition within any market in Singapore. Compare competition with the merger against the appropriate counterfactual (usually prevailing conditions, adjusted for likely and imminent changes such as a failing firm or entry/exit). Then apply theories of harm: **non-coordinated (unilateral) effects** — the merged firm profitably raises price or cuts quality because lost sales are recaptured (factors: closeness of competition, i.e. whether the parties are each other's closest rivals; purchasing behaviour, switching trends, buyer power, capacity constraints, factors of production); **coordinated effects** — the merger makes collusion more likely or stable (concentration, market transparency, product homogeneity, buyer power, entry barriers, stable demand and costs); **foreclosure**. Horizontal mergers (same market, same level) raise both effects; vertical (upstream/downstream) mainly foreclosure; conglomerate (different but related markets) rarely. Mitigating factors: countervailing buyer power, low barriers to entry, potential competition (the CCS examines entry barriers and whether new competitors, including ones not yet in Singapore, would enter in a timely and sufficient way), rivalry-enhancing efficiencies. SQ p35 Q6: a merged e-commerce platform controlling a payment gateway and logistics that rivals rely on raises vertical (foreclosure) effects (key B).
+**End point:** Section 54 prohibits mergers that have resulted, or may be expected to result, in a **substantial lessening of competition** within any market in Singapore.
+
+**Counterfactual:** compare competition with the merger against the appropriate counterfactual (usually prevailing conditions, adjusted for likely and imminent changes such as a failing firm or entry/exit).
+
+**Theories of harm:**
+
+- **Non-coordinated (unilateral) effects** — the merged firm profitably raises price or cuts quality because lost sales are recaptured. Factors: closeness of competition (whether the parties are each other's closest rivals); purchasing behaviour, switching trends, buyer power, capacity constraints, factors of production.
+- **Coordinated effects** — the merger makes collusion more likely or stable. Factors: concentration, market transparency, product homogeneity, buyer power, entry barriers, stable demand and costs.
+- **Foreclosure.**
+
+| Merger type | Markets | Main concern |
+|---|---|---|
+| Horizontal | Same market, same level | Both unilateral and coordinated effects |
+| Vertical | Upstream/downstream | Mainly foreclosure |
+| Conglomerate | Different but related markets | Rarely |
+
+**Mitigating factors:** countervailing buyer power, low barriers to entry, potential competition (the CCS examines entry barriers and whether new competitors, including ones not yet in Singapore, would enter in a timely and sufficient way), rivalry-enhancing efficiencies.
+
+SQ p35 Q6: a merged e-commerce platform controlling a payment gateway and logistics that rivals rely on raises vertical (foreclosure) effects (key B).
 
 2023 CCP 2 Q39: the parties being each other's closest rivals goes to non-coordinated effects (B); transparency and stable demand and supply go to coordinated effects. 2023 CCP 2 Q40: potential competition not yet in Singapore counts if entry would be timely and sufficient and entry barriers are low (D).
 
@@ -1569,39 +2485,119 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 ### ccp-2-2-19 — Net economic efficiencies
 *Keywords: net economic efficiencies exclusion, outweigh SLC, profits for the companies alone not enough, pass-through not required but persuasive, removal of double mark-up, investment, variety, network effects, one-stop shopping, complementary products, innovation, detailed and verifiable evidence, board papers, merger-specific, timely, quantified, supply-side efficiencies, demand-side efficiencies, dynamic efficiencies, demonstrable, sufficient in extent, Singapore markets, cross-market efficiencies, compare magnitude, Fourth Schedule para 3, burden on parties*
 
-**End point:** A merger that would substantially lessen competition is not prohibited if net economic efficiencies outweigh the SLC. Mergers that only create profits for the parties are unlikely to benefit. Pass-through to customers is not expressly required but is persuasive. Examples: removal of double mark-ups, increased investment or product variety, network effects, one-stop shopping, price effects of complementary products, innovation. The parties must give detailed and verifiable evidence — e.g. confidential internal documents and board papers on the rationale, past behaviour and future intentions — showing efficiencies that are merger-specific, timely and, where possible, quantified.
+**End point:** A merger that would substantially lessen competition is **not prohibited if net economic efficiencies outweigh the SLC.** Mergers that only create profits for the parties are unlikely to benefit. Pass-through to customers is not expressly required but is persuasive.
 
-**Guidelines detail (MG Part 7):** the parties bear the burden (7.3). Types: **supply-side** (economies of scale and scope, marginal-cost savings, removal of double mark-ups, more investment, more variety), **demand-side** (network effects, complementary-product pricing, one-stop shopping) and **dynamic** (innovation, technology transfer, R&D) (7.4–7.8). Conditions: **demonstrable, merger-specific, timely, sufficient in extent** (7.9–7.16). The efficiencies must arise in markets in Singapore, though not necessarily the market with the SLC; a cross-market claim needs clear and compelling evidence (7.14). Then compare the size of the efficiencies with the size of the anti-competitive effects: if they outweigh, the merger is likely cleared under Fourth Schedule para 3; otherwise remedies or prohibition (7.17–7.18). Distinguish rivalry-enhancing efficiencies, which are weighed inside the SLC test itself (`ccp-2-2-33`).
+**Examples:** removal of double mark-ups, increased investment or product variety, network effects, one-stop shopping, price effects of complementary products, innovation.
+
+**Evidence:** the parties must give detailed and verifiable evidence — e.g. confidential internal documents and board papers on the rationale, past behaviour and future intentions — showing efficiencies that are merger-specific, timely and, where possible, quantified.
+
+**Guidelines detail (MG Part 7):** the parties bear the burden (7.3).
+
+| Type | Examples |
+|---|---|
+| **Supply-side** | Economies of scale and scope, marginal-cost savings, removal of double mark-ups, more investment, more variety |
+| **Demand-side** | Network effects, complementary-product pricing, one-stop shopping |
+| **Dynamic** | Innovation, technology transfer, R&D |
+
+(7.4–7.8)
+
+**Conditions:** **demonstrable, merger-specific, timely, sufficient in extent** (7.9–7.16). The efficiencies must arise in markets in Singapore, though not necessarily the market with the SLC; a cross-market claim needs clear and compelling evidence (7.14).
+
+**Weighing:** compare the size of the efficiencies with the size of the anti-competitive effects: if they outweigh, the merger is likely cleared under Fourth Schedule para 3; otherwise remedies or prohibition (7.17–7.18). Distinguish rivalry-enhancing efficiencies, which are weighed inside the SLC test itself (`ccp-2-2-33`).
 
 *Source note: CL4 s13; Cyril-CL §4.2.4 (Net Economic Effectiveness Exclusion); MG paras 7.1–7.18; Act Fourth Schedule para 3.*
 
 ### ccp-2-2-31 — The counterfactual; failing firm and failing division
 *Keywords: counterfactual, with and without the merger, prevailing conditions, status quo, failing firm defence, three conditions, exit in near future, unable to meet financial obligations, no serious prospect of reorganising, no less anti-competitive alternative purchaser, commercially reasonable price, liquidation, judicial management, refinancing exhausted, credible bidders, board papers, audited accounts, cash flow projections, failing division, negative operating cash flow, cost allocation, concurrent mergers, entry or exit, regulatory change, most likely counterfactual, pre-existing concerns outside merger remit*
 
-**End point:** The SLC test compares competition with the merger against the most likely situation without it — usually prevailing conditions, but not always (MG 4.14–4.16, 4.22). **Failing firm** — all three: (1) without the merger the firm and its assets would exit the market in the near future (firms in liquidation usually meet this; those near judicial management may not); (2) it cannot meet its financial obligations in the near future and has no serious prospect of reorganising; (3) there is no less anti-competitive alternative — any offer for the assets at a commercially reasonable price, even below the acquirer's, counts, and it may be better for competition that the firm fails and rivals compete for its customers (4.17). The parties must show imminent failure under current ownership, exhausted refinancing and no other credible bidder after good-faith, verifiable efforts (4.18), with evidence such as board papers, audited accounts and cash-flow projections (4.19). **Failing division:** (1) negative operating cash flow on proper cost allocation; (2) its assets would exit the market soon if not sold; (3) no credible alternative bidder and all options explored (4.20). Other counterfactuals: concurrent mergers, committed entry, exit or expansion, regulatory change (4.21). Concerns that exist anyway in the counterfactual are outside merger control (s 34 or s 47 may apply) (4.24).
+**End point:** The SLC test compares competition with the merger against **the most likely situation without it** — usually prevailing conditions, but not always (MG 4.14–4.16, 4.22).
+
+**Failing firm — all three** (4.17):
+
+1. without the merger the firm and its assets would exit the market in the near future (firms in liquidation usually meet this; those near judicial management may not);
+2. it cannot meet its financial obligations in the near future and has no serious prospect of reorganising;
+3. there is no less anti-competitive alternative — any offer for the assets at a commercially reasonable price, even below the acquirer's, counts, and it may be better for competition that the firm fails and rivals compete for its customers.
+
+The parties must show imminent failure under current ownership, exhausted refinancing and no other credible bidder after good-faith, verifiable efforts (4.18), with evidence such as board papers, audited accounts and cash-flow projections (4.19).
+
+**Failing division** (4.20): (1) negative operating cash flow on proper cost allocation; (2) its assets would exit the market soon if not sold; (3) no credible alternative bidder and all options explored.
+
+**Other counterfactuals:** concurrent mergers, committed entry, exit or expansion, regulatory change (4.21). Concerns that exist anyway in the counterfactual are outside merger control (s 34 or s 47 may apply) (4.24).
 
 *Source note: MG (CCCS Guidelines on the Substantive Assessment of Mergers 2016) paras 4.14–4.24.*
 
 ### ccp-2-2-32 — Horizontal mergers: non-coordinated and coordinated effects
 *Keywords: non-coordinated effects, unilateral effects, closest competitors, recapture of lost sales, potential competitor, emerging competitor, repositioning, homogeneous products, capacity, differentiated products, diversion ratio, margins, bidding markets, next best alternative, tender, buyer-side merger, monopsony, coordinated effects, tacit collusion, maverick, three conditions, align behaviour, focal point, detect deviation, credible punishment, sustainable against outsiders, transparency, homogeneity, multi-market contact, excess capacity, past coordination, current price not competitive price*
 
-**End point:** **Non-coordinated effects:** a merger of close competitors removes the competition between them; sales lost after a price rise are recaptured by the other party (MG 5.20–5.21). Merging with a potential or emerging competitor can preserve an incumbent's power (5.22). Rivals' repositioning, expansion, customer switching or entry may defeat the price rise (5.23). By market type (5.24–5.28): **homogeneous** — can the merged firm profitably cut output (rivals short of capacity, price-insensitive customers)? **differentiated** — closeness of substitution, diversion ratios and margins; **bidding markets** — the merger cuts the customer's alternatives where there are few bidders, the parties are each other's next-best alternative, rivals lack capacity, there is no strong fringe, or one party is a recent or strong potential entrant (not a checklist, 5.29). **Buyer-side mergers** may create monopsony power: count the other buyers, shares of purchases, and whether suppliers would exit or cut investment (5.31–5.32). In mergers the relevant price is the current price, not the competitive price (5.3).
+**End point:** **Non-coordinated effects:** a merger of close competitors removes the competition between them; sales lost after a price rise are recaptured by the other party (MG 5.20–5.21). Merging with a potential or emerging competitor can preserve an incumbent's power (5.22). Rivals' repositioning, expansion, customer switching or entry may defeat the price rise (5.23).
 
-**Coordinated effects:** the merger makes coordination (including tacit collusion) more likely, e.g. by removing a maverick (5.33–5.36). Three conditions (5.39): (1) the firms can align their behaviour (concentration, homogeneity, symmetry, transparency, institutions such as information sharing, trade associations, MFN or meet-competition clauses, cross-directorships) (5.41); (2) they have an incentive to keep to it — deviation can be detected and credibly punished (transparency, stable demand and costs, multi-market contact, excess capacity) (5.42–5.43); (3) it is sustainable against outsiders (entry, buyer power, fringe firms, innovation) (5.44). A history of coordination is relevant (5.45).
+| Market type (5.24–5.28) | Question |
+|---|---|
+| **Homogeneous** | Can the merged firm profitably cut output (rivals short of capacity, price-insensitive customers)? |
+| **Differentiated** | Closeness of substitution, diversion ratios and margins |
+| **Bidding markets** | The merger cuts the customer's alternatives where there are few bidders, the parties are each other's next-best alternative, rivals lack capacity, there is no strong fringe, or one party is a recent or strong potential entrant (not a checklist, 5.29) |
+
+**Buyer-side mergers** may create monopsony power: count the other buyers, shares of purchases, and whether suppliers would exit or cut investment (5.31–5.32).
+
+In mergers the relevant price is the current price, not the competitive price (5.3).
+
+**Coordinated effects:** the merger makes coordination (including tacit collusion) more likely, e.g. by removing a maverick (5.33–5.36). **Three conditions** (5.39):
+
+1. **The firms can align their behaviour** (concentration, homogeneity, symmetry, transparency, institutions such as information sharing, trade associations, MFN or meet-competition clauses, cross-directorships) (5.41);
+2. **They have an incentive to keep to it** — deviation can be detected and credibly punished (transparency, stable demand and costs, multi-market contact, excess capacity) (5.42–5.43);
+3. **It is sustainable against outsiders** (entry, buyer power, fringe firms, innovation) (5.44).
+
+A history of coordination is relevant (5.45).
 
 *Source note: MG paras 5.3, 5.20–5.45.*
 
 ### ccp-2-2-33 — Entry and expansion; countervailing buyer power; rivalry-enhancing efficiencies
 *Keywords: entry and expansion, likely timely sufficient, profitable entry, barriers to entry, regulatory barriers licensing IP essential facilities, structural barriers sunk costs economies of scale switching costs network effects, strategic barriers first-mover excess capacity exclusive contracts loyalty programmes, imports, Singapore open economy, niche entry insufficient, timely within two years, merger eliminating entrant, rivals' expansion, countervailing buyer power, switch suppliers, self-supply own-label, sponsor entry, competitive tender, size alone insufficient, must-have brands, protect only some customers, rivalry-enhancing efficiencies, merger-specific, compelling evidence*
 
-**End point:** **Entry and expansion** defeat an SLC only if **likely, sufficient in extent and timely** (MG 5.48). Likelihood depends on profitability and barriers: regulatory (licensing, IP, essential facilities, planning, standards), structural (sunk costs, economies of scale and scope, switching costs, access to key assets or distribution, network effects) and strategic (first-mover advantage, excess capacity, long-term exclusive contracts, loyalty schemes, signalled retaliation) (5.49–5.51). Imports and supply-side substitution matter in Singapore's open economy (5.52). Small-scale or niche entry is not enough, though entrants need not match the merged firm's size (5.53–5.55). The CCCS has treated entry **within 2 years** as timely (5.56). The merger may itself eliminate a likely entrant (5.58); rivals' expansion is judged the same way (5.59). **Countervailing buyer power:** buyers can switch or credibly threaten to, impose costs, self-supply or sponsor entry, or run tenders (5.60); the question is whether buyers will have a strong enough bargaining position after the merger. Protecting only some customers may not suffice, and size alone is not enough (e.g. against must-have brands) (5.61–5.63). **Rivalry-enhancing efficiencies** are weighed inside the SLC test: e.g. two weak firms forming a stronger rival. They need compelling evidence that they are timely, likely and sufficient to prevent the SLC, and merger-specific (5.66–5.70). Net economic efficiencies that outweigh an SLC are a separate exclusion (`ccp-2-2-19`).
+**End point:** **Entry and expansion** defeat an SLC only if **likely, sufficient in extent and timely** (MG 5.48).
+
+**Likelihood** depends on profitability and barriers (5.49–5.51):
+
+- **Regulatory:** licensing, IP, essential facilities, planning, standards.
+- **Structural:** sunk costs, economies of scale and scope, switching costs, access to key assets or distribution, network effects.
+- **Strategic:** first-mover advantage, excess capacity, long-term exclusive contracts, loyalty schemes, signalled retaliation.
+
+Imports and supply-side substitution matter in Singapore's open economy (5.52). Small-scale or niche entry is not enough, though entrants need not match the merged firm's size (5.53–5.55). The CCCS has treated entry **within 2 years** as timely (5.56). The merger may itself eliminate a likely entrant (5.58); rivals' expansion is judged the same way (5.59).
+
+**Countervailing buyer power:** buyers can switch or credibly threaten to, impose costs, self-supply or sponsor entry, or run tenders (5.60); the question is whether buyers will have a strong enough bargaining position after the merger. Protecting only some customers may not suffice, and size alone is not enough (e.g. against must-have brands) (5.61–5.63).
+
+**Rivalry-enhancing efficiencies** are weighed inside the SLC test: e.g. two weak firms forming a stronger rival. They need compelling evidence that they are timely, likely and sufficient to prevent the SLC, and merger-specific (5.66–5.70). Net economic efficiencies that outweigh an SLC are a separate exclusion (`ccp-2-2-19`).
 
 *Source note: MG paras 5.46–5.70. Cf. MCS p84 (potential entry may be weighed in market definition or here).*
 
 ### ccp-2-2-34 — Vertical and conglomerate mergers
 *Keywords: non-horizontal mergers, vertical merger, complementary levels, efficiencies of integration, double mark-up, market power at some level, theories of harm, foreclosure, input foreclosure, customer foreclosure, refusal to supply downstream rivals, distribution channel, ability incentive effect, profitable foreclosure, rivals need not exit, collusion, access to rivals' confidential information, vertical barriers to entry, two-level entry, conglomerate merger, product extension, pure conglomerate, portfolio power, tying, bundling, targeted discounts, predation funded by another market, multi-market contact, replicate portfolio*
 
-**End point:** Vertical integration is usually pro-competitive (removal of double mark-ups, one-stop shopping, lower costs, innovation) and unlikely to cause an SLC without market power at some level (MG 6.5–6.8). **Theories of harm:** foreclosure, and greater ability or incentive to collude (6.9). Forms of foreclosure (6.11): **customer foreclosure** (the merged firm, an important customer, buys only from its own upstream arm); **input foreclosure** (it diverts an important input to its own downstream arm); refusing or raising prices to downstream rivals; denying or discriminating in access to a key distribution channel. Concern arises where rivals have no reasonable alternative (6.12). Test **ability, incentive, effect** (6.13): ability usually needs market power; incentive asks whether foreclosure is profitable (downstream gains against upstream losses); effect asks whether the lost rivalry amounts to an SLC (rivals need not exit). Collusion may follow from access to rivals' confidential information or fewer, more symmetric players (6.14–6.15). Vertical barriers arise only if entrants must enter both levels, that makes entry significantly harder, and the market is otherwise prone to anti-competitive conduct (6.17). **Conglomerate mergers** (product-extension or pure) rarely raise concern (6.21–6.22). Theories: **portfolio power** from complementary brands (6.23); **tying, bundling or targeted discounts** that rivals cannot match (6.24); **predation** funded from another market (6.25); **coordination** through multi-market contact (6.26–6.27). Ask whether rivals can replicate the portfolio, and whether customers buy from several suppliers (6.28–6.29). SQ p35 Q6: a merged platform controlling a payment gateway and logistics rivals depend on (key B, `ccp-2-2-18`).
+**End point:** **Vertical integration is usually pro-competitive** (removal of double mark-ups, one-stop shopping, lower costs, innovation) and unlikely to cause an SLC without market power at some level (MG 6.5–6.8).
+
+**Theories of harm:** foreclosure, and greater ability or incentive to collude (6.9). Forms of foreclosure (6.11):
+
+- **Customer foreclosure:** the merged firm, an important customer, buys only from its own upstream arm.
+- **Input foreclosure:** it diverts an important input to its own downstream arm.
+- Refusing or raising prices to downstream rivals.
+- Denying or discriminating in access to a key distribution channel.
+
+Concern arises where rivals have no reasonable alternative (6.12).
+
+**Test: ability, incentive, effect** (6.13). Ability usually needs market power; incentive asks whether foreclosure is profitable (downstream gains against upstream losses); effect asks whether the lost rivalry amounts to an SLC (rivals need not exit).
+
+**Collusion** may follow from access to rivals' confidential information or fewer, more symmetric players (6.14–6.15). Vertical barriers arise only if entrants must enter both levels, that makes entry significantly harder, and the market is otherwise prone to anti-competitive conduct (6.17).
+
+**Conglomerate mergers** (product-extension or pure) rarely raise concern (6.21–6.22). Theories:
+
+- **portfolio power** from complementary brands (6.23);
+- **tying, bundling or targeted discounts** that rivals cannot match (6.24);
+- **predation** funded from another market (6.25);
+- **coordination** through multi-market contact (6.26–6.27).
+
+Ask whether rivals can replicate the portfolio, and whether customers buy from several suppliers (6.28–6.29).
+
+SQ p35 Q6: a merged platform controlling a payment gateway and logistics rivals depend on (key B, `ccp-2-2-18`).
 
 *Source note: MG paras 6.1–6.29.*
 
@@ -1616,14 +2612,29 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 ### ccp-2-2-20 — Filing: voluntary, non-suspensory, risks; cross-border
 *Keywords: voluntary merger control regime, mandatory self-assessment, filing not optional, no suspensory effect, approval not required before completion, notify before completion, post-closing filing, CCS may investigate instead, order to unwind, evergreen risk, higher penalties if thresholds crossed, commitments rejected, mandatory regimes US EU China India Indonesia Australia 2026, cross-border merger, own assessment of effects in Singapore*
 
-**End point:** Singapore's regime is voluntary (unlike the mandatory regimes of e.g. the US, EU, China, India, Indonesia and Australia from 1 Jan 2026), but voluntary does not mean filing is optional: parties must self-assess and decide what risk to take if they do not file — an order to unwind (an "evergreen" risk) and higher penalties if the thresholds were crossed. There is no suspensory effect: CCS approval is not needed before completion. Parties are strongly encouraged to notify before completion, leaving more scope for remedies; a post-closing filing may be refused in favour of an investigation, and parties who complete first risk infringing the Act and having their commitments rejected. SQ p34 Q3: closing a 45% merger without notifying is not itself a breach, but the CCS may later unwind it (key B). For foreign-to-foreign mergers with Singapore customers, the CCS makes its own assessment of effects on competition in Singapore regardless of other authorities' decisions (SQ p37 Q8, key A).
+**End point:** Singapore's regime is **voluntary** (unlike the mandatory regimes of e.g. the US, EU, China, India, Indonesia and Australia from 1 Jan 2026), **but voluntary does not mean filing is optional**: parties must self-assess and decide what risk to take if they do not file — an order to unwind (an "evergreen" risk) and higher penalties if the thresholds were crossed.
+
+**No suspensory effect:** CCS approval is not needed before completion. Parties are strongly encouraged to notify before completion, leaving more scope for remedies; a post-closing filing may be refused in favour of an investigation, and parties who complete first risk infringing the Act and having their commitments rejected.
+
+SQ p34 Q3: closing a 45% merger without notifying is not itself a breach, but the CCS may later unwind it (key B).
+
+**Foreign-to-foreign mergers** with Singapore customers: the CCS makes its own assessment of effects on competition in Singapore regardless of other authorities' decisions (SQ p37 Q8, key A).
 
 *Source note: CL4 s14–17; Cyril-CL §4.3; Cyril-CL-T 00:21:43–00:24:15; SQ p34 Q3, p37 Q8 (keys B, A, p115).*
 
 ### ccp-2-2-21 — Remedies: directions and commitments
 *Keywords: remedies, directions, prohibit merger, modify merger, dispose of operations or assets, commitments, structural remedies, divestment, behavioural remedies, monitoring trustee, conditionally cleared, application withdrawn, proportionality, restore pre-merger structure, s 69(2) directions list, performance bond, commitments clear-cut readily implemented small overlap, approval of purchaser before sale, independent trustee, behavioural remedy supporting divestment, non-solicitation of customers, divestment costs ignored*
 
-**End point:** The CCS may give directions to remedy, mitigate or prevent an SLC (prohibiting or requiring modification of a merger, or divestment of operations or assets) and may accept commitments from the parties. Structural remedies (divestment) are preferred because they address market structure directly and need less monitoring; behavioural remedies are used where divestment is impractical or disproportionate. The aim is a comprehensive, practical remedy, starting from restoring the pre-merger structure, applied proportionately. On the Public Register, "Conditionally Cleared" means cleared subject to accepted commitments (usually overseen by a monitoring trustee); "Application Withdrawn" usually means the deal was aborted after CCS concerns.
+**End point:** The CCS may give **directions** to remedy, mitigate or prevent an SLC (prohibiting or requiring modification of a merger, or divestment of operations or assets) and may accept **commitments** from the parties.
+
+| Remedy | When |
+|---|---|
+| **Structural** (divestment) | Preferred: addresses market structure directly and needs less monitoring |
+| **Behavioural** | Where divestment is impractical or disproportionate |
+
+The aim is a comprehensive, practical remedy, starting from restoring the pre-merger structure, applied proportionately.
+
+**Public Register:** "Conditionally Cleared" means cleared subject to accepted commitments (usually overseen by a monitoring trustee); "Application Withdrawn" usually means the deal was aborted after CCS concerns.
 
 > **Guidelines detail (MG Part 8; Act s 69(2))**
 > - Directions may prohibit an anticipated merger; dissolve or modify a completed one; require legally enforceable agreements, disposal of operations, assets or shares, or a performance bond or guarantee; and impose a penalty if the infringement was intentional or negligent (MG 8.4; Act s 69(2)–(3)).
@@ -1674,16 +2685,34 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 ### ccp-2-2-23 — Detection and powers of investigation
 *Keywords: detection, complaints, horizon-scanning, leniency, confidential investigations, s 63 production of documents and information, s 64 enter premises without warrant, s 65 enter and search under warrant, dawn raid, reasonable force, take copies, search any person, take possession, explain documents, remove equipment, s 61A market studies documents, s 62 power to investigate, 2 working days notice s 64, warrant grounds s 65, self-incrimination s 66, legal professional privilege, offences s 75 non-compliance, s 76 destroying documents, s 77 false information, s 78 obstruction, s 83 fine S$10,000 12 months*
 
-**End point:** Cases come from complaints (assessed for merit), horizon-scanning and leniency applications (as well as voluntary filings). Powers: require documents and information (s 63); enter premises without a warrant (s 64); enter and search under a warrant (s 65). The CCS may use reasonably necessary force, search premises and take copies, search persons on reasonable grounds, take possession of documents to protect them, require explanations of documents or where they are, and remove equipment for examination.
+**End point:** Cases come from complaints (assessed for merit), horizon-scanning and leniency applications (as well as voluntary filings).
 
-**Statutory detail:** outside an investigation, s 61A lets the CCCS require documents or information for market studies and when considering applications (ss 44, 51, 57, 58); s 63 is the power during an investigation under s 62. Entry without a warrant (s 64) needs at least 2 working days' written notice; a warrant (s 65) is available where documents would be concealed or destroyed, were not produced, or entry was refused. **Privilege:** self-incrimination is no excuse, but a statement made after claiming it is inadmissible against the maker in criminal proceedings (other than for Act offences), though admissible in civil proceedings; legal advisers need not disclose privileged communications (s 66). **Offences:** failing to comply with a requirement (s 75), destroying or falsifying documents (s 76), giving false or misleading information (s 77) and obstructing officers (s 78) — each punishable by a fine of up to S$10,000, up to 12 months' imprisonment, or both (s 83).
+**Powers:**
+
+- require documents and information (s 63);
+- enter premises without a warrant (s 64);
+- enter and search under a warrant (s 65).
+
+The CCS may use reasonably necessary force, search premises and take copies, search persons on reasonable grounds, take possession of documents to protect them, require explanations of documents or where they are, and remove equipment for examination.
+
+**Statutory detail:** outside an investigation, s 61A lets the CCCS require documents or information for market studies and when considering applications (ss 44, 51, 57, 58); s 63 is the power during an investigation under s 62. Entry without a warrant (s 64) needs at least 2 working days' written notice; a warrant (s 65) is available where documents would be concealed or destroyed, were not produced, or entry was refused.
+
+**Privilege:** self-incrimination is no excuse, but a statement made after claiming it is inadmissible against the maker in criminal proceedings (other than for Act offences), though admissible in civil proceedings; legal advisers need not disclose privileged communications (s 66).
+
+**Offences:** failing to comply with a requirement (s 75), destroying or falsifying documents (s 76), giving false or misleading information (s 77) and obstructing officers (s 78) — each punishable by a fine of up to S$10,000, up to 12 months' imprisonment, or both (s 83).
 
 *Source note: CL4 s24, s26–27; Cyril-CL §5.2; Act ss 61A–66, 75–78, 83.*
 
 ### ccp-2-2-24 — Penalties, directions, appeals, private actions
 *Keywords: financial penalty, intentional or negligent infringement, up to 10% of annual turnover in Singapore, each year of infringement, maximum 3 years, s 69, nullity, agreement void, directions to modify or terminate, Competition Appeal Board, General Division of the High Court, Court of Appeal, right of private action, after infringement decision and appeals exhausted*
 
-**End point:** For intentional or negligent infringement the CCS may impose a financial penalty of up to 10% of the undertaking's annual turnover in Singapore for each year of infringement, up to a maximum of 3 years (s 69). It can direct that infringements end, including modifying or terminating the offending agreement or conduct; an infringing agreement is void. Appeals go to the Competition Appeal Board, then the General Division of the High Court and the Court of Appeal. A person who suffers loss or damage directly from an infringement may bring a civil action (after the infringement is established and appeals exhausted).
+**End point:** For intentional or negligent infringement the CCS may impose a **financial penalty of up to 10% of the undertaking's annual turnover in Singapore for each year of infringement, up to a maximum of 3 years** (s 69).
+
+**Directions:** it can direct that infringements end, including modifying or terminating the offending agreement or conduct; an infringing agreement is void.
+
+**Appeals:** to the Competition Appeal Board, then the General Division of the High Court and the Court of Appeal.
+
+**Civil action:** a person who suffers loss or damage directly from an infringement may bring a civil action (after the infringement is established and appeals exhausted).
 
 *Source note: CL4 s28; Cyril-CL §2.5, §5. Conflict: SQ p38 Q10 states the statutory maximum as "10% of global turnover" for that question; the slides and Cyril state 10% of Singapore turnover for up to 3 years, which is followed.*
 
@@ -1705,7 +2734,12 @@ SQ p35 Q5: a dominant (80%) platform's 30% commission cut for extending exclusiv
 
 Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore turnover S$70m × 12% = S$8.4m; × 2.5 years = S$21m; less 5% for voluntary notification = S$19.95m; below the maximum. Sample Question: S$50m × 15% = S$7.5m × 3.25 years = S$24.375m; less 10% cooperation = S$21,937,500, below the stated cap. Sample Question: the starting point is turnover in the relevant market (key D) — not assets, profit or equity.
 
-**Duration and leniency in practice:** in *Broiler Chickens* the CCCS rounded the duration down to the nearest month (to reward early termination) and the CAB applied 6.83 years; the course examples multiply by exact years. Leniency (CCCS Guidelines on Lenient Treatment 2016): the first cartel member to come forward may get total immunity, later applicants a reduction of up to 50% (*Ball Bearings*: Koyo immune). A passive role is not a mitigating factor (*Broiler Chickens*). The held sources do not state a cap on the starting percentage; the course example uses 12%.
+**Duration and leniency in practice:**
+
+- **Duration:** in *Broiler Chickens* the CCCS rounded the duration down to the nearest month (to reward early termination) and the CAB applied 6.83 years; the course examples multiply by exact years.
+- **Leniency** (CCCS Guidelines on Lenient Treatment 2016): the first cartel member to come forward may get total immunity, later applicants a reduction of up to 50% (*Ball Bearings*: Koyo immune).
+- **Passive role:** not a mitigating factor (*Broiler Chickens*).
+- **Starting percentage:** the held sources do not state a cap; the course example uses 12%.
 
 *Source note: CL4 s30–32; Cyril-CL §5.1; SQ p33 Q1, p38 Q10 (keys D, A, p115). Conflict: Cyril-CL §5.1 says an infringement of less than a year is treated as a full year; the course examples multiply by the exact duration (2.5, 3.25 years), which is followed; CCCS ID 500/7002/14 paras 506–540; CAB [2020] SGCAB 1; Chicken media release Appendix 3; Ball Bearings media release.*
 
@@ -1727,7 +2761,21 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 ### ccp-2-3-2 — What is chargeable: source and remittance
 *Keywords: s 10(1) Income Tax Act 1947, charging provision, accruing in or derived from Singapore, received in Singapore from outside Singapore, trade or business, employment, dividends interest discounts, rents royalties premiums, s 10(1)(g), Singapore-sourced income taxed regardless of receipt, source a question of fact, Comptroller of Income Tax v HY, operations test, foreign-sourced income, s 10(25) deemed received, deemed receipt, deemed remittance, remitted, transmitted, brought into Singapore, applied to Singapore trade debt, settle debts owed to suppliers, overseas bank account, London bank account, money kept offshore, foreign trade debt not caught, movable property brought into Singapore, 2023 Q20, foreign-sourced income exemption, s 13(8), subject to tax, headline rate 15%, beneficial, foreign dividends, branch profits*
 
-**End point:** Income tax is charged on income of any person accruing in or derived from Singapore, or received in Singapore from outside Singapore, in respect of (a) trade or business gains, (b) employment, (d) dividends, interest or discounts, (e) pensions and annuities, (f) rents, royalties, premiums and other profits from property, and (g) other gains of an income nature (s 10(1) ITA). Singapore-sourced income is taxed whether or not received; source is a question of fact — look at what the taxpayer did to earn the profit and where it did it (*Comptroller v HY* [2006] 2 SLR(R) 405). Foreign-sourced income is taxed only if received or deemed received in Singapore (s 10(25)). SQ p39 Q1: I (only Singapore companies taxed), III (all gains taxed at 17%) and IV (royalties not from a Singapore trade not taxable) are incorrect (key A).
+**End point:** Income tax is charged on **income of any person accruing in or derived from Singapore, or received in Singapore from outside Singapore**, in respect of (s 10(1) ITA):
+
+- (a) trade or business gains;
+- (b) employment;
+- (d) dividends, interest or discounts;
+- (e) pensions and annuities;
+- (f) rents, royalties, premiums and other profits from property;
+- (g) other gains of an income nature.
+
+| Income | Taxed? |
+|---|---|
+| **Singapore-sourced** | Whether or not received. Source is a question of fact — look at what the taxpayer did to earn the profit and where it did it (*Comptroller v HY* [2006] 2 SLR(R) 405) |
+| **Foreign-sourced** | Only if received or deemed received in Singapore (s 10(25)) |
+
+SQ p39 Q1: I (only Singapore companies taxed), III (all gains taxed at 17%) and IV (royalties not from a Singapore trade not taxable) are incorrect (key A).
 
 > **Deemed receipt: when foreign-sourced income counts as "received in Singapore" (s 10(25) ITA)**
 >
@@ -1740,7 +2788,13 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 
 **Exam pattern — 2023 CCP 2 Q20:** foreign interest kept in a London account and used to pay suppliers of the company's Singapore trade is deemed received under s 10(25)(b), so it is taxable (C). It is not saved by staying offshore (B and D wrong). A is wrong because using the money for a foreign trade's debts does not trigger tax.
 
-**Foreign-sourced income exemption (s 13(8)–(9))**: foreign dividends, foreign branch profits and foreign service income received in Singapore by a resident company are exempt if (a) the income was subject to tax of a similar character abroad (tax paid or payable; a tax-incentive exemption for substantive activities still counts), (b) the highest corporate tax rate there is at least 15% when received, and (c) the Comptroller is satisfied the exemption benefits the resident. Expenses relating to exempt income are not deductible.
+**Foreign-sourced income exemption (s 13(8)–(9)):** foreign dividends, foreign branch profits and foreign service income received in Singapore by a resident company are exempt if:
+
+- (a) the income was subject to tax of a similar character abroad (tax paid or payable; a tax-incentive exemption for substantive activities still counts);
+- (b) the highest corporate tax rate there is at least 15% when received; and
+- (c) the Comptroller is satisfied the exemption benefits the resident.
+
+Expenses relating to exempt income are not deductible.
 
 *Source note: TX1 s4–7; Cyril-TX §1.1.1; SQ p39 Q1 (key A, p116); ITA s 10(25)(a)–(c) (Nic's go-pack copy, in force from 30 Oct 2023), s 13(8)–(10); IRAS 'Companies receiving foreign income' (e-Tax Guide on Tax Exemption for Foreign-Sourced Income).*
 
@@ -1756,7 +2810,19 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 ### ccp-2-3-4 — Deductions
 *Keywords: s 14(1) general deduction formula, outgoings and expenses wholly and exclusively incurred in the production of the income, specific deductions, s 14(1)(a) interest, s 14(1)(b) rent, s 14(1)(c) repair and renewal of tools, s 14(1)(d) bad debts, s 14(1)(e) CPF contributions, s 15(1) deductions not allowed, s 15(1)(b) not wholly and exclusively, s 15(1)(c) capital, capital expenditure not deductible, capital allowances instead, ABD capital v revenue, purpose manner consequence, enduring benefit, new field of trade, IA purpose of loan, trading stock, prepayment penalty, BFC bond discount redemption premium not interest*
 
-**End point:** Deduct all outgoings and expenses wholly and exclusively incurred in the period in the production of the income (s 14(1) ITA). Specific deductions include (a) interest and prescribed loan-related costs, (b) rent of premises used to earn income, (c) repair and renewal of tools and equipment (if no capital allowance is claimed and it is not reconstruction of permanent structures), (d) bad debts of a trade, and (e) obligatory employer pension/CPF contributions. Section 15(1) disallows, among others, (b) expenses not wholly and exclusively laid out to acquire the income and (c) capital withdrawn or employed as capital — so capital expenditure is not deductible (relief comes through capital allowances), though s 15(1) may not restrict the specific deductions (e.g. s 14(1)(a), see [3-19](#ccp-2-3-19)). SQ p39 Q3: I, II and IV are incorrect — meeting s 14(1) is not enough if s 15 bars it, capital expenditure is not deductible, and some non-interest borrowing costs are deductible (key C).
+**End point:** Deduct all outgoings and expenses **wholly and exclusively incurred in the period in the production of the income** (s 14(1) ITA).
+
+**Specific deductions** include:
+
+- (a) interest and prescribed loan-related costs;
+- (b) rent of premises used to earn income;
+- (c) repair and renewal of tools and equipment (if no capital allowance is claimed and it is not reconstruction of permanent structures);
+- (d) bad debts of a trade;
+- (e) obligatory employer pension/CPF contributions.
+
+**Section 15(1) disallows**, among others, (b) expenses not wholly and exclusively laid out to acquire the income and (c) capital withdrawn or employed as capital — so capital expenditure is not deductible (relief comes through capital allowances), though s 15(1) may not restrict the specific deductions (e.g. s 14(1)(a), see [3-19](#ccp-2-3-19)).
+
+SQ p39 Q3: I, II and IV are incorrect — meeting s 14(1) is not enough if s 15 bars it, capital expenditure is not deductible, and some non-interest borrowing costs are deductible (key C).
 
 > **Capital v revenue expenditure (*ABD Pte Ltd v CIT* [2010] 3 SLR 609)**: a composite test — expenditure is capital if it creates or strengthens a permanent asset or opens a new field of trading. Look at its **purpose** (new or strengthened asset or new trade = capital; stock-in-trade = revenue), **manner** (one-off = capital; recurrent = revenue) and **consequence** (adds to the core business structure = capital). The club's land and building costs were capital and barred by s 15(1)(c). *CIT v IA* [2006] 4 SLR(R) 161 (CA): a loan takes the character of its purpose when taken out; a loan financing trading stock (flats built for sale) is revenue, so borrowing expenses, a prepayment penalty and guarantee costs were deductible. *BFC v CIT* [2014] 4 SLR 33 (CA): bond discounts and redemption premiums are not interest; on capital borrowings they were capital and barred (only interest escapes via s 14(1)(a)).
 
@@ -1765,7 +2831,15 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 ### ccp-2-3-5 — Capital allowances
 *Keywords: capital allowances, Part 6 ITA, depreciating assets, plant or machinery, s 19, s 19A accelerated three years, in lieu of s 19, buildings not plant, ZF v Comptroller of Income Tax, plant v building, s 19B writing-down allowances IP, defer capital allowance claim, choose s 19 or s 19A, ZF factors operational role physical nature permanence inextricably connected, dormitories plant, Singapore Cement silo building, Changi Airport runways taxiways aprons structures, initial allowance one-fifth, 6 12 16 years election, 33 1/3%, 75% 25% election, goodwill, no capital allowance on goodwill, 2023 Q19, 2023 Q21*
 
-**End point:** Part 6 ITA gives capital allowances for depreciating assets; the main class is plant or machinery acquired for a trade, profession or business (ss 19, 19A). They cannot be claimed on buildings (*ZF v Comptroller* [2011] 1 SLR 1044 distinguishes "plant" from "building"). Section 19A gives accelerated allowances over three years, in lieu of s 19 (which writes the cost off over the asset's working life). SQ p40 Q4: a company can choose to defer its capital allowance claim and can choose between s 19 and s 19A (I and IV correct; not every tangible asset qualifies and buildings do not) (key D). IP rights: s 19B (see [3-14](#ccp-2-3-14)).
+**End point:** Part 6 ITA gives **capital allowances for depreciating assets**; the main class is plant or machinery acquired for a trade, profession or business (ss 19, 19A). They cannot be claimed on buildings (*ZF v Comptroller* [2011] 1 SLR 1044 distinguishes "plant" from "building").
+
+| Section | Write-off |
+|---|---|
+| s 19 | The cost over the asset's working life |
+| s 19A | Accelerated allowances over three years, in lieu of s 19 |
+| s 19B | IP rights (see [3-14](#ccp-2-3-14)) |
+
+SQ p40 Q4: a company can choose to defer its capital allowance claim and can choose between s 19 and s 19A (I and IV correct; not every tangible asset qualifies and buildings do not) (key D).
 
 > **Plant v building and the rates**
 > - Plant is apparatus used to carry on the business; a building is a permanent structure housing it. Factors (*ZF*, CA): the item's operational role, physical nature, intended permanence, and whether it is inextricably part of a building. Prefabricated, demountable workers' dormitories were plant.
@@ -1787,7 +2861,18 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 ### ccp-2-3-6 — GST: rate and when it is charged
 *Keywords: GST rate 9%, s 8(1) Goods and Services Tax Act 1993, supply of goods or services made in Singapore, taxable supply, taxable person, course or furtherance of business, s 10(2) Second Schedule, s 8(2A) exempt supply, s 8(2) registered or required to be registered, ss 13 and 15 place of supply, exempt supply Fourth Schedule financial services residential property, zero-rated supply exports international services, Herbalife, value of supply, discounted price, s 17(2), non-monetary consideration, open market value*
 
-**End point:** GST (currently 9%) is charged on any supply of goods or services made in Singapore where it is a taxable supply made by a taxable person in the course or furtherance of a business carried on by him (s 8(1) GSTA). Five conditions: (1) a supply of goods or services (s 10(2), Second Schedule); (2) a taxable, not exempt, supply (s 8(2A)); (3) by a taxable person — registered or required to be (s 8(2)); (4) made in Singapore (ss 13, 15); (5) in the course or furtherance of a business. An exempt supply (e.g. financial services, sale or lease of residential property) bears no GST; a zero-rated supply (exports, international services) is a taxable supply at 0%.
+**End point:** GST (currently **9%**) is charged on any supply of goods or services made in Singapore where it is a taxable supply made by a taxable person in the course or furtherance of a business carried on by him (s 8(1) GSTA). **Five conditions:**
+
+1. a supply of goods or services (s 10(2), Second Schedule);
+2. a taxable, not exempt, supply (s 8(2A));
+3. by a taxable person — registered or required to be (s 8(2));
+4. made in Singapore (ss 13, 15);
+5. in the course or furtherance of a business.
+
+| Supply | GST |
+|---|---|
+| **Exempt** (e.g. financial services, sale or lease of residential property) | None |
+| **Zero-rated** (exports, international services) | A taxable supply at 0% |
 
 *Herbalife International Singapore v Comptroller of GST* [2023] SGHC 54: GST on supplies to members is charged on the actual discounted price (s 17(2)); members' undertakings were terms of trade, not non-monetary consideration, so open-market valuation (s 17(3)) did not apply.
 
@@ -1796,21 +2881,58 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 ### ccp-2-3-7 — GST registration
 *Keywords: compulsory registration, paragraph 1(1) First Schedule GSTA, taxable supplies exceed S$1 million in a calendar year, retrospective basis, reasonably expected to exceed S$1 million in next 12 months, prospective basis, zero-rated supplies count, voluntary registration, paragraph 8 First Schedule, at least two years, not three years*
 
-**End point:** Registration is compulsory if taxable supplies made in Singapore (including zero-rated supplies) exceeded S$1 million in a calendar year (retrospective basis) or are reasonably expected to exceed S$1 million in the next 12 months (prospective basis) (First Schedule para 1(1) GSTA). A person not liable may register voluntarily if he makes taxable supplies (or certain exempt supplies), or is an overseas vendor or recipient of reverse-charge supplies (para 8(1)); voluntary registration lasts at least two years unless the Comptroller allows a shorter period (para 8(2)). SQ p40 Q5: only II (three years) is incorrect (key B).
+**End point:** Registration is **compulsory** if taxable supplies made in Singapore (including zero-rated supplies) (First Schedule para 1(1) GSTA):
+
+- exceeded **S$1 million** in a calendar year (retrospective basis); or
+- are reasonably expected to exceed **S$1 million** in the next 12 months (prospective basis).
+
+**Voluntary registration:** a person not liable may register voluntarily if he makes taxable supplies (or certain exempt supplies), or is an overseas vendor or recipient of reverse-charge supplies (para 8(1)); voluntary registration lasts **at least two years** unless the Comptroller allows a shorter period (para 8(2)).
+
+SQ p40 Q5: only II (three years) is incorrect (key B).
 
 *Source note: TX1 s15–16; Cyril-TX §1.2.2; SQ p40 Q5 (key B, p116).*
 
 ### ccp-2-3-8 — Overseas Vendor Registration and Reverse Charge
 *Keywords: overseas vendor registration, OVR, remote services, distantly taxable goods, customer belonging in Singapore, s 8(1A) Seventh Schedule, downloadable digital content, subscriptions, software, global turnover exceeds S$1 million, S$100,000 to non-GST registered customers, register within 30 days, reverse charge, s 14(1), imported services, recipient GST-registered, not entitled to full input tax credit, account for GST as if supplier, s 14(2), s 14(3A)*
 
-**End point:** **OVR:** GST is chargeable on remote services and distantly taxable goods supplied by a taxable person (including an overseas supplier) to customers belonging in Singapore (s 8(1A), Seventh Schedule). Remote services have no necessary link between where they are performed and where the customer is (digital content, subscriptions, software, professional, education, consultancy services). An overseas supplier must register if, in a calendar year, its global turnover exceeds S$1 million and its supplies to non-GST-registered customers in Singapore exceed S$100,000 (retrospective), or it expects both in the next 12 months (prospective); it must apply within 30 days (First Schedule para 1A). **Reverse charge:** where a supplier outside Singapore supplies imported services or distantly taxable goods to a recipient who belongs in Singapore, is GST-registered (or liable), is not acting privately, and is not entitled to full input tax credit (s 14(1)), the recipient accounts for GST as if it were the supplier (s 14(2)) — but not on distantly taxable goods if it already paid GST to the supplier (s 14(3A)).
+**End point:**
+
+**OVR:** GST is chargeable on remote services and distantly taxable goods supplied by a taxable person (including an overseas supplier) to customers belonging in Singapore (s 8(1A), Seventh Schedule).
+
+- **Remote services** have no necessary link between where they are performed and where the customer is (digital content, subscriptions, software, professional, education, consultancy services).
+- **Registration:** an overseas supplier must register if, in a calendar year, its global turnover exceeds S$1 million and its supplies to non-GST-registered customers in Singapore exceed S$100,000 (retrospective), or it expects both in the next 12 months (prospective); it must apply within 30 days (First Schedule para 1A).
+
+**Reverse charge:** the recipient accounts for GST as if it were the supplier (s 14(2)) where a supplier outside Singapore supplies imported services or distantly taxable goods to a recipient who (s 14(1)):
+
+- belongs in Singapore;
+- is GST-registered (or liable);
+- is not acting privately; and
+- is not entitled to full input tax credit.
+
+But not on distantly taxable goods if it already paid GST to the supplier (s 14(3A)).
 
 *Source note: TX1 s17–20; Cyril-TX §1.2.3; SQ p40 Q5 IV (correct).*
 
 ### ccp-2-3-23 — Place of supply; international services; exports; imports
 *Keywords: place of supply, s 13 GSTA, supplier belongs, s 15 business establishment, fixed establishment, most directly concerned, international services, zero-rated s 21(3), international transport, land outside Singapore, goods overseas, services to overseas person, directly benefit, prescribed business services, export of goods, direct export, indirect export, 60 days from time of supply, export documents, bill of lading, air waybill, import GST, CIF value, Customs, import relief S$400, Major Exporter Scheme, Import GST Deferment Scheme, Zero-GST warehouse, licensed warehouse*
 
-**End point:** **Place of supply:** services are supplied in Singapore if the supplier belongs in Singapore (s 13(4) GSTA); a person belongs where it has its business or fixed establishment, and with several, where the establishment most directly concerned with the supply is (s 15). Services from abroad are caught through the reverse charge and OVR regimes (`ccp-2-3-8`). **International services (s 21(3))** are zero-rated, e.g. international transport and its insurance; services on land or goods outside Singapore; services wholly performed overseas; services to an overseas person that directly benefit an overseas person (or a GST-registered Singapore person); prescribed business services to an overseas business customer. Not every service to an overseas customer qualifies. **Exports:** zero-rate only if, at the time of supply, the goods will be exported and the supplier holds the export documents (transport documents such as a bill of lading or air waybill, invoice, proof of payment) within **60 days of the time of supply**; indirect exports need the customer's written instructions as well; otherwise charge standard-rated GST. **Imports:** GST of 9% is payable on imported goods whether or not the importer is registered, on the CIF value plus duty and charges, collected by Customs; reliefs include low-value air or postal imports (CIF S$400 or less). The Major Exporter Scheme, Import GST Deferment Scheme and Zero-GST or licensed warehouses suspend or defer import GST.
+**End point:**
+
+**Place of supply:** services are supplied in Singapore if the supplier belongs in Singapore (s 13(4) GSTA); a person belongs where it has its business or fixed establishment, and with several, where the establishment most directly concerned with the supply is (s 15). Services from abroad are caught through the reverse charge and OVR regimes (`ccp-2-3-8`).
+
+**International services (s 21(3))** are zero-rated, e.g.:
+
+- international transport and its insurance;
+- services on land or goods outside Singapore;
+- services wholly performed overseas;
+- services to an overseas person that directly benefit an overseas person (or a GST-registered Singapore person);
+- prescribed business services to an overseas business customer.
+
+Not every service to an overseas customer qualifies.
+
+**Exports:** zero-rate only if, at the time of supply, the goods will be exported and the supplier holds the export documents (transport documents such as a bill of lading or air waybill, invoice, proof of payment) within **60 days of the time of supply**; indirect exports need the customer's written instructions as well; otherwise charge standard-rated GST.
+
+**Imports:** GST of 9% is payable on imported goods whether or not the importer is registered, on the CIF value plus duty and charges, collected by Customs; reliefs include low-value air or postal imports (CIF S$400 or less). The Major Exporter Scheme, Import GST Deferment Scheme and Zero-GST or licensed warehouses suspend or defer import GST.
 
 *Source note: GSTA ss 13(4), 15 (held copy is the 1993 text, used only for these principles); IRAS pages 'Providing international services', 'Exporting of goods', 'Importing of goods' (GST Guide on Exports; GST Guide on Imports); Cyril-TX §1.2.1.*
 
@@ -1826,9 +2948,25 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 ### ccp-2-3-9 — Share sale: seller's tax and GST
 *Keywords: share sale, seller prefers share sale, buyer prefers asset sale, gain on disposal of shares, capital not taxable, revenue account taxable, s 13W safe harbour, at least 20% shareholding, 24 months continuous, ordinary shares, preference shares, switched off by s 10L, GST exempt supply transfer of shares, tax attributes, s 13W(8) exclusions, property companies, insurers, partnerships, s 13W(3) expenses, preference shares accounted as equity, Budget 2025, group-level 20%*
 
-**End point:** In a share sale the buyer takes the whole company with its assets and liabilities; in an asset sale it chooses what to take. Sellers usually prefer share sales; buyers asset sales. The seller's gain is not taxed if capital in nature (and s 10L does not apply); it is taxed if the shares were held on revenue account. Section 13W safe harbour: gains by a company on disposing of ordinary or preference shares in another company are exempt if, among other conditions, the seller (alone or with group companies) legally and beneficially owned at least 20% of the ordinary shares (or shares worth at least 20% of the paid-up ordinary and preference capital) for a continuous period of at least 24 months ending immediately before the disposal; s 13W does not apply where s 10L applies. A transfer of shares is generally an exempt supply for GST.
+**End point:** In a share sale the buyer takes the whole company with its assets and liabilities; in an asset sale it chooses what to take. **Sellers usually prefer share sales; buyers asset sales.**
 
-**Statutory detail (held text, before the Budget 2025 change):** the holding test is 20% legally and beneficially owned throughout a continuous 24 months ending the day before disposal (s 13W(1)); expenses of producing the gain are not deductible (s 13W(3)). Excluded: insurers' gains (s 26); unlisted shares in companies trading in, holding or developing immovable property (in Singapore or, for disposals from 1 Jun 2022, elsewhere); disposals by partnerships with corporate partners (s 13W(8)). s 10L overrides s 13W. **2023 CCP 2 Q22** (30% ordinary shares plus preference shares): under the law then, preference shares were outside s 13W, so the exemption did not cover the whole gain; for disposals from 1 Jan 2026 it covers preference shares only if they are accounted for as equity.
+**Seller's gain:** not taxed if capital in nature (and s 10L does not apply); taxed if the shares were held on revenue account.
+
+**Section 13W safe harbour:** gains by a company on disposing of ordinary or preference shares in another company are exempt if, among other conditions, the seller (alone or with group companies) legally and beneficially owned **at least 20%** of the ordinary shares (or shares worth at least 20% of the paid-up ordinary and preference capital) for a continuous period of **at least 24 months** ending immediately before the disposal. s 13W does not apply where s 10L applies.
+
+**GST:** a transfer of shares is generally an exempt supply.
+
+**Statutory detail (held text, before the Budget 2025 change):** the holding test is 20% legally and beneficially owned throughout a continuous 24 months ending the day before disposal (s 13W(1)); expenses of producing the gain are not deductible (s 13W(3)).
+
+**Excluded:**
+
+- insurers' gains (s 26);
+- unlisted shares in companies trading in, holding or developing immovable property (in Singapore or, for disposals from 1 Jun 2022, elsewhere);
+- disposals by partnerships with corporate partners (s 13W(8)).
+
+s 10L overrides s 13W.
+
+**2023 CCP 2 Q22** (30% ordinary shares plus preference shares): under the law then, preference shares were outside s 13W, so the exemption did not cover the whole gain; for disposals from 1 Jan 2026 it covers preference shares only if they are accounted for as equity.
 
 *Source note: TX2 s3–5; Cyril-TX §2.2.1–2.2.2; IRAS e-Tax Guide "Certainty of Non-taxation of Companies' Gains on Disposal of Equity Investments" (4th ed) via KPMG/EY summaries, checked 11 Nov 2026. Conflict: Cyril-TX §2.2.1 says s 13W covers disposals up to 31 Dec 2027; Budget 2025 removed that sunset for disposals from 1 Jan 2026, so the scheme no longer has an end date; ITA s 13W(1)–(9) (held consolidation to 1 Jan 2024); MOF Budget 2025 Annex H-2 and IRAS e-Tax Guide on certainty of non-taxation of companies' gains (4th ed, 30 Sep 2025), via firm summaries.*
 
@@ -1860,7 +2998,13 @@ At least 50% of the issued shares must be held by or for the same persons on bot
 ### ccp-2-3-11 — Asset/business sale: income tax and GST
 *Keywords: asset sale, business sale, no exit tax, each asset and liability, GST on sale of business assets, transfer of business as a going concern, TOGC, excluded transaction, GST (Excluded Transactions) Order, trading stock, s 32 valuation, consideration if buyer carries on trade in Singapore and deducts cost, otherwise open market value, capital assets, balancing charge, tax written down value, TWDV, clawback of capital allowances, s 24 election related parties, tax issues do not follow the sale, TOGC conditions, control of business, same kind of business, separate operation, business continues, transferee GST-registered, excluded transaction order*
 
-**End point:** There is no exit tax on a business transfer; tax follows each asset and liability. GST is payable on a taxable person's sale of business assets, unless the sale qualifies as a transfer of a business as a going concern (TOGC), which is an excluded transaction (SQ p42 Q9, key B). Trading stock (s 32 ITA) is valued at the consideration if sold to a person who carries on (or will carry on) a trade in Singapore and can deduct the cost; otherwise at open market value. Plant, machinery and other capital assets on which allowances were claimed trigger a balancing charge (taxable income, clawing back excess allowances) if the disposal value exceeds the tax written-down value (cost less allowances claimed); for certain related-party sales, buyer and seller may elect to use the TWDV as the sale price so no balancing charge arises (s 24).
+**End point:** **There is no exit tax on a business transfer; tax follows each asset and liability.**
+
+| Item | Tax treatment |
+|---|---|
+| **GST** | Payable on a taxable person's sale of business assets, unless the sale qualifies as a transfer of a business as a going concern (TOGC), which is an excluded transaction (SQ p42 Q9, key B) |
+| **Trading stock** (s 32 ITA) | Valued at the consideration if sold to a person who carries on (or will carry on) a trade in Singapore and can deduct the cost; otherwise at open market value |
+| **Plant, machinery and other capital assets** on which allowances were claimed | A balancing charge (taxable income, clawing back excess allowances) if the disposal value exceeds the tax written-down value (cost less allowances claimed). For certain related-party sales, buyer and seller may elect to use the TWDV as the sale price so no balancing charge arises (s 24) |
 
 > **Summary**
 > - Share sale: often no income tax for the seller; tax attributes can carry over for the buyer; tax issues follow the company (so tax due diligence, warranties, indemnities); generally GST-exempt; stamp duty on the shares.
@@ -1873,7 +3017,16 @@ At least 50% of the issued shares must be held by or for the same persons on bot
 ### ccp-2-3-12 — Stamp duty on transfers; ACD
 *Keywords: stamp duty, tax on instruments, chargeable property, First Schedule Stamp Duties Act 1929, shares in Singapore company, foreign company with share or branch register in Singapore, Singapore immovable property, leases, s 46 SDA, 14 days after execution in Singapore, 30 days after receipt in Singapore if executed abroad, 0.2% on higher of consideration or market value, net asset value proxy, additional conveyance duty, ACD, property-holding entity, Singapore residential property, more than 50% equity interest, mixed-use zoning, ACD rates, buyer ACD 65%, seller ACD 12% 16%, significant owner more than 50%, property-holding entity, Zhao Hui Fang, ABSD charitable purpose trust, issue of new shares, allotment, new shares issued, no stamp duty on issue, 2023 Q23*
 
-**End point:** Stamp duty is a tax on instruments. It is generally imposed on instruments transferring (i) shares in a Singapore company or in a foreign company with a share or branch register in Singapore, or (ii) Singapore immovable property (including leases). It is payable within 14 days after execution if executed in Singapore, or within 30 days after receipt in Singapore if executed abroad (s 46 SDA). A share transfer bears 0.2% on the higher of the consideration or the market value of the shares; with no market value or valuation, IRAS administratively accepts net asset value as a proxy. Additional conveyance duty (ACD) may also apply, on top of stamp duty, to transfers of equity interests in an entity that holds Singapore residential property, or that directly or indirectly owns more than 50% of entities that do; "residential property" is defined broadly, including land zoned for mixed purposes one of which is residential.
+**End point:** Stamp duty is **a tax on instruments.** It is generally imposed on instruments transferring:
+
+- (i) shares in a Singapore company or in a foreign company with a share or branch register in Singapore; or
+- (ii) Singapore immovable property (including leases).
+
+**When payable:** within 14 days after execution if executed in Singapore, or within 30 days after receipt in Singapore if executed abroad (s 46 SDA).
+
+**Share transfer rate:** 0.2% on the higher of the consideration or the market value of the shares; with no market value or valuation, IRAS administratively accepts net asset value as a proxy.
+
+**Additional conveyance duty (ACD)** may also apply, on top of stamp duty, to transfers of equity interests in an entity that holds Singapore residential property, or that directly or indirectly owns more than 50% of entities that do; "residential property" is defined broadly, including land zoned for mixed purposes one of which is residential.
 
 > **ACD rates (IRAS)** — on the value of the underlying residential property, scaled by the shareholding: **buyer's ACD** = the buyer's stamp duty tiers (1% to 6%) plus a flat 65% (instruments on or after 27 Apr 2023); **seller's ACD** = 12% if the equity was acquired between 11 Mar 2017 and 3 Jul 2025 and sold within 3 years, or 16% if acquired from 4 Jul 2025 and sold within 4 years. Only significant owners (more than 50%) of property-holding entities are caught. *Zhao Hui Fang v Commissioner of Stamp Duties* [2017] 4 SLR 945: ABSD was not chargeable on residential property bought by trustees of a charitable purpose trust, as there was no identifiable beneficial owner.
 
@@ -1884,14 +3037,34 @@ At least 50% of the issued shares must be held by or for the same persons on bot
 ### ccp-2-3-13 — Tax due diligence, warranties, indemnity; indirect transfers
 *Keywords: tax due diligence, potential tax liabilities, tax profile, tax returns, scope income tax GST stamp duty withholding tax transfer pricing incentives, statutory limitation periods, materiality, tax warranties, returns filed, provisions, disputes, no tax avoidance, arm's length, tax indemnity, tax deed, pre-completion tax liabilities, definition of tax liability, loss of tax asset, seller limitations, escrow, retention, indirect share transfer, China, Indonesia, see-through taxation, Pillar 2*
 
-**End point:** Tax due diligence looks for unnoticed liabilities, the target's current tax profile and future issues: review return positions, operations, restructurings and major transactions, across income tax, GST, stamp duty, withholding tax, transfer pricing and incentives, for periods still open, above a materiality threshold. Results drive further warranties, a tax deed/indemnity, price, retention or escrow, completion accounts, pre-deal restructuring and limitations (and, for in-scope groups, Pillar Two). Tax warranties give damages if the seller's statements are wrong (subject to proof of loss, remoteness and mitigation) and prompt disclosure: returns filed and correct; liabilities to the accounts date provided for; disputes and investigations; no tax avoidance; no foreign tax liability; no non-ordinary-course transactions since the accounts date; intra-group dealings at arm's length. A tax indemnity makes the seller pay, pound for pound, the target's tax liabilities from pre-completion income and events (and specific identified risks); its definition of "Tax Liability" (actual payments; loss of tax assets) is key; the seller narrows it with limitations and exclusions (provided for in accounts, buyer's breach, windfalls, financial and time limits). Indirect transfers: some countries (e.g. China, Indonesia) may tax the sale of a Singapore holding company as a transfer of the local subsidiary.
+**End point:** Tax due diligence looks for **unnoticed liabilities, the target's current tax profile and future issues**: review return positions, operations, restructurings and major transactions, across income tax, GST, stamp duty, withholding tax, transfer pricing and incentives, for periods still open, above a materiality threshold.
+
+**Results drive:** further warranties, a tax deed/indemnity, price, retention or escrow, completion accounts, pre-deal restructuring and limitations (and, for in-scope groups, Pillar Two).
+
+| | Tax warranties | Tax indemnity |
+|---|---|---|
+| **Effect** | Damages if the seller's statements are wrong (subject to proof of loss, remoteness and mitigation); prompt disclosure | The seller pays, pound for pound, the target's tax liabilities from pre-completion income and events (and specific identified risks) |
+| **Content** | Returns filed and correct; liabilities to the accounts date provided for; disputes and investigations; no tax avoidance; no foreign tax liability; no non-ordinary-course transactions since the accounts date; intra-group dealings at arm's length | Its definition of "Tax Liability" (actual payments; loss of tax assets) is key; the seller narrows it with limitations and exclusions (provided for in accounts, buyer's breach, windfalls, financial and time limits) |
+
+**Indirect transfers:** some countries (e.g. China, Indonesia) may tax the sale of a Singapore holding company as a transfer of the local subsidiary.
 
 *Source note: TX2 s11–15; Cyril-TX §2.3.*
 
 ### ccp-2-3-24 — M&A allowance and transaction-cost deduction (s 37O)
 *Keywords: mergers and acquisitions scheme, M&A allowance, s 37O ITA, 25% of value of acquisition, capped S$40 million, S$10 million, 5 years straight-line, qualifying acquisition, 20% or more than 50% shareholding, acquiring subsidiary, Singapore company, local employees, not connected 2 years, double tax deduction transaction costs, 200%, S$100,000, extended to 31 Dec 2030, Income Tax (Deduction for Acquisition of Shares of Companies) Regulations 2012, stamp duty relief lapsed*
 
-**End point:** A Singapore company (directly or through a wholly-owned acquiring subsidiary) that buys ordinary shares in a qualifying acquisition may claim (a) an M&A allowance and (b) a deduction of twice the transaction costs (s 37O(1)–(1A) ITA, with the Income Tax (Deduction for Acquisition of Shares of Companies) Regulations 2012). Allowance: 25% of the value of the acquisition, with the value capped at S$40m (so at most S$10m), written off straight-line over 5 years and not deferrable. Transaction costs: 200% deduction up to S$100,000 a year. Qualifying acquisition: the buyer's holding goes from below 20% to at least 20%, or from 50% or less to more than 50% (the 20% route has extra conditions). The buyer must be Singapore-incorporated and tax resident, carry on business here with at least 3 local employees, and not be connected to the target for 2 years; the target must carry on business with at least 3 employees. Period: the held Act says acquisitions to 31 Dec 2025; Budget 2025 extended the scheme to 31 Dec 2030 (IRAS). The matching stamp duty relief (s 15A SDA) lapsed on 31 Mar 2020.
+**End point:** A Singapore company (directly or through a wholly-owned acquiring subsidiary) that buys ordinary shares in a qualifying acquisition may claim (a) an **M&A allowance** and (b) a **deduction of twice the transaction costs** (s 37O(1)–(1A) ITA, with the Income Tax (Deduction for Acquisition of Shares of Companies) Regulations 2012).
+
+| Relief | Amount |
+|---|---|
+| **Allowance** | 25% of the value of the acquisition, with the value capped at S$40m (so at most S$10m), written off straight-line over 5 years and not deferrable |
+| **Transaction costs** | 200% deduction up to S$100,000 a year |
+
+**Qualifying acquisition:** the buyer's holding goes from below 20% to at least 20%, or from 50% or less to more than 50% (the 20% route has extra conditions).
+
+**Conditions:** the buyer must be Singapore-incorporated and tax resident, carry on business here with at least 3 local employees, and not be connected to the target for 2 years; the target must carry on business with at least 3 employees.
+
+**Period:** the held Act says acquisitions to 31 Dec 2025; Budget 2025 extended the scheme to 31 Dec 2030 (IRAS). The matching stamp duty relief (s 15A SDA) lapsed on 31 Mar 2020.
 
 *Source note: ITA s 37O(1)–(4) (held consolidation to 1 Jan 2024; section number confirmed in the held Act); IRAS 'Mergers & Acquisitions (M&A) allowance' (updated 31 Oct 2025) and e-Tax Guide 'Income Tax: Mergers and Acquisitions Scheme'. Conflict: the held Act ends the scheme on 31 Dec 2025; IRAS records the Budget 2025 extension to 31 Dec 2030, which is followed.*
 
@@ -1903,14 +3076,26 @@ At least 50% of the issued shares must be held by or for the same persons on bot
 ### ccp-2-3-14 — Section 19B writing-down allowances
 *Keywords: s 19B writing-down allowances, WDA, capital expenditure acquiring intellectual property rights, trade or business, election 5 10 or 15 years straight-line, s 19B(11) definition, patent, copyright, trade mark, registered design, geographical indication, layout-design, trade secret, information with commercial value, plant variety, s 19B(11A) excludes customer information, customer lists, work processes, no further allowances if rights end, sold or business ceases, balancing charge on sale*
 
-**End point:** A company carrying on a trade or business may claim writing-down allowances for capital expenditure on acquiring IP rights for use in it (s 19B ITA), subject to exclusions (s 19B(11)–(12)), electing to claim over 5, 10 or 15 years on a straight-line basis. "IP rights" means the right to do or authorise what would otherwise infringe a patent, copyright, trade mark, registered design, geographical indication, layout-design, trade secret or information with commercial value, or the grant of plant variety protection (s 19B(11)) — but not customer information, customer lists or information on work processes (s 19B(11A)). No further allowances once the rights end, are sold or assigned, or the business permanently ceases; a sale may trigger a balancing charge.
+**End point:** A company carrying on a trade or business may claim **writing-down allowances for capital expenditure on acquiring IP rights** for use in it (s 19B ITA), subject to exclusions (s 19B(11)–(12)), electing to claim over **5, 10 or 15 years** on a straight-line basis.
+
+**"IP rights"** means the right to do or authorise what would otherwise infringe a patent, copyright, trade mark, registered design, geographical indication, layout-design, trade secret or information with commercial value, or the grant of plant variety protection (s 19B(11)) — but **not** customer information, customer lists or information on work processes (s 19B(11A)).
+
+**End of allowances:** no further allowances once the rights end, are sold or assigned, or the business permanently ceases; a sale may trigger a balancing charge.
 
 *Source note: TX2 s20–21; Cyril-TX §2.5.1.*
 
 ### ccp-2-3-15 — Royalties and withholding tax
 *Keywords: withholding tax, WHT, royalty, payment for use of movable property, s 12(7) deemed Singapore-sourced, borne by Singapore resident or permanent establishment, deductible against Singapore income, non-resident, 10% on gross payment, s 43(3A), payer must withhold and pay IRAS, economic burden shifted by contract, gross-up, tax treaty reduced rate, Singapore-Germany treaty 8%, late payment penalty, payee does not report, payer obligation, 2023 Q25*
 
-**End point:** Withholding tax applies to prescribed payments deemed sourced in Singapore and paid to non-residents. A royalty or other payment for the use of, or right to use, movable property is deemed Singapore-sourced if borne by a Singapore resident or a Singapore permanent establishment (except for a business carried on abroad through a foreign PE) or deductible against Singapore-sourced income (s 12(7) ITA). Such a royalty paid to a non-resident is generally subject to withholding tax at 10% of the gross payment (s 43(3A)). The payer must withhold and pay it to IRAS, though the economic burden can be shifted by contract (e.g. gross-up). A tax treaty may reduce the rate (e.g. Singapore–Germany: 8%). SQ p42 Q10: royalties to a non-resident may give rise to withholding tax depending on the rules (key B).
+**End point:** Withholding tax applies to **prescribed payments deemed sourced in Singapore and paid to non-residents.**
+
+**Deemed source:** a royalty or other payment for the use of, or right to use, movable property is deemed Singapore-sourced if borne by a Singapore resident or a Singapore permanent establishment (except for a business carried on abroad through a foreign PE) or deductible against Singapore-sourced income (s 12(7) ITA).
+
+**Rate:** such a royalty paid to a non-resident is generally subject to withholding tax at **10% of the gross payment** (s 43(3A)). A tax treaty may reduce the rate (e.g. Singapore–Germany: 8%).
+
+**Who bears it:** the payer must withhold and pay it to IRAS, though the economic burden can be shifted by contract (e.g. gross-up).
+
+SQ p42 Q10: royalties to a non-resident may give rise to withholding tax depending on the rules (key B).
 
 2023 CCP 2 Q25: B is the incorrect statement, since the **payer**, not the non-resident payee, must withhold and pay the tax to IRAS. C is correct: late payment of withholding tax attracts a penalty of 5% of the unpaid tax if not paid by the 15th day of the second month after the month of payment, plus 1% for each further completed month unpaid, capped at 15% (ITA s 45(4), applied to royalties and other s 12(7) payments by s 45A(1)); the Comptroller may remit it for good cause (s 45(7)(b)).
 
@@ -1925,7 +3110,11 @@ At least 50% of the issued shares must be held by or for the same persons on bot
 ### ccp-2-3-16 — Liquidation and striking off
 *Keywords: liquidation, members' voluntary winding up, striking off, liquidating distribution, return of capital, UK cases persuasive, not taxable, loss of tax attributes, unutilised capital allowances, unabsorbed losses, GST deregistration, zero balance sheet, assets distributed, liabilities novated, restructuring options, share sale, asset sale, amalgamation, common corporate restructuring, 2023 Q27*
 
-**End point:** A liquidation may be by members' voluntary winding up or striking off. No Singapore case or ITA provision characterises liquidating distributions, but persuasive UK cases treat them as a return of capital, so they should not be taxed. Tax attributes are lost (no carry-over of unutilised capital allowances or losses to the rest of the group), and a GST-registered entity must deregister. Before striking off, the company must reduce its balance sheet to zero — distribute or novate all assets and liabilities.
+**End point:** A liquidation may be by members' voluntary winding up or striking off.
+
+**Distributions:** no Singapore case or ITA provision characterises liquidating distributions, but persuasive UK cases treat them as a return of capital, so they should not be taxed.
+
+**Consequences:** tax attributes are lost (no carry-over of unutilised capital allowances or losses to the rest of the group), and a GST-registered entity must deregister. Before striking off, the company must reduce its balance sheet to zero — distribute or novate all assets and liabilities.
 
 **Restructuring options:** share sale, asset sale ([3-9](#ccp-2-3-9), [3-11](#ccp-2-3-11)), liquidation (including striking off) and amalgamation ([3-17](#ccp-2-3-17)). All four are common options (2023 CCP 2 Q27: D).
 
@@ -1934,7 +3123,24 @@ At least 50% of the issued shares must be held by or for the same persons on bot
 ### ccp-2-3-17 — Amalgamation: s 34C and GST
 *Keywords: corporate amalgamation, s 34C ITA election, tax neutral, net book value, surviving company steps into shoes, qualifying amalgamation s 34C(2), short form amalgamation s 215D Companies Act, vertical amalgamation parent and wholly-owned subsidiary s 215D(1), horizontal amalgamation wholly-owned subsidiaries of same corporation s 215D(2), pre-positioning share transfers, deemed disposal of shares at cost, trading stock at net book value, transfer of unabsorbed capital allowances losses donations, inherits tax liabilities, GST TOGC administrative concession, GST group, 90 days election, irrevocable, original cost*
 
-**End point:** An amalgamation is generally tax neutral if a valid s 34C ITA election is made: assets and liabilities pass at net book value and the amalgamated company steps into the shoes of the amalgamating companies. It must be a "qualifying amalgamation" (s 34C(2)), which includes a short-form amalgamation under s 215D CA — either (vertical) a Singapore parent and its wholly-owned Singapore subsidiary (s 215D(1)) or (horizontal) two or more wholly-owned Singapore subsidiaries of the same corporation, wherever incorporated (s 215D(2)); pre-positioning share transfers may be needed and may themselves be taxed. Advantages: cancelled shares in one amalgamating company held by another are treated as disposed of at cost; trading stock can be taken over at net book value (no gain or loss); unabsorbed capital allowances, donations and losses transfer, subject to the same-business and shareholding tests (ss 23, 37). But the amalgamated company inherits all outstanding tax liabilities. GST: transfers would ordinarily bear GST, but where a s 34C election is made and both companies are GST-registered, the amalgamation is by administrative concession treated as a TOGC (excluded transaction), unless the survivor will be in a GST group.
+**End point:** An amalgamation is **generally tax neutral if a valid s 34C ITA election is made**: assets and liabilities pass at net book value and the amalgamated company steps into the shoes of the amalgamating companies.
+
+**Qualifying amalgamation** (s 34C(2)) includes a short-form amalgamation under s 215D CA:
+
+- **vertical:** a Singapore parent and its wholly-owned Singapore subsidiary (s 215D(1));
+- **horizontal:** two or more wholly-owned Singapore subsidiaries of the same corporation, wherever incorporated (s 215D(2)).
+
+Pre-positioning share transfers may be needed and may themselves be taxed.
+
+**Advantages:**
+
+- cancelled shares in one amalgamating company held by another are treated as disposed of at cost;
+- trading stock can be taken over at net book value (no gain or loss);
+- unabsorbed capital allowances, donations and losses transfer, subject to the same-business and shareholding tests (ss 23, 37).
+
+**But** the amalgamated company inherits all outstanding tax liabilities.
+
+**GST:** transfers would ordinarily bear GST, but where a s 34C election is made and both companies are GST-registered, the amalgamation is by administrative concession treated as a TOGC (excluded transaction), unless the survivor will be in a GST group.
 
 Election: by the amalgamated company in writing within 90 days of the amalgamation (extendable), irrevocable (s 34C(4)–(5)); property passes at original cost, and capital allowance assets as under a s 24 election.
 
@@ -1943,7 +3149,16 @@ Election: by the amalgamated company in writing within 90 days of the amalgamati
 ### ccp-2-3-18 — Stamp duty on amalgamations and relief
 *Keywords: s 32C Stamp Duties Act, deemed conveyance on sale, notice of amalgamation, s 215F Companies Act, chargeable property, immovable property, shares registered in Singapore, s 15 SDA relief from ad valorem duty, reconstruction or amalgamation, transfer between associated entities, Reconstruction Rules, Associated Permitted Entities Rules 2014, APE Rules, bona fide commercial purpose, prescriptive conditions, application to IRAS within 14 days or 30 days, short form amalgamation most straightforward, 90% ownership, 90% consideration in shares, 2 years holding, APE 75% voting capital, 12 months association, Clifford Development reconstruction, s 15A lapsed 31 Mar 2020, paid upfront, pay first then apply for relief, liquidate intermediate holding company, Hong Kong, 2023 Q28*
 
-**End point:** On an amalgamation, stamp duty is triggered on the deemed conveyance on sale, under the notice of amalgamation (s 215F CA, treated as the instrument), of chargeable property — interests in Singapore immovable property and shares registered in Singapore — vesting in the amalgamated company (s 32C SDA). Relief from ad valorem duty is available if prescribed conditions are met for instruments (a) transferring an undertaking or shares under a scheme of reconstruction or amalgamation, or (b) transferring a beneficial interest in an asset between associated entities (s 15(1) SDA), under the Reconstruction Rules or the Associated Permitted Entities (APE) Rules 2014, to facilitate restructurings with a bona fide commercial purpose. The conditions are highly prescriptive; relief is most straightforward for a short-form amalgamation but possible for share and asset sales. Apply to IRAS with supporting documents within 14 days of execution in Singapore, or 30 days if executed entirely abroad.
+**End point:** On an amalgamation, **stamp duty is triggered on the deemed conveyance on sale**, under the notice of amalgamation (s 215F CA, treated as the instrument), of chargeable property — interests in Singapore immovable property and shares registered in Singapore — vesting in the amalgamated company (s 32C SDA).
+
+**Relief** from ad valorem duty is available if prescribed conditions are met for instruments (s 15(1) SDA):
+
+- (a) transferring an undertaking or shares under a scheme of reconstruction or amalgamation; or
+- (b) transferring a beneficial interest in an asset between associated entities,
+
+under the Reconstruction Rules or the Associated Permitted Entities (APE) Rules 2014, to facilitate restructurings with a bona fide commercial purpose.
+
+The conditions are highly prescriptive; relief is most straightforward for a short-form amalgamation but possible for share and asset sales. **Apply** to IRAS with supporting documents within 14 days of execution in Singapore, or 30 days if executed entirely abroad.
 
 > **Relief conditions (IRAS; Reconstruction Rules r 3; APE Rules 2014)**
 > - No relief where ACD applies (s 15(2)).
@@ -1952,7 +3167,9 @@ Election: by the amalgamated company in writing within 90 days of the amalgamati
 > - *Clifford Development v Commissioner of Stamp Duties* [2009] SGCA 17: a "scheme for reconstruction" needs substantially the same persons keeping substantially the same shareholding and business; meeting the Rules' conditions alone is not enough, and relief was refused.
 > - The share-acquisition stamp relief under the M&A scheme (s 15A SDA) lapsed for instruments after 31 Mar 2020.
 
-**Pay first:** stamp duty may have to be paid upfront, before the legal and beneficial interest in the shares passes, even if relief will be applied for afterwards. 2023 CCP 2 Q28 (moving Singapore company C from a Hong Kong intermediate holding company up to its Singapore grandparent): B. Liquidating the Hong Kong company or selling C's shares still transfers chargeable property (shares in Singapore company C), so stamp duty must be considered, and relief is possible for share sales as well as amalgamations.
+**Pay first:** stamp duty may have to be paid upfront, before the legal and beneficial interest in the shares passes, even if relief will be applied for afterwards.
+
+2023 CCP 2 Q28 (moving Singapore company C from a Hong Kong intermediate holding company up to its Singapore grandparent): **B.** Liquidating the Hong Kong company or selling C's shares still transfers chargeable property (shares in Singapore company C), so stamp duty must be considered, and relief is possible for share sales as well as amalgamations.
 
 *Source note: TX3 s9–13; Cyril-TX §3.2.3; IRAS stamp duty relief pages; SDA ss 15, 15A; *Clifford Development* [2009] SGCA 17 (eLitigation; the Learning Plan cites [2009] 3 SLR(R) 363); Cyril-TX §3.2.3 (stamp duty may be required upfront).*
 
@@ -1965,7 +3182,16 @@ Election: by the amalgamated company in writing within 90 days of the amalgamati
 ### ccp-2-3-19 — Deductibility of interest and borrowing costs
 *Keywords: borrowing costs, interest expense, s 14(1)(a) ITA, sum payable in lieu of interest or for reduction, prescribed by regulations, Income Tax (Deductible Borrowing Costs) Regulations 2008, payable on capital employed in acquiring the income, direct link test, Andermatt Investments v Comptroller, shares of property company then property, dividend v rental income, JD Ltd v Comptroller, the income not any income, income-producing assets, s 15(1)(c) does not apply, interest on loan for capital expenditure deductible, machinery loan, prescribed borrowing costs list, guarantee fees, front-end fees, prepayment fees, commitment, interest rate swap payments, discount on debt securities*
 
-**End point:** Interest, and prescribed sums payable in lieu of interest or to reduce it (Income Tax (Deductible Borrowing Costs) Regulations 2008), on money borrowed are deductible where the Comptroller is satisfied they are payable on capital employed in acquiring the income (s 14(1)(a) ITA). This requires a direct link between the money borrowed and the income produced (*Andermatt* [1995] 2 SLR(R) 866: interest on a loan to buy shares in a property company was not deductible against rent later earned after the company was liquidated and the property taken over — the asset and the income had changed). *JD Ltd* [2006] 1 SLR(R) 484 narrowed it further: the link is to "the income" — a particular source — so only interest attributable to income-producing assets is deductible. Because s 14(1)(a) is wider than the general formula, the s 15(1)(c) bar on capital does not apply: interest on a loan for capital expenditure (e.g. machinery) is deductible if s 14(1)(a) is met. SQ p42 Q8: I and III correct — not all borrowing costs are automatically deductible (key B).
+**End point:** Interest, and prescribed sums payable in lieu of interest or to reduce it (Income Tax (Deductible Borrowing Costs) Regulations 2008), on money borrowed are **deductible where the Comptroller is satisfied they are payable on capital employed in acquiring the income** (s 14(1)(a) ITA).
+
+**Direct link needed** between the money borrowed and the income produced:
+
+- *Andermatt* [1995] 2 SLR(R) 866: interest on a loan to buy shares in a property company was not deductible against rent later earned after the company was liquidated and the property taken over — the asset and the income had changed.
+- *JD Ltd* [2006] 1 SLR(R) 484 narrowed it further: the link is to "the income" — a particular source — so only interest attributable to income-producing assets is deductible.
+
+**Capital bar does not apply:** because s 14(1)(a) is wider than the general formula, the s 15(1)(c) bar on capital does not apply: interest on a loan for capital expenditure (e.g. machinery) is deductible if s 14(1)(a) is met.
+
+SQ p42 Q8: I and III correct — not all borrowing costs are automatically deductible (key B).
 
 > **Prescribed borrowing costs (Income Tax (Deductible Borrowing Costs) Regulations 2008, Schedule)**: guarantee fees; bank option fees; discounts and premiums on debt securities payable on maturity or early redemption; prepayment or early redemption fees; extension fees; increased costs; interest rate cap premiums; interest rate swap payments; conversion or amendment fees; cancellation fees; front-end or back-end fees. Only costs incurred in substitution for interest or to reduce interest, on borrowings used to produce income, qualify (IRAS).
 
@@ -1983,7 +3209,20 @@ Election: by the amalgamated company in writing within 90 days of the amalgamati
 ### ccp-2-3-25 — Hybrid instruments: debt or equity
 *Keywords: hybrid instruments, debt or equity characterisation, perpetual securities, preference shares, legal form, facts and circumstances, fixed return, cumulative distributions, redemption, maturity date, ranking, voting rights, accounting treatment not determinative, distributions as interest or dividends, deductibility, withholding tax*
 
-**End point:** IRAS first looks at the instrument's legal form. If that does not settle it, it weighs all the facts and circumstances, such as the nature and certainty of the return (fixed or discretionary, cumulative or not), whether there is a maturity or redemption obligation, ranking on liquidation, voting and participation rights, and the issuer's ability to defer payments. No single factor decides, and the accounting treatment is not determinative. If treated as debt, distributions are interest (deductible under s 14(1)(a), withholding under s 12(6)); if equity, they are dividends.
+**End point:** **IRAS first looks at the instrument's legal form.** If that does not settle it, it weighs all the facts and circumstances, such as:
+
+- the nature and certainty of the return (fixed or discretionary, cumulative or not);
+- whether there is a maturity or redemption obligation;
+- ranking on liquidation;
+- voting and participation rights;
+- the issuer's ability to defer payments.
+
+No single factor decides, and the accounting treatment is not determinative.
+
+| Treated as | Distributions are |
+|---|---|
+| **Debt** | Interest (deductible under s 14(1)(a), withholding under s 12(6)) |
+| **Equity** | Dividends |
 
 *Source note: IRAS e-Tax Guide 'Income Tax Treatment of Hybrid Instruments' (listed on TX-LP); the factor list follows professional summaries of the Guide's para 5, which was not read in full. Best-supported position; check the Guide's current edition if a question turns on a particular factor.*
 
@@ -1995,14 +3234,33 @@ Election: by the amalgamated company in writing within 90 days of the amalgamati
 ### ccp-2-3-21 — Section 10L (non-core)
 *Keywords: s 10L ITA, gains from sale or disposal of foreign assets, entity of a relevant group, multinational enterprise group, not all in one jurisdiction, place of business in more than one jurisdiction, IRAS e-Tax Guide foreign entities not operating from Singapore out of scope, foreign assets movable or immovable property outside Singapore, s 10L(15) situs rules, received or deemed received s 10L(9), treated as income under s 10(1)(g), capital gains, otherwise exempt, on or after 1 January 2024, exceptions, prescribed financial institution, tax incentives, excluded entity, adequate economic substance, pure equity-holding entity, IP rights stricter s 10L(6), (7), Singapore HoldCo*
 
-**End point:** Section 10L treats gains from the sale or disposal, on or after 1 Jan 2024, by an entity of a relevant group of foreign assets, which are received or deemed received in Singapore, as income chargeable under s 10(1)(g) — but only if the gains would not otherwise be taxable as income (e.g. capital gains) or would otherwise be exempt. A "relevant group" is an MNE group (entities not all in one jurisdiction, or any entity with a place of business in more than one); IRAS guidance excludes foreign entities not operating in or from Singapore. "Foreign assets" are movable or immovable property situated outside Singapore at disposal (situs rules in s 10L(15)). Deemed receipt mirrors s 10(25): remitted, applied to a Singapore trade debt, or used to buy movable property brought in (s 10L(9)). Exceptions (for assets other than IP) include disposals by prescribed financial institutions, by incentivised entities in the course of incentivised activities, or by an "excluded entity" with adequate economic substance in Singapore (different requirements for pure equity-holding entities); IP disposals have tighter rules (s 10L(6)–(7)). SQ p41 Q6: s 10L may tax the gain notwithstanding that the assets are foreign (key B).
+**End point:** Section 10L treats gains from the sale or disposal, on or after 1 Jan 2024, by an entity of a relevant group of foreign assets, which are received or deemed received in Singapore, **as income chargeable under s 10(1)(g)** — but only if the gains would not otherwise be taxable as income (e.g. capital gains) or would otherwise be exempt.
+
+- **"Relevant group":** an MNE group (entities not all in one jurisdiction, or any entity with a place of business in more than one); IRAS guidance excludes foreign entities not operating in or from Singapore.
+- **"Foreign assets":** movable or immovable property situated outside Singapore at disposal (situs rules in s 10L(15)).
+- **Deemed receipt** mirrors s 10(25): remitted, applied to a Singapore trade debt, or used to buy movable property brought in (s 10L(9)).
+
+**Exceptions** (for assets other than IP) include disposals by prescribed financial institutions, by incentivised entities in the course of incentivised activities, or by an "excluded entity" with adequate economic substance in Singapore (different requirements for pure equity-holding entities); IP disposals have tighter rules (s 10L(6)–(7)).
+
+SQ p41 Q6: s 10L may tax the gain notwithstanding that the assets are foreign (key B).
 
 *Source note: TX4 s3–5; TX1 s5; TX2 s5; Cyril-TX §5; SQ p41 Q6 (key B, p116).*
 
 ### ccp-2-3-22 — Pillar Two global minimum tax (non-core)
 *Keywords: Pillar Two, global minimum tax, BEPS 2.0, OECD Two-Pillar solution, Pillar One reallocation, 15% effective tax rate, ETR, MNE groups annual revenue EUR 750 million in two of four preceding years, ultimate parent entity, UPE, Income Inclusion Rule, IIR, Qualified Domestic Minimum Top-up Tax, QDMTT, Undertaxed Payments Rule, UTPR reserved, Subject to Tax Rule, STTR, Multinational Enterprise (Minimum Tax) Act 2024, multinational enterprise top-up tax, MTT, domestic top-up tax, DTT, financial years from 1 January 2025, Net GloBE Income, top-up tax credited, worked example, Pillar Two worked example, top-up tax $1,050, QDMTT $100, jurisdictional ETR*
 
-**End point:** Pillar Two (part of the OECD's BEPS 2.0) imposes a global minimum effective tax rate of 15% on MNE groups with annual consolidated revenue of EUR 750 million or more in at least two of the four preceding financial years (Pillar One reallocates profits to market jurisdictions; its timing is still under discussion). Its rules are the IIR, QDMTT, UTPR and STTR. Singapore has implemented the IIR (the multinational enterprise top-up tax, MTT) and a QDMTT (the domestic top-up tax, DTT) for financial years starting on or after 1 Jan 2025, under the Multinational Enterprise (Minimum Tax) Act 2024 and Regulations 2024, and has reserved its position on the UTPR. IIR: top-up tax on subsidiaries' income outside the UPE's jurisdiction, collected from the parent, on Net GloBE Income to the extent the jurisdictional ETR is below 15%. QDMTT: a jurisdiction collects top-up tax on its own group entities up to 15%, credited against IIR top-up tax. Example: a sub with Net GloBE Income $3,000 at 5% ETR → $3,000 × (15% − 5%) = $300 top-up tax. SQ p41 Q7: Pillar Two aims to ensure large MNE groups pay a minimum effective tax, reducing profit shifting (key C); it does not apply to every company or replace corporate income tax.
+**End point:** Pillar Two (part of the OECD's BEPS 2.0) imposes a **global minimum effective tax rate of 15%** on MNE groups with annual consolidated revenue of **EUR 750 million or more** in at least two of the four preceding financial years (Pillar One reallocates profits to market jurisdictions; its timing is still under discussion). Its rules are the IIR, QDMTT, UTPR and STTR.
+
+**Singapore** has implemented the IIR (the multinational enterprise top-up tax, MTT) and a QDMTT (the domestic top-up tax, DTT) for financial years starting on or after 1 Jan 2025, under the Multinational Enterprise (Minimum Tax) Act 2024 and Regulations 2024, and has reserved its position on the UTPR.
+
+| Rule | How it works |
+|---|---|
+| **IIR** | Top-up tax on subsidiaries' income outside the UPE's jurisdiction, collected from the parent, on Net GloBE Income to the extent the jurisdictional ETR is below 15% |
+| **QDMTT** | A jurisdiction collects top-up tax on its own group entities up to 15%, credited against IIR top-up tax |
+
+**Example:** a sub with Net GloBE Income $3,000 at 5% ETR → $3,000 × (15% − 5%) = $300 top-up tax.
+
+SQ p41 Q7: Pillar Two aims to ensure large MNE groups pay a minimum effective tax, reducing profit shifting (key C); it does not apply to every company or replace corporate income tax.
 
 > **Worked example (HoldCo applies IIR; 2024)**: Country C sub: ETR 5% on GloBE income $3,000 → $3,000 × (15% − 5%) = $300. Singapore sub: ETR 0% (incentive) on $5,000 → $5,000 × 15% = $750. HoldCo's jurisdiction collects $1,050 under the IIR. Country B (ETR 10%, $2,000) has a QDMTT, so it collects $2,000 × 5% = $100 itself and nothing is due under the IIR. Countries A (22%) and D (24%) owe nothing.
 

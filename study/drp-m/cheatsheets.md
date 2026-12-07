@@ -85,8 +85,14 @@ The seat supplies the procedural law. A Singapore seat means the IAA (internatio
 ### drp-m-0-3 — Model Law has the force of law, except Chapter VIII; 2006 amendments not enacted
 *Keywords: Model Law, UNCITRAL Model Law, force of law, IAA s 3(1), Chapter VIII excluded, Article 35, Article 36, 2006 amendments not enacted, First Media, travaux, s 4*
 
-**End point:** The 1985 Model Law, except Chapter VIII (Arts 35–36 on recognition and enforcement), has the force of law in Singapore (IAA s 3(1)). Chapter VIII was left out so that foreign awards are enforced under one regime, the NYC, which rests on reciprocity (*PT First Media v Astro* [2013] SGCA 57 at [86]). Singapore has not enacted the 2006 amendments (Art 7 options, Arts 17–17J interim measures). Model Law travaux may be used to interpret it (s 4).
-- **Why Chapter VIII is excluded:** the IAA was first drafted by a sub-committee of the Singapore Academy of Law's Law Reform Committee, which recommended excluding Arts 35–36 to avoid conflict with the reciprocity-based NYC (IAA Hansard col 627; *First Media* at [86]). The exclusion left a gap for Singapore-seated international awards, now filled by IAA s 19 (0-154). Other Model Law jurisdictions include Germany, Hong Kong, New Zealand, Australia and Canada; their case law (collected in the UNCITRAL 2012 Digest of Case Law on the Model Law) and the travaux may be used to interpret it.
+**End point:** **The 1985 Model Law has the force of law in Singapore, except Chapter VIII (Arts 35–36, recognition and enforcement)** (IAA s 3(1)).
+
+- **Why Chapter VIII is out:** so that foreign awards are enforced under one regime, the NYC, which rests on reciprocity (*PT First Media v Astro* [2013] SGCA 57 at [86]).
+- **2006 amendments:** not enacted (Art 7 options, Arts 17–17J interim measures).
+- **Interpretation:** Model Law travaux may be used (s 4).
+- **History of the exclusion:** the IAA was first drafted by a sub-committee of the Singapore Academy of Law's Law Reform Committee, which recommended excluding Arts 35–36 to avoid conflict with the reciprocity-based NYC (IAA Hansard col 627; *First Media* at [86]).
+- **The gap it left:** Singapore-seated international awards, now filled by IAA s 19 (0-154).
+- **Foreign case law:** other Model Law jurisdictions include Germany, Hong Kong, New Zealand, Australia and Canada. Their case law (collected in the UNCITRAL 2012 Digest of Case Law on the Model Law) and the travaux may be used to interpret it.
 - **Background (non-core):** UNCITRAL is the UN body that harmonises international trade law; States may enact the Model Law wholesale or in part, and the IAA enacts it with additions and modifications.
 
 *Source note: IAA ss 3(1), 4; ARB-SN p3–5 paras 5–7 (fns 1–3); [2013] SGCA 57 at [86]; ARB-Plan reading list (UNCITRAL 2012 Digest); PYP23 p54 Q1*
@@ -101,13 +107,41 @@ The seat supplies the procedural law. A Singapore seat means the IAA (internatio
 ### drp-m-0-5 — Institutional v ad hoc arbitration; UNCITRAL Rules v Model Law
 *Keywords: institutional arbitration, ad hoc arbitration, SIAC, ICC, HKIAC, LCIA, model clause, UNCITRAL Arbitration Rules, Model Law distinguished*
 
-**End point:** Institutional arbitration is administered by an institution (SIAC, ICC, HKIAC, LCIA), usually under its rules. Ad hoc arbitration has no administering institution and often adopts the UNCITRAL Arbitration Rules. Do not confuse the two UNCITRAL texts:
-- the Model Law is a legislative text enacted by States;
-- the UNCITRAL Rules are procedural rules parties adopt by contract.
+**End point:** **Institutional** arbitration is administered by an institution (SIAC, ICC, HKIAC, LCIA), usually under its rules. **Ad hoc** arbitration has no administering institution and often adopts the UNCITRAL Arbitration Rules.
+
+**Two UNCITRAL texts — do not confuse them:**
+
+| Text | What it is | How it applies |
+|---|---|---|
+| Model Law | Legislative text | Enacted by States |
+| UNCITRAL Arbitration Rules | Procedural rules | Adopted by the parties by contract (often ad hoc) |
+
 Many jurisdictional problems come from altering an institution's model clause.
-- **Ad hoc not recognised everywhere:** e.g. the PRC Arbitration Law (Arts 16, 18) does not recognise ad hoc arbitration (ARB-SN p5 fn 4), a reason to name an institution in a China-related clause.
-- **UNCITRAL Arbitration Rules 2021 (ad hoc), key defaults:** proceedings start when the respondent receives the notice of arbitration (Art 3(2)); the notice must contain a demand for arbitration, the parties' details, the arbitration agreement and contract invoked, a brief description of the claim and amount, the relief sought, and proposals on number of arbitrators, language and place (Art 3(3)). No agreed appointing authority within 30 days of a proposal → any party may ask the PCA Secretary-General to designate one (Art 6(2)). No agreement on number within 30 days of the notice → three arbitrators (Art 7(1)).
-- **Commencement documents compared:** SIAC Notice of Arbitration (SIAC25 r 6, 0-107); ICC Request for Arbitration (ICC Rules 2021 Art 4(3): parties and representatives, nature and circumstances of the dispute, relief and amounts, relevant agreements and the arbitration agreement, particulars on the number and choice of arbitrators, and observations on seat, applicable law and language, with the filing fee). A **Procedural Order No 1**, issued after the first case management conference, typically fixes the timetable, written submissions, document production (often adopting the IBA Rules as guidance), witness and expert evidence, hearing logistics and communications (ARB-CS1 p3 points candidates to an actual PO1).
+
+- **Ad hoc not recognised everywhere:** e.g. the PRC Arbitration Law (Arts 16, 18) does not recognise ad hoc arbitration, a reason to name an institution in a China-related clause.
+
+**UNCITRAL Arbitration Rules 2021 (ad hoc): key defaults**
+
+| Point | Default |
+|---|---|
+| Commencement | When the respondent receives the notice of arbitration (Art 3(2)) |
+| Contents of the notice | A demand for arbitration; the parties' details; the arbitration agreement and contract invoked; a brief description of the claim and amount; the relief sought; proposals on number of arbitrators, language and place (Art 3(3)) |
+| No agreed appointing authority within 30 days of a proposal | Any party may ask the PCA Secretary-General to designate one (Art 6(2)) |
+| No agreement on number within 30 days of the notice | Three arbitrators (Art 7(1)) |
+
+**Commencement documents compared**
+
+| Institution | Document | Contents |
+|---|---|---|
+| SIAC | Notice of Arbitration | SIAC25 r 6 (0-107) |
+| ICC | Request for Arbitration | ICC Rules 2021 Art 4(3): parties and representatives; nature and circumstances of the dispute; relief and amounts; relevant agreements and the arbitration agreement; particulars on the number and choice of arbitrators; observations on seat, applicable law and language; the filing fee |
+
+**Procedural Order No 1:** issued after the first case management conference. It typically fixes:
+- the timetable and written submissions;
+- document production (often adopting the IBA Rules as guidance);
+- witness and expert evidence;
+- hearing logistics and communications.
+
 - **No rules chosen:** parties may also write their own procedural rules. If they agree no rules at all, the law of the seat governs the procedure (for a Singapore seat, Model Law Arts 21–27 and the IAA), subject to the tribunal's Art 19(2) discretion (0-95).
 
 *Source note: ARB-SN p5–6 paras 9–12 and fn 4, p8 para 21; UNCITRAL-AR Arts 3, 6–7; MAL Arts 19, 21–27; ARB-CS1 p3 Q3. The ICC Rules 2021 are not in `authorities/` and are not Course Material: Art 4(3) is stated from the published ICC text, and the PO1 contents are typical practice, not a rule.*
@@ -115,9 +149,20 @@ Many jurisdictional problems come from altering an institution's model clause.
 ### drp-m-0-6 — Institutional rules v the lex arbitri: which prevails (IAA ss 15, 15A)
 *Keywords: rules v lex arbitri, IAA s 15(2), s 15A, inconsistent, non-derogable, mandatory provision, unless otherwise agreed, Insigma, John Holland overruled, Dermajaya overruled, SIAC r 1.6*
 
-**End point:** A clause adopting institutional rules does not by itself exclude the Model Law or Part 2 of the IAA (s 15(2)). The rules apply unless inconsistent with a Model Law or IAA provision from which the parties cannot derogate (s 15A(1)). So the chosen rules prevail over the Model Law except against a mandatory provision. Non-mandatory provisions are usually those beginning "unless otherwise agreed by the parties".
-- **Cases overruled by statute (ARB-SN para 16):** *John Holland v Toyo Engineering* [2001] SGHC 48 had treated adopting institutional (ICC) rules as an agreement excluding the Model Law; s 15(2) reverses that. *Dermajaya Properties v Premium Properties* [2002] SGHC 53 had let the Model Law prevail over the parties' inconsistent chosen rules; s 15A(1) reverses that, so the rules prevail unless they clash with a non-derogable provision.
-- **Comparison (background):** England's Arbitration Act lists its mandatory provisions expressly (ARB-SN para 20). The Model Law does not, hence the "unless otherwise agreed" test.
+**End point:** **The chosen rules prevail over the Model Law, except against a mandatory (non-derogable) provision.**
+
+- **Choosing rules does not exclude the Model Law** or Part 2 of the IAA by itself (s 15(2)).
+- **Rules apply unless inconsistent** with a Model Law or IAA provision from which the parties cannot derogate (s 15A(1)).
+- **Spotting a non-mandatory provision:** usually one beginning "unless otherwise agreed by the parties".
+
+**Cases overruled by statute:**
+
+| Case | Old position | Reversed by |
+|---|---|---|
+| *John Holland v Toyo Engineering* [2001] SGHC 48 | Adopting institutional (ICC) rules was an agreement excluding the Model Law | s 15(2) |
+| *Dermajaya Properties v Premium Properties* [2002] SGHC 53 | The Model Law prevailed over the parties' inconsistent chosen rules | s 15A(1): the rules prevail unless they clash with a non-derogable provision |
+
+- **Comparison (background):** England's Arbitration Act lists its mandatory provisions expressly. The Model Law does not, hence the "unless otherwise agreed" test.
 
 > **IAA s 15A: when rules are not "inconsistent"
 > - (1) Rules apply to the extent not inconsistent with a non-derogable provision of the Model Law or Part 2.
@@ -163,7 +208,17 @@ Many jurisdictional problems come from altering an institution's model clause.
 ### drp-m-0-10 — Law governing the substance of the dispute (Art 28; SIAC r 35.1)
 *Keywords: governing law, substantive law, Art 28(1), Art 28(2), conflict of laws rules, voie directe, voie indirecte, SIAC r 35.1, Quarella, no connection required, amiable compositeur, ex aequo et bono*
 
-**End point:** The parties may choose any law for the substance, with no need for a connection to them or the dispute (Art 28(1); *Quarella SpA v Scelta Marble* [2012] SGHC 166 at [34]). Absent choice, the Model Law requires the tribunal to apply the law found by the conflict rules it considers appropriate (Art 28(2), voie indirecte). SIAC25 r 35.1 lets the tribunal apply the law or rules of law it determines appropriate (voie directe). Many tribunals still run a conflicts analysis, which r 35.1 permits. Amiable compositeur or ex aequo et bono needs express authority (r 35.3).
+**End point:** **The parties may choose any law for the substance, with no need for a connection to them or the dispute** (Art 28(1); *Quarella SpA v Scelta Marble* [2012] SGHC 166 at [34]).
+
+**No choice made:**
+
+| Regime | The tribunal applies | Method |
+|---|---|---|
+| Model Law Art 28(2) | The law found by the conflict rules it considers appropriate | Voie indirecte |
+| SIAC25 r 35.1 | The law or rules of law it determines appropriate | Voie directe (many tribunals still run a conflicts analysis, which r 35.1 permits) |
+
+**Amiable compositeur or ex aequo et bono:** needs express authority (r 35.3).
+
 - **Review of the tribunal's reading of a choice-of-law clause:** not normally reviewable by the court, unless the tribunal deliberately disregarded the parties' choice of law (*Quarella*). A mere error in applying the chosen law is an error of law, which is final (0-131).
 
 > **Art 28(2): conflict-of-laws rules a tribunal may treat as "appropriate" (ARB-SN para 28(b); the Model Law prescribes none)**
@@ -180,8 +235,13 @@ Many jurisdictional problems come from altering an institution's model clause.
 ### drp-m-0-11 — Law governing the arbitration agreement (BNA v BNB; Anupam Mittal)
 *Keywords: proper law of the arbitration agreement, implied choice, law of the main contract, law of the seat, closest and most real connection, BNA v BNB, Anupam Mittal, null and void, validity, non-signatory, England Arbitration Act 2025 s 6A*
 
-**End point:**
-- What it governs: the law of the arbitration agreement governs the agreement's formation, validity (including formal validity), effect and discharge (*BNA v BNB* [2019] SGCA 84 at [55]). The arbitrator's authority flows from it (*Dallal v Bank Mellat* [1986] QB 441). It also decides who the parties are (so it, not the main contract's law, decides whether a non-signatory parent is bound), the clause's scope, the agreed qualifications or constitution of the tribunal, and whether the agreement is "null and void" for a stay.
+**End point:** **Express choice → if none, the main contract's law (rebuttable presumption) → if no express or implied choice, the law of closest connection, generally the seat.**
+
+- **What it governs:** the agreement's formation, validity (including formal validity), effect and discharge (*BNA v BNB* [2019] SGCA 84 at [55]). The arbitrator's authority flows from it (*Dallal v Bank Mellat* [1986] QB 441). It also decides:
+  - who the parties are (so it, not the main contract's law, decides whether a non-signatory parent is bound);
+  - the clause's scope;
+  - the agreed qualifications or constitution of the tribunal;
+  - whether the agreement is "null and void" for a stay.
 - Parties may choose it: this is implicit in Art 34(2)(a)(i) MAL and Art V(1)(a) NYC, which test validity "under the law to which the parties have subjected it". Traditionally few clauses did; newer model clauses do.
 - No express choice: there is a rebuttable presumption that the law of the main contract applies. The presumption is displaced if that law would negate a clear intention to arbitrate.
 - *BNA*: the argument that PRC law would invalidate a SIAC clause failed. PRC law governed, Shanghai was the seat, and parties must live with an unworkable clause ([90], [103]–[104]).
@@ -220,7 +280,15 @@ Many jurisdictional problems come from altering an institution's model clause.
 ### drp-m-0-14 — Stay under the AA is discretionary (s 6(2) AA; CSY v CSZ)
 *Keywords: stay, domestic arbitration, AA s 6, discretion, sufficient reason, ready and willing, CSY v CSZ, Sim Chay Koon, may stay, shall stay, IAA v AA*
 
-**End point:** Under AA s 6(2) the court *may* stay if satisfied that there is no sufficient reason not to refer the matter to arbitration, and the applicant was and remains ready and willing to arbitrate. The IAA stay is mandatory (see 0-47). "Sufficient reason" covers a broad range of factors. They must outweigh the strong consideration that the parties chose to arbitrate and should be held to it (*CSY v CSZ* [2022] SGCA 43 at [23]–[26]; *Sim Chay Koon v NTUC Income* [2015] SGCA 46 at [7], [9]–[10]). The timing rule is the same as IAA s 6(1).
+**End point:** **A stay under the AA is discretionary: the court *may* stay** (AA s 6(2)). The IAA stay is mandatory (see 0-47).
+
+**The court must be satisfied that (s 6(2)):**
+- there is no sufficient reason not to refer the matter to arbitration; and
+- the applicant was and remains ready and willing to arbitrate.
+
+**"Sufficient reason":** a broad range of factors (box). They must outweigh the strong consideration that the parties chose to arbitrate and should be held to it (*CSY v CSZ* [2022] SGCA 43 at [23]–[26]; *Sim Chay Koon v NTUC Income* [2015] SGCA 46 at [7], [9]–[10]).
+
+**Timing:** the same as IAA s 6(1).
 
 > **CSY v CSZ [2022] SGCA 43 at [26]: factors for "sufficient reason"**
 > - (a) related actions and disputes, some governed by an arbitration agreement and some not;
@@ -236,7 +304,10 @@ Many jurisdictional problems come from altering an institution's model clause.
 ### drp-m-0-15 — Court determination of a preliminary point of law (s 45 AA)
 *Keywords: preliminary point of law, question of law, AA s 45, refer question of law to court, substantially affects rights, substantial savings in costs, without delay, permission of the tribunal, domestic arbitration, IAA no equivalent*
 
-**End point:** In a domestic arbitration the court may determine a question of law arising in the proceedings that substantially affects a party's rights, unless the parties agree otherwise (AA s 45(1)). The IAA has no equivalent. The application must be made with all parties' agreement, or with the tribunal's permission and the court satisfied on costs savings and delay (s 45(2)). The tribunal may continue meanwhile (s 45(4)).
+**End point:** **Domestic (AA) only: the court may determine a question of law arising in the proceedings that substantially affects a party's rights, unless the parties agree otherwise** (AA s 45(1)). The IAA has no equivalent.
+
+- **Application needs either:** all parties' agreement; or the tribunal's permission, with the court satisfied on costs savings and delay (s 45(2)).
+- **Meanwhile:** the tribunal may continue (s 45(4)).
 
 > **AA s 45**
 > - (1) Unless otherwise agreed, the Court may, on a party's application (with notice to the others), determine any question of law arising in the proceedings which substantially affects the rights of one or more parties.
@@ -254,7 +325,14 @@ Many jurisdictional problems come from altering an institution's model clause.
 ### drp-m-0-16 — Appeal on a question of law and exclusion agreements (ss 49–50 AA)
 *Keywords: appeal on question of law, AA s 49, permission to appeal, obviously wrong, general public importance, exclusion agreement, dispense with reasons, s 49(2), 28 days, s 50, domestic award, IAA no appeal*
 
-**End point:** A party to a domestic arbitration may appeal to the court on a question of law arising out of an award. The appeal needs the agreement of all other parties or the court's permission (AA s 49(1), (3)). The parties may exclude the right. An agreement to dispense with reasons counts as an exclusion (s 49(2)). The appeal must be brought within 28 days of the award, after exhausting any arbitral review and the s 43 correction route (s 50(2)–(3)). There is no appeal on law or fact from an IAA award.
+**End point:** **Domestic (AA) arbitration only: a party may appeal to the court on a question of law arising out of an award. There is no appeal on law or fact from an IAA award.**
+
+| Point | Rule |
+|---|---|
+| Consent | The agreement of all other parties, or the court's permission (AA s 49(1), (3); test in the box) |
+| Exclusion | The parties may exclude the right; an agreement to dispense with reasons counts as an exclusion (s 49(2)) |
+| Time limit | Within 28 days of the award (s 50(2)–(3)) |
+| Exhaust first | Any arbitral review and the s 43 correction route (s 50(2)–(3)) |
 
 > **AA s 49(5): permission is given only if the Court is satisfied that**
 > - (a) determining the question will substantially affect the rights of one or more parties;
@@ -380,7 +458,12 @@ These remedies are in Guideline 26. The Guidelines do not displace mandatory law
 ### drp-m-0-22 — CIArb Protocol on Party-Appointed Experts (2015)
 *Keywords: CIArb Protocol, party-appointed expert, expert witness, impartial and objective, Art 4.1, duty to assist the tribunal, Art 4.3, payment does not vitiate impartiality, expert declaration, instructions disclosed*
 
-**End point:** A party-appointed expert's opinion must be impartial and objective (Art 4.1). Being paid reasonable fees by the appointing party does not of itself vitiate impartiality (Art 4.2). The expert's duty is to assist the tribunal (Art 4.3). The written opinion must give the expert's background, any relationship with the parties or tribunal, and all instructions and the basis of remuneration (Art 4.4). It ends with the expert's declaration (Art 8). The tribunal directs the issues, the number of experts and any tests (Art 3).
+**End point:** **A party-appointed expert's opinion must be impartial and objective (Art 4.1). The expert's duty is to assist the tribunal (Art 4.3).**
+
+- **Fees:** being paid reasonable fees by the appointing party does not of itself vitiate impartiality (Art 4.2).
+- **The written opinion gives (Art 4.4):** the expert's background; any relationship with the parties or tribunal; all instructions; the basis of remuneration.
+- **Declaration:** the opinion ends with the expert's declaration (Art 8).
+- **The tribunal's role:** it directs the issues, the number of experts and any tests (Art 3).
 
 > **The rest of the Protocol (non-core: background reading)**
 > - Applies only to party-appointed experts, not tribunal-appointed or single joint experts. Its main difference from the IBA Rules is that experts meet before writing their reports.
@@ -445,7 +528,11 @@ These remedies are in Guideline 26. The Guidelines do not displace mandatory law
 ### drp-m-0-26 — Writing requirement (s 2A(3)–(5) IAA; s 4 AA)
 *Keywords: in writing, writing requirement, recorded in any form, concluded orally, by conduct, electronic communication, email, s 2A(3), s 2A(4), s 2A(5), s 2A(9), Art 7 does not apply*
 
-**End point:** An arbitration agreement must be in writing (IAA s 2A(3); AA s 4(3)). It is in writing if its content is recorded in any form, even if the agreement or contract was concluded orally, by conduct or other means (s 2A(4)). An electronic communication suffices if its information is accessible for later reference (s 2A(5)). Model Law Art 7 does not apply (s 2A(9)). Singapore's version resembles Option I of the 2006 Art 7.
+**End point:** **An arbitration agreement must be in writing** (IAA s 2A(3); AA s 4(3)).
+
+- **"In writing":** its content is recorded in any form, even if the agreement or contract was concluded orally, by conduct or other means (s 2A(4)).
+- **Electronic communication:** suffices if its information is accessible for later reference (s 2A(5)).
+- **Model Law Art 7:** does not apply (s 2A(9)). Singapore's version resembles Option I of the 2006 Art 7.
 
 *Source note: IAA s 2A(3)–(5), (9); AA s 4(3)–(4); ARB-SN p14 paras 44–45; SampleQs p56 Q2. Conflict: CYR-ARB cites s 2A(9) for the deemed-agreement rule and s 2A(3) for "recorded in any form"; the IAA puts these in s 2A(6) and s 2A(4), as ARB-SN does.*
 
@@ -459,9 +546,13 @@ These remedies are in Guideline 26. The Guidelines do not displace mandatory law
 ### drp-m-0-28 — Incorporation by reference (s 2A(7))
 *Keywords: incorporation by reference, s 2A(7), standard terms, reference to document containing arbitration clause, International Research v Lufthansa, construction, Mancon, Concordia, bill of lading, charterparty, s 2A(8)*
 
-**End point:** A reference in a contract to a document containing an arbitration clause makes an arbitration agreement in writing if the reference makes the clause part of the contract (IAA s 2A(7); bills of lading: s 2A(8)). The test is the parties' intention, a question of construction (*International Research Corp v Lufthansa Systems* [2013] SGCA 55 at [34]). Express reference to the arbitration clause itself is not necessary ([33]–[34]). Where the reference clearly adopts all the terms of the other document, its arbitration clause is included (*Mancon v Heng Holdings* [1999] SGHC 324 at [44]–[45]).
+**End point:** **A reference in a contract to a document containing an arbitration clause makes an arbitration agreement in writing if the reference makes the clause part of the contract** (IAA s 2A(7); bills of lading: s 2A(8)).
 
-> **ARB-SN para 48, as the Notes put it**
+- **Test:** the parties' intention, a question of construction (*International Research Corp v Lufthansa Systems* [2013] SGCA 55 at [34]).
+- **No express reference needed** to the arbitration clause itself ([33]–[34]).
+- **General adoption is enough:** where the reference clearly adopts all the terms of the other document, its arbitration clause is included (*Mancon v Heng Holdings* [1999] SGHC 324 at [44]–[45]).
+
+> **Incorporation by reference: the authorities**
 > - The test is the parties' intention to incorporate, a question of construction (*Lufthansa* at [34]).
 > - Specific words of incorporation may express that intention (*Concordia v Cornelder* [1999] SGHC 269).
 > - Explicit reference to the arbitration clause is not necessary; requiring it would be far too restrictive (*Gay Construction v Caledonian Techmore*, per Kaplan J (Hong Kong), approved in *Lufthansa* at [33]).
@@ -500,7 +591,13 @@ These remedies are in Guideline 26. The Guidelines do not displace mandatory law
 ### drp-m-0-32 — Consolidation and coordinated proceedings (SIAC rr 15–17)
 *Keywords: consolidation, multiple contracts, SIAC r 15, r 16.1, compatible arbitration agreements, same legal relationship, principal and ancillary contract, same transaction, coordinated proceedings, r 17*
 
-**End point:** Consolidation merges two or more arbitrations into one. The Model Law and NYC are silent, and institutional rules govern. Under SIAC25 r 16.1, before any tribunal is constituted, arbitrations may be consolidated where one of three conditions is met (box). A claimant with several contracts may file separate Notices, separate Notices with a consolidation application, or one Notice deemed to be that application (r 15.1). Where the same tribunal sits in arbitrations sharing a common question, they may be coordinated but stay separate, with separate awards (r 17).
+**End point:** **Consolidation merges two or more arbitrations into one.** The Model Law and NYC are silent; institutional rules govern.
+
+| SIAC25 mechanism | When | Effect |
+|---|---|---|
+| Consolidation (r 16.1) | Before any tribunal is constituted, where one of the conditions in the box is met | One arbitration |
+| A claimant with several contracts (r 15.1) | On filing | Separate Notices; or separate Notices with a consolidation application; or one Notice deemed to be that application |
+| Coordinated proceedings (r 17) | The same tribunal sits in arbitrations sharing a common question | Coordinated but separate, with separate awards |
 
 > **SIAC25 r 16.1: consolidation if**
 > - (a) all parties agree; or
@@ -536,7 +633,11 @@ That a statute gives a court jurisdiction over a matter, without mentioning arbi
 ### drp-m-0-34 — Scope of the clause: construed widely (Larsen; Premium Nafta)
 *Keywords: scope of arbitration clause, arising out of, in connection with, wide construction, rational businessmen, one-stop adjudication, Larsen Oil v Petroprod, Premium Nafta, Fiona Trust, tort claims, statutory claims, Frontier Holdings, mutatis mutandis*
 
-**End point:** Arbitration clauses are construed generously: all claims relating to the contract, in contract or tort, common law or statute, fall within them unless there is good reason to conclude otherwise. The starting assumption is that rational businessmen want all disputes from their relationship decided by one tribunal (*Larsen Oil and Gas v Petroprod* [2011] SGCA 21 at [13], [19], applying *Premium Nafta v Fili Shipping*). Phrases such as "in connection with" and "mutatis mutandis" are matters of interpretation (*Frontier Holdings v Petroleum Exploration* [2024] SGHC(I) 34 at [102], [108]–[109]). In *Larsen* the pre-insolvency management was unlikely to have meant to include insolvency avoidance claims ([20]).
+**End point:** **Arbitration clauses are construed generously: all claims relating to the contract, in contract or tort, common law or statute, fall within them unless there is good reason to conclude otherwise.**
+
+- **Starting assumption:** rational businessmen want all disputes from their relationship decided by one tribunal (*Larsen Oil and Gas v Petroprod* [2011] SGCA 21 at [13], [19], applying *Premium Nafta v Fili Shipping*).
+- **Wording:** phrases such as "in connection with" and "mutatis mutandis" are matters of interpretation (*Frontier Holdings v Petroleum Exploration* [2024] SGHC(I) 34 at [102], [108]–[109]).
+- **Limit:** in *Larsen* the pre-insolvency management was unlikely to have meant to include insolvency avoidance claims ([20]).
 
 *Source note: ARB-SN p17–18 paras 54–55; [2011] SGCA 21 at [13], [19], [20]; [2024] SGHC(I) 34 at [102], [108]–[109]. Conflict: ARB-SN para 54 also cites CYY v CYZ [2023] 5 SLR 1109 at [40] and Frontier at [113]–[114] for wide construction; those paragraphs deal with other points ([2023] SGHC 101 at [40]–[41]: interpretation of a substantive clause is for the merits), so only Larsen is relied on.*
 
@@ -564,7 +665,11 @@ That a statute gives a court jurisdiction over a matter, without mentioning arbi
 ### drp-m-0-37 — Foreign exclusive jurisdiction and illegality are no bar (Medipas; DMF)
 *Keywords: Medipas v Erdenet, Mongolia, immovable property, exclusive jurisdiction of foreign courts, DMF v DMG, illegality arbitrable, public policy at setting aside*
 
-**End point:** That the subject matter falls within a foreign court's exclusive jurisdiction does not necessarily make it non-arbitrable under Singapore law. Disputes over rights in Mongolian immovable property were arbitrable (*Medipas v Erdenet Mining* [2026] SGHC 97 at [75]). Illegality is also arbitrable, and the tribunal may decide it first. After the award, the court considers under Art 34(2)(b) whether the subject matter was arbitrable and whether the award conflicts with public policy (*DMF v DMG* [2025] SGHC(I) 12 at [192]).
+**End point:** **A foreign court's exclusive jurisdiction over the subject matter does not necessarily make it non-arbitrable under Singapore law.**
+
+- **Foreign immovables:** disputes over rights in Mongolian immovable property were arbitrable (*Medipas v Erdenet Mining* [2026] SGHC 97 at [75]).
+- **Illegality:** also arbitrable, and the tribunal may decide it first.
+- **After the award:** the court considers under Art 34(2)(b) whether the subject matter was arbitrable and whether the award conflicts with public policy (*DMF v DMG* [2025] SGHC(I) 12 at [192]).
 
 *Source note: ARB-SN p19 paras 58–59; [2026] SGHC 97 at [75]; [2025] SGHC(I) 12 at [192]*
 
@@ -604,7 +709,10 @@ That a statute gives a court jurisdiction over a matter, without mentioning arbi
 ### drp-m-0-40 — Wrong or non-existent institution named
 *Keywords: non-existent institution, misnamed institution, Lucky-Goldstar, International Commercial Arbitration Association, Re Shanghai Xinan, China International Arbitration Center, CIETAC, dominant purpose*
 
-**End point:** Choosing the rules of a non-existent organisation does not nullify the agreement. If the dominant purpose is arbitration, the court may identify the intended institution or direct arbitration before an appropriate tribunal (*Lucky-Goldstar v Ng Moo Kee* (HK, 1993), stay granted). A clause naming the non-existent "China International Arbitration Center" was read as CIETAC and the CIETAC award upheld (*Re Shanghai Xinan Screenwall* [2022] SGHC 58). It is enough that the parties objectively meant the same institution.
+**End point:** **Choosing the rules of a non-existent organisation does not nullify the agreement.** It is enough that the parties objectively meant the same institution.
+
+- **Dominant purpose is arbitration:** the court may identify the intended institution or direct arbitration before an appropriate tribunal (*Lucky-Goldstar v Ng Moo Kee* (HK, 1993), stay granted).
+- **Misnamed institution:** a clause naming the non-existent "China International Arbitration Center" was read as CIETAC, and the CIETAC award was upheld (*Re Shanghai Xinan Screenwall* [2022] SGHC 58).
 
 *Source note: ARB-SN p20–21 paras 64–65; [2022] SGHC 58; Lucky-Goldstar is a Hong Kong case taken from ARB-SN (not checked)*
 
@@ -618,7 +726,10 @@ That a statute gives a court jurisdiction over a matter, without mentioning arbi
 ### drp-m-0-42 — Hybrid clause: one institution administers another's rules
 *Keywords: hybrid arbitration clause, SIAC administering ICC Rules, Insigma v Alstom, HKL Group v Rizq, Arbitration Committee at Singapore, ICC Rules Art 1(2), avoid hybrid clauses, enforceability, reciprocity*
 
-**End point:** There is no objection in principle to a hybrid clause (one institution administering another's rules), provided the administering institution can supply organs to perform the equivalent functions (*Insigma* [2009] SGCA 24 at [34]–[35]: SIAC under ICC Rules upheld). In *HKL Group v Rizq International* [2013] SGHCR 5 (a non-existent "Arbitration Committee at Singapore" under ICC Rules) a stay was granted on condition that the parties obtain SIAC's or another Singapore institution's agreement to run a hybrid arbitration, with liberty to apply. That was despite the ICC since amending its rules to say only the ICC may administer them. Avoid hybrids: an award upheld in Singapore may not be enforceable elsewhere.
+**End point:** **A hybrid clause (one institution administering another's rules) is valid in principle, provided the administering institution can supply organs to perform the equivalent functions** (*Insigma* [2009] SGCA 24 at [34]–[35]: SIAC under ICC Rules upheld).
+
+- ***HKL Group v Rizq International* [2013] SGHCR 5:** a non-existent "Arbitration Committee at Singapore" under ICC Rules. A stay was granted on condition that the parties obtain SIAC's or another Singapore institution's agreement to run a hybrid arbitration, with liberty to apply. That was despite the ICC since amending its rules to say only the ICC may administer them.
+- **Drafting advice — avoid hybrids:** an award upheld in Singapore may not be enforceable elsewhere.
 
 *Source note: ARB-SN p21–22 paras 67–71; [2009] SGCA 24 at [34]–[35]; [2013] SGHCR 5 at [28]–[29], [37]; PYP23 p59 Q6*
 
@@ -674,7 +785,15 @@ That a statute gives a court jurisdiction over a matter, without mentioning arbi
 ### drp-m-0-46 — Who may apply and when (s 6(1) IAA)
 *Keywords: stay of court proceedings, IAA s 6(1), notice of intention to contest or not contest, before delivering any pleading, taking any other step, Art 8(1) Model Law, first statement on the substance, Art II(3) NYC, person claiming through or under*
 
-**End point:** Where a party to an IAA arbitration agreement sues another party on a matter within the agreement, any party may apply to that court to stay the proceedings so far as they relate to that matter (IAA s 6(1)). The application is made at any time after filing and serving a notice of intention to contest or not contest, and before delivering any pleading (other than one contesting jurisdiction) or taking any other step. Under the Model Law the limit is the first statement on the substance (Art 8(1)). "Party" includes a person claiming through or under a party; "court" includes the State Courts (s 6(5)).
+**End point:** **Where a party to an IAA arbitration agreement sues another party on a matter within the agreement, any party may apply to that court to stay the proceedings so far as they relate to that matter** (IAA s 6(1)).
+
+| Point | Rule |
+|---|---|
+| Earliest | After filing and serving a notice of intention to contest or not contest (s 6(1)) |
+| Latest (IAA) | Before delivering any pleading (other than one contesting jurisdiction) or taking any other step (s 6(1)) |
+| Latest (Model Law) | The first statement on the substance (Art 8(1)) |
+| "Party" | Includes a person claiming through or under a party (s 6(5)) |
+| "Court" | Includes the State Courts (s 6(5)) |
 
 *Source note: IAA s 6(1), (5) (Act 25 of 2021 wef 1 Apr 2022); MAL Art 8(1); NYC Art II(3); ARB-SN p24 paras 77–78. Conflict: ARB-SN para 78 states the IAA timing as "after appearance"; since 1 Apr 2022 s 6(1) reads "after filing and serving a notice of intention to contest or not contest", and the current text is followed.*
 
@@ -688,7 +807,12 @@ That a statute gives a court jurisdiction over a matter, without mentioning arbi
 ### drp-m-0-48 — Prima facie standard: the Tomolugen test
 *Keywords: Tomolugen v Silica Investors, prima facie, stay test, valid arbitration agreement, within scope, not null and void, Malini Ventura v Knight Capital, Dalian Hualiang, arguable, balance of probabilities rejected, competence-competence*
 
-**End point:** The court examines the tribunal's jurisdiction only prima facie, because that is for the tribunal. It grants a stay if the applicant shows a prima facie case of three things (box) (*Tomolugen Holdings v Silica Investors* [2015] SGCA 57 at [63]). It refuses only where it is clear on the evidence that a requirement is not met ([64]). If it is arguable that the dispute is within the clause or that a litigant is a party to it, a stay follows (*Dalian Hualiang v Louis Dreyfus* [2005] SGHC 161 at [21]). The prima facie approach applies even where the very existence of the agreement is disputed (*Malini Ventura v Knight Capital* [2015] SGHC 225, rejecting the English balance-of-probabilities approach). The tribunal's ruling remains subject to court review under s 10(3), setting aside and enforcement.
+**End point:** **The court examines the tribunal's jurisdiction only prima facie, because that is for the tribunal. It grants a stay if the applicant shows a prima facie case of the three things in the box** (*Tomolugen Holdings v Silica Investors* [2015] SGCA 57 at [63]).
+
+- **Refusal:** only where it is clear on the evidence that a requirement is not met ([64]).
+- **Arguable is enough:** if it is arguable that the dispute is within the clause or that a litigant is a party to it, a stay follows (*Dalian Hualiang v Louis Dreyfus* [2005] SGHC 161 at [21]).
+- **Existence of the agreement disputed:** the prima facie approach still applies (*Malini Ventura v Knight Capital* [2015] SGHC 225, rejecting the English balance-of-probabilities approach).
+- **Later review:** the tribunal's ruling remains subject to court review under s 10(3), setting aside and enforcement.
 
 > **Tomolugen [2015] SGCA 57 at [63]: stay if, prima facie,**
 > - (a) there is a valid arbitration agreement between the parties to the court proceedings;
@@ -700,14 +824,24 @@ That a statute gives a court jurisdiction over a matter, without mentioning arbi
 ### drp-m-0-49 — Is there a "dispute"? Denying liability or quantum is enough
 *Keywords: dispute, mere denial, denial of liability, denial of quantum, no defence, positive assertion, clear and unequivocal admission, Dalian Hualiang, Tjong Very Sumito v Antig, DKB v DKC, merits not examined*
 
-**End point:** The court does not look at the merits. A denial of liability or of the quantum claimed is enough, even where no defence exists (ARB-SN para 82: "a mere denial"). Put precisely, a dispute exists once the defendant positively asserts that the claim is disputed, even if the assertion is easily shown to be wrong; silence or a bare failure to pay is not a denial (*Dalian Hualiang* [2005] SGHC 161 at [75]–[76]; *Tjong Very Sumito v Antig Investments* [2009] SGCA 41 at [49], [51]; *DKB v DKC* [2025] SGHC(I) 11 at [67]). There is no dispute where liability and quantum have been clearly and unequivocally admitted (*Tjong* at [36]).
+**End point:** **The court does not look at the merits. A denial of liability or of the quantum claimed is enough, even where no defence exists.**
+
+| Dispute? | Rule |
+|---|---|
+| Yes | The defendant positively asserts that the claim is disputed, even if the assertion is easily shown to be wrong (*Dalian Hualiang* [2005] SGHC 161 at [75]–[76]; *Tjong Very Sumito v Antig Investments* [2009] SGCA 41 at [49], [51]; *DKB v DKC* [2025] SGHC(I) 11 at [67]) |
+| No | Silence or a bare failure to pay is not a denial (same cases) |
+| No | Liability and quantum have been clearly and unequivocally admitted (*Tjong* at [36]) |
 
 *Source note: ARB-SN p25 para 82; [2005] SGHC 161 at [75]–[76]; [2009] SGCA 41 at [36], [49], [51]; [2025] SGHC(I) 11 at [67]. Conflict: ARB-SN para 82 cites Dalian at [43] and says "a mere denial" suffices; [43] quotes a Hong Kong judge, and the holding at [75] requires a positive assertion that the claim is disputed (mere silence or refusal to pay is not enough), so the block states the holding at [75].*
 
 ### drp-m-0-50 — Terms, interim orders and security (ss 6(2)–(3), 7)
 *Keywords: conditions on stay, terms, IAA s 6(3), interim or supplementary order, property, s 7, arrested property retained as security, The Duden, slow to interfere*
 
-**End point:** The court may stay on such terms or conditions as it thinks fit (IAA s 6(2)). It may make interim or supplementary orders over property in dispute to preserve the parties' rights (s 6(3)). Where property was arrested or security given, it may order the property kept as security for any award, or make the stay conditional on equivalent security (s 7(1)). The discretion over terms is unfettered, but courts are slow to interfere in the arbitral process (*The "Duden"* [2008] SGHC 149 at [12], [15]).
+**End point:** **The court may stay on such terms or conditions as it thinks fit** (IAA s 6(2)).
+
+- **Interim orders:** it may make interim or supplementary orders over property in dispute to preserve the parties' rights (s 6(3)).
+- **Arrested property or security given:** it may order the property kept as security for any award, or make the stay conditional on equivalent security (s 7(1)).
+- **Restraint:** the discretion over terms is unfettered, but courts are slow to interfere in the arbitral process (*The "Duden"* [2008] SGHC 149 at [12], [15]).
 
 *Source note: IAA ss 6(2)–(3), 7; ARB-SN p26 para 84; [2008] SGHC 149 at [12], [15]*
 
@@ -715,7 +849,8 @@ That a statute gives a court jurisdiction over a matter, without mentioning arbi
 *Keywords: Art 8(2), arbitration continues while stay pending, award may be made, IAA s 6(4), discontinue after 2 years, no further step, reinstate*
 
 **End point:** While a stay application is pending, arbitral proceedings may be commenced or continued and an award made (Art 8(2)). After a stay, if no party takes a further step in the court proceedings for at least 2 years, the court may on its own motion discontinue them, without prejudice to an application to reinstate (IAA s 6(4)).
-- **Post-award agreements on enforcement:** where parties agree after the award that enforcement is subject to contractual restraints, and refer disputes about those restraints to arbitration, s 6 can stay court proceedings and refer that dispute to arbitration (*DKB v DKC* [2025] SGHC(I) 11 at [72]). Section 31 IAA lists grounds for refusing to enforce an award; it does not cover parties' own post-award agreements on enforcement, so such a stay is not a challenge to the award and does not undermine s 31 ([73]).
+- **Post-award agreements on enforcement:** where parties agree after the award that enforcement is subject to contractual restraints, and refer disputes about those restraints to arbitration, s 6 can stay court proceedings and refer that dispute to arbitration (*DKB v DKC* [2025] SGHC(I) 11 at [72]).
+- **Why that is not a challenge to the award:** s 31 IAA lists grounds for refusing to enforce an award; it does not cover parties' own post-award agreements on enforcement. So such a stay does not undermine s 31 ([73]).
 
 *Source note: MAL Art 8(2); IAA s 6(4); ARB-SN p25 para 83; [2025] SGHC(I) 11 at [72]–[73] (as stated in ARB-SN)*
 
@@ -746,14 +881,21 @@ That a statute gives a court jurisdiction over a matter, without mentioning arbi
 ### drp-m-0-53 — Separability: attack the clause, not the contract
 *Keywords: separability, severability, arbitration clause independent of contract, Art 16(1), Premium Nafta, Ferris v Plaister, Philippines v PIATCO, contract void, null and void contract, SIAC r 31.1*
 
-**End point:** An arbitration clause is treated as an agreement independent of the other terms (Art 16(1); SIAC25 r 31.1). A finding that the contract is void does not of itself invalidate the clause. So the tribunal can declare the contract invalid yet keep jurisdiction over the consequences. The clause can be attacked only on grounds that relate directly to it (*Premium Nafta v Fili Shipping* [2007] UKHL 40 at [17]). This is applied in Singapore (*Government of the Philippines v Philippine International Air Terminals* [2006] SGHC 206). Practically, alleging the whole contract is invalid is not enough; the challenge must target the clause.
+**End point:** **The arbitration clause is an agreement independent of the other terms** (Art 16(1); SIAC25 r 31.1). **A finding that the contract is void does not of itself invalidate the clause.**
+
+- **Effect:** the tribunal can declare the contract invalid yet keep jurisdiction over the consequences.
+- **How to attack the clause:** only on grounds that relate directly to it (*Premium Nafta v Fili Shipping* [2007] UKHL 40 at [17]), applied in Singapore (*Government of the Philippines v Philippine International Air Terminals* [2006] SGHC 206).
+- **In practice:** alleging the whole contract is invalid is not enough; the challenge must target the clause.
 
 *Source note: MAL Art 16(1); ARB-SN p31 paras 104–107; [2006] SGHC 206 at [27] ff; Premium Nafta and Ferris v Plaister are foreign cases taken from ARB-SN (not checked)*
 
 ### drp-m-0-54 — Separability does not apply to contract formation (COT v COU)
 *Keywords: separability, formation, validity, contract never concluded, COT v COU, DHL v Gemini, battle of forms, no agreement*
 
-**End point:** Separability applies to questions of contractual *validity*, not *formation*. If a party says no contract was ever concluded, the clause in the alleged contract does not survive by separability (*COT v COU* [2023] SGCA 31 at [30], following *DHL v Gemini Ocean* (Eng CA)). On a setting-aside application based on the absence of a binding contract, the seat court decides whether the contract existed ([39]). This is the ARB-CS2 Q3 scenario: an exchange of standard forms and a client that says no contract was agreed.
+**End point:** **Separability applies to questions of contractual *validity*, not *formation*.** If a party says no contract was ever concluded, the clause in the alleged contract does not survive by separability (*COT v COU* [2023] SGCA 31 at [30], following *DHL v Gemini Ocean* (Eng CA)).
+
+- **Setting aside:** on an application based on the absence of a binding contract, the seat court decides whether the contract existed ([39]).
+- **Pattern:** an exchange of standard forms, and a client that says no contract was agreed.
 
 *Source note: ARB-SN p31 para 108, p70–71 para 225(iii); [2023] SGCA 31 at [30], [39]; ARB-CS2 p1–2 Q3*
 
@@ -772,7 +914,15 @@ It matters because admissibility rulings are not open to court review as jurisdi
 ### drp-m-0-56 — When to object (Art 16(2); SIAC r 31.2)
 *Keywords: plea of no jurisdiction, timing, not later than statement of defence, exceeding scope of authority, as soon as, Art 16(2), SIAC r 31.2, 15 days, late plea justified, appointed arbitrator not precluded*
 
-**End point:** A plea that the tribunal lacks jurisdiction must be raised no later than the statement of defence. A plea that it is exceeding its authority must be raised as soon as the matter arises (Art 16(2)). The tribunal may admit a later plea if it considers the delay justified. Appointing or participating in appointing an arbitrator does not bar the plea. SIAC25 r 31.2 is to the same effect but gives 15 days for an excess-of-jurisdiction objection.
+**End point:** **Raise jurisdiction objections early, or lose them.**
+
+| Plea | Deadline |
+|---|---|
+| Tribunal lacks jurisdiction | No later than the statement of defence (Art 16(2)) |
+| Tribunal is exceeding its authority | As soon as the matter arises (Art 16(2)); 15 days under SIAC25 r 31.2 |
+
+- **Late plea:** the tribunal may admit it if it considers the delay justified.
+- **Appointing an arbitrator:** appointing or participating in appointing one does not bar the plea.
 
 *Source note: MAL Art 16(2); ARB-SN p32 paras 109–110; SIAC25 r 31.2; PYP23 p4 Q11*
 
@@ -793,14 +943,31 @@ It matters because admissibility rulings are not open to court review as jurisdi
 ### drp-m-0-59 — Court review under s 10(3) IAA: 30 days; positive or negative ruling
 *Keywords: IAA s 10(3), appeal on ruling of jurisdiction, 30 days, positive ruling preliminary question, negative ruling any stage, General Division of the High Court, s 10(4) permission of appellate court, s 10(5), s 10(9) no stay, costs s 10(7), O 48 r 2*
 
-**End point:** If the tribunal rules (a) as a preliminary question that it has jurisdiction, or (b) at any stage that it has no jurisdiction, any party may apply to the General Division of the High Court within 30 days of receiving notice of the ruling (IAA s 10(3)). The application is by originating application (ROC O 48 r 2). Any appeal is only with the appellate court's permission, and there is no appeal against a refusal (s 10(4)–(5)). The application does not stay the arbitration unless the court orders (s 10(9)). If the court finds jurisdiction, the tribunal must continue (s 10(6)).
+**End point:** **Either a positive preliminary ruling or a negative ruling (at any stage) can go to the General Division of the High Court within 30 days of receiving notice of the ruling** (IAA s 10(3)).
+
+| Point | Rule |
+|---|---|
+| Rulings covered | (a) a preliminary ruling that the tribunal has jurisdiction; (b) a ruling at any stage that it has no jurisdiction (s 10(3)) |
+| Who and when | Any party, within 30 days of receiving notice of the ruling (s 10(3)) |
+| Procedure | Originating application (ROC O 48 r 2) |
+| Appeal | Only with the appellate court's permission; no appeal against a refusal (s 10(4)–(5)) |
+| Arbitration meanwhile | Not stayed unless the court orders (s 10(9)) |
+| Court finds jurisdiction | The tribunal must continue (s 10(6)) |
 
 *Source note: IAA s 10 (s 10(4)–(5) say "permission", Act 40 of 2019); ROC O 48 r 2(1)(c), (2); ARB-SN p34 para 117; PYP23 p17 Q24. Conflict: ARB-SN para 117 says "leave"; the current s 10(4)–(5) say "permission".*
 
 ### drp-m-0-60 — Model Law Art 16(3) compared; a jurisdiction ruling is not an award
 *Keywords: Art 16(3), Model Law, preliminary ruling, 30 days, no appeal, negative jurisdiction ruling, no recourse, not an award, PT Asuransi v Dexia, Art 34*
 
-**End point:** Under Art 16(3) only a *positive* preliminary ruling can be taken to the court, within 30 days, and its decision is final. The tribunal may continue meanwhile. The Model Law gives no recourse against a ruling that the tribunal lacks jurisdiction. A negative ruling is not a decision on the substance, so it is not an "award" and cannot be set aside under Art 34 (*PT Asuransi Jasa Indonesia v Dexia Bank* [2006] SGCA 41 at [66]). Singapore's s 10(3) adds review of negative rulings. A jurisdictional objection can still be raised against an award on the merits (Art 34(2)(a)(i), (iii); NYC Art V(1)(a), (c)).
+**End point:** **A jurisdiction ruling is not an award. Under the Model Law only a *positive* preliminary ruling can be challenged in court; Singapore's s 10(3) adds review of negative rulings.**
+
+| | Model Law Art 16(3) | IAA s 10(3) |
+|---|---|---|
+| Positive preliminary ruling | To the court within 30 days; its decision is final; the tribunal may continue meanwhile | Reviewable (0-59) |
+| Negative ruling | No recourse | Reviewable (0-59) |
+
+- **Negative ruling is not an award:** it is not a decision on the substance, so it cannot be set aside under Art 34 (*PT Asuransi Jasa Indonesia v Dexia Bank* [2006] SGCA 41 at [66]).
+- **Later objection:** a jurisdictional objection can still be raised against an award on the merits (Art 34(2)(a)(i), (iii); NYC Art V(1)(a), (c)).
 
 *Source note: MAL Art 16(3); ARB-SN p33 para 116; [2006] SGCA 41 at [66]; PYP23 p17 Q24. Conflict: ARB-SN paras 116 and 197 state broadly that "a decision on jurisdiction alone is not an award"; PT Asuransi at [66] concerned a negative ruling, so the block states it for negative rulings.*
 
@@ -816,8 +983,18 @@ It matters because admissibility rulings are not open to court review as jurisdi
 ### drp-m-0-62 — SIAC Court's prima facie review (SIAC r 8)
 *Keywords: SIAC r 8, prima facie jurisdictional objection, SIAC Court, Registrar, respondent fails to submit Response, existence validity applicability, terminate arbitration*
 
-**End point:** If the respondent files no Response, or a party objects to the existence, validity or applicability of the arbitration agreement, the arbitration proceeds and the tribunal decides jurisdiction. The exception is where the Registrar, before the tribunal is constituted, refers the matter to the SIAC Court (SIAC25 r 8.1). The SIAC Court decides prima facie whether and how far the arbitration proceeds (r 8.2). A decision to proceed does not limit the tribunal's power to rule on jurisdiction; a decision not to proceed leads to termination (r 8.3). This is ARB-CS2 Q3(a): how to respond to SIAC.
-- **ICC equivalent (ARB-CS2 Q1, ICC clause, Singapore seat):** under the ICC Rules 2021 the tribunal decides jurisdictional pleas directly, unless the Secretary General refers the matter to the ICC Court; the Court then lets the arbitration proceed if, and to the extent, it is prima facie satisfied that an ICC arbitration agreement may exist (Art 6(3)–(4)). As with SIAC, a decision to proceed leaves the tribunal free to decide jurisdiction. In CS2 Q1 the client's main move is a court stay under IAA s 6 (0-46 to 0-48), while answering the ICC Request (Answer within 30 days, Art 5) and taking part in constituting the tribunal.
+**End point:** **The arbitration proceeds and the tribunal decides jurisdiction, unless the Registrar, before the tribunal is constituted, refers the matter to the SIAC Court** (SIAC25 r 8.1).
+
+- **Triggers:** the respondent files no Response, or a party objects to the existence, validity or applicability of the arbitration agreement (r 8.1).
+- **SIAC Court:** decides prima facie whether and how far the arbitration proceeds (r 8.2).
+- **Effect (r 8.3):** a decision to proceed does not limit the tribunal's power to rule on jurisdiction; a decision not to proceed leads to termination.
+- **Pattern:** how to respond to SIAC after an objection.
+
+**ICC equivalent (ICC clause, Singapore seat)**
+
+- **Who decides:** under the ICC Rules 2021 the tribunal decides jurisdictional pleas directly, unless the Secretary General refers the matter to the ICC Court.
+- **ICC Court test:** it lets the arbitration proceed if, and to the extent, it is prima facie satisfied that an ICC arbitration agreement may exist (Art 6(3)–(4)). As with SIAC, a decision to proceed leaves the tribunal free to decide jurisdiction.
+- **Client's main move:** a court stay under IAA s 6 (0-46 to 0-48), while answering the ICC Request (Answer within 30 days, Art 5) and taking part in constituting the tribunal.
 
 *Source note: SIAC25 rr 7.1(d), 8.1–8.3; ARB-CS2 p1 Q1, p2 Q3(a)–(b). The ICC Rules 2021 are not in `authorities/` and not Course Material; Arts 5–6 are stated from the published ICC text.*
 
@@ -856,7 +1033,10 @@ It matters because admissibility rulings are not open to court review as jurisdi
 ### drp-m-0-66 — Not participating at all (Rakna)
 *Keywords: non-participation, refuse to participate, Rakna Arakshaka Lanka v Avant Garde, set aside on jurisdiction, resist enforcement, risk, default award*
 
-**End point:** A respondent who denies jurisdiction may refuse to take part, then either seek to set aside the award at the seat for want of jurisdiction or resist enforcement on that ground. The Court of Appeal held that a non-participant is not precluded from doing so (*Rakna Arakshaka Lanka v Avant Garde Maritime Services* [2019] SGCA 33 at [54]–[68], reversing the High Court). It is risky: if the plea fails, the party is bound by an award made without its case being argued. The tribunal may proceed and make the award on the evidence (Art 25(b)–(c)).
+**End point:** **A respondent who denies jurisdiction may refuse to take part, then set aside the award at the seat for want of jurisdiction or resist enforcement on that ground.** A non-participant is not precluded from doing so (*Rakna Arakshaka Lanka v Avant Garde Maritime Services* [2019] SGCA 33 at [54]–[68], reversing the High Court).
+
+- **Risk:** if the plea fails, the party is bound by an award made without its case being argued.
+- **The tribunal meanwhile:** may proceed and make the award on the evidence (Art 25(b)–(c)).
 
 *Source note: ARB-SN p30 para 100; [2019] SGCA 33 at [54]–[68]; ARB-CS2 p2 Q3(f)*
 
@@ -905,7 +1085,14 @@ It matters because admissibility rulings are not open to court review as jurisdi
 ### drp-m-0-71 — Institutional rules can override an agreed three-member tribunal (AQZ v ARA)
 *Keywords: AQZ v ARA, expedited procedure, sole arbitrator despite three-arbitrator clause, SIAC President discretion, emergency arbitrator, institutional rules prevail*
 
-**End point:** Where the parties agree to institutional rules that let the institution appoint a sole arbitrator (expedited procedure, emergency arbitrator), that appointment is valid even though the clause provides for three. By adopting the rules the parties agreed to that mechanism. In *AQZ v ARA* [2015] SGHC 49 at [128]–[137] the SIAC President appointed a sole arbitrator under the 2010 Expedited Procedure despite a three-arbitrator clause, and the appointment was upheld. Under SIAC25 the Expedited Procedure has a sole arbitrator unless the President decides otherwise (Sch 3 para 1), and the Streamlined Procedure always has one (Sch 2 para 1).
+**End point:** **Where the parties agree to institutional rules that let the institution appoint a sole arbitrator (expedited procedure, emergency arbitrator), that appointment is valid even though the clause provides for three.** By adopting the rules, the parties agreed to that mechanism.
+
+- ***AQZ v ARA* [2015] SGHC 49 at [128]–[137]:** the SIAC President appointed a sole arbitrator under the 2010 Expedited Procedure despite a three-arbitrator clause; the appointment was upheld.
+
+| SIAC25 procedure | Tribunal |
+|---|---|
+| Expedited Procedure | Sole arbitrator unless the President decides otherwise (Sch 3 para 1) |
+| Streamlined Procedure | Always a sole arbitrator (Sch 2 para 1) |
 
 *Source note: ARB-SN p36 para 120; [2015] SGHC 49 at [128]–[137]; SIAC25 Sch 2 para 1, Sch 3 para 1*
 
@@ -931,7 +1118,10 @@ It matters because admissibility rulings are not open to court review as jurisdi
 ### drp-m-0-74 — Appointment under the SIAC Rules 2025
 *Keywords: SIAC r 19, r 21, r 22, nomination, President appoints, 21 days sole arbitrator, 14 days three arbitrators, presiding arbitrator, different nationality, agreed qualifications, availability*
 
-**End point:** Under SIAC25 every nomination, by a party, the co-arbitrators or a third person, is subject to appointment by the President, who may refuse after considering views (r 19.2–19.4). The President considers agreed qualifications, impartiality and independence, and availability (r 19.5–19.6). A sole or presiding arbitrator is of a different nationality from the parties unless agreed or the President decides otherwise (r 19.7).
+**End point:** **Under SIAC25 every nomination, by a party, the co-arbitrators or a third person, is subject to appointment by the President, who may refuse after considering views** (r 19.2–19.4).
+
+- **What the President considers:** agreed qualifications; impartiality and independence; availability (r 19.5–19.6).
+- **Nationality:** a sole or presiding arbitrator is of a different nationality from the parties, unless agreed or the President decides otherwise (r 19.7).
 
 > **SIAC25 timelines**
 > - r 21 (sole arbitrator): joint nomination within 21 days of commencement; failing that, the President appoints.
@@ -974,14 +1164,24 @@ It matters because admissibility rulings are not open to court review as jurisdi
 ### drp-m-0-77 — Grounds for challenge (Art 12(2))
 *Keywords: challenge of arbitrator, grounds, Art 12(2), justifiable doubts, impartiality, independence, qualifications agreed, own appointee, reasons become aware after appointment, SIAC r 26.1, de jure or de facto unable*
 
-**End point:** An arbitrator may be challenged only if circumstances give rise to justifiable doubts as to their impartiality or independence, or they lack qualifications the parties agreed (Art 12(2)). A party may challenge an arbitrator it appointed, or helped appoint, only for reasons it learns of after the appointment. SIAC25 r 26.1 adds inability to perform; r 26.2 has the same own-nominee limit. Object as soon as the grounds are known, or risk waiver (Art 4). Approach: (1) identify the ground (reasonable suspicion; IBA lists); (2) follow the challenge procedure in the rules or lex arbitri.
+**End point:** **An arbitrator may be challenged only if (a) circumstances give rise to justifiable doubts as to their impartiality or independence, or (b) they lack qualifications the parties agreed** (Art 12(2)). SIAC25 r 26.1 adds inability to perform.
+
+- **Own nominee:** a party may challenge an arbitrator it appointed, or helped appoint, only for reasons it learns of after the appointment (Art 12(2); SIAC25 r 26.2).
+- **Timing:** object as soon as the grounds are known, or risk waiver (Art 4).
+
+**Approach:**
+1. Identify the ground (reasonable suspicion; IBA lists).
+2. Follow the challenge procedure in the rules or the lex arbitri.
 
 *Source note: MAL Art 12(2); ARB-SN p37 paras 123–125; SIAC25 r 26; PYP21-ARB Q2 (arbitrator lacking an agreed "Fine Arts degree")*
 
 ### drp-m-0-78 — Test: reasonable suspicion of bias
 *Keywords: reasonable suspicion test, apparent bias, fair-minded reasonable observer, informed, possibility not probability, BYL v BYN, PT Central Investindo, Re Shankar Alan, Art 13(3), s 24(b), objective test*
 
-**End point:** The test is reasonable suspicion: would a fair-minded, reasonable person with knowledge of the relevant facts reasonably suspect that the tribunal may be biased, so that a fair hearing may not be possible? (*BYL v BYN* [2020] SGHC(I) 6 at [50]; *PT Central Investindo v Franciscus Wongso* [2014] SGHC 190 at [14], [18]; *Re Shankar Alan* [2006] SGHC 194 at [76], [78].) The same test applies to removing an arbitrator under Art 13(3) and setting aside for apparent bias under s 24(b) and Art 34(2). Once justifiable doubts are found, actual bias need not be proved.
+**End point:** **Reasonable suspicion: would a fair-minded, reasonable person with knowledge of the relevant facts reasonably suspect that the tribunal may be biased, so that a fair hearing may not be possible?** (*BYL v BYN* [2020] SGHC(I) 6 at [50]; *PT Central Investindo v Franciscus Wongso* [2014] SGHC 190 at [14], [18]; *Re Shankar Alan* [2006] SGHC 194 at [76], [78].)
+
+- **Same test for:** removing an arbitrator under Art 13(3), and setting aside for apparent bias under s 24(b) and Art 34(2).
+- **No actual bias needed:** once justifiable doubts are found, actual bias need not be proved.
 
 > **The hypothetical observer (BYL v BYN at [51])**
 > - a lay person informed of the relevant facts and able to see them in context;
@@ -1081,14 +1281,31 @@ In Singapore the Art 13(3) application goes to a Judge by originating applicatio
 ### drp-m-0-86 — Challenge procedure under the SIAC Rules 2025
 *Keywords: SIAC challenge, notice of challenge, 15 days, Registrar, SIAC Court decides, reasoned, final, r 27, r 28, suspension, 7 days agree or withdraw, emergency arbitrator 24 hours, streamlined 3 days*
 
-**End point:** Under SIAC25 a notice of challenge goes to the Registrar within 15 days of receiving notice of appointment, or of when the reasons became known or should reasonably have been known (r 27.1). The Registrar may suspend the arbitration; otherwise the arbitrator continues (r 27.4). If within 7 days the other parties agree or the arbitrator withdraws, a substitute is appointed, without implying the grounds were valid (r 27.5). Otherwise the SIAC Court decides with reasons, and its decision is final under the Rules (r 28). The time limit is 24 hours for an emergency arbitrator (Sch 1 para 9) and 3 days under the Streamlined Procedure (Sch 2 para 5). A court challenge under Art 13(3) may still follow.
+**End point:** **Under SIAC25 a notice of challenge goes to the Registrar within 15 days; the SIAC Court decides, and a court challenge under Art 13(3) may still follow.**
+
+| Step | Rule |
+|---|---|
+| 1. Notice of challenge | To the Registrar within 15 days of receiving notice of appointment, or of when the reasons became known or should reasonably have been known (r 27.1) |
+| 2. Meanwhile | The Registrar may suspend the arbitration; otherwise the arbitrator continues (r 27.4) |
+| 3. Within 7 days | If the other parties agree or the arbitrator withdraws, a substitute is appointed, without implying the grounds were valid (r 27.5) |
+| 4. Otherwise | The SIAC Court decides with reasons; its decision is final under the Rules (r 28) |
+| 5. Court | A challenge under Art 13(3) may still follow |
+
+| Special time limits | Limit |
+|---|---|
+| Emergency arbitrator | 24 hours (Sch 1 para 9) |
+| Streamlined Procedure | 3 days (Sch 2 para 5) |
 
 *Source note: SIAC25 rr 26–28, Sch 1 para 9, Sch 2 para 5*
 
 ### drp-m-0-87 — Failure or inability to act (Art 14); substitute (Art 15)
 *Keywords: failure to act, inability to perform, de jure, de facto, undue delay, Art 14, mandate terminates, court decides, no time limit, no appeal, Art 15, substitute arbitrator*
 
-**End point:** If an arbitrator becomes de jure or de facto unable to act, or fails to act without undue delay, the mandate ends if they withdraw or the parties agree. Otherwise any party may ask the court to decide, with no appeal (Art 14(1)). Withdrawal or agreement does not imply the ground was valid (Art 14(2)). Unlike Art 13, Art 14 goes directly to court and has no time limit. A substitute is appointed under the rules that applied to the original appointment (Art 15).
+**End point:** **Failure or impossibility to act (Art 14): if an arbitrator becomes de jure or de facto unable to act, or fails to act without undue delay, the mandate ends if they withdraw or the parties agree. Otherwise any party may ask the court to decide, with no appeal** (Art 14(1)).
+
+- **No admission:** withdrawal or agreement does not imply the ground was valid (Art 14(2)).
+- **Contrast Art 13:** Art 14 goes directly to court and has no time limit.
+- **Substitute:** appointed under the rules that applied to the original appointment (Art 15).
 
 *Source note: MAL Arts 14–15; ARB-SN p44 paras 143–144; ROC O 48 r 2(1)(b)*
 
@@ -1143,7 +1360,10 @@ SIAC informs SIMC within 4 working days. Use the AMA model clause. SIAC25 r 6.4(
 ### drp-m-0-91 — Consent award (Art 30; s 18 IAA)
 *Keywords: consent award, award on agreed terms, Art 30, IAA s 18, settlement during arbitration, enforce with permission, judgment in terms*
 
-**End point:** If the parties settle during the arbitration, the tribunal terminates the proceedings and, if asked and it does not object, records the settlement as an award on agreed terms with the same status as any award (Art 30). Under IAA s 18 such an award is treated as an award on an arbitration agreement. It may be enforced with the High Court's permission like a judgment, and judgment may be entered in its terms. Reasons are not needed (SIAC25 r 52.3).
+**End point:** **If the parties settle during the arbitration, the tribunal terminates the proceedings and, if asked and it does not object, records the settlement as an award on agreed terms, with the same status as any award** (Art 30).
+
+- **Enforcement (IAA s 18):** treated as an award on an arbitration agreement; enforceable with the High Court's permission like a judgment, and judgment may be entered in its terms.
+- **Reasons:** not needed (SIAC25 r 52.3).
 
 *Source note: MAL Art 30; IAA s 18; ARB-SN p64 para 202; SIAC25 r 52.3*
 
@@ -1157,9 +1377,12 @@ SIAC informs SIMC within 4 working days. Use the AMA model clause. SIAC25 r 6.4(
 ### drp-m-0-93 — Specific performance of an obligation to mediate (Maxx Engineering)
 *Keywords: Maxx Engineering v PQ Builders, specific performance, obligation to mediate, shall refer to mediation, SMC, not a condition precedent, damages inadequate, not futile, not impractical*
 
-**End point:** In *Maxx Engineering Works v PQ Builders* [2023] SGHC 71 the clause said the parties "shall endeavour to resolve the dispute through negotiations" and, if negotiations failed, "shall refer the dispute for mediation at the [SMC]". The clause added that mediation was not a condition precedent to arbitration. The High Court held that the clause still imposed a legal obligation to mediate. It ordered specific performance compelling the respondent to refer the dispute to mediation, on four grounds (box). The parties' choice to mediate should be respected (MED-3 p41).
+**End point:** **A clause to mediate can be specifically enforced, even if mediation is stated not to be a condition precedent to arbitration** (*Maxx Engineering Works v PQ Builders* [2023] SGHC 71). The parties' choice to mediate should be respected.
 
-> **Why specific performance was just (ARB-SN para 159)**
+- **The clause:** the parties "shall endeavour to resolve the dispute through negotiations" and, if negotiations failed, "shall refer the dispute for mediation at the [SMC]". It added that mediation was not a condition precedent to arbitration.
+- **Held:** the clause still imposed a legal obligation to mediate. The High Court ordered specific performance compelling the respondent to refer the dispute to mediation, on four grounds (box).
+
+> **Why specific performance was just (*Maxx Engineering*)**
 > - (a) damages would not be an adequate remedy;
 > - (b) no substantial hardship to the respondent;
 > - (c) not futile: no evidence mediation would fail;
@@ -1170,7 +1393,11 @@ SIAC informs SIMC within 4 working days. Use the AMA model clause. SIAC25 r 6.4(
 ### drp-m-0-94 — Repudiating the mediation tier: stay refused (Heartronics)
 *Keywords: Heartronics v EPI Life, med-arb clause, repudiatory breach, unitary dispute resolution mechanism, refused to mediate, unpaid mediation fees, arbitration agreement inoperative, stay refused*
 
-**End point:** In *Heartronics Corp v EPI Life* [2017] SGHCR 17 the mediation and arbitration tiers formed one unitary dispute resolution mechanism ([78]–[80]). The first defendant delayed, failed to pay the mediation fees and pleaded unsubstantiated cash-flow problems. It thereby showed it had no intention of performing its obligation to mediate, which was a repudiatory breach ([168]–[169]). The plaintiff accepted the repudiation, so the med-arb clause, including the arbitration tier, was inoperative and the stay was refused ([214]).
+**End point:** **Repudiating the mediation tier of a unitary med-arb clause can make the whole clause, arbitration tier included, inoperative, so the stay is refused** (*Heartronics Corp v EPI Life* [2017] SGHCR 17).
+
+- **One mechanism:** the mediation and arbitration tiers formed one unitary dispute resolution mechanism ([78]–[80]).
+- **Repudiation:** the first defendant delayed, failed to pay the mediation fees and pleaded unsubstantiated cash-flow problems. It thereby showed it had no intention of performing its obligation to mediate, a repudiatory breach ([168]–[169]).
+- **Result:** the plaintiff accepted the repudiation, so the med-arb clause, including the arbitration tier, was inoperative and the stay was refused ([214]).
 
 *Source note: ARB-SN p46 para 155; MED-3 p10; [2017] SGHCR 17 at [78]–[80], [168]–[169], [214]. Conflict: MED-3 p10 cites [71], which records the defendant's argument; the holdings are at [78]–[80] and [168]–[169].*
 
@@ -1192,7 +1419,11 @@ SIAC informs SIMC within 4 working days. Use the AMA model clause. SIAC25 r 6.4(
 ### drp-m-0-95 — Party autonomy over procedure; Evidence Act does not bind (Art 19)
 *Keywords: procedure, party autonomy, Art 19(1), Art 19(2), tribunal discretion, admissibility relevance materiality weight, Evidence Act not binding, inquisitorial processes, s 12(3)*
 
-**End point:** The parties may agree the procedure, e.g. by adopting institutional rules (Art 19(1)). Failing agreement, the tribunal conducts the arbitration as it considers appropriate. That includes deciding the admissibility, relevance, materiality and weight of evidence (Art 19(2)). Domestic evidence statutes, such as Singapore's Evidence Act, do not bind the tribunal unless the parties agree. Unless the parties agree otherwise in writing, the tribunal may administer oaths and adopt inquisitorial processes (IAA s 12(2)–(3)).
+**End point:** **The parties may agree the procedure, e.g. by adopting institutional rules** (Art 19(1)). **Failing agreement, the tribunal conducts the arbitration as it considers appropriate** (Art 19(2)).
+
+- **Evidence:** the tribunal decides admissibility, relevance, materiality and weight (Art 19(2)).
+- **Evidence Act:** domestic evidence statutes, such as Singapore's Evidence Act, do not bind the tribunal unless the parties agree.
+- **Oaths and inquisitorial processes:** the tribunal may use them unless the parties agree otherwise in writing (IAA s 12(2)–(3)).
 
 *Source note: MAL Art 19; IAA s 12(2)–(3); ARB-SN p48 paras 160–161; PYP23 p7 Q14 (Evidence Act does not apply unless agreed)*
 
@@ -1225,14 +1456,25 @@ SIAC informs SIMC within 4 working days. Use the AMA model clause. SIAC25 r 6.4(
 ### drp-m-0-99 — Court orders to attend and produce documents (s 13 IAA; ALC v ALF)
 *Keywords: court assistance taking evidence, Art 27, IAA s 13, order to attend, order to produce documents, subpoena, witness in Singapore, ALC v ALF, seek tribunal's directions first, AA s 30*
 
-**End point:** A party may seek court assistance in taking evidence (Art 27). Any party may request an order to attend or an order to produce documents. If the witness is in Singapore, the High Court may order it, but no one can be made to produce a document they could not be compelled to produce at trial (IAA s 13(1)–(2), (4)). In *ALC v ALF* [2010] SGHC 231 at [40], a domestic case under AA s 30, the subpoena was set aside. The applicant should first have sought the tribunal's directions on calling the witness, as Procedural Order No 1 required.
+**End point:** **A party may seek court assistance in taking evidence** (Art 27): **an order to attend or an order to produce documents** (IAA s 13(1)–(2)).
+
+- **Scope:** if the witness is in Singapore, the High Court may make the order (s 13(1)–(2)).
+- **Limit:** no one can be made to produce a document they could not be compelled to produce at trial (s 13(4)).
+- **Go to the tribunal first:** in *ALC v ALF* [2010] SGHC 231 at [40], a domestic case under AA s 30, the subpoena was set aside. The applicant should first have sought the tribunal's directions on calling the witness, as Procedural Order No 1 required.
 
 *Source note: MAL Art 27; IAA s 13; ARB-SN p49 paras 167–168; [2010] SGHC 231 at [40]. Conflict: ARB-SN calls the IAA process a "subpoena"; s 13 now provides for an "order to attend" and an "order to produce documents". NIC-ARB says ALC v ALF was under "s 30 IAA"; it was AA s 30, as ARB-SN and CYR-ARB say.*
 
 ### drp-m-0-100 — Confidentiality of arbitration and related court proceedings
 *Keywords: confidentiality, privacy, AAY v AAZ, implied duty of confidentiality, exceptions, reasonable suspicion of criminal conduct, protection of legitimate legal rights, IAA s 22, s 23, heard in private, India v Deutsche Telekom, open justice, SIAC r 59*
 
-**End point:** In Singapore an obligation of confidentiality applies by default, even where the parties did not provide for it (*AAY v AAZ* [2009] SGHC 142 at [55]). Exceptions include disclosure to the authorities on reasonable suspicion of criminal conduct ([72]) and disclosure reasonably necessary to protect a party's legitimate legal rights. Court proceedings under the IAA are heard in private unless the court orders otherwise, with restrictions on reporting (IAA ss 22–23). Their purpose is to protect the arbitration's confidentiality. Once that is lost, open justice weighs strongly for lifting privacy (*Republic of India v Deutsche Telekom* [2023] SGCA(I) 4 at [23], [27]).
+**End point:** **In Singapore an obligation of confidentiality applies by default, even where the parties did not provide for it** (*AAY v AAZ* [2009] SGHC 142 at [55]).
+
+- **Exceptions:** disclosure to the authorities on reasonable suspicion of criminal conduct ([72]); disclosure reasonably necessary to protect a party's legitimate legal rights. SIAC25 adds its own list (box).
+
+**Related court proceedings**
+
+- **Default:** IAA court proceedings are heard in private unless the court orders otherwise, with restrictions on reporting (IAA ss 22–23). Their purpose is to protect the arbitration's confidentiality.
+- **Confidentiality already lost:** open justice weighs strongly for lifting privacy (*Republic of India v Deutsche Telekom* [2023] SGCA(I) 4 at [23], [27]).
 
 > **SIAC25 r 59.3: disclosure permitted without consent**
 > - (a) to challenge or enforce the award;
@@ -1258,7 +1500,13 @@ Rights of audience in court proceedings are excluded from this (LPA s 35(1)). "A
 ### drp-m-0-102 — Termination of proceedings (Art 32; DRL v DRK)
 *Keywords: termination of proceedings, Art 32, final award, termination order, withdrawal of claim, agreement, unnecessary or impossible, Art 32(2)(c), DRL v DRK, security for costs not furnished, sanctions, mandate revives Art 33, Art 34(4)*
 
-**End point:** Proceedings end with the final award (Art 32(1)). The tribunal must order termination in three cases (box). In *DRL v DRK* [2026] SGHC 32 a claimant's failure to provide security for costs over 26 months, despite sanctions and no effort to find a funder, made continuation impossible ([61]). The provision gives no discretion to proceed once impossibility is found ([57]), and its cause is immaterial ([65]). Claimants must guard against limitation themselves ([58]). The mandate revives only for Art 33 requests or Art 34(4) remission (Art 32(3)). The court reviews only the fairness of the process leading to a termination order, not its merits ([38], [53]).
+**End point:** **Proceedings end with the final award (Art 32(1)), or by a termination order in the three cases in the box (Art 32(2)).**
+
+- ***DRL v DRK* [2026] SGHC 32:** a claimant's failure to provide security for costs over 26 months, despite sanctions and no effort to find a funder, made continuation impossible ([61]).
+  - No discretion to proceed once impossibility is found ([57]); its cause is immaterial ([65]).
+  - Claimants must guard against limitation themselves ([58]).
+  - The court reviews only the fairness of the process leading to a termination order, not its merits ([38], [53]).
+- **Mandate revives** only for Art 33 requests or Art 34(4) remission (Art 32(3)).
 
 > **Model Law Art 32(2): the tribunal shall order termination when**
 > - (a) the claimant withdraws its claim, unless the respondent objects and the tribunal recognises its legitimate interest in a final settlement;
@@ -1270,7 +1518,10 @@ Rights of audience in court proceedings are excluded from this (LPA s 35(1)). "A
 ### drp-m-0-103 — Early dismissal (SIAC r 47; DBO v DBP)
 *Keywords: early dismissal, summary dismissal, manifestly without legal merit, manifestly outside jurisdiction, SIAC r 47, 45 days, DBO v DBP, natural justice, case management deference, collateral contract*
 
-**End point:** Under SIAC25 r 47 a party may apply for early dismissal of a claim or defence that is (a) manifestly without legal merit, or (b) manifestly outside the tribunal's jurisdiction. The tribunal first decides whether to let the application proceed. If it does, after hearing the parties it decides within 45 days of filing (extendable), and reasons may be summary. In *DBO v DBP* [2024] SGCA(I) 4 a natural justice challenge to an early-dismissal award failed. The amendment relying on an alleged collateral contract could not defeat the application ([29], [48]), which shows the court's deference to tribunals' case management. Not available under the Streamlined Procedure (Sch 2).
+**End point:** **Under SIAC25 r 47 a party may apply for early dismissal of a claim or defence that is (a) manifestly without legal merit, or (b) manifestly outside the tribunal's jurisdiction.** Not available under the Streamlined Procedure (Sch 2).
+
+- **Two stages:** the tribunal first decides whether to let the application proceed. If it does, after hearing the parties it decides within 45 days of filing (extendable); reasons may be summary.
+- ***DBO v DBP* [2024] SGCA(I) 4:** a natural justice challenge to an early-dismissal award failed. The amendment relying on an alleged collateral contract could not defeat the application ([29], [48]). This shows the court's deference to tribunals' case management.
 
 *Source note: SIAC25 r 47, Sch 2; ARB-SN p73 para 232; [2024] SGCA(I) 4 at [29], [48] (the award was made under r 29.1 of the 2016 Rules)*
 
@@ -1344,7 +1595,10 @@ The tribunal decides whether to proceed, sets the procedure, and decides within 
 ### drp-m-0-109 — Commencement under the Model Law; limitation (Art 21; s 8A IAA)
 *Keywords: commencement of arbitral proceedings, Art 21, receipt of request by respondent, Limitation Act applies, IAA s 8A, time excluded after award set aside, s 8A(2)*
 
-**End point:** Unless otherwise agreed, arbitral proceedings start on the date the respondent receives a request to refer the dispute to arbitration (Art 21). The Limitation Act 1959 and Foreign Limitation Periods Act 2012 apply to arbitrations as to court proceedings (IAA s 8A(1)). If an award is set aside, the court may exclude the time between commencement and the setting-aside order (s 8A(2)). Under SIAC rules the start date is the Registrar's receipt of the Notice instead (0-107).
+**End point:** **Unless otherwise agreed, arbitral proceedings start on the date the respondent receives a request to refer the dispute to arbitration** (Art 21). Under SIAC rules the start date is instead the Registrar's receipt of the Notice (0-107).
+
+- **Limitation:** the Limitation Act 1959 and Foreign Limitation Periods Act 2012 apply to arbitrations as to court proceedings (IAA s 8A(1)).
+- **Award set aside:** the court may exclude the time between commencement and the setting-aside order (s 8A(2)).
 
 *Source note: MAL Art 21; IAA s 8A; SIAC25 r 6.2*
 
@@ -1400,7 +1654,10 @@ The tribunal decides whether to proceed, sets the procedure, and decides within 
 ### drp-m-0-112 — Tribunal's powers (s 12(1) IAA); orders are not awards
 *Keywords: interim measures, tribunal powers, IAA s 12(1), security for costs, discovery, preservation of property, preservation of evidence, securing amount in dispute, dissipation of assets, interim injunction, confidentiality, PT Pukuafu v Newmont, not an award, cannot be set aside, SIAC r 45*
 
-**End point:** A Singapore-seated tribunal may make orders or give directions to any party on the s 12(1) matters (box). A s 12 order or direction is not an "award": the s 2(1) definition excludes it. So it cannot be set aside under Art 34 or s 24 (*PT Pukuafu Indah v Newmont Indonesia* [2012] SGHC 187 at [19]). In that case the court had no jurisdiction to set aside an interim order restraining Indonesian proceedings. The leave requirement for enforcement under s 12(6) gives residual protection ([27]). SIAC25 r 45.1 lets the tribunal grant interim relief by order or award and require security.
+**End point:** **A Singapore-seated tribunal may make orders or give directions to any party on the s 12(1) matters (box). A s 12 order or direction is not an "award"** (s 2(1) excludes it), **so it cannot be set aside under Art 34 or s 24** (*PT Pukuafu Indah v Newmont Indonesia* [2012] SGHC 187 at [19]).
+
+- ***Pukuafu*:** the court had no jurisdiction to set aside an interim order restraining Indonesian proceedings. The leave requirement for enforcement under s 12(6) gives residual protection ([27]).
+- **SIAC25 r 45.1:** the tribunal may grant interim relief by order or award, and require security.
 
 > **IAA s 12(1): orders or directions for**
 > - (a) security for costs;
@@ -1426,7 +1683,10 @@ The tribunal decides whether to proceed, sets the procedure, and decides within 
 ### drp-m-0-114 — Model Law 1985 Art 17; the 2006 regime is not in force
 *Keywords: Model Law Art 17, 1985, interim measure of protection, security, 2006 amendments not enacted, Art 17A test, irreparable harm, reasonable possibility of success, Art 17B preliminary order, ex parte, 20 days, Art 17D, 17E, 17F, 17G, 17H, 17I*
 
-**End point:** Under the 1985 Model Law, in force in Singapore, the tribunal may, unless otherwise agreed, order a party to take an interim measure it considers necessary on the subject matter of the dispute, and require security (Art 17). The parties may agree it has no such power. The 2006 amendments, not enacted in Singapore, add the features set out below. Singapore instead enacted s 12 and s 12A.
+**End point:** **Under the 1985 Model Law (in force in Singapore) the tribunal may, unless otherwise agreed, order a party to take an interim measure it considers necessary on the subject matter of the dispute, and require security** (Art 17).
+
+- **Opt-out:** the parties may agree it has no such power.
+- **2006 amendments:** not enacted in Singapore; their features are in the box. Singapore instead enacted s 12 and s 12A.
 
 > **Model Law 2006 (not law in Singapore)**
 > - Art 17(2): measures to maintain the status quo, stop prejudice to the process, preserve assets or evidence.
@@ -1482,7 +1742,14 @@ The downside is that confidentiality may be lost. In Singapore, s 12A(6) means a
 ### drp-m-0-118 — Foreign-seated arbitrations; non-parties (s 12A(1)(b), (3))
 *Keywords: foreign seat, s 12A(1)(b), irrespective of place of arbitration, Swift-Fortune overruled, s 12A(3) inappropriate, seat court objectionable, Novo Nordisk v KBP Biosciences, non-signatory, non-party, Alphard Maritime*
 
-**End point:** Section 12A applies whether or not the seat is in Singapore (s 12A(1)(b)), reversing *Swift-Fortune v Magnifica Marine* [2006] SGCA 42. The court may refuse where a foreign seat makes an order inappropriate (s 12A(3)). That turns on whether the seat court would regard the relief as objectionable; that the lex arbitri lacks such relief is not enough (*Novo Nordisk v KBP Biosciences* [2025] SGHC(I) 22 at [107], not disturbed on appeal). The court may grant relief against a non-signatory to the arbitration agreement (*Novo Nordisk* at [95]) and a non-party to the arbitration (*KBP Biosciences v Novo Nordisk* [2026] SGCA(I) 2 at [88]). It may also act against non-parties within its jurisdiction (*Alphard Maritime v Samson Maritime* [2025] SGHC 154 at [35]).
+**End point:** **Section 12A applies whether or not the seat is in Singapore** (s 12A(1)(b)), reversing *Swift-Fortune v Magnifica Marine* [2006] SGCA 42.
+
+- **Refusal for a foreign seat (s 12A(3)):** the court may refuse where a foreign seat makes an order inappropriate. That turns on whether the seat court would regard the relief as objectionable; that the lex arbitri lacks such relief is not enough (*Novo Nordisk v KBP Biosciences* [2025] SGHC(I) 22 at [107], not disturbed on appeal).
+
+**Non-parties — relief may be granted against:**
+- a non-signatory to the arbitration agreement (*Novo Nordisk* at [95]);
+- a non-party to the arbitration (*KBP Biosciences v Novo Nordisk* [2026] SGCA(I) 2 at [88]);
+- non-parties within the court's jurisdiction (*Alphard Maritime v Samson Maritime* [2025] SGHC 154 at [35]).
 
 *Source note: IAA s 12A(1), (3); ARB-SN p56 paras 190–191; [2006] SGCA 42; [2025] SGHC(I) 22 at [95], [107]; [2026] SGCA(I) 2 at [88]; [2025] SGHC 154 at [35]; PYP23 p18 Q25. Conflict: ARB-SN says the CA at [89] did not overrule the [107] point; [89] does not address s 12A(3), so the block says only that the point was not disturbed on appeal.*
 
@@ -1505,7 +1772,10 @@ The downside is that confidentiality may be lost. In Singapore, s 12A(6) means a
 ### drp-m-0-121 — Enforcing foreign interim orders and emergency awards (s 27(1))
 *Keywords: foreign interim order, foreign emergency arbitrator award, IAA s 27(1), arbitral award includes order or direction, s 12(1)(c) to (j), CVG v CVH, refusal on s 31 grounds, NYC Art I awards only, Model Law 2006 Art 17H*
 
-**End point:** For Part III (foreign awards), "arbitral award" includes an order or direction of a tribunal on the s 12(1)(c)–(j) matters (IAA s 27(1)). So a foreign tribunal's interim orders, and a foreign emergency arbitrator's award, can be enforced in Singapore as foreign awards, subject to the s 31 refusal grounds (*CVG v CVH* [2022] SGHC 249). There, enforcement was ultimately refused because CVH could not present its case. Elsewhere this can be a problem, since the NYC covers only awards (Art I). States that adopted the 2006 Model Law enforce interim measures under Arts 17H–17I.
+**End point:** **For Part III (foreign awards), "arbitral award" includes a tribunal's order or direction on the s 12(1)(c)–(j) matters** (IAA s 27(1)). **So a foreign tribunal's interim orders, and a foreign emergency arbitrator's award, can be enforced in Singapore as foreign awards, subject to the s 31 refusal grounds** (*CVG v CVH* [2022] SGHC 249).
+
+- ***CVG v CVH*:** enforcement was ultimately refused because CVH could not present its case.
+- **Elsewhere:** this can be a problem, since the NYC covers only awards (Art I). States that adopted the 2006 Model Law enforce interim measures under Arts 17H–17I.
 
 *Source note: IAA s 27(1); ARB-SN p57 para 194; [2022] SGHC 249 at [1]–[2]. Conflict: ARB-SN cites CVG v CVH as "[2022] SGHC 49"; the correct citation is [2022] SGHC 249.*
 
@@ -1538,7 +1808,10 @@ The CA accepted that there is "no good reason for diffidence" in restraining for
 ### drp-m-0-124 — Enforceability abroad; UniCredit
 *Keywords: ASI enforceability, foreign court may ignore, comity, coercive power over party, UniCredit v RusChemAlliance, UK Supreme Court, French seat, English governing law*
 
-**End point:** Anti-suit injunctions raise comity concerns. They work only through the coercive power the court can exert over the party, and a foreign court may ignore them. Whether a Singapore ASI is enforceable abroad depends on that country's law. In *UniCredit Bank v RusChemAlliance* [2024] UKSC 15 the UK Supreme Court granted an ASI to protect an arbitration seated in France, its only link being English law governing the arbitration agreement. Singapore's apex courts have not yet considered this.
+**End point:** **Anti-suit injunctions raise comity concerns. They work only through the coercive power the court can exert over the party, and a foreign court may ignore them.** Whether a Singapore ASI is enforceable abroad depends on that country's law.
+
+- ***UniCredit Bank v RusChemAlliance* [2024] UKSC 15:** the UK Supreme Court granted an ASI to protect an arbitration seated in France, its only link being English law governing the arbitration agreement.
+- **Singapore:** the apex courts have not yet considered this.
 
 *Source note: ARB-SN p58–59 paras 196, 201–202 (UniCredit is a foreign case taken from ARB-SN; not checked)*
 
@@ -1581,28 +1854,56 @@ The CA accepted that there is "no good reason for diffidence" in restraining for
 - rectification;
 - indemnities;
 - costs.
-The tribunal may award any remedy the High Court could have ordered in civil proceedings (IAA s 12(5)(a)). It may award simple or compound interest from any date, at any rate and with any rest, on sums awarded, sums paid before the award, and costs (s 20(1)). Unless the award says otherwise, a sum awarded carries interest from the award date at the judgment-debt rate (s 20(3)). SIAC25 r 51.5 is similar.
+
+**The tribunal may award any remedy the High Court could have ordered in civil proceedings** (IAA s 12(5)(a)).
+
+**Interest:**
+- **Power:** simple or compound interest, from any date, at any rate and with any rest, on sums awarded, sums paid before the award, and costs (s 20(1)).
+- **Default post-award interest:** unless the award says otherwise, a sum awarded carries interest from the award date at the judgment-debt rate (s 20(3)).
+- **SIAC25 r 51.5:** similar.
 
 *Source note: IAA ss 12(5), 20; ARB-SN p60 paras 189–190 (second numbering run); SIAC25 r 51.5*
 
 ### drp-m-0-128 — Costs
 *Keywords: costs, loser pays, costs follow the event, proportional allocation, each party bears own costs, VV v VW, disproportionate costs not public policy, DKB v DKC, SIAC r 51.4, s 21 assessment by SIAC Registrar*
 
-**End point:** The final award usually deals with costs. The options are reasonable costs borne by the overall loser, allocated proportionally, or each party bearing its own. A costs award said to be so disproportionate as to breach public policy was not set aside. Proportionality in assessing arbitration costs is not part of Singapore public policy (*VV v VW* [2008] SGHC 11 at [31]). Courts have a discretion in related applications. In *DKB v DKC* [2025] SGHC(I) 21 at [30]–[31] the SICC refused costs to a successful stay applicant whose conduct showed no intention of arbitrating. Costs directed by an award are assessable by the SIAC Registrar unless the award says otherwise (IAA s 21).
+**End point:** **The final award usually deals with costs.**
+
+| Costs option | Effect |
+|---|---|
+| Loser pays | Reasonable costs borne by the overall loser |
+| Proportional | Costs allocated in proportion to success |
+| Each bears own | No order shifting costs |
+
+- **Not public policy:** a costs award said to be so disproportionate as to breach public policy was not set aside. Proportionality in assessing arbitration costs is not part of Singapore public policy (*VV v VW* [2008] SGHC 11 at [31]).
+- **Related court applications:** the court has a discretion. In *DKB v DKC* [2025] SGHC(I) 21 at [30]–[31] the SICC refused costs to a successful stay applicant whose conduct showed no intention of arbitrating.
+- **Assessment:** costs directed by an award are assessable by the SIAC Registrar unless the award says otherwise (IAA s 21).
 
 *Source note: ARB-SN p60–61 paras 191–193 (second run); [2008] SGHC 11 at [31]; [2025] SGHC(I) 21 at [30]–[31]; IAA s 21; SIAC25 r 51.4*
 
 ### drp-m-0-129 — What counts as an "award" (s 2(1) IAA)
 *Keywords: definition of award, IAA s 2(1), decision on the substance, interim, interlocutory, partial, excludes s 12 orders, substance not form, PT Asuransi v Dexia, DLS v DLT, provisional, monthly payments order, jurisdiction ruling*
 
-**End point:** Only an "award" can be set aside or enforced under the NYC. An "award" is a decision of the tribunal on the substance of the dispute, including interim, interlocutory or partial awards, but excluding s 12 orders or directions (IAA s 2(1)). Substance, not the title, decides (*PT Asuransi v Dexia* [2006] SGCA 41 at [70]; *DLS v DLT* [2025] SGHC 61 at [19], [22]). Orders and directions are provisional: they do not finally dispose of an issue or claim and can be varied ([22]). An order to make "Monthly Payments" pending final assessment was not an award ([27]). A ruling declining jurisdiction is not an award (*PT Asuransi* at [66]). For foreign awards, Part III counts s 12(1)(c)–(j) orders as awards (s 27(1)).
+**End point:** **Only an "award" can be set aside or enforced under the NYC. An "award" is a decision of the tribunal on the substance of the dispute, including interim, interlocutory or partial awards, but excluding s 12 orders or directions** (IAA s 2(1)).
+
+- **Substance, not the title, decides** (*PT Asuransi v Dexia* [2006] SGCA 41 at [70]; *DLS v DLT* [2025] SGHC 61 at [19], [22]).
+- **Orders and directions are provisional:** they do not finally dispose of an issue or claim and can be varied ([22]).
+
+| Decision | Award? |
+|---|---|
+| Order to make "Monthly Payments" pending final assessment | No (*DLS* at [27]) |
+| Ruling declining jurisdiction | No (*PT Asuransi* at [66]) |
+| Foreign tribunal's s 12(1)(c)–(j) order (Part III) | Yes, for enforcement as a foreign award (s 27(1)) |
 
 *Source note: IAA ss 2(1), 27(1); ARB-SN p61–63 paras 194–200 (second run); [2006] SGCA 41 at [66], [70]; [2025] SGHC 61 at [19], [22], [27]; PYP23 p54 Q1. Erratum: ARB-SN para 200(b) (p62) reads "inherently incapable of being varied"; the Examiner has confirmed it should read "inherently capable" (SILE notice, Nov 2026), consistent with DLS at [22].*
 
 ### drp-m-0-130 — Types of award (s 19A IAA)
 *Keywords: types of award, final award, interim award, partial award, consent award, default award, additional award, provisional ruling, IAA s 19A, more than one award, PT Perusahaan Gas Negara v CRW, time runs from receipt*
 
-**End point:** Unless otherwise agreed, the tribunal may make more than one award at different times on different aspects, e.g. on an issue affecting the whole claim or on part of a claim. It must say what the award covers (IAA s 19A; SIAC25 r 51.1). Interim and partial awards dispose of certain preliminary issues or claims before the rest (*PT Perusahaan Gas Negara v CRW Joint Operation* [2015] SGCA 30 at [45]–[47]). The time to set aside each runs from its receipt.
+**End point:** **Unless otherwise agreed, the tribunal may make more than one award at different times on different aspects** (e.g. an issue affecting the whole claim, or part of a claim). **It must say what the award covers** (IAA s 19A; SIAC25 r 51.1).
+
+- **Interim and partial awards:** dispose of certain preliminary issues or claims before the rest (*PT Perusahaan Gas Negara v CRW Joint Operation* [2015] SGCA 30 at [45]–[47]).
+- **Setting aside:** time to set aside each runs from its receipt.
 
 > **Kinds (ARB-SN para 202)**
 > - Final: terminates the proceedings (Art 32(1)).
@@ -1637,7 +1938,17 @@ The tribunal may award any remedy the High Court could have ordered in civil pro
 ### drp-m-0-132 — Form and content (Art 31; SIAC r 52)
 *Keywords: form of award, Art 31, in writing, signed, majority signatures, reason for omitted signature, reasons, unless agreed, consent award, date and place, deemed made at seat, SIAC r 52*
 
-**End point:** The award must be in writing and signed. With more than one arbitrator, the majority's signatures suffice if the reason for any omitted signature is stated (Art 31(1)). It states its reasons unless the parties agree otherwise or it is a consent award (Art 31(2)). It states its date and the place of arbitration, and is deemed made at that place (Art 31(3)). It is delivered to each party (Art 31(4)). Under the NYC a "foreign award" means one made at a seat outside Singapore. SIAC25 r 52 adds electronic or counterpart signing and delivery only after the costs are paid.
+**End point:** **The award must be in writing, signed, reasoned, dated, state the place of arbitration and be delivered to each party** (Art 31).
+
+| Requirement | Rule |
+|---|---|
+| Writing and signature | Signed; with more than one arbitrator, the majority's signatures suffice if the reason for any omitted signature is stated (Art 31(1)) |
+| Reasons | Required unless the parties agree otherwise or it is a consent award (Art 31(2)) |
+| Date and place | States its date and the place of arbitration, and is deemed made at that place (Art 31(3)) |
+| Delivery | To each party (Art 31(4)) |
+| SIAC25 r 52 additions | Electronic or counterpart signing; delivery only after the costs are paid |
+
+- **"Foreign award" under the NYC:** one made at a seat outside Singapore.
 
 *Source note: MAL Art 31; ARB-SN p64 paras 203–204 (second run); SIAC25 r 52*
 
@@ -1651,7 +1962,14 @@ The tribunal may award any remedy the High Court could have ordered in civil pro
 ### drp-m-0-134 — Time limits and SIAC scrutiny
 *Keywords: time limit for award, institutional rules, SIAC r 53, draft award 90 days, scrutiny by Registrar, mandate ends, Hasbro v Catalyst, no prejudice, Alphamix v Riviere du Rampart, tacit extension*
 
-**End point:** Arbitration laws rarely set time limits for awards; institutional rules may. Under SIAC25 r 53 the tribunal estimates timing within 30 days of the last submission. It submits the draft award within 90 days of the last submission unless the Registrar decides otherwise. The Registrar may suggest changes of form and point out matters of substance, and no award issues until approved as to form. If a time limit is missed there are two views:
+**End point:** **Arbitration laws rarely set time limits for awards; institutional rules may.**
+
+**SIAC25 r 53:**
+- the tribunal estimates timing within 30 days of the last submission;
+- it submits the draft award within 90 days of the last submission, unless the Registrar decides otherwise;
+- the Registrar may suggest changes of form and point out matters of substance; no award issues until approved as to form.
+
+**Time limit missed — two views:**
 - the mandate ends;
 - annulment is unjustified where there is no prejudice (*Hasbro v Catalyst*).
 In *Alphamix v District Council of Rivière du Rempart* [2023] UKPC 20 the parties' conduct showed a tacit agreement to extend, so an award 3 days late stood.
@@ -1661,7 +1979,11 @@ In *Alphamix v District Council of Rivière du Rempart* [2023] UKPC 20 the parti
 ### drp-m-0-135 — Correction of the award (Art 33(1)(a), (2))
 *Keywords: correction of award, Art 33(1)(a), computation error, clerical error, typographical error, 30 days, own initiative Art 33(2), DBX v DBZ, setting aside time limit, SIAC r 54.1*
 
-**End point:** Within 30 days of receipt (unless another period is agreed), a party may, with notice to the other, ask the tribunal to correct computation, clerical, typographical or similar errors. If justified, the tribunal corrects within 30 days of the request (Art 33(1)(a); SIAC25 r 54.1). The tribunal may also correct such errors on its own initiative within 30 days of the award (Art 33(2)). Effect on the setting-aside deadline:
+**End point:** **Correction of errors:** within 30 days of receipt (unless another period is agreed), a party may, with notice to the other, ask the tribunal to correct computation, clerical, typographical or similar errors. If justified, the tribunal corrects within 30 days of the request (Art 33(1)(a); SIAC25 r 54.1).
+
+- **Own initiative:** the tribunal may also correct such errors within 30 days of the award (Art 33(2)).
+
+**Effect on the setting-aside deadline:**
 - a party's request postpones the start of the 3 months until the request is disposed of (Art 34(3));
 - a correction on the tribunal's own initiative does not extend it (*DBX v DBZ* [2023] SGHC(I) 18 at [43], [56]).
 
@@ -1677,7 +1999,11 @@ In *Alphamix v District Council of Rivière du Rempart* [2023] UKPC 20 the parti
 ### drp-m-0-137 — Additional award; extension of time (Art 33(3)–(4))
 *Keywords: additional award, Art 33(3), claims presented but omitted, 30 days request, 60 days, Art 33(4) extend, infra petita, natural justice L W Infrastructure*
 
-**End point:** Unless otherwise agreed, a party may, with notice to the other, ask the tribunal within 30 days of receipt to make an additional award on claims presented but omitted from the award. If justified, the tribunal makes it within 60 days (Art 33(3)). The tribunal may extend the time for a correction, interpretation or additional award (Art 33(4)). Failing to hear the parties on issues for an additional award has founded a natural justice challenge (0-166). A key issue left undecided may also support setting aside (infra petita) or remission (PYP23 Q35).
+**End point:** **Unless otherwise agreed, a party may, with notice to the other, ask the tribunal within 30 days of receipt to make an additional award on claims presented but omitted from the award. If justified, the tribunal makes it within 60 days** (Art 33(3)).
+
+- **Extension:** the tribunal may extend the time for a correction, interpretation or additional award (Art 33(4)).
+- **Hear the parties:** failing to hear them on issues for an additional award has founded a natural justice challenge (0-166).
+- **Key issue left undecided:** may also support setting aside (infra petita) or remission (PYP23 Q35).
 
 *Source note: MAL Art 33(3)–(4); ARB-SN p66 paras 212–213, p86 para 277; PYP23 p28 Q35*
 
@@ -1702,7 +2028,12 @@ In *Alphamix v District Council of Rivière du Rempart* [2023] UKPC 20 the parti
 ### drp-m-0-138 — No appeal; exhaustive grounds; only at the seat
 *Keywords: no appeal, errors of law or fact final, PT Asuransi v Dexia, exhaustive grounds, Art 34(1), Art 1(2), seat court, General Division of the High Court, DBO v DBP, originating application, Registrar's Circular*
 
-**End point:** An award's errors of law or fact are final and binding. They cannot be appealed or set aside (*PT Asuransi v Dexia* [2006] SGCA 41 at [57]; *DBO v DBP* [2023] SGHC(I) 21 at [60], [65]). The only exceptions to finality are setting aside at the seat and resisting enforcement wherever it is sought. The setting-aside grounds are exhaustive: Art 34(2), plus IAA s 24 for Singapore seats. Setting aside is available only at the seat (Arts 1(2), 34(1)), before the General Division of the High Court (IAA s 8(1)), by originating application (ROC O 48 r 2(1)(d)). Compare AA s 49 for domestic awards (0-16).
+**End point:** **An award's errors of law or fact are final and binding: they cannot be appealed or set aside** (*PT Asuransi v Dexia* [2006] SGCA 41 at [57]; *DBO v DBP* [2023] SGHC(I) 21 at [60], [65]).
+
+- **Only exceptions to finality:** setting aside at the seat; resisting enforcement wherever it is sought.
+- **Grounds are exhaustive:** Art 34(2), plus IAA s 24 for Singapore seats.
+- **Where and how:** only at the seat (Arts 1(2), 34(1)), before the General Division of the High Court (IAA s 8(1)), by originating application (ROC O 48 r 2(1)(d)).
+- **Compare:** AA s 49 appeal on a point of law for domestic awards (0-16).
 
 *Source note: MAL Arts 1(2), 34; ARB-SN p67–68 paras 214–216, p70 paras 222–224; [2006] SGCA 41 at [57]; [2023] SGHC(I) 21 at [60], [65]; ROC O 48 r 2; PYP23 p11 Q18, p21 Q28*
 
@@ -1742,7 +2073,11 @@ In practice natural justice challenges plead both s 24(b) and Art 34(2)(a)(ii) (
 ### drp-m-0-142 — Natural justice: elements and threshold
 *Keywords: natural justice, John Holland v Toyo, four elements, which rule, how breached, connection with making of award, prejudice, Soh Beng Tee v Fairmount, read generously, not microscopically, DFI v DFJ, material evidence disregarded, different outcome, nemo judex, audi alteram partem, BZW v BZV*
 
-**End point:** Natural justice means no one is judge in their own cause and each party must be heard. The applicant must establish four elements (box) (*John Holland v Toyo Engineering* [2001] SGHC 48; applied in *BZW v BZV* [2022] SGCA 1 at [59]–[60]). The threshold is high. Courts do not scrutinise awards microscopically; awards are read generously, and only meaningful breaches that caused actual prejudice are remedied (*Soh Beng Tee v Fairmount Development* [2007] SGCA 28 at [65(f)]). Two steps apply for disregarded evidence (*DFI v DFJ* [2024] SGHC(I) 4 at [73]):
+**End point:** **Natural justice means no one is judge in their own cause and each party must be heard. The applicant must establish the four elements in the box** (*John Holland v Toyo Engineering* [2001] SGHC 48; applied in *BZW v BZV* [2022] SGCA 1 at [59]–[60]).
+
+**High threshold:** courts do not scrutinise awards microscopically. Awards are read generously, and only meaningful breaches that caused actual prejudice are remedied (*Soh Beng Tee v Fairmount Development* [2007] SGCA 28 at [65(f)]).
+
+**Disregarded evidence — two steps** (*DFI v DFJ* [2024] SGHC(I) 4 at [73]):
 - there was relevant and material evidence the tribunal disregarded;
 - in context, it would arguably have led to a different outcome.
 
@@ -1757,7 +2092,11 @@ In practice natural justice challenges plead both s 24(b) and Art 34(2)(a)(ii) (
 ### drp-m-0-143 — Raise the breach at the time, do not reserve it (China Machine)
 *Keywords: China Machine v Jaguar Energy, fair intimation, seek suspension, reserve position, cannot wait to see outcome, DNO v DNP, waiver, natural justice, DFM v DFL, Reliance Infrastructure, public policy disavowed*
 
-**End point:** A party that thinks the process has gone fatally wrong must give the tribunal fair intimation that it will take the point if the tribunal carries on. At the least it should seek a suspension until the breach is remedied. It cannot "reserve" its position and wait to see the result (*China Machine New Energy v Jaguar Energy Guatemala* [2020] SGCA 12 at [170]; *DNO v DNP* [2025] SGHC(I) 24 at [115]). It is a contradiction to claim irretrievable taint while presenting oneself as ready to proceed to an award. Likewise, public policy cannot be used to revive points a party disavowed before the tribunal, or raised and lost (*Reliance Infrastructure* [2024] SGCA(I) 10 at [75]; *DFM v DFL* [2024] SGCA 41 at [45]).
+**End point:** **Raise the breach at the time. A party that thinks the process has gone fatally wrong must give the tribunal fair intimation that it will take the point if the tribunal carries on; it cannot "reserve" its position and wait to see the result** (*China Machine New Energy v Jaguar Energy Guatemala* [2020] SGCA 12 at [170]; *DNO v DNP* [2025] SGHC(I) 24 at [115]).
+
+- **At the least:** seek a suspension until the breach is remedied.
+- **Why:** it is a contradiction to claim irretrievable taint while presenting oneself as ready to proceed to an award.
+- **Public policy is no back door:** it cannot revive points a party disavowed before the tribunal, or raised and lost (*Reliance Infrastructure* [2024] SGCA(I) 10 at [75]; *DFM v DFL* [2024] SGCA 41 at [45]).
 
 *Source note: ARB-SN p86 para 276, p89 para 288; [2020] SGCA 12 at [168]–[170]; [2025] SGHC(I) 24 at [115]; [2024] SGCA(I) 10 at [75]; [2024] SGCA 41 at [45]; SampleQs p58 Q8 (key p122: B); PYP23 p24 Q31*
 
@@ -1873,14 +2212,21 @@ The CA could not remit where remission was not raised below (*CBS v CBP* [2021] 
 ### drp-m-0-153 — Choice of remedies: setting aside and resisting are cumulative
 *Keywords: choice of remedies, active and passive remedies, cumulative, First Media v Astro, set aside at seat, resist enforcement, both, Registrar's Circular No 2 of 2025*
 
-**End point:** Under Singapore law, setting aside (only at the seat) and resisting enforcement (wherever enforcement is sought) are cumulative. The Model Law's "choice of remedies" lets a party actively seek setting aside, passively resist enforcement, or do both (*PT First Media v Astro* [2013] SGCA 57 at [71]). Not applying to set aside does not stop the debtor resisting enforcement, and vice versa. The Registrar's Circular No 2 of 2025 guides the conduct of arbitration originating applications for both.
+**End point:** **Under Singapore law, setting aside (only at the seat) and resisting enforcement (wherever enforcement is sought) are cumulative.**
+
+- **Choice of remedies:** a party may actively seek setting aside, passively resist enforcement, or do both (*PT First Media v Astro* [2013] SGCA 57 at [71]).
+- **Not applying to set aside** does not stop the debtor resisting enforcement, and vice versa.
+- **Practice:** the Registrar's Circular No 2 of 2025 guides the conduct of arbitration originating applications for both.
 
 *Source note: ARB-SN p69–70 paras 220–222; [2013] SGCA 57 at [71]; PYP23 p27 Q34*
 
 ### drp-m-0-154 — Enforcing a Singapore-seated award (s 19 IAA; First Media)
 *Keywords: enforcement of Singapore award, IAA s 19, permission of High Court, judgment in terms, domestic international award, Art 36 grounds, First Media v Astro, Chapter VIII excluded, s 18 consent award*
 
-**End point:** An award made in a Singapore-seated IAA arbitration may, with the High Court's permission, be enforced like a judgment, and judgment may be entered in its terms (IAA s 19; consent awards: s 18). The IAA lists no grounds for refusing permission. But the Art 36(1) grounds are available to resist enforcement of a Singapore-seated international award under s 19 (*PT First Media v Astro* [2013] SGCA 57 at [84], [86]–[87]). Chapter VIII was excluded only to preserve the NYC reciprocity regime, not to remove the choice of remedies.
+**End point:** **An award made in a Singapore-seated IAA arbitration may, with the High Court's permission, be enforced like a judgment, and judgment may be entered in its terms** (IAA s 19; consent awards: s 18).
+
+- **Resisting:** the IAA lists no grounds for refusing permission, but the Art 36(1) grounds are available to resist enforcement of a Singapore-seated international award under s 19 (*PT First Media v Astro* [2013] SGCA 57 at [84], [86]–[87]).
+- **Why:** Chapter VIII was excluded only to preserve the NYC reciprocity regime, not to remove the choice of remedies.
 
 *Source note: IAA ss 18–19; ARB-SN p79 paras 247–248; [2013] SGCA 57 at [84], [86]–[87]; PYP23 p9 Q16 (s 19 IAA read with Art 36)*
 
@@ -1964,14 +2310,26 @@ It may raise these itself. It applies its own State's public policy, not public 
 ### drp-m-0-163 — Award set aside at the seat
 *Keywords: award set aside at seat, s 31(2)(f), Art V(1)(e), First Media dicta, erga omnes, nullity, Hilmarton, Chromalloy, France, United States*
 
-**End point:** Enforcement may be refused if the award has been set aside or suspended by a competent court of the seat (IAA s 31(2)(f); NYC Art V(1)(e)). The Singapore CA said, obiter, that Singapore courts will not enforce a foreign award set aside at the seat. The erga omnes effect of annulment leaves no award to enforce (*PT First Media* [2013] SGCA 57 at [76]–[77]). Some courts take a different view: France enforced an award set aside in Switzerland (*Hilmarton*), and the US one set aside in Egypt (*Chromalloy*).
+**End point:** **Enforcement may be refused if the award has been set aside or suspended by a competent court of the seat** (IAA s 31(2)(f); NYC Art V(1)(e)).
+
+- **Singapore (obiter):** Singapore courts will not enforce a foreign award set aside at the seat. The erga omnes effect of annulment leaves no award to enforce (*PT First Media* [2013] SGCA 57 at [76]–[77]).
+- **Other courts differ:** France enforced an award set aside in Switzerland (*Hilmarton*); the US enforced one set aside in Egypt (*Chromalloy*).
 
 *Source note: IAA s 31(2)(f); ARB-SN p69 para 221, p87–88 paras 282–284; [2013] SGCA 57 at [76]–[77] (Hilmarton and Chromalloy are foreign cases taken from ARB-SN; not checked)*
 
 ### drp-m-0-164 — Transnational issue estoppel (Deutsche Telekom)
 *Keywords: transnational issue estoppel, Republic of India v Deutsche Telekom, seat court decision preclusive, Merck v Merck, elements, primacy principle, obiter, Hulley v Russian Federation, Sacofa v Super Sea Cable*
 
-**End point:** Transnational issue estoppel applies in international arbitration. A seat court's earlier decision on the validity of an award binds the parties in Singapore enforcement proceedings, so they cannot relitigate issues the seat court decided (*Republic of India v Deutsche Telekom* [2023] SGCA(I) 10 at [64]). The majority added, obiter, a "primacy principle": the seat court's decision on validity is presumed final and determinative, subject to public policy or evidential concerns ([46] ff). The concurring judge found issue estoppel and abuse of process sufficient. It was applied in *Hulley Enterprises v Russian Federation* [2025] SGHC(I) 19 at [111], [140], where Russia was estopped by the Dutch courts' decisions. The court held (1) *Deutsche Telekom* was binding ([111]); (2) transnational issue estoppel is consistent with de novo review of jurisdiction ([140]); and (3) because a State's consent to an arbitration agreement is a private act, no consideration "trumped" the estoppel.
+**End point:** **Transnational issue estoppel applies in international arbitration. A seat court's earlier decision on the validity of an award binds the parties in Singapore enforcement proceedings, so they cannot relitigate issues the seat court decided** (*Republic of India v Deutsche Telekom* [2023] SGCA(I) 10 at [64]).
+
+**Deutsche Telekom**
+- **Primacy principle (majority, obiter):** the seat court's decision on validity is presumed final and determinative, subject to public policy or evidential concerns ([46] ff).
+- **Concurring judge:** issue estoppel and abuse of process were sufficient.
+
+**Applied: *Hulley Enterprises v Russian Federation* [2025] SGHC(I) 19** — Russia was estopped by the Dutch courts' decisions. The court held:
+1. *Deutsche Telekom* was binding ([111]);
+2. transnational issue estoppel is consistent with de novo review of jurisdiction ([140]);
+3. because a State's consent to an arbitration agreement is a private act, no consideration "trumped" the estoppel.
 
 > **Elements (Deutsche Telekom at [64]; Sacofa v Super Sea Cable [2024] SGHC 54 at [65])**
 > - (a) the foreign judgment is capable of recognition in Singapore:
@@ -1986,14 +2344,29 @@ It may raise these itself. It applies its own State's public policy, not public 
 ### drp-m-0-165 — Public policy: narrow; illegality (AJU v AJT matrix)
 *Keywords: public policy, shock the conscience, clearly injurious to the public good, wholly offensive, most basic notions of morality and justice, PT Asuransi [59], Sanum v Laos, VV v VW, procedural fraud, CZD v CZE, illegality, AJU v AJT, CBX v CBZ four scenarios, palpable and indisputable illegality, Gokul Patnaik, GNC v ONI, deliberate falsity, DKB v DKC assumed facts*
 
-**End point:** Singapore public policy is narrow. It applies only where upholding the award would "shock the conscience", be "clearly injurious to the public good", be "wholly offensive to the ordinary reasonable and fully informed member of the public", or violate the forum's "most basic notion of morality and justice" (*PT Asuransi* [2006] SGCA 41 at [59]; *Sanum Investments v Government of the Lao PDR* [2022] 4 SLR 198 at [45]; *Government of the Lao PDR v Lao Holdings NV* [2024] SGHC(I) 9 at [64]–[69]).
-- **Three routes to a public policy challenge (ARB-SN para 289):** (1) the remedies ordered are contrary to public policy; (2) the award gives effect to an illegal or tainted underlying contract, the commonest, where the court must first decide whether to reopen the tribunal's illegality finding (matrix below); (3) the way the award was procured is contrary to public policy (procedural fraud).
+**End point:** **Singapore public policy is narrow.** It applies only where upholding the award would:
+- "shock the conscience";
+- be "clearly injurious to the public good";
+- be "wholly offensive to the ordinary reasonable and fully informed member of the public"; or
+- violate the forum's "most basic notion of morality and justice"
+
+(*PT Asuransi* [2006] SGCA 41 at [59]; *Sanum Investments v Government of the Lao PDR* [2022] 4 SLR 198 at [45]; *Government of the Lao PDR v Lao Holdings NV* [2024] SGHC(I) 9 at [64]–[69]).
+
+**Three routes to a public policy challenge:**
+1. The remedies ordered are contrary to public policy.
+2. The award gives effect to an illegal or tainted underlying contract. This is the commonest; the court must first decide whether to reopen the tribunal's illegality finding (matrix below).
+3. The way the award was procured is contrary to public policy (procedural fraud).
+
+**Limits and examples:**
 - **Not a second bite:** a party cannot use public policy to undermine an award on a point it disavowed before the tribunal, or raised and lost (*Reliance Infrastructure v Shanghai Electric* [2024] SGCA(I) 10 at [75]; *DFM v DFL* [2024] SGCA 41 at [45]; *China Machine v Jaguar Energy* [2020] 1 SLR 695 at [168]–[170]).
 - **Not public policy:** a disproportionate costs award (*VV v VW* [2008] SGHC 11).
 - **Procedural fraud:** can qualify, but must be material to the award (*CZD v CZE* [2023] SGHC 86 at [38]). Relitigating how an award was procured needs evidence of deliberate falsity on material matters that was not reasonably available at the hearing (*GNC Holdings v ONI Global* [2025] SGHC(I) 25 at [155], [158]; affd [2026] SGCA(I) 3 at [51]).
 - **Facts:** the court will not decide on assumed facts (*DKB v DKC* [2025] SGHC(I) 26 at [7]).
 - **Illegality:** only a tribunal's error about the content of the forum's public policy may be reopened (*AJU v AJT* [2011] SGCA 41). The CA has not yet considered the matrix below. Even where some illegality exists, it may not reach the public policy threshold (*Gokul Patnaik v Nine Rivers* [2020] SGHC(I) 23 at [203], [206]).
-Other States are broader (comparative, ARB-SN para 295): India's Supreme Court in *ONGC v Saw Pipes* added an all-encompassing ground of "patent illegality"; the Philippine CA in *Luzon Hydro* refused a Singapore-seated award applying costs-follow-the-event, because Philippine public policy does not make a bona fide litigant bear the other side's costs. Contrast *VV v VW* in Singapore.
+
+**Comparative — other States are broader:**
+- India's Supreme Court in *ONGC v Saw Pipes* added an all-encompassing ground of "patent illegality".
+- The Philippine CA in *Luzon Hydro* refused a Singapore-seated award applying costs-follow-the-event, because Philippine public policy does not make a bona fide litigant bear the other side's costs. Contrast *VV v VW* in Singapore.
 
 > **CBX v CBZ [2020] SGHC(I) 17 at [67]: can the court reopen the tribunal's finding on illegality?**
 > - Singapore law contract, tribunal found **not illegal** → court may intervene.
@@ -2024,7 +2397,12 @@ Other States are broader (comparative, ARB-SN para 295): India's Supreme Court i
 ### drp-m-0-167 — Adjourning enforcement pending a challenge at the seat (s 31(5))
 *Keywords: adjournment of enforcement, IAA s 31(5), Art VI NYC, pending setting aside at seat, suitable security, Man Diesel & Turbo v IM Skaugen, Aastar Trading v Olam, bona fide application, sliding scale merits, comity*
 
-**End point:** If an application to set aside or suspend the award is pending before the competent authority of the seat, the enforcement court may, if it thinks it proper, adjourn the enforcement proceedings. On the creditor's application it may order the debtor to give suitable security (IAA s 31(5); NYC Art VI). The discretion is wide (*Man Diesel & Turbo v IM Skaugen Marine* [2018] SGHC 132 at [45]–[46], [62]; *Aastar Trading v Olam Global Agri* [2025] SGHC 5 at [47]). The preliminary question is whether the seat application is bona fide and not a delaying tactic (*Man Diesel* at [49], [54]; *Aastar* at [48]). In *Man Diesel* adjournment was refused and immediate enforcement allowed.
+**End point:** **If an application to set aside or suspend the award is pending at the seat, the enforcement court may, if it thinks it proper, adjourn enforcement, and on the creditor's application order the debtor to give suitable security** (IAA s 31(5); NYC Art VI).
+
+- **Wide discretion** (*Man Diesel & Turbo v IM Skaugen Marine* [2018] SGHC 132 at [45]–[46], [62]; *Aastar Trading v Olam Global Agri* [2025] SGHC 5 at [47]).
+- **Preliminary question:** is the seat application bona fide and not a delaying tactic? (*Man Diesel* at [49], [54]; *Aastar* at [48]).
+- **Then weigh the factors in the box.**
+- **Result in *Man Diesel*:** adjournment refused; immediate enforcement allowed.
 
 > **Factors (Man Diesel; Aastar at [59]–[61]), weighed to reach the most just or least unjust outcome**
 > - the merits of the seat challenge, on a sliding scale;
@@ -2053,7 +2431,18 @@ Other States are broader (comparative, ARB-SN para 295): India's Supreme Court i
 ### drp-m-1-1 — Mediation compared with negotiation, arbitration and litigation
 *Keywords: mediation v negotiation, mediation v arbitration, mediation v litigation, decision-maker, interest-based, rights-based, consensual, adversarial, confidential, public forum, binding settlement agreement, binding award, binding judgment, costs, duration, future relationship, past events*
 
-**End point:** In negotiation and mediation the parties decide. The process is interest-based, consensual, problem-solving and confidential, relatively inexpensive and short. It focuses on a solution and a possible future relationship. The MED-1 table lists "Binding Settlement Agreement" only under mediation, not under negotiation, so a limb saying negotiation ends in a binding settlement agreement should be treated as wrong by the deck (in law a negotiated agreement can still be a binding contract, 1-39). In arbitration and litigation a neutral arbitrator or judge decides. The process is rights-based and adversarial, more expensive and longer, and looks at legal rights and past events. Arbitration is confidential and ends in a binding award; litigation is public and ends in a binding judgment.
+**End point:** **In negotiation and mediation the parties decide; in arbitration and litigation a neutral arbitrator or judge decides.**
+
+| | Negotiation and mediation | Arbitration and litigation |
+|---|---|---|
+| Who decides | The parties | A neutral arbitrator or judge |
+| Nature | Interest-based, consensual, problem-solving | Rights-based, adversarial |
+| Focus | A solution and a possible future relationship | Legal rights and past events |
+| Cost and time | Relatively inexpensive and short | More expensive and longer |
+| Privacy | Confidential | Arbitration confidential; litigation public |
+| Outcome | Mediation: binding settlement agreement | Arbitration: binding award; litigation: binding judgment |
+
+- **Exam trap:** the course's comparison lists a binding settlement agreement only under mediation, not under negotiation. Treat a limb saying negotiation ends in a binding settlement agreement as wrong, although in law a negotiated agreement can still be a binding contract (1-39).
 
 *Source note: MED-1 p4 (comparison table); SampleQs p60 Q2 (key p122: D, mediation focuses on solutions and possible future relationship); PYP21-MED Q1.9(a)*
 
@@ -2216,7 +2605,11 @@ Private organisations also provide mediation services.
 ### drp-m-1-14 — Designated mediation service providers and certified mediators
 *Keywords: designated mediation service provider, Mediation Act s 7, approved certification scheme, certified mediator, Singapore International Mediation Centre, Singapore Mediation Centre, Tripartite Alliance for Dispute Management, TADM, WIPO Arbitration and Mediation Center, SIMI Credentialing Scheme, Gazette, s 12(3)(a)*
 
-**End point:** The Minister may designate mediation service providers and approve certification schemes, with notice in the Gazette (MA s 7). This matters because a pre-action mediated settlement can be recorded as a court order only if a designated provider administered the mediation or a certified mediator conducted it (s 12(3)(a)). From 1 Nov 2017 the designated providers were SIMC, SMC, TADM and WIPO AMC, and the SIMI Credentialing Scheme (SIMI Certified Mediator) was the approved certification scheme.
+**End point:** **A pre-action mediated settlement can be recorded as a court order only if a designated provider administered the mediation or a certified mediator conducted it** (MA s 12(3)(a)).
+
+- **Designation:** the Minister may designate mediation service providers and approve certification schemes, with notice in the Gazette (MA s 7).
+- **Designated providers from 1 Nov 2017:** SIMC, SMC, TADM and WIPO AMC.
+- **Approved certification scheme:** the SIMI Credentialing Scheme (SIMI Certified Mediator).
 
 *Source note: MA ss 7, 12(3)(a); MinLaw-2017 (designations from 1 Nov 2017; later changes to the list not checked); CYR-MED s 2; PYP23 p42 Q49 (cand A, SMC; unofficial)*
 
@@ -2362,7 +2755,15 @@ Private organisations also provide mediation services.
 ### drp-m-1-24 — State Courts PD 34: presumption of ADR
 *Keywords: State Courts Practice Directions 2021, PD 34, presumption of Alternative Dispute Resolution, all civil claims, Court ADR modalities, case conference, Form 2 Appendix A1, opted out for unsatisfactory reasons, costs, O 21 r 2(2)(a), CDRC*
 
-**End point:** A "presumption of Alternative Dispute Resolution" applies to all civil claims filed in the State Courts. The Court may refer suitable matters to a Court ADR modality at a case conference (StCPD 34(5)). Parties wanting Court ADR earlier file Form 2 of Appendix A1 (34(6)). If the Court thinks ADR suitable and a party opts out for unsatisfactory reasons, that conduct may be taken into account in later costs orders under O 21 r 2(2)(a) (34(8)). The 2021 paper asked about this presumption and a client reluctant to attend court mediation.
+**End point:** **A "presumption of Alternative Dispute Resolution" applies to all civil claims filed in the State Courts.**
+
+| Point | Rule |
+|---|---|
+| Court referral | The Court may refer suitable matters to a Court ADR modality at a case conference (StCPD 34(5)) |
+| Earlier ADR | Parties wanting Court ADR earlier file Form 2 of Appendix A1 (34(6)) |
+| Opting out | If the Court thinks ADR suitable and a party opts out for unsatisfactory reasons, that conduct may be taken into account in later costs orders under O 21 r 2(2)(a) (34(8)) |
+
+- **Pattern (PYP21-MED Q1.5):** the presumption, and a client reluctant to attend court mediation.
 
 *Source note: StCPD para 34(5)–(8) (last updated 15 Jul 2026); MED-3 p39, p44–46; PYP21-MED Q1.5. Conflict: NIC-MED and CEL cite "PD 26(7), 35(28)–(29)" with ROC 2014 O 59 r 5(1)(c) and O 34A r 6; the current provisions are StCPD 34 and ROC 2021 O 21.*
 
@@ -2432,7 +2833,13 @@ Private organisations also provide mediation services.
 ### drp-m-1-29 — Mediation agreement (s 4)
 *Keywords: mediation agreement, Mediation Act s 4, refer dispute to mediation, clause or separate agreement, in writing, recorded in any form, incorporation by reference, bill of lading*
 
-**End point:** A "mediation agreement" is an agreement by two or more persons to refer all or part of an existing or future dispute to mediation (MA s 4(1)). It may be a clause or a separate agreement (s 4(2)). It must be in writing (s 4(3)), which is satisfied if its content is recorded in any form, even if concluded orally or by conduct (s 4(4)). A reference to a document containing a mediation clause can incorporate it (s 4(5)–(6)).
+**End point:** **A "mediation agreement" is an agreement by two or more persons to refer all or part of an existing or future dispute to mediation** (MA s 4(1)).
+
+| Point | Rule |
+|---|---|
+| Form | A clause or a separate agreement (s 4(2)) |
+| Writing | Required (s 4(3)); satisfied if its content is recorded in any form, even if concluded orally or by conduct (s 4(4)) |
+| Incorporation | A reference to a document containing a mediation clause can incorporate it (s 4(5)–(6)) |
 
 *Source note: MA s 4; MED-3 p25 (s 4 query on whether mediation counts as negotiations to settle)*
 
@@ -2567,7 +2974,13 @@ An international settlement agreement under the SCMA can still be a mediated set
 ### drp-m-1-39 — A settlement agreement is a contract
 *Keywords: settlement agreement contract, offer, acceptance, consideration, certainty, intention to create legal relations, Tiong Swee Eng v Yeo Khee Siang, Lim Koon Park, misrepresentation, Sita Jaswant Kaur v Surindar Singh, subject to contract*
 
-**End point:** A mediated settlement agreement is simply a species of contract. Formation needs offer, acceptance, consideration, certainty and intention to create legal relations. General principles, such as actionable misrepresentation, apply (*Tiong Swee Eng v Yeo Khee Siang* [2015] SGHC 116 at [19]–[21], applying *Lim Koon Park v Yap Jin Meng Bryan*). Whether an agreement made after mediation binds depends on the usual contractual principles and on an intention to be legally bound (*Sita Jaswant Kaur v Surindar Singh* [2013] SGHC 176 at [5]–[6]). "Subject to contract" wording can prevent a binding agreement arising. Disclosure to enforce or dispute the agreement needs permission under MA s 9(3)(a).
+**End point:** **A mediated settlement agreement is simply a species of contract.**
+
+- **Formation:** offer, acceptance, consideration, certainty and intention to create legal relations.
+- **General principles apply,** such as actionable misrepresentation (*Tiong Swee Eng v Yeo Khee Siang* [2015] SGHC 116 at [19]–[21], applying *Lim Koon Park v Yap Jin Meng Bryan*).
+- **Agreement made after mediation:** whether it binds depends on the usual contractual principles and an intention to be legally bound (*Sita Jaswant Kaur v Surindar Singh* [2013] SGHC 176 at [5]–[6]).
+- **"Subject to contract"** wording can prevent a binding agreement arising.
+- **Disclosure** to enforce or dispute the agreement needs permission under MA s 9(3)(a).
 
 *Source note: MED-3 p8, p27, p29, p34; [2015] SGHC 116 at [19]–[21]; [2013] SGHC 176 at [5]–[6]. Sita Jaswant Kaur was reversed on appeal (Surindar Singh s/o Jaswant Singh v Sita Jaswant Kaur [2014] SGCA 37); MED-3 relies on the High Court only for the general contractual point stated here. MED-3 cites the SLR reports [2015] 3 SLR 1141 and [2013] 4 SLR 838.*
 
@@ -2612,7 +3025,12 @@ An international settlement agreement under the SCMA can still be a mediated set
 ### drp-m-1-43 — Singapore Convention on Mediation: scope and exclusions
 *Keywords: Singapore Convention on Mediation, United Nations Convention on International Settlement Agreements Resulting from Mediation, 7 August 2019, international settlement agreement, commercial dispute, in writing, places of business in different States, Art 1, exclusions, consumer, family, inheritance, employment, court-approved settlement, recorded as arbitral award*
 
-**End point:** The Convention (opened for signature in Singapore on 7 Aug 2019) applies to a written agreement resulting from mediation that resolves a commercial dispute and is international when concluded (Art 1(1)). Singapore gives it effect through the Singapore Convention on Mediation Act 2020 (SCMA s 3). "Mediation" means a third person helps the parties without authority to impose a solution (SCMA s 2(1); Art 2(3)). Not in the 2026 slides; covered because the Convention is part of Singapore's mediation framework.
+**End point:** **The Convention applies to a written agreement resulting from mediation that resolves a commercial dispute and is international when concluded** (Art 1(1)).
+
+- **Opened for signature:** in Singapore on 7 Aug 2019.
+- **In Singapore:** given effect through the Singapore Convention on Mediation Act 2020 (SCMA s 3).
+- **"Mediation":** a third person helps the parties without authority to impose a solution (SCMA s 2(1); Art 2(3)).
+- **Scope note:** not in the 2026 slides; covered because the Convention is part of Singapore's mediation framework.
 
 > **Convention Art 1**
 > - (1) International if (a) at least two parties have their places of business in different States; or (b) the parties' State differs from the State where a substantial part of the obligations is performed, or with which the subject matter is most closely connected.
@@ -2624,7 +3042,11 @@ An international settlement agreement under the SCMA can still be a mediated set
 ### drp-m-1-44 — Singapore Convention on Mediation Act 2020: recording and refusal
 *Keywords: SCMA s 4, apply to High Court, record international settlement agreement as order of court, invoke agreement as defence, s 5, enforce as judgment, s 6 evidence resulted from mediation, mediator's signature, institution attestation, s 7 grounds for refusing, incapacity, null and void, not binding, modified, performed, not clear, serious breach by mediator, failure to disclose impartiality, public policy*
 
-**End point:** A party to an international settlement agreement may apply to the High Court to record it as an order of court, to enforce it, or to invoke it to prove a matter already resolved (SCMA s 4). Once recorded it is enforceable like a High Court judgment (s 5). The applicant files the signed agreement and evidence that it resulted from mediation, e.g. the mediator's signature or an institution's attestation, with a certified translation if needed (s 6). Refusal follows Convention Art 5 (box).
+**End point:** **A party to an international settlement agreement may apply to the High Court to record it as an order of court, to enforce it, or to invoke it to prove a matter already resolved** (SCMA s 4).
+
+- **Effect:** once recorded, it is enforceable like a High Court judgment (s 5).
+- **Filing (s 6):** the signed agreement; evidence that it resulted from mediation (e.g. the mediator's signature or an institution's attestation); a certified translation if needed.
+- **Refusal:** follows Convention Art 5 (box).
 
 > **SCMA s 7(2): refusal grounds (to be proved by the resisting party)**
 > - (a) incapacity of a party;
@@ -2815,7 +3237,17 @@ These rest on PCR r 6 and Mediation Act ss 9–11.
 *Keywords: PCR r 8A, conduct of alternative dispute resolution process, respectful of ADR process and mediator, courteous, good faith, must not knowingly mislead mediator, must not knowingly assist or permit client to mislead, wheelchair neck brace exaggeration*
 
 **End point:** PCR r 8A governs conduct in any ADR process (box). A client planning to exaggerate an injury at mediation, e.g. arriving in a wheelchair, must be advised against it, and the lawyer cannot assist (PYP21-MED Q1.7).
-- **MED-5 slide 8 rule map (which PCR rule?):** r 5 competence in advising; r 6 protecting client confidentiality; r 7 courtesy and fairness (to other lawyers: r 7(2) "must treat other legal practitioners with courtesy and fairness"; r 7(1) principles of respect, good faith and dignified, courteous dealing; r 7(3) no direct contact with a represented party without consent or another listed exception); r 8 honesty, honourability and good faith in conducting the negotiation; r 22 avoiding conflicts of interest. r 8A (box) governs conduct in the ADR process itself.
+
+**Which PCR rule?**
+
+| Issue | PCR rule |
+|---|---|
+| Competence in advising | r 5 |
+| Protecting client confidentiality | r 6 |
+| Courtesy and fairness | r 7: to other lawyers, r 7(2) "must treat other legal practitioners with courtesy and fairness"; r 7(1) principles of respect, good faith and dignified, courteous dealing; r 7(3) no direct contact with a represented party without consent or another listed exception |
+| Honesty, honourability and good faith in conducting the negotiation | r 8 |
+| Avoiding conflicts of interest | r 22 |
+| Conduct in the ADR process itself | r 8A (box) |
 
 > **PCR r 8A**
 > - (1) Always be respectful of the ADR process and of the adjudicator, mediator or other person conducting it.

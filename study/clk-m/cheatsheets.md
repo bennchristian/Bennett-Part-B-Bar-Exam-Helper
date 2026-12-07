@@ -39,7 +39,12 @@ a `Conflict:` sentence.
 
 **End point:** Personal data is data, whether true or not, about an individual who can be identified from that data alone or with other information the organisation has or is likely to have access to; it covers facts and opinions.
 
-**Exam pattern (SampleQs p89 Q1, which is FALSE?):** true: personal data can include information that is false or inaccurate ("whether true or not"); the same information can be personal data of more than one individual, because information about one individual may contain information about another individual (PDPC Advisory Guidelines on Key Concepts in the PDPA); it must identify the individual alone or with other information. False: "personal data only relates to living individuals", because an individual is a natural person, living or deceased, and data about someone dead 10 years or less is still partly protected (clk-m-0-3). Answer C.
+**Exam pattern (SampleQs p89 Q1, which is FALSE?):** **Answer C** ("personal data only relates to living individuals" is false).
+
+- **False (C):** an individual is a natural person, living or deceased; data about someone dead 10 years or less is still partly protected (clk-m-0-3).
+- **True (A):** personal data can include information that is false or inaccurate ("whether true or not").
+- **True (B):** the same information can be personal data of more than one individual, because information about one individual may contain information about another individual (PDPC Advisory Guidelines on Key Concepts in the PDPA).
+- **True (D):** it must identify the individual alone or with other information.
 
 *Source note: PDPA p11 (s 2(1)); DP-1 p17; SampleQs p89 Q1, key p130; KC p16 (more than one individual); DP-1 p17 (living or deceased)*
 
@@ -76,7 +81,13 @@ a `Conflict:` sentence.
 ### clk-m-0-6 — Data intermediaries — what a DI owes
 *Keywords: data intermediary, DI, DI obligations, data intermediary obligations, processor, processing on behalf, written contract, data controller, protection, retention, DI notifies the organisation, PDPA s 4(2), s 4(3), s 24, s 25, s 26C(3)(a), s 26E*
 
-**End point:** A data intermediary (DI) processing personal data for another organisation under a written contract owes only three things. It must protect the data (s 24), stop retaining it once it is no longer needed (s 25), and tell the organisation, not the PDPC, of a data breach without undue delay (s 26C(3)(a)). The organisation keeps every obligation as if it processed the data itself (s 4(3)), so it assesses the breach and notifies the PDPC.
+**End point:** **A data intermediary (DI) processing personal data for another organisation under a written contract owes only three things:**
+
+1. protect the data (s 24);
+2. stop retaining it once it is no longer needed (s 25);
+3. tell the organisation, not the PDPC, of a data breach without undue delay (s 26C(3)(a)).
+
+**The organisation** keeps every obligation as if it processed the data itself (s 4(3)), so it assesses the breach and notifies the PDPC.
 
 > **PDPA s 4(2)–(3): what a data intermediary owes**
 > - Applies to a DI processing personal data on behalf of and for the purposes of another organisation, under a contract evidenced or made in writing (s 4(2)).
@@ -128,14 +139,27 @@ a `Conflict:` sentence.
 
 **End point:** Legitimate interests, business improvement and deemed consent by notification cannot be used to send marketing messages, so consent (or another basis) is needed; it is false that marketing never needs consent.
 
-**Exam pattern (SampleQs p90 Q5, which is FALSE?):** false: "consent is not required for marketing purposes" (above). True: no consent is needed where collection, use or disclosure without consent is required or authorised under the PDPA or any other written law (s 13(b)); an organisation may rely on the individual's consent or deemed consent (ss 13(a), 15, 15A); no consent is needed where processing is necessary for a purpose clearly in the individual's interests, subject to the conditions in First Schedule Part 1 (clk-m-0-15). Answer A.
+**Exam pattern (SampleQs p90 Q5, which is FALSE?):** **Answer A** ("consent is not required for marketing purposes" is false; see above).
+
+- **True:** no consent is needed where collection, use or disclosure without consent is required or authorised under the PDPA or any other written law (s 13(b)).
+- **True:** an organisation may rely on the individual's consent or deemed consent (ss 13(a), 15, 15A).
+- **True:** no consent is needed where processing is necessary for a purpose clearly in the individual's interests, subject to the conditions in First Schedule Part 1 (clk-m-0-15).
 
 *Source note: PDPA p98 (First Sch Pt 3 para 1(4)), p103-105 (Pt 5); PDPR p15 (reg 13); SampleQs p90 Q5, key p130; PDPA p20 (s 13), p95 (First Sch Pt 1 para 1)*
 
 ### clk-m-0-9 — Valid consent
 *Keywords: consent, validity, false or misleading, beyond reasonable, PDPA s 13, s 14, s 20 purposes, notified purposes, informed consent, condition of providing a product or service, deceptive practices, consent by someone acting on the individual's behalf*
 
-**End point:** Consent is valid only if the individual was first told the organisation's purposes, as s 20 requires (see [0-23](#clk-m-0-23)), and consented for that purpose (s 14(1)). "The s 20 purposes" are not a statutory list: they are whatever purposes the organisation itself notified for collecting, using or disclosing the data. Consent is invalid if it was required as a condition of a product or service beyond what is reasonable to provide it, or obtained by false or misleading information or deceptive practices (s 14(2)–(3)). Consent may be given by a person validly acting on the individual's behalf (s 14(4)).
+**End point:** **Consent is valid only if the individual was first told the organisation's purposes (s 20, see [0-23](#clk-m-0-23)) and consented for that purpose (s 14(1)).**
+
+"The s 20 purposes" are not a statutory list: they are whatever purposes the organisation itself notified for collecting, using or disclosing the data.
+
+**Consent is invalid if** (s 14(2)–(3)):
+
+- it was required as a condition of a product or service, beyond what is reasonable to provide it; or
+- it was obtained by false or misleading information or deceptive practices.
+
+**Who may consent:** a person validly acting on the individual's behalf may give consent (s 14(4)).
 
 *Source note: PDPA p20-21 (ss 13-14), p27 (s 20)*
 
@@ -351,14 +375,23 @@ a `Conflict:` sentence.
 ### clk-m-0-32 — Data portability
 *Keywords: data portability, porting, not in force, Part 6B, Part VIB, commencement, when in force, Personal Data Protection (Amendment) Act 2020, Act 40 of 2020, s 14, no commencement date*
 
-**End point:** Data portability is legislated but not yet in force. It was added as Part 6B by s 14 of the Personal Data Protection (Amendment) Act 2020 (Act 40 of 2020). That Act came into force on 1 Feb 2021 **except** s 14 (and a few others), and no commencement date has been fixed for s 14: the consolidated PDPA current at 6 Dec 2026 still omits Part 6B. In the exam, list portability as a right that exists on the statute book but is not yet in force (SampleQs p92 Q9, [0-31](#clk-m-0-31)).
+**End point:** **Data portability is legislated but not yet in force.**
+
+- It was added as Part 6B by s 14 of the Personal Data Protection (Amendment) Act 2020 (Act 40 of 2020).
+- That Act came into force on 1 Feb 2021 **except** s 14 (and a few others). No commencement date has been fixed for s 14: the consolidated PDPA current at 6 Dec 2026 still omits Part 6B.
+- **In the exam:** list portability as a right that exists on the statute book but is not yet in force (SampleQs p92 Q9, [0-31](#clk-m-0-31)).
 
 *Source note: DP-1 p32; PDPA legislative history, item 8 (Act 40/2020 commencement "1 February 2021 (except sections 14, 24, 39, 42, 44 and 45)", then "1 October 2022" for some of the excepted sections, which did not include Part 6B); Act 40/2020 s 14 ("New Part VIB"); SSO PDPA current version as at 6 Dec 2026 (no Part 6B text).*
 
 ### clk-m-0-33 — Private action under s 48O — which breaches
 *Keywords: s48O, s 48O, section 48O, right of private action, private action, sue the organisation, civil action, Part 4, Part 5, Part 6, Part 6A, Part 6B, not Part 3, Accountability Obligation, ss 11-12, Do Not Call, injunction, declaration, damages, PDPC decision final, who can sue, which obligations, data protection officer, DPO, s 11, policies and practices, s 12, protection obligation, reasonable security arrangements, s 24, consent, purpose, access, correction, accuracy, retention, transfer, data breach notification, dictionary attacks, s 48B*
 
-**End point:** Under s 48O, a person who suffers loss or damage directly from an organisation's breach of Parts 4, 5, 6, 6A or 6B (or from a person's breach of the Do Not Call provisions or s 48B(1)) may sue for an injunction, declaration or damages. Part 3, the Accountability Obligation (ss 11–12), is not listed, so a s 48O claim cannot rest on a breach of the accountability obligations. If the PDPC has decided on the breach, the claim must wait until that decision is final.
+**End point:** **A person who suffers loss or damage directly from a breach of Parts 4, 5, 6, 6A or 6B may sue under s 48O. Part 3 (accountability, ss 11–12) is not listed.**
+
+- **Who can be sued:** an organisation in breach of Parts 4, 5, 6, 6A or 6B, or a person in breach of the Do Not Call provisions or s 48B(1).
+- **Remedies:** injunction, declaration or damages.
+- **Not actionable:** a breach of the accountability obligations (Part 3, ss 11–12).
+- **Timing:** if the PDPC has decided on the breach, the claim must wait until that decision is final.
 
 > **PDPA s 48O: right of private action**
 > - Who can sue (s 48O(1)): a person who suffers loss or damage directly as a result of a contravention —
@@ -508,7 +541,11 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 ### clk-m-0-77 — Directions and penalties: procedure and enforcement (ss 48K, 48M)
 *Keywords: written notice, proposed direction, preliminary decision, written representations, 14 days, 28 days, instalments, interest, takes effect on service, registration in District Court, enforce direction, enforce financial penalty, PDPA s 48K, s 48M*
 
-**End point:** Before giving a direction or imposing a financial penalty, the PDPC must give written notice of the proposed action and allow written representations; for a penalty the window is at least 14 days (s 48K(1)-(2)). The decision takes effect only when served (s 48K(7)), and a penalty is payable by a date at least 28 days after the notice (s 48K(8)). To enforce a direction or penalty notice, the PDPC registers it in a District Court, after which it is enforceable as a District Court order (s 48M).
+**End point:** **Notice and representations first; the decision takes effect only on service; enforce by registering in a District Court.**
+
+- **Before acting:** the PDPC must give written notice of the proposed direction or financial penalty and allow written representations; for a penalty, at least 14 days (s 48K(1)-(2)).
+- **Effect and payment:** the decision takes effect only when served (s 48K(7)); a penalty is payable by a date at least 28 days after the notice (s 48K(8)).
+- **Enforcement:** the PDPC registers the direction or penalty notice in a District Court, after which it is enforceable as a District Court order (s 48M).
 
 > **PDPA s 48K: procedure**
 > - (1) Written notice first, stating:
@@ -531,7 +568,17 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 ### clk-m-0-78 — Part 10 offences and penalties (ss 51, 54-56)
 *Keywords: offence, access request without authority, correction request without authority, data porting request without authority, evade a request, destroy records, falsify, obstruct the Commission, refuse to provide information, false or misleading statement, general penalty, $10,000, 3 years, District Court jurisdiction, composition, PDPA s 51, s 54, s 55, s 56*
 
-**End point:** Section 51 makes it an offence to make an access, correction or porting request about someone else without their authority, to dispose of or falsify records to evade an access or correction request, to obstruct the PDPC, to refuse without reasonable excuse to give it information or attend, or to give it false or misleading information. Where no penalty is stated, the general penalty is a fine up to $10,000 and/or up to 3 years' imprisonment (s 56). These are distinct from the Part 9B offences by individuals (clk-m-0-38).
+**End point:** **Section 51 creates the Part 10 offences; where no penalty is stated, the general penalty is a fine up to $10,000 and/or up to 3 years (s 56).**
+
+Section 51 offences:
+
+- making an access, correction or porting request about someone else without their authority;
+- disposing of or falsifying records to evade an access or correction request;
+- obstructing the PDPC;
+- refusing, without reasonable excuse, to give the PDPC information or to attend;
+- giving the PDPC false or misleading information.
+
+These are distinct from the Part 9B offences by individuals (clk-m-0-38).
 
 > **PDPA s 51 and Part 10 general provisions**
 > - s 51(1)-(2): requests without the other individual's authority, max $5,000 and/or 12 months:
@@ -551,7 +598,11 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 ### clk-m-0-79 — Corporate officers and employer liability (ss 52, 52A, 53)
 *Keywords: employer liable for employee, vicarious liability, course of employment, with or without knowledge or approval, practicable steps defence, officer of the corporation, director, consented, connived, knowingly concerned, failed to take reasonable steps, state of mind of a corporation, partnership, unincorporated association, PDPA s 52, s 52A, s 53*
 
-**End point:** Anything an employee does in the course of employment is treated, for the PDPA, as done by the employer as well, whether or not the employer knew or approved (s 53(1)). For an offence, the employer has a defence if it proves it took such steps as were practicable to prevent the conduct (s 53(2)). When a corporation commits an offence, an officer or manager who consented, connived, was knowingly concerned, or knew or ought to have known and failed to take all reasonable steps to stop it, is guilty of the same offence (s 52(2)).
+**End point:** **An employee's acts in the course of employment are the employer's too, known or not (s 53(1)); a corporation's offence can also be its officers' (s 52(2)).**
+
+- **Employer:** anything an employee does in the course of employment is treated, for the PDPA, as done by the employer as well, whether or not the employer knew or approved (s 53(1)).
+- **Employer's defence (offences only):** it proves it took such steps as were practicable to prevent the conduct (s 53(2)).
+- **Officers:** when a corporation commits an offence, an officer or manager who consented, connived, was knowingly concerned, or knew or ought to have known and failed to take all reasonable steps to stop it, is guilty of the same offence (s 52(2)).
 
 > **PDPA ss 52-53**
 > - s 52(1): a corporation's state of mind is shown by an officer, employee or agent acting within actual or apparent authority with that state of mind.
@@ -570,7 +621,10 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 ### clk-m-0-80 — Re-identification defence: specified purposes (s 48F(2)(c), Eleventh Schedule)
 *Keywords: re-identification, anonymised information, specified purpose, Eleventh Schedule, testing anonymisation, testing integrity and confidentiality, security testing, notify the Commission, defence, balance of probabilities, PDPA s 48F*
 
-**End point:** Unauthorised re-identification of anonymised information is an offence (s 48F(1); clk-m-0-38). It is a defence, proved on a balance of probabilities, that the accused reasonably believed the re-identification was for a specified purpose and notified the PDPC or the organisation as soon as practicable (s 48F(2)(c)). The specified purposes in the Eleventh Schedule are all about testing anonymisation and the security of anonymised information.
+**End point:** **Unauthorised re-identification of anonymised information is an offence (s 48F(1); clk-m-0-38). There is a specified-purpose defence (s 48F(2)(c)).**
+
+- **The defence**, proved on a balance of probabilities: the accused reasonably believed the re-identification was for a specified purpose, and notified the PDPC or the organisation as soon as practicable.
+- **Specified purposes (Eleventh Schedule):** all about testing anonymisation and the security of anonymised information.
 
 > **PDPA s 48F(2) defences and the Eleventh Schedule**
 > - s 48F(2), any of:
@@ -589,7 +643,15 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 ### clk-m-0-81 — PDPC Guide on Active Enforcement (non-core)
 *Keywords: Guide on Active Enforcement, enforcement outcomes, suspension, discontinuation, advisory notice, voluntary undertaking, remediation plan, breach findings, no breach, warning, directions, financial penalty, expedited decision procedure, EDP, upfront admission of liability, harm, culpability, aggravating, mitigating, first-time offender, cooperation*
 
-**End point:** After an investigation the PDPC may (1) suspend or discontinue it, usually where the impact is low, (2) accept a voluntary undertaking backed by a remediation plan, or (3) make breach findings: no breach, a warning, directions, a financial penalty, or both. Under the expedited decision procedure the organisation admits liability upfront, which shortens the process and counts in its favour on penalty. Penalties are assessed on harm and culpability, then adjusted for mitigation, past breaches, admission, cooperation and proportionality.
+**End point:** **Three outcomes after an investigation: suspend or discontinue, accept a voluntary undertaking, or make breach findings.**
+
+1. **Suspend or discontinue** the investigation, usually where the impact is low.
+2. **Voluntary undertaking**, backed by a remediation plan.
+3. **Breach findings:** no breach, a warning, directions, a financial penalty, or both.
+
+**Expedited decision procedure:** the organisation admits liability upfront, which shortens the process and counts in its favour on penalty.
+
+**Penalty assessment:** harm and culpability first, then adjusted for mitigation, past breaches, admission, cooperation and proportionality.
 
 > **Guide on Active Enforcement (revised 1 Oct 2022)**
 > - Enforcement outcomes (p13):
@@ -611,7 +673,16 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 ### clk-m-0-82 — Re Spize Concepts [2019] SGPDPC 22 (non-core)
 *Keywords: Spize Concepts, Spize, online ordering, Call Center link, administrator account, password management, data protection officer, DPO, no policies, openness obligation, data intermediary overseas, Novadine, transfer limitation, comparable protection, contractual necessity, financial penalty $20,000, PDPA s 11(3), s 12, s 24, s 26*
 
-**End point:** A food-delivery business's online portal exposed about 148 customers' names, contact details and addresses because someone used the managing director's shared administrator account to make an internal link public. The Commissioner found breaches of the Protection Obligation (poor password and administrator-account controls), the then Openness Obligation (no DPO, no data protection policies), s 12(d)(i) (no information on how its US vendor processed data) and the Transfer Limitation Obligation (no assessment of comparable protection or contractual necessity before using a US data intermediary). Penalty: $20,000.
+**End point:** **Four breaches; penalty $20,000.**
+
+**Facts:** a food-delivery business's online portal exposed about 148 customers' names, contact details and addresses, because someone used the managing director's shared administrator account to make an internal link public.
+
+| Obligation breached | Why |
+|---|---|
+| Protection Obligation | Poor password and administrator-account controls |
+| The then Openness Obligation | No DPO, no data protection policies |
+| s 12(d)(i) | No information on how its US vendor processed data |
+| Transfer Limitation Obligation | No assessment of comparable protection or contractual necessity before using a US data intermediary |
 
 > **Key points**
 > - s 24: password policies and control of administrator accounts are part of reasonable security arrangements ([15]-[17]).
@@ -624,7 +695,17 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 ### clk-m-0-83 — Re RedMart [2023] SGPDPC 1 (non-core)
 *Keywords: RedMart, NRIC photographs, ID photographs, suppliers, visitors, warehouse, food safety, consent not appropriate, condition of entry, notification, deemed consent, national interest exception, investigations exception, legitimate interests exception, LIE assessment, no direction, PDPA s 13, s 14, s 15, s 18, s 20, First Schedule Part 3 para 1*
 
-**End point:** RedMart photographed suppliers' NRICs at its warehouses for food-safety reasons without notifying them of the purpose. Consent was not valid: the purpose was not notified, and photographing IDs as a condition of making deliveries for work was not consent to a product or service they chose. Deemed consent, the national interest exception and the investigations exception (which needs an ongoing, not a future, investigation) were all rejected. Legitimate interests could apply, and once RedMart did and documented a proper assessment with mitigating controls, no direction was needed.
+**End point:** **Consent failed and three exceptions were rejected, but legitimate interests could apply; after a documented assessment, no direction was needed.**
+
+**Facts:** RedMart photographed suppliers' NRICs at its warehouses, for food-safety reasons, without notifying them of the purpose.
+
+| Basis | Result | Why |
+|---|---|---|
+| Consent | Not valid | Purpose not notified; photographing IDs as a condition of making deliveries for work was not consent to a product or service they chose |
+| Deemed consent | Rejected | — |
+| National interest exception | Rejected | — |
+| Investigations exception | Rejected | Needs an ongoing, not a future, investigation |
+| Legitimate interests | Could apply | Once RedMart did and documented a proper assessment with mitigating controls, no direction was needed |
 
 > **Key points**
 > - Consent failed: no notice of purpose (ss 14(1)(a), 18(b), 20); and consent is not the right basis for a condition of entry imposed on workers making deliveries ([5]).
@@ -660,7 +741,12 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 
 **Exam pattern (SampleQs p91-92 Q6, Q10, which does NOT describe the Protection Obligation?):**
 
-- True: it applies to personal data in the organisation's possession or under its control (s 24); arrangements must aim to prevent unauthorised access, collection, use, disclosure, copying, modification or disposal (s 24(a)) and the loss of any storage medium or device holding personal data (s 24(b)); there is no "one size fits all" solution; arrangements include administrative, technical and physical measures; factors include the nature of the personal data, the form in which it was collected, and the possible impact on the individual if an unauthorised person obtains, modifies or disposes of it (PDPC Advisory Guidelines on Key Concepts in the PDPA, para 17).
+- **True:**
+  - it applies to personal data in the organisation's possession or under its control (s 24);
+  - arrangements must aim to prevent unauthorised access, collection, use, disclosure, copying, modification or disposal (s 24(a)), and the loss of any storage medium or device holding personal data (s 24(b));
+  - there is no "one size fits all" solution;
+  - arrangements include administrative, technical and physical measures;
+  - factors include the nature of the personal data, the form in which it was collected, and the possible impact on the individual if an unauthorised person obtains, modifies or disposes of it (PDPC Advisory Guidelines on Key Concepts in the PDPA, para 17).
 - False (Q6, answer C): organisations must adopt recognised standards such as ISO 27001.
 - False (Q10, answer B): "all necessary" security arrangements; s 24 requires reasonable ones.
 
@@ -704,14 +790,27 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 ### clk-m-0-84 — Singtel, PDPC Case DP-2102-B7878: no breach (non-core)
 *Keywords: Singtel, Singapore Telecommunications, no breach, zero-day vulnerability, third-party file transfer appliance, FTA, Accellion, vendor-controlled source code, patching within five days, reasonable security arrangements, Protection Obligation, PDPA s 24*
 
-**End point:** Threat actors exploited two zero-day vulnerabilities in a third-party file transfer appliance that Singtel licensed, exfiltrating personal data of 163,370 individuals. Only the developer (Accellion) had the source code and could find and fix the flaws, and Singtel patched the appliance within five days of each update. The Deputy Commissioner held Singtel had made reasonable security arrangements and could not be liable for zero-day vulnerabilities in a third party's system: no breach of s 24, no enforcement action.
+**End point:** **No breach of s 24: Singtel made reasonable security arrangements and could not be liable for zero-day vulnerabilities in a third party's system. No enforcement action.**
+
+**Facts:** threat actors exploited two zero-day vulnerabilities in a third-party file transfer appliance that Singtel licensed, exfiltrating personal data of 163,370 individuals.
+
+**Why no breach:**
+
+- only the developer (Accellion) had the source code and could find and fix the flaws;
+- Singtel patched the appliance within five days of each update.
 
 *Source note: Outside the library. PDPC, Summary of the Decision, Case No DP-2102-B7878, Singapore Telecommunications Ltd (published 19 May 2022), pdpc.gov.sg, read 19 Nov 2026: paras 1-7. Listed as optional reading [DP-Plan p7]. Compare SingHealth (clk-m-0-39), where the organisation's own measures fell short.*
 
 ### clk-m-0-85 — Re Marina Bay Sands [2025] SGPDPC 6 (non-core)
 *Keywords: Marina Bay Sands, MBS, software migration, API identifier omitted, single employee, no second-layer check, six months undetected, 665,495 patrons, dark web, negligent breach, standard of negligence, reasonably foreseeable risk, recklessness distinguished, revised penalty cap 10% of turnover, financial penalty $315,000, PDPA s 24, s 48J*
 
-**End point:** During a large software migration, one API identifier was left out, so a webpage lost its security policies and 665,495 patrons' data was exfiltrated and offered for sale. One employee had compiled the API list manually with no second check, and the gap went unnoticed for six months. The Commissioner held this a negligent breach of the Protection Obligation and imposed $315,000, crediting MBS's voluntary admission and immediate remediation. Negligence under s 48J is objective: if the risk was reasonably foreseeable and the arrangements fell below what a reasonable organisation would have done, the breach is negligent; it need not be reckless.
+**End point:** **Negligent breach of the Protection Obligation; penalty $315,000.**
+
+**Facts:** during a large software migration one API identifier was left out, so a webpage lost its security policies and 665,495 patrons' data was exfiltrated and offered for sale. One employee had compiled the API list manually with no second check, and the gap went unnoticed for six months.
+
+**Penalty:** $315,000, crediting MBS's voluntary admission and immediate remediation.
+
+**Negligence under s 48J is objective:** if the risk was reasonably foreseeable and the arrangements fell below what a reasonable organisation would have done, the breach is negligent. It need not be reckless.
 
 > **Key points**
 > - Standard ([44]-[47]): negligence is not limited to conduct that would necessarily cause the harm. That conflates it with recklessness (failing to address blatant or obvious risks). Ask objectively (a) what risks to the data were reasonably foreseeable, and (b) what security arrangements the organisation should reasonably have had.
@@ -723,7 +822,19 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 ### clk-m-0-86 — PDPC Guide on Managing and Notifying Data Breaches (non-core)
 *Keywords: Guide on Managing and Notifying Data Breaches, data breach management plan, C.A.R.E., CARE, contain, assess, report, evaluate, root cause, 30 calendar days to assess, reasonable and expeditious steps, document the assessment, data intermediary notifies the organisation, significant harm, significant scale, 500 individuals, 3 calendar days*
 
-**End point:** The PDPC's guide frames breach response as C.A.R.E.: Contain the breach and mitigate harm, Assess its cause and effect, Report to the PDPC (mandatory if notifiable) and affected individuals, and Evaluate the response to prevent recurrence. Once it has credible grounds to believe a breach occurred, the organisation must take reasonable and expeditious steps to assess whether it is notifiable, normally within 30 calendar days, and document those steps. A notifiable breach must then be reported to the PDPC within 3 calendar days (clk-m-0-44).
+**End point:** **C.A.R.E.: Contain, Assess, Report, Evaluate. Assess within 30 calendar days; report a notifiable breach to the PDPC within 3 calendar days.**
+
+| Step | What it means |
+|---|---|
+| **C**ontain | Contain the breach and mitigate harm |
+| **A**ssess | Assess its cause and effect |
+| **R**eport | Report to the PDPC (mandatory if notifiable) and to affected individuals |
+| **E**valuate | Evaluate the response to prevent recurrence |
+
+**Timing:**
+
+- Once it has credible grounds to believe a breach occurred, the organisation must take reasonable and expeditious steps to assess whether it is notifiable, normally within 30 calendar days, and document those steps.
+- A notifiable breach must then be reported to the PDPC within 3 calendar days (clk-m-0-44).
 
 > **Guide (revised 15 Mar 2021)**
 > - C.A.R.E. (p5, p13):
@@ -898,7 +1009,18 @@ The owner must also report any other incident the Commissioner specifies, and ke
 ### clk-m-0-87 — Emergency measures, technical experts and ID cards (CYSA ss 21-23)
 *Keywords: emergency cybersecurity measures, certificate under the Minister's hand, serious and imminent threat, essential service, national security, specified person, real-time information, overrides contract and professional rules, legal privilege, $50,000, 10 years, immunity for good faith, cybersecurity technical expert, identification card, incident response officer, Cybersecurity Act s 21, s 22, s 23*
 
-**End point:** If satisfied it is necessary to prevent, detect or counter a serious and imminent threat to an essential service or to Singapore's national security, defence, foreign relations, economy, public health, safety or order, the Minister may by certificate authorise or direct any specified person or organisation to take measures or meet requirements (s 23(1)). These include providing information, including real-time information, and override contract and professional confidentiality, but not legal privilege (s 23(2)-(3)). Failing to comply or obstructing is an offence (up to $50,000 and/or 10 years), and good-faith compliance carries immunity (s 23(4)-(6)). The Commissioner may appoint cybersecurity technical experts to advise incident response officers in ss 19-20 investigations (s 22), and officers must declare their office and show ID on demand (s 21).
+**End point:** **The Minister may, by certificate, direct emergency cybersecurity measures against a serious and imminent threat (s 23).**
+
+**Emergency measures (s 23):**
+
+- **Trigger:** the Minister is satisfied it is necessary to prevent, detect or counter a serious and imminent threat to an essential service, or to Singapore's national security, defence, foreign relations, economy, public health, safety or order (s 23(1)).
+- **Power:** by certificate, authorise or direct any specified person or organisation to take measures or meet requirements (s 23(1)).
+- **Scope:** includes providing information, including real-time information; overrides contract and professional confidentiality, but not legal privilege (s 23(2)-(3)).
+- **Sanction:** failing to comply or obstructing is an offence (up to $50,000 and/or 10 years); good-faith compliance carries immunity (s 23(4)-(6)).
+
+**Technical experts (s 22):** the Commissioner may appoint cybersecurity technical experts to advise incident response officers in ss 19-20 investigations.
+
+**ID cards (s 21):** officers must declare their office and show ID on demand.
 
 > **Cybersecurity Act ss 21-23**
 > - s 21: an incident response officer exercising Part 4 powers must declare their office and produce an ID card on demand.
@@ -1049,7 +1171,17 @@ Enhanced damages are separate from punitive and aggravated damages.
 ### clk-m-0-91 — Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95 (non-core)
 *Keywords: Lai Kwok Kin, Teo Zien Jackson, WeR1, protection order, likely to continue, just and equitable, conjunctive requirements, pre-emptive approach rejected, conduct after filing, expedited protection order, de-escalation, genuine contrition, game the system, without prejudice, POHA s 12(2)*
 
-**End point:** A former employee harassed his ex-employer's managing director by email and online posts, but the conduct stopped and the posts were taken down. The High Court (See Kee Oon J) upheld the refusal of a protection order. The three s 12(2) requirements (a contravention; likely to continue or recur; just and equitable) are conjunctive, and there is no "starting position" that an order follows once a contravention is shown. The court may consider the respondent's conduct after the application is filed: escalation supports an order, while de-escalation gets weight only if it reflects genuine contrition rather than an attempt to "game the system".
+**End point:** **Protection order refused and the refusal upheld: the three s 12(2) requirements are conjunctive, and there is no "starting position" that an order follows a contravention.**
+
+**Facts:** a former employee harassed his ex-employer's managing director by email and online posts, but the conduct stopped and the posts were taken down. The High Court (See Kee Oon J) upheld the refusal of a protection order.
+
+**The s 12(2) requirements (all three needed):**
+
+1. a contravention;
+2. likely to continue or recur;
+3. just and equitable.
+
+**Conduct after filing counts:** escalation supports an order; de-escalation gets weight only if it reflects genuine contrition rather than an attempt to "game the system".
 
 > **Key points**
 > - s 12(2)(a)-(c) are cumulative; a "pre-emptive" approach would shift the burden to the respondent and make s 12(2)(b) otiose ([26], [49]).
@@ -1204,7 +1336,20 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-0-93 — POHA (Prescribed Internet Intermediaries and Others) Regulations 2020 (non-core)
 *Keywords: prescribed internet intermediary, prescribed respondent, disabling order identical copies, targeted correction order, general correction order, Facebook, Instagram, Twitter, HardwareZone, WeChat, YouTube, Google Search, Baidu, Singapore Press Holdings, Mediacorp, StarHub Cable Vision, SingNet, Singtel Mobile, StarHub Mobile, M1, POHA Regs reg 2, reg 3, reg 4*
 
-**End point:** The Regulations name the intermediaries and others that are "prescribed" for the POHA false-statement orders. For a disabling order (identical copies) and a targeted correction order (notifying past viewers) these are Facebook, Instagram, Twitter, HardwareZone, WeChat and YouTube (regs 2-3). For a general correction order they are SPH, four broadcasters, three telcos, and Facebook, Instagram, Twitter, HardwareZone, Google Search and Baidu (reg 4). WeChat and YouTube are not prescribed for s 15E.
+**End point:** **The Regulations name who is "prescribed" for the POHA false-statement orders. WeChat and YouTube are not prescribed for s 15E (general correction).**
+
+| Prescribed party | Disabling order, identical copies (s 15C; reg 2) | Targeted correction order, past viewers (s 15D; reg 3) | General correction order (s 15E; reg 4) |
+|---|---|---|---|
+| Facebook, Instagram | Yes | Yes | Yes |
+| Twitter | Yes | Yes | Yes |
+| HardwareZone | Yes | Yes | Yes |
+| WeChat | Yes | Yes | **No** |
+| YouTube | Yes | Yes | **No** |
+| Google Search | No | No | Yes |
+| Baidu | No | No | Yes |
+| SPH (newspaper) | No | No | Yes |
+| Four broadcasters | No | No | Yes |
+| Three telcos | No | No | Yes |
 
 > **POHA Regs (S 217/2020; current version on SSO as at 18 Nov 2026)**
 > - reg 2 (s 15C(2)(b), disabling order, identical copies): Facebook and Instagram (Facebook, Inc.); Twitter; HardwareZone.com (SPH Magazines); WeChat; YouTube (Google LLC).
@@ -1220,7 +1365,16 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-0-94 — POFMA offences and Part 3 directions (ss 7-16) (non-core)
 *Keywords: POFMA s 7, communication of false statement of fact, knowing or having reason to believe, public interest, security, public health, public tranquillity, friendly relations, election, enmity, public confidence in Government, bots s 8, services s 9, Part 3 Direction, Correction Direction, Stop Communication Direction, Minister, Competent Authority, amended or ceased, non-compliance offence, access blocking order, POFMA s 10, s 11, s 12, s 15, s 16*
 
-**End point:** It is an offence to communicate in Singapore a statement knowing or having reason to believe it is a false statement of fact likely to harm specified public interests (s 7: individual up to $50,000 and/or 5 years; otherwise up to $500,000). Separately, any Minister may instruct the Competent Authority to issue a Part 3 Direction to the person who communicated a false statement of fact, if the Minister thinks it in the public interest (s 10). This can be a Correction Direction (publish a correction notice, s 11) or a Stop Communication Direction (s 12). Non-compliance is an offence (s 15), and the IMDA may be directed to order access blocking (s 16).
+**End point:** **Two separate tools: the s 7 offence, and the Part 3 Directions a Minister may order (s 10).**
+
+**Offence (s 7):** communicating in Singapore a statement, knowing or having reason to believe it is a false statement of fact likely to harm specified public interests. Penalty: individual up to $50,000 and/or 5 years; otherwise up to $500,000.
+
+**Part 3 Directions (s 10):** any Minister may instruct the Competent Authority to issue a Direction to the person who communicated a false statement of fact, if the Minister thinks it in the public interest.
+
+- **Correction Direction:** publish a correction notice (s 11).
+- **Stop Communication Direction:** stop communicating it (s 12).
+
+**Enforcement:** non-compliance is an offence (s 15), and the IMDA may be directed to order access blocking (s 16).
 
 > **POFMA ss 7-16**
 > - s 7(1): communicating in Singapore a statement known or believed to be false that is likely to: (i) prejudice security; (ii) prejudice public health, safety, tranquillity or finances; (iii) prejudice friendly relations; (iv) influence an election or referendum; (v) incite enmity between groups; or (vi) diminish public confidence in the Government or a statutory board.
@@ -1237,7 +1391,15 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-0-95 — POFMA Part 4 directions to intermediaries and mass media (ss 20-28) (non-core)
 *Keywords: Part 4 Direction, internet intermediary, mass media, Targeted Correction Direction, Disabling Direction, General Correction Direction, prescribed internet intermediary, identical copies, newspaper, broadcaster, telecommunications licensee, correction notice easily perceived, remedial order, non-compliance $1 million, $100,000 a day, access blocking, POFMA s 20, s 21, s 22, s 23, s 24, s 27, s 28*
 
-**End point:** If a Minister thinks it in the public interest that material containing a false statement of fact communicated in Singapore be dealt with, Part 4 Directions may go to intermediaries and the mass media (s 20). There are three kinds: a Targeted Correction Direction (an internet intermediary notifies its Singapore users who accessed the material, s 21), a Disabling Direction (disable Singapore users' access, s 22), and a General Correction Direction to prescribed intermediaries, newspapers, broadcasters or telcos (s 23). Non-compliance: individual up to $20,000 and/or 12 months; otherwise up to $1 million plus $100,000 a day (s 27). An access blocking order may follow (s 28).
+**End point:** **Part 4 Directions go to intermediaries and the mass media where a Minister thinks it in the public interest that material containing a false statement of fact communicated in Singapore be dealt with (s 20).**
+
+| Direction | Goes to | Requires |
+|---|---|---|
+| Targeted Correction Direction (s 21) | An internet intermediary | Notify its Singapore users who accessed the material |
+| Disabling Direction (s 22) | An internet intermediary | Disable Singapore users' access |
+| General Correction Direction (s 23) | Prescribed intermediaries, newspapers, broadcasters or telcos | Publish a correction notice |
+
+**Non-compliance (s 27):** individual up to $20,000 and/or 12 months; otherwise up to $1 million plus $100,000 a day. An access blocking order may follow (s 28).
 
 > **POFMA ss 20-28**
 > - s 20: conditions: (a) subject material containing a false statement of fact has been or is being communicated in Singapore; (b) public interest. Also available after amendment or removal (s 20(2)).
@@ -1253,7 +1415,19 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-0-96 — POFMA declared online locations and account restriction (ss 32-34, 40-43) (non-core)
 *Keywords: declared online location, Declaration, 3 or more statements, active directions, 6 months, 2 years, access blocking, internet intermediary disable access, Account Restriction Direction, inauthentic online account, bot, coordinated inauthentic behaviour, POFMA s 32, s 33, s 34, s 40, s 42, s 43*
 
-**End point:** The Minister may declare an online location if three or more different statements subject to active Part 3 or 4 Directions have been communicated on it, at least three of them first communicated there within the previous six months (s 32(1)). A Declaration lasts at most two years and may require the operator to tell users (s 32(3)). Access may then be blocked, and intermediaries ordered to disable access (ss 33-34). Separately, a prescribed intermediary may be directed to restrict specified accounts used for a false statement or coordinated inauthentic behaviour, where the account is inauthentic or bot-controlled (s 40). Non-compliance is an offence (s 42) and access blocking may follow (s 43).
+**End point:** **Two tools: declaring an online location (s 32), and an Account Restriction Direction (s 40).**
+
+**Declared online location (s 32):**
+
+- **When:** three or more different statements subject to active Part 3 or 4 Directions have been communicated on it, at least three of them first communicated there within the previous six months (s 32(1)).
+- **Effect:** lasts at most two years; may require the operator to tell users (s 32(3)).
+- **Follow-up:** access may be blocked, and intermediaries ordered to disable access (ss 33-34).
+
+**Account Restriction Direction (s 40):**
+
+- **To:** a prescribed intermediary, to restrict specified accounts used for a false statement or for coordinated inauthentic behaviour.
+- **Condition:** the account is inauthentic or bot-controlled.
+- **Enforcement:** non-compliance is an offence (s 42); access blocking may follow (s 43).
 
 > **POFMA ss 32-43**
 > - s 32(1): (a) 3 or more different statements subject to active Part 3 and/or Part 4 Directions communicated on the location; (b) at least 3 first communicated there within 6 months before the Declaration.
@@ -1267,7 +1441,23 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-0-97 — POFMA codes of practice and the Prominence Code (s 48) (non-core)
 *Keywords: code of practice, POFMA s 48, Competent Authority, POFMA Office, IMDA, political paid content, sponsor disclosure, coordinated inauthentic behaviour, give prominence to credible sources, Code of Practice for Giving Prominence to Credible Online Sources of Information, Prominence Code, due diligence, annual report*
 
-**End point:** The Competent Authority (the POFMA Office in IMDA) may issue codes of practice to prescribed intermediaries on disclosing political paid content, countering inauthentic behaviour, giving prominence to credible sources, and not giving prominence to declared locations or directed material (s 48). Under the Prominence Code (in force 2 Oct 2019), prescribed intermediaries must have reasonable due diligence measures that prioritise authoritative information, give contextual information, keep declared and directed material out of promotional sections, and provide Government reporting channels. They must report annually to the POFMA Office.
+**End point:** **The Competent Authority (the POFMA Office in IMDA) may issue codes of practice to prescribed intermediaries (s 48). Under the Prominence Code they need due diligence measures and must report annually.**
+
+**Codes of practice may cover (s 48):**
+
+- disclosing political paid content;
+- countering inauthentic behaviour;
+- giving prominence to credible sources;
+- not giving prominence to declared locations or directed material.
+
+**Prominence Code (in force 2 Oct 2019):** prescribed intermediaries must have reasonable due diligence measures that:
+
+- prioritise authoritative information;
+- give contextual information;
+- keep declared and directed material out of promotional sections;
+- provide Government reporting channels.
+
+They must report annually to the POFMA Office.
 
 > **Prominence Code**
 > - Applies to prescribed internet intermediaries (para 4): give prominence to credible online sources, and not give prominence to declared online locations or material subject to a Part 3 or Part 4 Direction.
@@ -1283,9 +1473,26 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-0-98 — POFMA Regulations 2019, regs 3-8 (non-core)
 *Keywords: POFMA Regulations, prescribed internet intermediaries, Google Search, Facebook, Instagram, Messenger, WhatsApp, X, Twitter, HardwareZone, Baidu, TikTok, LinkedIn, YouTube, WeChat, SPH Media, Mediacorp, StarHub, SingNet, Singtel Mobile, M1, digital advertising intermediaries, Google Ads, Audience Network, contents of a direction, public interest statement, basis of falsity, regs 3-8, 2026 Revised Edition*
 
-**End point:** The Regulations name the prescribed intermediaries and media for POFMA directions and set what a direction must contain. Targeted correction, disabling and general correction directions: Google Search, Facebook, Instagram, X, HardwareZone, Baidu, TikTok and (now) **LinkedIn**, plus YouTube and WeChat for ss 21-22 (reg 3(1)-(2)). Account restriction directions also cover Messenger and WhatsApp, and (now) LinkedIn (reg 3(3)). Prescribed media for general correction directions are SPH Media, four broadcasters and three telcos (reg 4). Every Part 3 or 4 Direction must state the online location, the basis on which the statement is false, and that the Minister thinks it in the public interest (reg 6).
+**End point:** **The Regulations name the prescribed intermediaries and media for POFMA directions, and say what a direction must contain. LinkedIn is now prescribed.**
 
-**What changed:** the current text (2026 Revised Edition, in force from 3 Jul 2026) adds **LinkedIn Corporation** to reg 3(1) (as (g)) and reg 3(3) (as (h)). The version in force from 24 Aug 2023 had no LinkedIn: reg 3(1) ended at TikTok and reg 3(3) at TikTok. Regs 4-8 are unchanged in substance (only statute citations were updated to their 2020 Revised Edition names). The 2026 Revised Edition does not show which instrument added LinkedIn or when, so the pack claims only that LinkedIn is in the current text and was not in the 24 Aug 2023 version. In the exam, use the current list.
+| Prescribed for | Who |
+|---|---|
+| Targeted correction, disabling and general correction directions (reg 3(1)) | Google Search, Facebook, Instagram, X, HardwareZone, Baidu, TikTok and (now) **LinkedIn** |
+| Targeted correction and disabling directions only, ss 21-22 (reg 3(2)) | YouTube, WeChat |
+| Account restriction directions (reg 3(3)) | The above, plus Messenger and WhatsApp, and (now) **LinkedIn** |
+| General correction directions, media (reg 4) | SPH Media, four broadcasters, three telcos |
+
+**Every Part 3 or 4 Direction must state (reg 6):**
+
+- the online location;
+- the basis on which the statement is false;
+- that the Minister thinks it in the public interest.
+
+**What changed:** the current text (2026 Revised Edition, in force from 3 Jul 2026) adds **LinkedIn Corporation** to reg 3(1) (as (g)) and reg 3(3) (as (h)).
+
+- **Before:** the version in force from 24 Aug 2023 had no LinkedIn; reg 3(1) and reg 3(3) both ended at TikTok.
+- **Regs 4-8:** unchanged in substance (only statute citations were updated to their 2020 Revised Edition names).
+- **Date of change:** the 2026 Revised Edition does not show which instrument added LinkedIn or when, so the pack claims only that LinkedIn is in the current text and was not in the 24 Aug 2023 version. In the exam, use the current list.
 
 > **POFMA Regulations 2019 (2026 Revised Edition, in force from 3 Jul 2026)**
 > - reg 3(1) (ss 21(2), 22(2), 23(1)(a)): Google Search; Facebook and Instagram (Meta); X; HardwareZone.com (SPH Media); Baidu; TikTok; **LinkedIn** (new).
@@ -1304,7 +1511,25 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-0-99 — Online Safety (Relief and Accountability) Act 2025 (non-core)
 *Keywords: Online Safety (Relief and Accountability) Act, OSRAA, Online Safety (Relief and Accountability) Bill 2025, Act 23 of 2025, Commissioner of Online Safety, Online Safety Commission, OSC, online harmful activity, online harassment, doxxing, online stalking, intimate image abuse, image-based child abuse, online impersonation, inauthentic material abuse, false material, statement harmful to reputation, incitement of enmity, incitement of violence, report, Part 5 direction, stop communication direction, access disabling direction, right-of-reply direction, labelling direction, account restriction direction, engagement reduction direction, access blocking order, app removal order, statutory torts, administrators, online service providers, online harm notice*
 
-**End point:** Passed on 5 Nov 2025, the Act (No 23 of 2025) commenced in part on 29 Jun 2026. It creates a Commissioner of Online Safety to whom a victim (a citizen, PR or person with a prescribed connection; a parent for a child) may report online harmful activity. On "reason to suspect" such activity, even from the report alone, the Commissioner may give Part 5 directions to anyone, in or outside Singapore: stop communication, restraining, access disabling, right-of-reply, labelling, account restriction and engagement reduction directions. Non-compliance can lead to access blocking or app removal orders and is an offence. The Act also creates statutory torts against perpetrators, administrators and online service providers that fail to respond reasonably to an online harm notice. It also made the POHA amendments now in force (e.g. administrator orders, clk-m-0-71).
+**End point:** **The Act (No 23 of 2025; passed 5 Nov 2025; in force in part from 29 Jun 2026) creates a Commissioner of Online Safety who may give Part 5 directions, and creates statutory torts.**
+
+**Reports:** a victim (a citizen, PR or person with a prescribed connection; a parent for a child) may report online harmful activity to the Commissioner.
+
+**Directions (Part 5):** on "reason to suspect" such activity, even from the report alone, the Commissioner may give directions to anyone, in or outside Singapore:
+
+- stop communication;
+- restraining;
+- access disabling;
+- right-of-reply;
+- labelling;
+- account restriction;
+- engagement reduction.
+
+**Non-compliance:** can lead to access blocking or app removal orders, and is an offence.
+
+**Statutory torts:** against perpetrators, administrators, and online service providers that fail to respond reasonably to an online harm notice.
+
+**POHA:** the Act also made the POHA amendments now in force (e.g. administrator orders, clk-m-0-71).
 
 > **OSRAA 2025**
 > - Online harmful activities (Part 3; s 3(1)): online harassment (s 9), doxxing (s 10), non-consensual disclosure of private information (s 11), online stalking (s 12), intimate image abuse (s 13), image-based child abuse (s 14), online impersonation (s 15), inauthentic material abuse (s 16), publication of false material (s 17), statement harmful to reputation (s 18), online instigation of disproportionate harm (s 19), incitement of enmity (s 20), incitement of violence (s 21). Only those brought into operation count; from 29 Jun 2026 these include ss 9, 10, 12, 13 and 14.
@@ -1376,7 +1601,13 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-0-74 — Application of the PDPA to AI systems (non-core; outside course materials)
 *Keywords: AI system, machine learning, training data, train a model, develop, test, monitor, deploy, recommendation, prediction, decision, Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems, 1 Mar 2024, not legally binding, Business Improvement Exception, Research Exception, bias assessment, consent, notification, meaningful consent, legitimate interests, fraud detection, Accountability Obligation, written policies, model card, system card, service provider, systems integrator, bespoke AI, data intermediary, data mapping, labelling, provenance record, First Schedule Part 5, Second Schedule Part 2, s 12, s 20, s 24, s 25, s 26C*
 
-**End point:** The PDPA applies to all collection and use of personal data to develop, test, monitor and deploy AI systems. Training needs consent unless an exception applies, usually Business Improvement (improving an existing product or service) or Research (no product roadmap, clear public benefit). A deployed system needs consent and notification unless deemed consent or an exception (e.g. legitimate interests for fraud detection) applies. A vendor building a bespoke system on the client's data is a data intermediary, and the client stays primarily responsible.
+**End point:** **The PDPA applies to all collection and use of personal data to develop, test, monitor and deploy AI systems.**
+
+| Stage | Rule |
+|---|---|
+| Training | Consent, unless an exception applies: usually Business Improvement (improving an existing product or service) or Research (no product roadmap, clear public benefit) |
+| Deployment | Consent and notification, unless deemed consent or an exception applies (e.g. legitimate interests for fraud detection) |
+| Vendor building a bespoke system on the client's data | The vendor is a data intermediary; the client stays primarily responsible |
 
 > **PDPC Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems (1 Mar 2024)**
 > - Status: advisory, not legally binding on the PDPC or anyone; the PDPA prevails on any inconsistency (para 2.2).
@@ -1415,7 +1646,12 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-0-75 — AI ethics and data governance (non-core; outside course materials)
 *Keywords: AI ethics, data governance, data accountability, data minimisation, pseudonymise, de-identify, anonymise, anonymised data, re-identification, model inversion attack, privacy by design, data protection impact assessment, DPIA, data lineage, data provenance, data quality, bias, selection bias, measurement bias, omission bias, stereotype bias, training testing validation datasets, explainability, repeatability, robustness, traceability, reproducibility, auditability, algorithm audit, general disclosure, opt-out, feedback channel, AI Verify*
 
-**End point:** Good AI data governance means using as little personal data as possible: minimise it, and pseudonymise or anonymise it where possible. Anonymised data is outside the PDPA but still carries re-identification risk. Organisations should also know where the data came from (lineage and provenance), check its quality and bias, and make models explainable, or at least repeatable, traceable and auditable. They should tell stakeholders how AI is used and give them channels to give feedback or ask for a review.
+**End point:** **Use as little personal data as possible, know where it came from, make models explainable, and tell stakeholders.**
+
+- **Minimise:** use as little personal data as possible; pseudonymise or anonymise where possible. Anonymised data is outside the PDPA but still carries re-identification risk.
+- **Know the data:** where it came from (lineage and provenance); check its quality and bias.
+- **Models:** explainable, or at least repeatable, traceable and auditable.
+- **Stakeholders:** tell them how AI is used, and give them channels to give feedback or ask for a review.
 
 > **Data protection in development** (AI Guidelines paras 7.1–7.12):
 > - data minimisation: use only the attributes and volume needed (para 7.1);
@@ -1475,7 +1711,11 @@ An administrator is whoever develops, maintains or manages the location, control
 
 **End point:** Grouping law around one technology is "doomed to be shallow and to miss unifying principles", so study general rules and keep doing what you have been doing; his prescriptions are clear rules, property rights and bargaining institutions.
 
-**Exam pattern (SampleQs p94 Q6):** the "Law of the Horse" point is that grouping Internet laws into a separate area of law focuses on one technology instead of developing sound legal principles (answer B). It is not the claim that technology moves faster than law, so technology-specific rules date and do harm: Easterbrook does say legislation errs when technology gallops forward, but that is not what the analogy means. It is not that regulating cyberspace is policy rather than law, and not that a distinct cyberlaw is desirable, which is the opposite of his view.
+**Exam pattern (SampleQs p94 Q6):** **Answer B:** grouping Internet laws into a separate area of law focuses on one technology instead of developing sound legal principles.
+
+- **Not A** (technology moves faster than law, so technology-specific rules date and do harm): Easterbrook does say legislation errs when technology gallops forward, but that is not what the analogy means.
+- **Not C:** regulating cyberspace is not "policy rather than law".
+- **Not D:** that a distinct cyberlaw is desirable is the opposite of his view.
 
 *Source note: LT-1 p19-21; SampleQs p94 Q6, key p130; LT-1 p21 ("technology is galloping forward")*
 
@@ -1544,7 +1784,12 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-1-8 — The four modalities (the pathetic dot) — regulations count as law
 *Keywords: pathetic dot, four modalities, market, architecture, code, codes, law, norms, regulations, do regulations count as law, regulations are law, regulation in Lessig's sense, car radio, choice architecture*
 
-**End point:** The four modalities are market, architecture (including code), law and norms. Regulations do count as law: the slide lists "(formal) regulations" under law, beside liability rules and other legal rules. So "regulations" is not a fifth modality, and it is the right answer to "which is NOT one of the four modalities?" ("codes" is architecture). In Lessig's general sense, "regulation" is what all four constraints do. The same constraint can be imposed through different modalities at different cost.
+**End point:** **The four modalities are market, architecture (including code), law and norms. "Regulations" is not a fifth modality: regulations count as law.**
+
+- Lessig's modality of law includes "(formal) regulations", beside liability rules and other legal rules.
+- So "regulations" is the right answer to "which is NOT one of the four modalities?" ("codes" is architecture).
+- In Lessig's general sense, "regulation" is what all four constraints do.
+- The same constraint can be imposed through different modalities, at different cost.
 
 > **The four modalities**
 > - **Market:** supply, demand, price.
@@ -1626,7 +1871,11 @@ An administrator is whoever develops, maintains or manages the location, control
 ### clk-m-1-62 — Soh: a control-centric account of tort liability for automated vehicles
 *Keywords: Jerrold Soh, Towards a Control-Centric Account of Tort Liability for Automated Vehicles, Torts Law Journal 2021, automated vehicle, AV, self-driving car, driver-centric, control, metaphysical risk, risk creation, manufacturer, software developer, fleet operator, consumer, machine learning, existing tort principles*
 
-**End point:** Motor accident law is "driver-centric", which seems to suggest it cannot apply to automated vehicles. Soh argues the tort concept of control should be understood as influence over risk, not over a physical object. On that view AVs are legally controllable in theory despite having no human driver, and legally controlled in practice despite machine learning. Manufacturers, software developers, fleet operators and consumers all participate in creating vehicular risk, so existing tort principles are better equipped to allocate AV liability than they first appear.
+**End point:** **Soh: "control" in tort means influence over risk, not over a physical object, so existing tort principles can allocate AV liability better than they first appear.**
+
+- **The problem:** motor accident law is "driver-centric", which seems to suggest it cannot apply to automated vehicles.
+- **The argument:** on the influence-over-risk view, AVs are legally controllable in theory despite having no human driver, and legally controlled in practice despite machine learning.
+- **Who controls the risk:** manufacturers, software developers, fleet operators and consumers all take part in creating vehicular risk.
 
 *Source note: Jerrold Soh, "Towards a Control-Centric Account of Tort Liability for Automated Vehicles" (2021) Torts Law Journal, abstract at ink.library.smu.edu.sg/sol_research/3217, read 19 Nov 2026. LT-Plan p5 (reading list); the CS1 notes set "my Automated Vehicles piece, p 9–11 only" as a starred reading [`Bar Exam/Modules/Contemporary Legal Knowledge & Practice/2. Law and Technology/Video Lecture & Slides/Compiled_Lecture_Notes_CS 1_(B26S2).pdf` p4]. The full text (SSRN and the SMU repository) sits behind bot checks, so this block follows the author's abstract, not pp 9-11. The course's own automobiles content is clk-m-1-13 to 1-16.*
 
@@ -1705,7 +1954,13 @@ An administrator is whoever develops, maintains or manages the location, control
 
 New Part 2B (ss 16T-16Y) is what lets those land transactions be done electronically: a secure electronic record and a prescribed secure electronic signature in a prescribed electronic transaction system (Fifth Schedule) satisfy the writing and signing rules, including Civil Law Act s 6(d) and s 7(2), and the deed rules in the Conveyancing and Law of Property Act ss 24, 53.
 
-**Before 19 Nov 2026** (the law the slides teach): the excluded matters were simply wills; indentures, declarations of trust and powers of attorney (except implied, constructive or resulting trusts and, from 14 Nov 2022, a lasting power of attorney); and **any** contract for the sale or other disposition of immovable property, and **any** conveyance or transfer of immovable property. The slides summarise this as wills, trusts and real property. If a question asks for "the excluded matters" without a prescribed electronic transaction system in the facts, real property is still excluded under both versions.
+**Before 19 Nov 2026** (the law the slides teach), the excluded matters were simply:
+
+- wills;
+- indentures, declarations of trust and powers of attorney (except implied, constructive or resulting trusts and, from 14 Nov 2022, a lasting power of attorney);
+- **any** contract for the sale or other disposition of immovable property, and **any** conveyance or transfer of immovable property.
+
+The slides summarise this as wills, trusts and real property. **If a question asks for "the excluded matters" without a prescribed electronic transaction system in the facts, real property is still excluded under both versions.**
 
 Negotiable instruments and bills of lading are no longer excluded under either version. Since the 2021 amendments that adopted the Model Law on Electronic Transferable Records, they can exist as electronic transferable records under Part 2A.
 
@@ -1860,7 +2115,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-1-39 — Uber v Aslam — how control is judged
 *Keywords: Uber v Aslam, worker, written contract, subordination, control, log on, booking agent, independent contractor, logged into the app, wider importance*
 
-**End point:** The case was decided on who the contracts were with: Uber was not a mere booking agent for drivers contracting with passengers, but contracted with the drivers to serve its users; the court then commented on control because of the case's "wider importance". Because the statute protects vulnerable workers, the written contract is not the starting point ([71], [76]-[77]); control shows subordination and dependence ([87]); freedom to choose when to log on did not prevent worker status ([90]).
+**End point:** **Decided on who the contracts were with: Uber contracted with the drivers to serve its users; it was not a mere booking agent for drivers contracting with passengers.**
+
+The court then commented on control because of the case's "wider importance":
+
+- because the statute protects vulnerable workers, the written contract is not the starting point ([71], [76]-[77]);
+- control shows subordination and dependence ([87]);
+- freedom to choose when to log on did not prevent worker status ([90]).
 
 *Source note: LT-5 p13-18; LT-CS2 p5-9. UK law itself is not examined (LT-5 p10)*
 
@@ -1927,7 +2188,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-1-47 — Fairfax Media v Voller
 *Keywords: Fairfax v Voller, page owner, publisher, intentional participation, intentional platforming, comments, 5:2, Webb v Bloch*
 
-**End point:** By 5:2 the High Court of Australia held that Fairfax, the page owner — not Facebook — published users' defamatory comments: intentional participation (including intentional platforming) means voluntary and active, regardless of its degree or of knowledge of the content ([62], [66]); publication occurred when comments were accessed ([98]). The rule is strict: in *Webb v Bloch* committee members who ratified a circular were its publishers though some never knew its contents ([69]).
+**End point:** **By 5:2 the High Court of Australia held that Fairfax, the page owner, not Facebook, published users' defamatory comments.**
+
+- **Intentional participation** (including intentional platforming) means voluntary and active, regardless of its degree or of knowledge of the content ([62], [66]).
+- **When:** publication occurred when the comments were accessed ([98]).
+- **The rule is strict:** in *Webb v Bloch*, committee members who ratified a circular were its publishers, though some never knew its contents ([69]).
 
 *Source note: LT-5 p31-35; LT-CS2 p20-23. Conflict: Cyril-Exam LT §3.3 says "platforms (or business users)" can be liable; the slide says Fairfax, not Facebook.*
 
@@ -1948,7 +2213,17 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-1-63 — Dow Jones v Gutnick: where online defamation happens
 *Keywords: Dow Jones v Gutnick, Gutnick v Jones, Barron's Online, internet defamation, place of publication, downloaded, comprehended by the reader, server in New Jersey, single publication rule rejected, multiple publication, lex loci delicti, choice of law, forum non conveniens, Victoria, Gary Chan, habitual residence, connecting factors*
 
-**End point:** A Barron's Online article written in New York and hosted on New Jersey servers defamed a Victorian resident who sued in Victoria only for his reputation there. The High Court of Australia held that defamation occurs where the material is downloaded and comprehended, so it was published in Victoria. Victoria was not a clearly inappropriate forum and its law applied. The US single publication rule (publication at the server) was rejected. Gary Chan notes that the place of publication can produce several applicable laws, and proposes tiered choice-of-law rules built on the convergence of the place of publication, the place of damage to reputation and the plaintiff's habitual residence.
+**End point:** **Defamation occurs where the material is downloaded and comprehended, so the article was published in Victoria; Victorian law applied.**
+
+**Facts:** a Barron's Online article, written in New York and hosted on New Jersey servers, defamed a Victorian resident, who sued in Victoria only for his reputation there.
+
+**High Court of Australia:**
+
+- published in Victoria, where downloaded and comprehended;
+- Victoria was not a clearly inappropriate forum, and its law applied;
+- the US single publication rule (publication at the server) was rejected.
+
+**Gary Chan's comment:** the place of publication can produce several applicable laws. He proposes tiered choice-of-law rules built on the convergence of the place of publication, the place of damage to reputation and the plaintiff's habitual residence.
 
 *Source note: Gary Chan Kok Yew, "Internet Defamation and Choice of Law in Dow Jones & Company Inc v Gutnick" [2003] Sing JLS 483, `Bar Exam/Modules/Contemporary Legal Knowledge & Practice/2. Law and Technology/Reading List/Internet_Defamation_and_Choice_of_Law in_Dow_Jones_and_Company_Inc. v Gutnick.pdf` p3-7 (facts, jurisdiction), p19-21 (place of publication), p35-37 (recommended rules); LT-1 (teaser slide "Gutnick v Jones"). The CS1 notes make Chan an "optional skim". For Singapore choice of law in tort see clk-m-3-6 to 3-11.*
 
@@ -1968,23 +2243,40 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-1-50 — What blockchain was designed for
 *Keywords: blockchain, double-spending problem, peer-to-peer, timestamp server, trust in code, trusted third party, computational proof of transactions, chronological order, written receipts, original purpose, decentralised, without trusted third parties, anonymous, untraceable, digital assets, financial databases*
 
-**End point:** Its original purpose was to solve double-spending with a peer-to-peer distributed timestamp server that generates "computational proof of the chronological order of transactions" — storing data securely without trusted third parties, replacing trust in banks with "trust in code". Computational proof means the network's hash-chaining and consensus work (proof of work, proof of stake) fixes the agreed order of transactions; it is **not** the blockchain issuing written receipts as evidence (the lecturer's own wrong-answer example). Know highlighted terms at a high level, in plain words.
+**End point:** **Its original purpose was to solve double-spending with a peer-to-peer distributed timestamp server that generates "computational proof of the chronological order of transactions": storing data securely without trusted third parties, replacing trust in banks with "trust in code".**
 
-**Exam pattern (SampleQs p95 Q9):** the original purpose was to store data securely in a decentralised way without relying on trusted third parties (answer D). It was not an extra cryptographic layer on existing financial databases (blockchain replaces the trusted intermediary), not anonymous, untraceable payments (the inputs are transactions that should be on public record), and not creating digital assets transferable like cash (a use, not the original purpose).
+**Computational proof** means the network's hash-chaining and consensus work (proof of work, proof of stake) fixes the agreed order of transactions. It is **not** the blockchain issuing written receipts as evidence (the lecturer's own wrong-answer example).
+
+Know highlighted terms at a high level, in plain words.
+
+**Exam pattern (SampleQs p95 Q9):** **Answer D:** to store data securely in a decentralised way without relying on trusted third parties.
+
+- **Not A** (an extra cryptographic layer on existing financial databases): blockchain replaces the trusted intermediary.
+- **Not B** (anonymous, untraceable payments): the inputs are transactions that should be on public record.
+- **Not C** (digital assets transferable like cash): a use, not the original purpose.
 
 *Source note: LT-6 p4, p9-10, p24; LT-CS2 p27-28, p37; SampleQs p95 Q9, key p130; LT-6 p10 (trusted intermediaries; trust in code), p16 (transactions on public record)*
 
 ### clk-m-1-51 — Hashing and proof of work
 *Keywords: hash, SHA-256, proof of work, consensus mechanism, longest chain, previous block hash, leading zeros, guess and check, packets of data, public record*
 
-**End point:** Blocks are just packets of data, hash-chained and agreed by consensus; under proof of work miners find a hash meeting a target, altering a block means redoing it and all later blocks, and the longest chain wins. A block's "previous block #" is the hash of everything in the previous block, not just its last transaction. A hash turns readable input into gibberish that cannot be worked back, only guessed and checked. "Solving" a block is only presenting a number that, hashed with the block, gives the required leading zeros, so an attacker's solve cannot be told from an honest miner's. Transactions are public — hashing is not for secrecy (which is how we know North Korea got rich).
+**End point:** **Blocks are just packets of data, hash-chained and agreed by consensus. Under proof of work, miners find a hash that meets a target; altering a block means redoing it and every later block; the longest chain wins.**
+
+- **Previous block #:** the hash of everything in the previous block, not just its last transaction.
+- **A hash** turns readable input into gibberish that cannot be worked back, only guessed and checked.
+- **"Solving" a block** is only presenting a number that, hashed with the block, gives the required leading zeros, so an attacker's solve cannot be told from an honest miner's.
+- **Transactions are public:** hashing is not for secrecy (which is how we know North Korea got rich).
 
 *Source note: LT-6 p16-19; LT-CS2 p29-34, p37, p39-40*
 
 ### clk-m-1-52 — Tamper-resistance is probabilistic
 *Keywords: tamper-proof, probabilistic, 51% attack, Ethereum Classic, longest chain race, majority of servers, Bitcoin not hacked*
 
-**End point:** Tamper-resistance is probabilistic, not absolute: the attacker must present the longest chain, a race whose odds fall exponentially as more blocks are added and as honest nodes out-compute it. 50%+ of computing power (a 51% attack — "bad"), an easy puzzle, few blocks or luck can let an attacker win. Bitcoin's chain has not been hacked; Ethereum Classic, a thin proof-of-work chain, suffered a 51% attack. Proof of work is a "horrendous waste", but good alternatives are elusive.
+**End point:** **Tamper-resistance is probabilistic, not absolute.** The attacker must present the longest chain: a race whose odds fall exponentially as more blocks are added and as honest nodes out-compute it.
+
+- **What can let an attacker win:** 50%+ of computing power (a 51% attack, "bad"), an easy puzzle, few blocks, or luck.
+- **Real cases:** Bitcoin's chain has not been hacked; Ethereum Classic, a thin proof-of-work chain, suffered a 51% attack.
+- **Cost:** proof of work is a "horrendous waste", but good alternatives are elusive.
 
 *Source note: LT-6 p23; LT-CS2 p34, p37, p39*
 
@@ -2028,16 +2320,34 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** Symbolic AI specifies explicit rules and knowledge bases (e.g. Susskind's divorce expert system, whose inference engine backward-chains: it starts from the conclusion sought and works back through its rules for premises that justify it); statistical AI (machine learning) finds implicit patterns in data, because writing every rule is too costly.
 
-**Exam pattern (SampleQs p93 Q3):** the main difference is explicit rules and knowledge bases (symbolic) versus implicit patterns and correlations found in datasets (statistical) (answer D). Symbolic AI is not "simplistic 1950s technology" (Susskind's rule-based divorce system dates from 1987); it is not "incapable of handling most practical problems" (its problem is that writing every rule is costly); and it is not "unexplainable while statistical AI explains itself" (symbolic systems work from rules written out explicitly).
+**Exam pattern (SampleQs p93 Q3):** **Answer D:** explicit rules and knowledge bases (symbolic) versus implicit patterns and correlations found in datasets (statistical).
+
+- **Not A** ("simplistic 1950s technology"): Susskind's rule-based divorce system dates from 1987.
+- **Not B** ("incapable of handling most practical problems"): its problem is that writing every rule is costly.
+- **Not C** ("unexplainable, while statistical AI explains itself"): symbolic systems work from rules written out explicitly.
 
 *Source note: LT-7 p7-12; LT-CS2 p42-43; SampleQs p93 Q3, key p130; LT-7 p8-9 (Susskind 1987), p11 (problems with rule-based AI)*
 
 ### clk-m-1-57 — What learning means
 *Keywords: machine learning, learning, coefficients, weights, parameters, explainable, regression, Vasentha, least squares, hypothesis, trained model, neural network, legal prediction, numerical weights, metaphor, updating parameters, biological neurons, sentient, autonomous, anthropomorphic*
 
-**End point:** "Learning" is adjusting numerical coefficients (weights) in a model until the fit stabilises: raw data is structured into a dataset, a learning algorithm fits it (measuring fit, e.g. by least squares, and changing coefficients until stable), and the result is a trained model or "hypothesis". Most ML works this way; a neural network chains layers of such equations, each number a coefficient or "parameter". Simple models are "very explainable" (e.g. a sentencing regression on Vasentha).
+**End point:** **"Learning" is adjusting numerical coefficients (weights) in a model until the fit stabilises.**
 
-**Exam pattern (SampleQs p96 Q10):** "learning" is adjusting the numerical weights in a mathematical model stored in computer memory (answer C); "learning" is a metaphor for updating parameters. It is not lab-grown biological neurons ("neurons" are statistical algorithms that compute numerical weights from data), not companies releasing ever more capable models, and not algorithms becoming autonomous or sentient (that personifies the maths, the "anthropomorphic bias").
+**The process:**
+
+1. raw data is structured into a dataset;
+2. a learning algorithm fits it, measuring fit (e.g. by least squares) and changing coefficients until stable;
+3. the result is a trained model, or "hypothesis".
+
+**Neural networks:** most ML works this way; a neural network chains layers of such equations, each number a coefficient or "parameter".
+
+**Explainability:** simple models are "very explainable" (e.g. a sentencing regression on Vasentha).
+
+**Exam pattern (SampleQs p96 Q10):** **Answer C:** adjusting the numerical weights in a mathematical model stored in computer memory; "learning" is a metaphor for updating parameters.
+
+- **Not A** (lab-grown biological neurons): "neurons" are statistical algorithms that compute numerical weights from data.
+- **Not B:** not companies releasing ever more capable models.
+- **Not D** (algorithms becoming autonomous or sentient): that personifies the maths, the "anthropomorphic bias".
 
 *Source note: LT-7 p13-19; LT-CS2 p44-47; SampleQs p96 Q10, key p130; LT-7 p26 ("learning" a metaphor for updating parameters), p33 (neurons; anthropomorphic bias)*
 
@@ -2212,7 +2522,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-2-46 — Indonesia: defects of consent (Arts 1321-1328, 1449-1454)
 *Keywords: defects of consent, wilsgebreken, error, mistake, dwaling, duress, dwang, fraud, bedrog, nullification, voidable, substance of the subject matter, identity of the person, fraud must be proven, five years, restitution, Indonesian Civil Code Art 1320, Art 1321, Art 1322, Art 1323, Art 1328, Art 1449, Art 1452, Art 1454*
 
-**End point:** Consent is defective if given by mistake or obtained by duress or fraud (Art 1321). Mistake counts only if it goes to the substance of the subject matter, or to the identity of the other party where the contract was made for that person (Art 1322). Fraud must be such that the other party would never have contracted without it, and it must be proved, not presumed (Art 1328). The contract is not void automatically: the affected party must claim nullification (Art 1449), generally within five years (Art 1454), and the parties are restored to their prior position (Art 1452).
+**End point:** **Consent is defective if given by mistake or obtained by duress or fraud (Art 1321). The contract is not void automatically: the affected party must claim nullification.**
+
+- **Mistake** counts only if it goes to the substance of the subject matter, or to the identity of the other party where the contract was made for that person (Art 1322).
+- **Fraud** must be such that the other party would never have contracted without it, and it must be proved, not presumed (Art 1328).
+- **Remedy:** the affected party must claim nullification (Art 1449), generally within five years (Art 1454); the parties are restored to their prior position (Art 1452).
 
 > **Indonesian Civil Code**
 > - Art 1321: no valid consent if given by mistake or obtained by duress or fraud.
@@ -2229,7 +2543,20 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-2-47 — Thailand: mistake, fraud and intentional silence (CCC ss 156-163, 181, 373)
 *Keywords: mistake as to an essential element, void, mistake as to quality of the person, voidable, gross negligence, fraud, voidable, incidental fraud, compensation only, intentional silence, non-disclosure, bilateral juristic act, deemed fraud, ratification, one year, ten years, exclusion of liability for fraud void, entire agreement, non-reliance clause, clause 15, Thai Civil and Commercial Code s 156, s 157, s 158, s 159, s 161, s 162, s 163, s 181, s 373*
 
-**End point:** Under Thai law a declaration made under a mistake as to an essential element is void (s 156), and one made under a mistake as to an essential quality of the person is voidable (s 157), unless the mistaken party was grossly negligent (s 158). A declaration induced by fraud is voidable only if, without the fraud, the act would not have been made (s 159); incidental fraud gives only compensation (s 161). In a bilateral act, intentional silence about a fact the other party does not know is deemed fraud if, without it, the act would not have been made (s 162). A voidable act must be avoided within one year of when it could be ratified and within ten years of the act (s 181). An advance agreement excluding liability for one's own fraud or gross negligence is void (s 373).
+**End point:** **Mistake as to an essential element: void. Mistake as to an essential quality of the person, or fraud without which the act would not have been made: voidable.**
+
+| Defect | Effect | Section |
+|---|---|---|
+| Mistake as to an essential element | Void | s 156 |
+| Mistake as to an essential quality of the person | Voidable | s 157 |
+| Either mistake, where the mistaken party was grossly negligent | No relief | s 158 |
+| Fraud, where without it the act would not have been made | Voidable | s 159 |
+| Incidental fraud | Compensation only | s 161 |
+| Intentional silence, in a bilateral act, about a fact the other party does not know, where without it the act would not have been made | Deemed fraud | s 162 |
+
+**Time limit (s 181):** a voidable act must be avoided within one year of when it could be ratified, and within ten years of the act.
+
+**Exclusion clauses (s 373):** an advance agreement excluding liability for one's own fraud or gross negligence is void.
 
 > **Thai CCC**
 > - s 156: mistake as to an essential element (the character of the act, the person who is party, the property) makes the declaration void.
@@ -2343,7 +2670,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-2-48 — Indonesia: termination must be requested from the court (Art 1266)
 *Keywords: termination, dissolution, unilateral termination, implied dissolving condition, reciprocal agreement, non-performance, court, judge, grace period, one month, Indonesian Civil Code Art 1266*
 
-**End point:** In a reciprocal contract, non-performance is deemed a dissolving condition, but the contract is not void by law: dissolution must be requested from the court, even if the contract expressly provides for termination on non-performance (Art 1266). If the contract has no termination clause, the judge may give the defendant up to one month to perform. So under Indonesian law SMM cannot terminate unilaterally; it must go to court (or, with an arbitration clause, the tribunal; clk-m-2-49).
+**End point:** **Under Indonesian law, termination must be requested from the court, even if the contract has a termination clause (Art 1266). So SMM cannot terminate unilaterally.**
+
+- In a reciprocal contract, non-performance is deemed a dissolving condition, but the contract is not void by law.
+- If the contract has no termination clause, the judge may give the defendant up to one month to perform.
+- On the fact pattern, SMM must go to court (or, with an arbitration clause, the tribunal; clk-m-2-49).
 
 > **Indonesian Civil Code Art 1266**
 > - A dissolving condition is deemed included in reciprocal agreements where one party fails to perform.
@@ -2452,7 +2783,16 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-2-49 — Indonesia: an arbitration clause ousts the District Court (Arbitration Law Arts 3, 11)
 *Keywords: arbitration agreement, arbitration clause, District Court has no jurisdiction, absolute competence, eliminate the right to go to court, refuse and not interfere, counterclaim, exception, Law No 30 of 1999, Arbitration Law Art 3, Art 11, HK-seated ICC arbitration*
 
-**End point:** The District Court has no jurisdiction to try disputes between parties bound by an arbitration agreement (Art 3), and a written arbitration agreement removes the parties' right to take the dispute to the District Court, which must refuse to intervene (Art 11). On the fact pattern, cl 18 (HK-seated ICC arbitration) means the Central Jakarta District Court should decline the claim. SP should raise the arbitration clause as an absolute-competence exception (clk-m-2-33) rather than counterclaim for the fees there. A counterclaim also falls within cl 18, so the court can refuse to award it even if the contract is valid; SP should claim the fees in the arbitration.
+**End point:** **A written arbitration agreement ousts the District Court, which must refuse to intervene (Arts 3, 11). On the fact pattern, the Central Jakarta District Court should decline the claim.**
+
+- **Art 3:** the District Court has no jurisdiction to try disputes between parties bound by an arbitration agreement.
+- **Art 11:** a written arbitration agreement removes the parties' right to take the dispute to the District Court.
+
+**On the fact pattern (cl 18, HK-seated ICC arbitration):**
+
+- SP should raise the arbitration clause as an absolute-competence exception (clk-m-2-33), rather than counterclaim for the fees in the District Court.
+- A counterclaim also falls within cl 18, so the court can refuse to award it even if the contract is valid.
+- SP should claim the fees in the arbitration.
 
 > **Law No 30 of 1999 on Arbitration and ADR**
 > - Art 3: the District Court has no jurisdiction to try disputes between parties bound by an arbitration agreement.
@@ -2465,14 +2805,25 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-2-50 — Indonesia: the wrong party named in the claim (error in persona)
 *Keywords: wrong party, wrongly identified defendant, error in persona, exceptio in persona, exception, eksepsi, claim inadmissible, niet ontvankelijk verklaard, tidak dapat diterima, HIR Art 136, decided with the merits*
 
-**End point:** A claim that names the wrong defendant is defective in form. The defendant raises an error in persona exception, asking the court to declare the claim inadmissible (niet ontvankelijk verklaard), which ends the case without deciding the merits. Exceptions other than competence are decided together with the merits (HIR Art 136), whereas a competence exception is decided first (clk-m-2-32, 2-33). On the fact pattern SP should raise both the arbitration clause (absolute competence; clk-m-2-49) and the error in persona. The wrong naming alone does not make the court lack jurisdiction.
+**End point:** **Naming the wrong defendant makes the claim defective in form: raise an error in persona exception, and the court declares the claim inadmissible (niet ontvankelijk verklaard), ending the case without deciding the merits.**
+
+- **Timing:** exceptions other than competence are decided together with the merits (HIR Art 136); a competence exception is decided first (clk-m-2-32, 2-33).
+- **Not jurisdiction:** the wrong naming alone does not make the court lack jurisdiction.
+- **On the fact pattern:** SP should raise both the arbitration clause (absolute competence; clk-m-2-49) and the error in persona.
 
 *Source note: Outside the course materials. Hukumonline, "Tentang Error in Persona dan Error in Objecto" (klinik, read 19 Nov 2026), citing M Yahya Harahap; Leks & Co blog on formal exceptions and HIR Art 136 (read 19 Nov 2026). These are secondary sources: no statute or Supreme Court decision was located. Best-supported position, to be weighed accordingly. The fact pattern asks it [Fact p3 Q4(a)].*
 
 ### clk-m-2-51 — Indonesia: costs (court costs versus lawyers' fees)
 *Keywords: legal costs, lawyers' fees, attorney fees, court costs, court fees, losing party pays, costs follow the event, not recoverable, each party bears its own fees, HIR Art 181*
 
-**End point:** In Indonesian civil litigation the losing party is ordered to pay the court costs (court fees, operational costs, stamp duty), set by the judges in the judgment (HIR Art 181). Each party generally bears its own lawyers' fees: there is no general rule shifting them, and recovery is rare. On the fact pattern, SP can expect court costs if it wins but should not expect to recover its legal fees in the Jakarta proceedings. In the ICC arbitration, the tribunal can award costs, including legal fees.
+**End point:** **The loser pays the court costs; each party generally bears its own lawyers' fees.**
+
+| | Court costs (court fees, operational costs, stamp duty) | Lawyers' fees |
+|---|---|---|
+| Indonesian civil litigation | Losing party pays, as set by the judges in the judgment (HIR Art 181) | Each party generally bears its own; no general rule shifting them, and recovery is rare |
+| ICC arbitration | Tribunal can award costs | Tribunal can award them |
+
+**On the fact pattern:** SP can expect court costs if it wins, but should not expect to recover its legal fees in the Jakarta proceedings.
 
 *Source note: Outside the course materials. Secondary practice guides read 19 Nov 2026: Chambers Global Practice Guides, Litigation 2026 (Indonesia) and Litigation 2025 (Indonesia); Makarim & Taira S, Litigation & Dispute Resolution 2019 (Global Legal Insights); Mulawarman Law Review article on recovery of lawyers' fees. HIR Art 181 itself was not read; it is cited as these guides describe the rule. The ICC point relies on the ICC Rules (not read here). The fact pattern asks it [Fact p3 Q4(d)].*
 
@@ -2557,7 +2908,10 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** There is no legal professional privilege. The lawyer (not the client) may refuse to disclose a confidential document or fact, but the court can compel disclosure if the refusal is unreasonable. In-house lawyers are generally not bound by the confidentiality obligation. So in the exam, a Thai in-house counsel cannot claim privilege, and the police can access the documents (official key).
 
-**Exam pattern (SampleQs p98 Q3):** a Thai in-house counsel who earlier acted for the client in a law firm cannot claim privilege over that work product, and the police can access the documents (official key B). Not A or C: there is no privilege, and past work in a law firm does not create one. Not D: the key does not add a court-order requirement; the court-compulsion rule above concerns a lawyer who refuses to disclose, and in-house lawyers are generally outside the confidentiality duty.
+**Exam pattern (SampleQs p98 Q3):** **Answer B (official key):** a Thai in-house counsel who earlier acted for the client in a law firm cannot claim privilege over that work product, and the police can access the documents.
+
+- **Not A or C:** there is no privilege, and past work in a law firm does not create one.
+- **Not D:** the key does not add a court-order requirement. The court-compulsion rule above concerns a lawyer who refuses to disclose, and in-house lawyers are generally outside the confidentiality duty.
 
 *Source note: Cmp-4 p9; Guide p8-11; SampleQs p98 Q3, key p130; Cyril-Exam CMP §4.4.2. Conflict: the 2019 Guide says that only a court can compel disclosure to enforcement authorities (p10 Q13), and that licensed in-house lawyers may arguably be protected (p11 Q16). The slides and the official key say in-house lawyers are generally not protected and the police can access the documents, so follow the slides and the key.*
 
@@ -2614,7 +2968,12 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** Failing that, apply the law reasonable businesspeople would have chosen: the same factors with different weight — place of performance and the law of related transactions are very important (First Laser), internationalised language, forms and currencies are not.
 
-**Exam pattern (SampleQs p102 Q1):** seller in X, buyer in Y, payment on delivery in Y, no governing-law clause in the stem → on the slides, stage 3 points to Y law as the law of the place of performance (option C); either party's place of residence (A, B) is not the weighty factor. Conflict: the official key is D ("express governing law clause"), though the stem mentions no clause. Where a stem does name a clause, the clause governs (stage 1, clk-m-3-3). **In the exam, answer on the stem's facts:** no clause in the stem → C (place of performance, *First Laser*); a clause in the stem → D. Why: D rests on a fact the question does not give, and a governing-law clause only applies at stage 1 if the parties made one. The place of performance is very important at stage 3 (*First Laser*), so the key letter for this sample looks like an error.
+**Exam pattern (SampleQs p102 Q1):** **In the exam, answer on the stem's facts: no clause in the stem → C (place of performance, *First Laser*); a clause in the stem → D.**
+
+- **Facts:** seller in X, buyer in Y, payment on delivery in Y, no governing-law clause in the stem.
+- **Stage 3:** points to Y law as the law of the place of performance (option C). Either party's place of residence (A, B) is not the weighty factor.
+- **Conflict:** the official key is D ("express governing law clause"), though the stem mentions no clause.
+- **Why C:** D rests on a fact the question does not give, and a governing-law clause applies at stage 1 only if the parties made one (clk-m-3-3). The place of performance is very important at stage 3 (*First Laser*), so the key letter for this sample looks like an error.
 
 *Source note: CoL-2 p10-11. Conflict: Cyril-Exam CoL §2.2.1 says equal weight is placed on all factors at stage 3; the slide says different weight. Also SampleQs p102 Q1, key p131; Cyril-Exam CoL, "Importance of Factors" (place of performance usually very important).*
 
@@ -2670,7 +3029,13 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** The court may disapply the lex fori, the lex loci delicti or both (applying a more connected third law), but only where the disapplied law is purely fortuitous; the exception is rare and strictly applied.
 
-**Exam pattern (SampleQs p102 Q3):** all connecting facts in X, the collusion is a civil wrong under X law, Singapore law gives no liability → Singapore law (the lex fori) is purely fortuitous, so the court may disapply it under the flexible exception and apply X law alone: the claim succeeds (answer D). Not "X law as lex loci delicti" (under double actionability Singapore law must also give liability, clk-m-3-6); not "X law as lex fori" (the lex fori is Singapore law); not "fails because Singapore law applies as lex fori" (that is the default rule, displaced here).
+**Exam pattern (SampleQs p102 Q3):** **Answer D:** the claim succeeds, because X law applies under the flexible exception.
+
+- **Facts:** all connecting facts in X; the collusion is a civil wrong under X law; Singapore law gives no liability.
+- **Reasoning:** Singapore law (the lex fori) is purely fortuitous, so the court may disapply it and apply X law alone.
+- **Not A** ("X law as lex loci delicti"): under double actionability, Singapore law must also give liability (clk-m-3-6).
+- **Not B** ("X law as lex fori"): the lex fori is Singapore law.
+- **Not C** ("fails because Singapore law applies as lex fori"): that is the default rule, displaced here.
 
 *Source note: CoL-2 p17-18; SampleQs p102 Q3, key p131; CoL-2 p14 (double actionability)*
 
@@ -2737,7 +3102,11 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** A company is present if Singapore-incorporated (CA s 387), or if foreign with a place of business or carrying on business here (CA ss 368, 376) — an agent doing its business from a fixed place for a sufficient period (Adams v Cape).
 
-**Exam pattern (SampleQs p103 Q5; stem mis-pasted, read "When does a Singapore court have jurisdiction over a company?"):** yes: the company carries on business in Singapore, or is Singapore-incorporated, at the time of service, because jurisdiction comes from service in Singapore (SCJA s 16(1)(a)(i)); or approval to serve out is granted under ROC 2021 O 8 r 1(1) (clk-m-3-20). No: carrying on business or incorporation at the time the cause of action arose. Answer B (I, III and V).
+**Exam pattern (SampleQs p103 Q5; stem mis-pasted, read "When does a Singapore court have jurisdiction over a company?"):** **Answer B (I, III and V).**
+
+- **Yes (I, III):** the company carries on business in Singapore, or is Singapore-incorporated, at the time of service, because jurisdiction comes from service in Singapore (SCJA s 16(1)(a)(i)).
+- **Yes (V):** approval to serve out is granted under ROC 2021 O 8 r 1(1) (clk-m-3-20).
+- **No (II, IV):** carrying on business or incorporation at the time the cause of action arose.
 
 *Source note: CoL-3 p9; CoL-3 p8 (SCJA s 16(1)(a)(i)); SampleQs p103 Q5, key p131*
 
@@ -2857,7 +3226,12 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-3-30 — Hague Choice of Court (COCAA) — not covered
 *Keywords: Choice of Court Agreements Act 2016, COCAA, Hague Convention on Choice of Court Agreements 2005, Hague Convention 2005, Contracting State, exclusive choice of court agreement, deemed exclusive, unless expressly provided otherwise, international case, civil or commercial matter, consumer, employment, chosen court, must exercise jurisdiction, cannot decline, forum non conveniens, non-chosen court, must stay or dismiss, null and void, capacity, manifest injustice, public policy, cannot reasonably be performed, chosen court decided not to hear, recognition and enforcement, foreign judgment, no review of merits, refuse recognition, fraud in connection with procedure, inconsistent judgment, punitive damages, non-compensatory damages, judicial settlement, interim measures, severability, COCAA s 3, s 8, s 9, s 11, s 12, s 13, s 14, s 15, s 16*
 
-**End point:** The slide flags COCAA as not covered in the course but "good to know in practice". It applies to an exclusive choice of court agreement in an international civil or commercial case. A clause naming the courts of one Contracting State is deemed exclusive unless the parties expressly say otherwise. A chosen Singapore court must hear the case unless the agreement is null and void under Singapore law, and cannot decline on forum non conveniens. A non-chosen Singapore court must stay or dismiss unless one of five exceptions applies. The High Court must recognise and enforce a chosen foreign court's judgment without reviewing the merits, subject to the refusal grounds in ss 14–16.
+**End point:** **Not covered in the course, but "good to know in practice". COCAA applies to an exclusive choice of court agreement in an international civil or commercial case.**
+
+- **Deemed exclusive:** a clause naming the courts of one Contracting State, unless the parties expressly say otherwise.
+- **Chosen Singapore court:** must hear the case unless the agreement is null and void under Singapore law; it cannot decline on forum non conveniens.
+- **Non-chosen Singapore court:** must stay or dismiss, unless one of five exceptions applies.
+- **Foreign judgment of a chosen court:** the High Court must recognise and enforce it without reviewing the merits, subject to the refusal grounds in ss 14–16.
 
 > **Choice of Court Agreements Act 2016 (gives effect to the Hague Convention of 30 Jun 2005; in force 1 Oct 2016)**
 > - **Scope (s 8):** every international case where there is an exclusive choice of court agreement concluded in a civil or commercial matter, subject to ss 9, 10 and 22.
@@ -3001,7 +3375,12 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** Interim status-quo orders and findings of a good arguable case are not final; an interlocutory order is final only on the issues it had to finally decide (Lakshmi).
 
-**Exam pattern (SampleQs p105 Q9):** D unsuccessfully applies in X to strike out C's claim, and C seeks recognition of that decision → no, because refusing a strike-out does not finally decide the merits (answer C). Recognition needs both jurisdiction over the judgment-debtor and a final and conclusive judgment on the merits (Giant Light): D's presence in X, or its submission by making the application, goes only to jurisdiction. Not "all interlocutory decisions fail": an interlocutory order is final on the issues it had to finally decide (Lakshmi).
+**Exam pattern (SampleQs p105 Q9):** **Answer C:** no recognition, because refusing a strike-out does not finally decide the merits.
+
+- **Facts:** D unsuccessfully applies in X to strike out C's claim; C seeks recognition of that decision.
+- **Both requirements are needed (*Giant Light*):** jurisdiction over the judgment-debtor, and a final and conclusive judgment on the merits.
+- **Not A or B:** D's presence in X, or its submission by making the application, goes only to jurisdiction.
+- **Not D** ("all interlocutory decisions fail"): an interlocutory order is final on the issues it had to finally decide (*Lakshmi*).
 
 *Source note: CoL-5 p9-10; SampleQs p105 Q9, key p131; CoL-5 p6-7 (Giant Light)*
 
@@ -3049,7 +3428,12 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 ### clk-m-3-45 — Enforcing money judgments
 *Keywords: enforcement, action on the judgment debt, summary judgment, definite sum, PD 63(3)(m), Desert Palace, specific performance, injunction, non-money judgment, estoppel, two uses of a recognised judgment*
 
-**End point:** A recognised money judgment is enforced by an action for the debt, usually by summary judgment (nexus PD 63(3)(m); Singapore is the natural forum if the debtor has assets here); only definite-sum judgments qualify, not liability findings, injunctions, specific performance or proprietary relief (Desert Palace). **A non-money judgment is not useless:** if recognised, it can still found an estoppel in Singapore proceedings, if the estoppel requirements are met → [3-46](#clk-m-3-46).
+**End point:** **A recognised money judgment is enforced by an action for the debt, usually by summary judgment.**
+
+- **Service out and forum:** nexus under PD 63(3)(m); Singapore is the natural forum if the debtor has assets here.
+- **What qualifies:** only definite-sum judgments, not liability findings, injunctions, specific performance or proprietary relief (*Desert Palace*).
+
+**A non-money judgment is not useless:** if recognised, it can still found an estoppel in Singapore proceedings, if the estoppel requirements are met → [3-46](#clk-m-3-46).
 
 | Recognised foreign judgment | Enforce as a debt? | Found an estoppel? |
 |---|---|---|
