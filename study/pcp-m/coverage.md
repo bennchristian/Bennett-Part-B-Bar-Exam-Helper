@@ -141,7 +141,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.II.1 | What a will is; ambulatory nature | — | pcp-m-0-8 |
+| 0.II.1 | What a will is; ambulatory nature; glossary of wills, probate and capacity terms | — | pcp-m-0-8, pcp-m-0-88 |
 | 0.II.2 | Mutual wills, mirror wills, joint wills (*VTL v VTM*) (non-core) | — | pcp-m-0-9 |
 | 0.II.3 | Who can make a will: age 21, s 27 exceptions, Muslims (non-core) | — | pcp-m-0-10 |
 | 0.II.4 | Testamentary capacity, knowledge and approval, undue influence (*WWI v WWJ*) | — | pcp-m-0-11 |
@@ -263,7 +263,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 1.I.1 | Parties and their capacity | — | pcp-m-1-1 |
+| 1.I.1 | Parties and their capacity; glossary of conveyancing terms | — | pcp-m-1-1, pcp-m-1-53 |
 | 1.I.2 | Types of property and land registration systems | — | pcp-m-1-2 |
 | 1.I.3 | Sale by a deceased owner's personal representative (s 35 CLPA) | — | pcp-m-1-3 |
 | 1.I.4 | Formalities: contracts for the sale of land | — | pcp-m-1-4 |
@@ -454,7 +454,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 3.I.1 | Key legislation | — | pcp-m-3-1 |
+| 3.I.1 | Key legislation; glossary of employment terms | — | pcp-m-3-1, pcp-m-3-38 |
 | 3.I.2 | Who is an employee | — | pcp-m-3-2 |
 | 3.I.3 | Categories of employee | — | pcp-m-3-3 |
 | 3.I.4 | Who Part IV of the EA covers | — | pcp-m-3-4 |
@@ -535,7 +535,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 |---|---|---|---|
 | 4.I.1 | Tort: the four elements (non-core) | — | pcp-m-4-1 |
 | 4.I.2 | Contract and insurance law in PIPD (non-core) | — | pcp-m-4-2 |
-| 4.I.3 | PIPD reference works | — | pcp-m-4-3 |
+| 4.I.3 | PIPD reference works; glossary of PIPD and motor accident terms | — | pcp-m-4-3, pcp-m-4-35 |
 | 4.I.4 | Heads of claim and supporting documents | — | pcp-m-4-4 |
 
 ### 4.II At the scene: immediate steps and the GIA Motor Claims Framework

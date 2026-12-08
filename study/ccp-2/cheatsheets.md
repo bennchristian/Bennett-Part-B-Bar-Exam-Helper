@@ -1422,7 +1422,7 @@ SQ p26 Q9: D is correct — demand in a foreign country with strong IP protectio
 | Casting vote; shoot-out | Additional vote that breaks a tie; a divorce procedure in which the parties bid for each other's shares | [1-42](#ccp-2-1-42) |
 | Default event | Insolvency, breach, cross-default or change of control of a party, triggering buy-out rights | [1-43](#ccp-2-1-43) |
 
-*Source note: compiled from the pack's own end points (ccp-2-1-1 to 1-46, and 3-17 for short-form amalgamation). Expansions of SGX-ST, ACRA, SIC and IFA follow MA3 and the Take-over Code; shoot-out from Cyril-MA (JV deadlock). No new law.*
+*Source note: compiled from the pack's own end points (ccp-2-1-1 to 1-46, and 3-17 for short-form amalgamation). Expansions of SGX-ST, ACRA, SIC and IFA follow MA3 and the Take-over Code; shoot-out from Cyril-MA (JV deadlock). Assignment v novation (rights only v rights and liabilities; counterparty consent for novation) from Nic's peer M&A notes (Cel, business acquisition) and TX3 (liabilities "novated" before striking off). No new law.*
 
 ### ccp-2-1-1 — M&A road map
 *Keywords: M&A road map, stages of acquisition, identify the target, pre-acquisition, preliminary documentation, due diligence, negotiations, definitive documentation, sale and purchase agreement, disclosure letter, completion, legal transfer of shares or business, signing and completion simultaneous*
@@ -3103,7 +3103,7 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 | Reverse charge | A Singapore GST-registered recipient of imported services accounts for the GST itself | [3-8](#ccp-2-3-8) |
 | Belonging | Where a supplier has its business or fixed establishment; decides place of supply (s 15) | [3-23](#ccp-2-3-23) |
 | International services | Services zero-rated under s 21(3) | [3-23](#ccp-2-3-23) |
-| CIF value | Cost, insurance and freight: the value of imported goods including insurance and freight to Singapore; import GST is charged on it plus duty and charges | [3-23](#ccp-2-3-23) |
+| CIF value | Cost, insurance and freight: the value of imported goods including overseas freight, handling and insurance to Singapore (Singapore Customs' "customs value"); import GST is charged on it plus duty and charges | [3-23](#ccp-2-3-23) |
 | Input tax credit | GST a registered business can claim back; full entitlement takes it out of the reverse charge | [3-8](#ccp-2-3-8) |
 
 **Deals and restructurings**
@@ -3138,7 +3138,7 @@ Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore t
 | (non-core) QDMTT (DTT) | Qualified Domestic Minimum Top-up Tax: a country collects the top-up on its own group entities | [3-22](#ccp-2-3-22) |
 | (non-core) UTPR; STTR | Undertaxed Payments Rule; Subject to Tax Rule: the other two Pillar Two rules. Singapore has implemented only the IIR and QDMTT and reserved its position on the UTPR, so the course does not discuss how they work | [3-22](#ccp-2-3-22) |
 
-*Source note: compiled from the pack's own end points (ccp-2-3-1 to 3-25); expansions of GloBE, UPE, UTPR and STTR from TX4 (s 10L and Pillar Two); IRAS expansion from the ITA. No new law.*
+*Source note: compiled from the pack's own end points (ccp-2-3-1 to 3-25); expansions of GloBE, UPE, UTPR and STTR from TX4 (s 10L and Pillar Two); IRAS expansion from the ITA; CIF value = Singapore Customs' customs value (cost of goods plus overseas freight, handling and insurance), per Singapore Customs, 'Goods and Services Tax' (updated 24 Feb 2026), as the course uses "CIF value" without expanding it. No new law.*
 
 ### ccp-2-3-1 — Rate, chargeable income, preceding year basis
 *Keywords: corporate income tax rate 17%, local and foreign companies, chargeable income, taxable income after deductions, year of assessment, YA, preceding year basis, basis period, financial year end 30 June, Company Beta YA 2024*

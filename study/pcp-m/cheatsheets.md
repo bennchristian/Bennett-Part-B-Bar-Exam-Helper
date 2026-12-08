@@ -137,6 +137,7 @@ Joint tenancy property is not normally listed in the Schedule of Assets.
 ## 0.II Wills: who can make one, formalities, witnesses, capacity
 
 - **What is a will? When does it take effect?** Written declaration under statutory formalities; speaks from death (ambulatory, s 19 WA) → [0-8](#pcp-m-0-8)
+- **What does this legal or Latin term mean? (glossary: executor, ademption, per stirpes, grant de bonis non, LPA, deputy…)** → [0-88](#pcp-m-0-88)
 - **Mutual will, mirror will or joint will?** → [0-9](#pcp-m-0-9)
 - **Can a 19-year-old make a will? A soldier? A Muslim?** 21 (s 4 WA); soldiers on actual military service and mariners at sea excepted (s 27); Muslim: one-third only (AMLA) → [0-10](#pcp-m-0-10)
 - **Testator elderly / dementia / undue influence; was there testamentary capacity?** → [0-11](#pcp-m-0-11)
@@ -148,6 +149,102 @@ Joint tenancy property is not normally listed in the Schedule of Assets.
   - **Executor witnesses; creditor witnesses; witness later loses capacity; witness later marries beneficiary** → all fine (ss 9, 11, 12) → [0-14](#pcp-m-0-14)
 - **Solicitor's duties in preparing and executing a will; attendance notes; negligence** → [0-15](#pcp-m-0-15)
 - **Registrar doubts due execution: affidavit of due execution (no attestation clause, blind or illiterate testator, alterations, attempted revocation)** → [0-16](#pcp-m-0-16)
+
+### pcp-m-0-88 — Wills, probate and capacity terms in English (glossary)
+*Keywords: glossary, wills terms, probate terms, Latin terms, meaning, plain English, testator, will, ambulatory, codicil, attest, witness, nuncupative will, precatory words, mutual wills, mirror wills, joint will, legacy, devise, bequest, residue, gift over, lapse, commorientes, ademption, abatement, pari passu, disclaimer, revocation, revival, intestate, ISA, issue, per stirpes, hotchpot, partial intestacy, bona vacantia, IFPA, dependant, joint tenancy, survivorship, CPF nomination, personal representative, executor, administrator, probate, letters of administration, grant of representation, grant de bonis non, renunciation, caveat, caveator, citation, resealing, administration bond, sureties, Schedule of Assets, affidavit of due execution, Probate Forms, Form 162, Form 172, PAA, WA, CLA, FJC, Registrar, MCA, P, best interests, LPA, donor, donee, Form 1, Form 2, certificate issuer, OPG, OPGO, Public Guardian, deputy*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**People and documents**
+
+| Term | In English | See |
+|---|---|---|
+| Testator | The person who makes a will, a written declaration of what is to happen on or after death | [0-8](#pcp-m-0-8) |
+| Executor | Appointed by the will to deal with the estate | [0-55](#pcp-m-0-55) |
+| Administrator | Appointed by the court where there is no will, or no executor able and willing | [0-55](#pcp-m-0-55) |
+| Personal representative | Either an executor or an administrator | [0-55](#pcp-m-0-55) |
+| Codicil | A document that alters or supplements an existing will; it is itself a will and needs the same formalities | [0-29](#pcp-m-0-29) |
+| Ambulatory | A will speaks as if made immediately before death (WA s 19), so the testator can change it freely while he has capacity | [0-8](#pcp-m-0-8) |
+| Attest (witness) | To witness the will by signing it in the testator's presence (WA s 6(2)); if a beneficiary or his spouse attests, only that gift is void (s 10(1)) | [0-14](#pcp-m-0-14) |
+| Nuncupative will | An oral will, valid only for a soldier in actual military service or a mariner or seaman at sea (s 27) | [0-10](#pcp-m-0-10) |
+
+**Making a will**
+
+| Term | In English | See |
+|---|---|---|
+| Testamentary capacity | The testator understands what making a will does, knows the extent of his property, knows the beneficiaries and their claims, and has no disorder of mind affecting the gifts | [0-11](#pcp-m-0-11) |
+| Execution | Signing the will as WA s 6(2) requires: in writing, signed at the foot or end, before two or more witnesses present together, who then subscribe in his presence | [0-13](#pcp-m-0-13) |
+| Affidavit of due execution | Affidavit from an attesting witness (or someone present) that the Registrar can require where execution is in doubt (P 6 rr 6-10) | [0-16](#pcp-m-0-16) |
+| Precatory words | Words such as "my wish and strong desire", which express only a hope and are not binding | [0-17](#pcp-m-0-17) |
+| Mirror wills | Wills with reciprocal terms only; each party can revoke freely | [0-9](#pcp-m-0-9) |
+| Mutual wills | Wills made under a binding agreement not to revoke without the other's consent; on the first death equity imposes a trust on the survivor's property | [0-9](#pcp-m-0-9) |
+| Joint will | One document executed by two or more persons, the survivor taking the whole | [0-9](#pcp-m-0-9) |
+| Revocation | Ending a will, only by marriage (s 13), a later duly executed will or codicil, a duly executed writing, or destruction with intent (s 15) | [0-27](#pcp-m-0-27) |
+| Revival | Bringing a revoked will back, only by re-execution or a duly executed codicil showing that intention (s 17) | [0-27](#pcp-m-0-27) |
+
+**Gifts and how they fail**
+
+| Term | In English | See |
+|---|---|---|
+| Specific; general; demonstrative gift | Specific: a particular identified item ("my car to my son"). General: a value from anywhere in the estate ("$100"). Demonstrative: a general gift payable from a named fund | [0-19](#pcp-m-0-19) |
+| Devise; bequest | A devise is a gift of land; a bequest is a gift of personalty | [0-19](#pcp-m-0-19) |
+| Residue (residuary gift) | Everything not otherwise disposed of; it usually bears debts, funeral and testamentary expenses | [0-19](#pcp-m-0-19) |
+| Gift over | A gift to a substitute if the first beneficiary predeceases or the condition fails | [0-19](#pcp-m-0-19) |
+| Lapse | A gift fails because the beneficiary dies before the testator, unless there is a gift over or s 26 WA applies | [0-21](#pcp-m-0-21) |
+| Commorientes | Deaths in uncertain order: the younger is deemed to survive the elder (CLA s 30) | [0-23](#pcp-m-0-23) |
+| Ademption | A specific gift fails because the item no longer belongs to the testator at death; general and demonstrative gifts do not adeem | [0-24](#pcp-m-0-24) |
+| Abatement | Legacies are reduced when assets cannot pay all debts and legacies | [0-25](#pcp-m-0-25) |
+| Pari passu | In equal proportion: beneficiaries take proportionately when legacies abate | [0-25](#pcp-m-0-25) |
+| Disclaimer | The beneficiary refuses a gift; he cannot be forced to take it | [0-26](#pcp-m-0-26) |
+
+**Intestacy, family provision and non-estate assets**
+
+| Term | In English | See |
+|---|---|---|
+| Intestate; ISA | Dying without a valid will (including as to part of the estate); the ISA is the Intestate Succession Act, which then sets who takes (s 7 rules 1-9) | [0-38](#pcp-m-0-38), [0-39](#pcp-m-0-39) |
+| Issue | The intestate's children and their descendants, including children adopted by court order (ISA s 3) | [0-39](#pcp-m-0-39) |
+| Per stirpes | Descendants take in their ancestor's place and share what he would have taken | [0-40](#pcp-m-0-40) |
+| Hotchpot | Bringing lifetime gifts into account; there is none for a child's lifetime advancement on intestacy (s 9) | [0-43](#pcp-m-0-43) |
+| Partial intestacy | A will disposes of only part of the estate; the ISA applies to the rest (s 10) | [0-44](#pcp-m-0-44) |
+| Bona vacantia | No one takes under rules 1-8, so the Government takes the whole estate (r 9) | [0-45](#pcp-m-0-45) |
+| IFPA; dependant | The Inheritance (Family Provision) Act lets a dependant (e.g. wife or husband, unmarried daughter, infant son) seek reasonable maintenance from the estate (s 3(1)) | [0-48](#pcp-m-0-48), [0-49](#pcp-m-0-49) |
+| Joint tenancy; survivorship | Joint tenancy property passes to the surviving joint tenant, not under the will | [0-3](#pcp-m-0-3) |
+| CPF nomination | The only way to deal with CPF monies; they cannot pass by will (CPF Act s 25) | [0-5](#pcp-m-0-5) |
+
+**Grants of representation and the court process**
+
+| Term | In English | See |
+|---|---|---|
+| Grant of representation | General term for probate or letters of administration | [0-55](#pcp-m-0-55) |
+| Grant of probate | The court's grant confirming the will and the executor's authority (PAA s 8) | [0-57](#pcp-m-0-57) |
+| Letters of administration | A grant to an administrator where there is no will (s 18) | [0-57](#pcp-m-0-57) |
+| Letters of administration with will annexed | A grant where there is a valid will but no executor able and willing (ss 13, 14, 21, 22) | [0-60](#pcp-m-0-60) |
+| Grant de bonis non | A grant for an estate not fully administered (s 25(2)) | [0-57](#pcp-m-0-57) |
+| Renunciation | Giving up the right to a grant (Form 166); an applicant without priority must clear off those ranking above him | [0-62](#pcp-m-0-62) |
+| Schedule of Assets | List of assets at market value at the date of death, filed with the supporting affidavit (Form 177) | [0-65](#pcp-m-0-65) |
+| Administration bond; sureties | Security a grantee of letters of administration must give in listed cases, with 2 sureties (s 29; Form 168) | [0-66](#pcp-m-0-66) |
+| Resealing | Having a Commonwealth or Hong Kong grant given the same effect in Singapore (ss 47-49) | [0-67](#pcp-m-0-67) |
+| Caveat; caveator | A caveat (Form 170) stops a grant being made without notice to the caveator; it lasts 6 months | [0-69](#pcp-m-0-69) |
+| Citation | A Registry document (Form 173) calling on a person to accept or refuse a grant, to show cause, or to propound a will | [0-70](#pcp-m-0-70) |
+| Probate Forms | Form 162 originating application; 163 supporting affidavit; 166 renunciation; 167 Administration Oath; 168 bond; 170 caveat; 171 warning; 172 notice of intention to contest; 173 citation; 177 Schedule of Assets | [0-64](#pcp-m-0-64), [0-65](#pcp-m-0-65), [0-69](#pcp-m-0-69) |
+| PAA; WA; CLA; FJC | Probate and Administration Act; Wills Act; Civil Law Act; Family Justice Courts, whose practice direction (FJC PD) is cited for procedure | [0-57](#pcp-m-0-57), [0-66](#pcp-m-0-66) |
+
+**Mental capacity**
+
+| Term | In English | See |
+|---|---|---|
+| MCA | The Mental Capacity Act; s 3 sets the principles (capacity assumed; unwise decision is not incapacity; acts must be in best interests) | [0-72](#pcp-m-0-72) |
+| P | The person whose capacity is in question, also the donor of an LPA | [0-73](#pcp-m-0-73), [0-78](#pcp-m-0-78) |
+| Lack of capacity | Unable to decide at the material time because of an impairment of, or disturbance in, the mind or brain (s 4(1)); time- and decision-specific | [0-73](#pcp-m-0-73) |
+| Best interests | The test for any act or decision for P; it cannot rest on age, appearance or behaviour (s 6) | [0-74](#pcp-m-0-74) |
+| LPA; donor | A lasting power of attorney: the donor (P) gives donees authority over welfare and/or property, for use when P lacks capacity (s 11(1)) | [0-78](#pcp-m-0-78) |
+| Form 1; Form 2 | Form 1: donor fills in, fixed checklist, up to 2 donees plus 1 replacement. Form 2: lawyer drafts tailored powers | [0-78](#pcp-m-0-78) |
+| Donee | The person given authority under an LPA; generally 21 or above, with rules on pay and relationship (s 12) | [0-79](#pcp-m-0-79) |
+| Certificate issuer | Psychiatrist, OPG-accredited doctor or practising solicitor who certifies the LPA, subject to disqualifications (reg 7) | [0-81](#pcp-m-0-81) |
+| OPG; Public Guardian; OPGO | Office of the Public Guardian, which keeps the registers of LPAs and deputy orders and supervises deputies (ss 31-32); OPGO is the online system (with Singpass) for registering an LPA | [0-82](#pcp-m-0-82), [0-87](#pcp-m-0-87) |
+| Deputy | Appointed by the court to decide for P, usually where there is no LPA covering it (s 20) | [0-84](#pcp-m-0-84) |
+
+*Source note: terms as defined in the blocks linked; WA ss 4, 6, 10, 13-17, 19, 26-27; ISA ss 3, 7, 9, 10; IFPA s 3; PAA ss 8, 13, 18, 25, 29, 47-49; CLA s 30; MCA ss 3-6, 11-12, 20.*
 
 ### pcp-m-0-8 — What a will is; ambulatory nature
 *Keywords: will, definition, testator, executor, beneficiary, ambulatory, s 19 Wills Act, speaks from death, codicil, s 2 will includes codicil, revocable at any time*
@@ -1412,11 +1509,109 @@ SQ p75 Q10 (Louise in a coma; daughter Pansy deputy): collecting rent (II) and m
 ## 1.I Introduction: parties, property types, regulations and formalities
 
 - **Who can be a party / buy land? Individual, company, society** → 21, not bankrupt; companies yes; societies only through trustees → [1-1](#pcp-m-1-1)
+- **What does this conveyancing term or abbreviation mean? (glossary: OTP, S&P, BSD/ABSD/SSD, LDAU, CPF accrued interest, Category A/B/C payee…)** → [1-53](#pcp-m-1-53)
 - **Type of property: HDB, JTC industrial, private residential, strata; Register of Deeds v Torrens** → [1-2](#pcp-m-1-2)
 - **Executor selling the deceased's house more than 6 years after death** → s 35(2) CLPA: needs power of sale in will or court sanction → [1-3](#pcp-m-1-3)
 - **Contract for sale of land: writing needed? Emails enough?** s 6(d) CLA; *Joseph Mathew* → [1-4](#pcp-m-1-4)
 - **Ways to conclude a contract (OTP, S&P, tender, auction, put and call…); transfers without a contract** → [1-5](#pcp-m-1-5)
 - **GST on property? Withholding tax on a non-resident seller / property trader?** → [1-6](#pcp-m-1-6)
+
+### pcp-m-1-53 — Conveyancing terms in English (glossary)
+*Keywords: glossary, conveyancing terms, real estate terms, abbreviations, meaning, plain English, RPA, foreign person, LDAU, restricted residential property, personal representative, CLPA, tenure, freehold, leasehold, joint tenants, tenants in common, registered proprietor, Register of Deeds, Land Titles Register, Torrens, strata unit, share value, collective sale, MCST, Management Corporation, BMSMA, INLIS, SLA, title search, Lot Base System, LBS, encumbrance, caveat, LTA, caution as to title, qualified title, indefeasible title, good root of title, title deeds, solicitor's undertaking, suppressed title, legal requisitions, LRs, OTP, option to purchase, option fee, option money, exercise money, balance deposit, Acceptance Copy, S&P, SPA, sale and purchase agreement, stakeholder, stakeholding, LSCS, Law Society Conditions of Sale 2020, CVY account, conveyancing account, SAL, vendor as trustee, non-merger clause, as is where is, entire agreement, BSD, ABSD, SSD, holding period, GST, withholding tax, mixed-use property, mortgagor, mortgagee, borrower, direct mortgage, indirect mortgage, letter of offer, memorandum of mortgage, deed of assignment, mortgage in escrow, equity of redemption, CPF, CPF Board, statutory charge, CPF refund, accrued interest, redemption amount, redemption notice, redemption statement, lock-in period, discharge of mortgage, TDM, ANDC, completion account, apportionment, mode of payment, cashier's order, conveyancing money, Category A payee, Category B payee, Category C payee, letter of authority, Payout Form BC, ePI, legal completion, late completion interest, notice to complete, time of the essence, Notice of Transfer*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Parties and property**
+
+| Term | In English | See |
+|---|---|---|
+| RPA (Residential Property Act) | The Act that restricts who may buy residential property; a transfer of residential property to a foreign person is void unless the Act allows it (s 3(1)-(2)) | [1-30](#pcp-m-1-30) |
+| Foreign person | Under the RPA, anyone who is not a Singapore citizen, Singapore company, Singapore LLP or Singapore society; a Singapore PR is a foreign person | [1-29](#pcp-m-1-29) |
+| LDAU | Land Dealings Approval Unit: the approval a foreign person needs to buy restricted residential property (e.g. landed houses, vacant residential land) | [1-30](#pcp-m-1-30) |
+| Personal representative | The person who deals with a deceased owner's estate; has a power of sale (s 35(1) CLPA), but after 6 years from death needs court sanction or a power in the will (s 35(2)) | [1-3](#pcp-m-1-3) |
+| Tenure | The nature of ownership shown on the title search: fee simple, perpetuity or leasehold | [1-7](#pcp-m-1-7) |
+| Register of Deeds / Land Titles Register (Torrens) | The two registration systems: Register of Deeds for common law (unregistered) land; Land Titles Register for Torrens land | [1-2](#pcp-m-1-2) |
+| Registered proprietor | The owner shown on the title search; confirms the seller is the owner | [1-7](#pcp-m-1-7) |
+| Joint tenants / tenants in common | The manner of holding shown on the title search; decides each owner's share and what happens on death | [1-7](#pcp-m-1-7) |
+| Strata unit | A unit in a strata development; carries BMSMA and Land Titles (Strata) Act obligations | [1-2](#pcp-m-1-2) |
+| Share value | A strata unit's proportionate share in the development; fixes its share of maintenance and sinking fund charges, voting weight and the consent needed for a collective sale (90% if under 10 years old, 80% if 10 years or more) | [1-8](#pcp-m-1-8) |
+| MCST / Management Corporation | The body for a strata development; gets a 10th legal requisition (s 47(1)(c) BMSMA) and may have a charge for maintenance arrears (s 43 BMSMA) | [1-12](#pcp-m-1-12) |
+
+**Searches and title**
+
+| Term | In English | See |
+|---|---|---|
+| Title search (INLIS / SLA) | A search on INLIS or at the SLA (Singapore Land Authority) showing tenure, owner, manner of holding, encumbrances, share value and last contract date; updated just before completion | [1-7](#pcp-m-1-7) |
+| Lot Base System (LBS) search | Shows lot particulars (including notices of acquisition) and lot history (how lots derive from parent lots) | [1-9](#pcp-m-1-9) |
+| Encumbrance | A burden on the title (caveats, restrictive covenants, charges, mortgages) to be discharged or examined | [1-7](#pcp-m-1-7) |
+| Caveat | Lodged by a person claiming an interest in land; gives third parties notice and, under the LTA, stops registration of a conflicting instrument; lapses 30 days after a s 120 notice or after 5 years unless extended (s 121(1)) | [1-20](#pcp-m-1-20) |
+| LTA | Two meanings in Topic 1: the Land Titles Act (caveats s 115, mortgages ss 68(3), 77) and, in legal requisitions, the Land Transport Authority | [1-20](#pcp-m-1-20) |
+| Good root of title | An instrument of disposition that on its face deals with the whole legal and equitable estate, describes the property identifiably and casts no doubt on title (e.g. a conveyance on sale) | [1-11](#pcp-m-1-11) |
+| Indefeasible v qualified title | Indefeasible (unqualified) title is the mirror of the title: investigate from the current CT or SSCT only. A qualified title (caution as to title) needs the earlier common law title investigated | [1-11](#pcp-m-1-11) |
+| Title deeds and undertaking | Sent to the purchaser's solicitor on the undertaking to return them on demand without claim or lien; breach of a professional undertaking may be professional misconduct | [1-10](#pcp-m-1-10) |
+| Suppressed title | Where the SLA holds the title for a bank or CPF Board; the bank signs an "Authorisation Form - Suppressed Title" | [1-10](#pcp-m-1-10) |
+| Legal requisitions (LRs) | Questions to nine government departments and statutory boards (a 10th for a strata unit); the purchaser may rescind on an unsatisfactory reply, judged objectively, subject to the contract | [1-12](#pcp-m-1-12) |
+
+**Option and contract**
+
+| Term | In English | See |
+|---|---|---|
+| OTP (option to purchase) | The vendor grants the purchaser a choice to buy; the purchaser is not bound until he validly exercises it | [1-13](#pcp-m-1-13) |
+| Option fee / option money | Paid to the vendor on grant, usually 1%; the only thing lost if the option is not exercised | [1-14](#pcp-m-1-14) |
+| Exercise money (balance deposit) | Usually 4% (making 5%), delivered with the signed Acceptance Copy to the vendor's solicitors | [1-13](#pcp-m-1-13) |
+| Acceptance Copy | The copy of the original OTP that the purchaser signs to exercise the option; unqualified acceptance needed | [1-13](#pcp-m-1-13) |
+| S&P (sale and purchase agreement, SPA) | Both sides sign and are bound at once, and the purchaser pays a deposit; either side that does not proceed is in breach | [1-15](#pcp-m-1-15) |
+| Stakeholder | The vendor's solicitors (conveyancing account) or SAL hold the 4% until completion; they may release it only as the contract allows or with the purchaser's consent | [1-17](#pcp-m-1-17) |
+| LSCS (Law Society Conditions of Sale 2020) | The 17 standard Conditions most contracts incorporate; the contract's own terms prevail where they conflict | [1-18](#pcp-m-1-18) |
+| CVY account | The vendor's solicitor's conveyancing account to which conveyancing money goes (Condition 2) | [1-18](#pcp-m-1-18) |
+| Vendor as trustee | Once the contract is concluded the vendor holds the property as trustee for the purchaser and must consult him (e.g. on an en bloc vote) | [1-15](#pcp-m-1-15) |
+| "As is where is" | The purchaser buys with full notice of the state and condition, access, repair, drainage and area | [1-19](#pcp-m-1-19) |
+| Non-merger clause | The terms survive completion and registration; unfavourable to the vendor | [1-19](#pcp-m-1-19) |
+
+**Stamp duty and tax**
+
+| Term | In English | See |
+|---|---|---|
+| BSD (Buyer's Stamp Duty) | Charged on the higher of price and market value, in bands from 1% to 6% (residential) or 5% (non-residential) | [1-22](#pcp-m-1-22) |
+| ABSD (Additional Buyer's Stamp Duty) | Charged on top of BSD on residential property only, by buyer profile and number of properties owned (e.g. citizen 0% / 20% / 30%; PR 5% / 30% / 35%; foreigner 60%) | [1-23](#pcp-m-1-23) |
+| SSD (Seller's Stamp Duty) | Paid by a seller who disposes of residential (or industrial) property within the holding period; the purchaser may deduct it from the price if the vendor does not pay (Condition 7.4.2) | [1-26](#pcp-m-1-26) |
+| Stamping deadline | BSD and ABSD within 14 days after the OTP is exercised (30 days after receipt in Singapore if signed overseas); SSD within 14 days of the seller's contract | [1-21](#pcp-m-1-21) |
+| GST | Currently 9%; only residential property is exempt; under Condition 7.2 the purchaser pays any GST the vendor is accountable for | [1-6](#pcp-m-1-6) |
+| Withholding tax | Where the vendor is a non-resident property trader, the purchaser's solicitor withholds 15% of the price and pays it to the Comptroller (s 45D ITA; Condition 7.3) | [1-6](#pcp-m-1-6) |
+
+**Mortgage and CPF**
+
+| Term | In English | See |
+|---|---|---|
+| Mortgagor / borrower / mortgagee | Mortgagor gives the security, borrower takes the loan, mortgagee lends; direct mortgage if mortgagor and borrower are the same, indirect if they differ | [1-37](#pcp-m-1-37) |
+| Letter of offer | The bank's offer stating loan type, rates, repayment, prepayment penalties, conditions precedent and collateral | [1-38](#pcp-m-1-38) |
+| Memorandum of mortgage | Further covenants, incorporated by reference and registered | [1-38](#pcp-m-1-38) |
+| Deed of assignment / mortgage in escrow | For an uncompleted property: the bank takes an assignment of the purchaser's rights under the S&P as present security, and a mortgage signed now and registered once title issues | [1-38](#pcp-m-1-38) |
+| Equity of redemption | The mortgagor's right to a discharge once he has met his obligations (s 77 LTA); a registered mortgage is only security (s 68(3) LTA) | [1-39](#pcp-m-1-39) |
+| CPF Board's statutory charge | Using CPF creates a statutory charge for CPF Board (s 21B CPF Act); it co-exists with the bank's mortgage | [1-41](#pcp-m-1-41) |
+| CPF refund / accrued interest | On sale the vendor refunds the CPF capital withdrawn plus the interest it would have earned | [1-32](#pcp-m-1-32) |
+| Redemption amount / notice / statement | Redemption is repaying the loan; the amount includes any penalty for redeeming in the lock-in period; solicitors serve redemption notices; CPF Board wants the bank's initial and final redemption statements | [1-34](#pcp-m-1-34) |
+| Bank v CPF priority | For purchases on or after 1 Sep 2002 the bank is paid first (loan and interest, not penalty charges), then CPF | [1-33](#pcp-m-1-33) |
+| Discharge of mortgage (TDM, ANDC) | The digital Total Discharge of Mortgage and the Application to Notify Total Discharge of CPF Charge, drafted by the vendor's solicitor for the bank's and CPF's solicitors | [1-35](#pcp-m-1-35) |
+
+**Completion and money**
+
+| Term | In English | See |
+|---|---|---|
+| Completion account | An account rendered by the vendor's solicitors to the purchaser's solicitors of the amount payable on completion; Type 1 (purchaser to vendor), Type 2 (vendor's net proceeds), Type 3 (purchaser's cash) | [1-42](#pcp-m-1-42) |
+| Apportionment | Splitting outgoings and rent at completion: vendor bears them down to and including the scheduled completion date, purchaser after; monthly amount / days in month x days after completion | [1-43](#pcp-m-1-43) |
+| Mode of payment / cashier's order | The vendor's instructions on who is paid how much; each funding source is paid by cashier's order accordingly | [1-46](#pcp-m-1-46) |
+| Conveyancing money | Money handled through a solicitor's conveyancing account; paid out under the Conveyancing Rules to Category A, B or C payees | [1-47](#pcp-m-1-47) |
+| Category A / B / C payee | A: government and similar bodies, CPF Board, HDB (Form A, no countersigning). B: vendor, purchaser, existing mortgagee, MCST and similar (Form BC, countersign). C: anyone else, e.g. agent or solicitors for fees | [1-47](#pcp-m-1-47) |
+| Letter of authority | Signed by the vendor for third-party payments | [1-47](#pcp-m-1-47) |
+| Payout Form BC / ePI | The form used on the ePI system (STARS eLodgment); the other side's solicitor verifies and countersigns | [1-46](#pcp-m-1-46) |
+| Legal completion | "The complete conveyance and final settlement of business" (*Kilner v France*) | [1-48](#pcp-m-1-48) |
+| Notice of Transfer | E-filed with IRAS by the vendor's solicitors after completion | [1-49](#pcp-m-1-49) |
+| Late completion interest | 8% a year as liquidated damages from the day after the scheduled date to the actual date, paid by the party solely in default (Conditions 9.1-9.3) | [1-50](#pcp-m-1-50) |
+| Notice to complete (Condition 15) | Either party may serve one after the scheduled date; the parties must complete within 21 days of service, and time becomes of the essence | [1-52](#pcp-m-1-52) |
+| Time of the essence | Unless the contract makes it so, failing to complete on the date does not end the contract | [1-52](#pcp-m-1-52) |
+
+*Source note: terms as defined in the blocks linked; Residential Property Act, Land Titles Act, Civil Law Act and CLPA, Stamp Duties rules (IRAS), CPF Act, Law Society Conditions of Sale 2020, and the Conveyancing and Law of Property (Conveyancing) Rules 2011.*
 
 ### pcp-m-1-1 — Parties and their capacity
 *Keywords: parties to conveyancing, capacity, individual 21 years old, sui juris, bankrupt, company capacity to own land, Companies Act s 23(2) deleted, society cannot hold land, trustees of society, foreign person, Singapore company, approved purchaser*
@@ -2955,10 +3150,107 @@ A 2019 fatwa now treats joint tenancy as a religiously valid contract, so civil 
 ## 3.I Legislative framework and classes of employees
 
 - **Which statutes govern employment? Is the EA a floor?** → [3-1](#pcp-m-3-1)
+- **What does this employment term or abbreviation mean? (glossary: Part IV, RRA, EAP, TADM, ECT, IMTC, due inquiry…)** → [3-38](#pcp-m-3-38)
 - **Is this person an "employee"? Contract of service v for service; who is excluded (seafarer, domestic worker)** → [3-2](#pcp-m-3-2)
 - **Part-time / temporary / contract staff covered by the EA?** → [3-3](#pcp-m-3-3)
 - **Does Part IV (rest days, hours, overtime) apply? Workman ≤ $4,500; others ≤ $2,600; managers** → [3-4](#pcp-m-3-4)
 - **Foreign employees: work passes; minors (s 12)** → [3-5](#pcp-m-3-5)
+
+### pcp-m-3-38 — Employment terms in English (glossary)
+*Keywords: glossary, employment terms, abbreviations, meaning, plain English, EA, Employment Act, Part IV, workman, MOM, Ministry of Manpower, CPF, EFMA, work pass, CDCSA, RRA, re-employment, EAP, Employment Assistance Payment, PDPA, WSHA, WICA, ECA, TADM, ECT, Employment Claims Tribunal, tripartite, NTUC, SNEF, TGFEP, FCF, FWA, WFA, Workplace Fairness Act, POHA, TUA, trade union, IRA, collective agreement, IAC, Industrial Arbitration Court, contract of service, contract for service, express term, implied term, IMTC, PIP, restrictive covenant, restraint of trade, non-compete, non-solicitation, misconduct, due inquiry, suspension, notice, salary in lieu of notice, summary termination, repudiatory breach, retrenchment, redundancy, retrenchment benefit, protected employee, wrongful dismissal, relevant employee, constructive dismissal, reinstatement, minimum obligation rule*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Laws and bodies**
+
+| Term | In English | See |
+|---|---|---|
+| EA (Employment Act 1968) | The main labour statute; it applies to those under a contract of service and sets a floor (better terms allowed, worse not) | [3-1](#pcp-m-3-1) |
+| Part IV (EA) | The part on rest days, hours of work, overtime and other conditions; covers only a workman earning up to $4,500 a month, or a non-workman (not a manager or executive) earning up to $2,600 (s 35) | [3-4](#pcp-m-3-4) |
+| MOM | Ministry of Manpower; issues work passes, receives retrenchment notifications and is a tripartite partner | [3-5](#pcp-m-3-5) |
+| CPF | Central Provident Fund; the employer must contribute for citizen and PR employees (CPF Act s 7(1)) | [3-6](#pcp-m-3-6) |
+| CDCSA | Child Development Co-Savings Act 2001; provides maternity, paternity, childcare and shared parental leave, generally where the child is a Singapore citizen at birth | [3-10](#pcp-m-3-10) |
+| PDPA | Personal Data Protection Act 2012; employers must protect personal data, but consent is not needed for investigations, evaluative purposes, the course of employment or managing or ending employment | [3-12](#pcp-m-3-12) |
+| WSHA | Workplace Safety and Health Act 2006; employers must take reasonably practicable safety and health measures; breach is criminal | [3-13](#pcp-m-3-13) |
+| WICA | Work Injury Compensation Act 2019; employees claim for work injuries and listed diseases without suing; claim within 1 year; not heard in the ECT | [3-13](#pcp-m-3-13) |
+| Tripartite partners / tripartism | MOM, NTUC and SNEF, who issue Tripartite Advisories and Guidelines (guidance without the force of law) | [3-17](#pcp-m-3-17) |
+| NTUC; SNEF | National Trades Union Congress (national confederation of unions); Singapore National Employers Federation | [3-17](#pcp-m-3-17) |
+| TADM | Tripartite Alliance for Dispute Management; first stop for employment disputes (e-negotiation, then mediation) | [3-36](#pcp-m-3-36) |
+| ECA | Employment Claims Act 2016; the basis of the ECT and of the wrongful dismissal claim (s 13) | [3-36](#pcp-m-3-36) |
+| ECT | Employment Claims Tribunal; hears claims referred from TADM, subject to per-claim limits | [3-36](#pcp-m-3-36) |
+
+**Who is covered**
+
+| Term | In English | See |
+|---|---|---|
+| Employee / contract of service | Person working under a contract of service (EA s 2(1)), including a workman; excludes seafarers, domestic workers and classes the Minister excludes | [3-2](#pcp-m-3-2) |
+| Contract for service | Independent contractor arrangement; outside the EA | [3-2](#pcp-m-3-2) |
+| Workman | Labourer, vehicle operator or other specified person; Part IV covers a workman earning up to $4,500 a month | [3-4](#pcp-m-3-4) |
+| Work pass | MOM permit a foreign employee needs (Work Permit, S Pass, Employment Pass, PEP, ONE Pass); EFMA is the Employment of Foreign Manpower Act 1990 | [3-5](#pcp-m-3-5) |
+| Protected employee | One who cannot be dismissed, or must still get benefits: on maternity leave, pregnant with 3 months' service, national service, age before minimum retirement age | [3-33](#pcp-m-3-33) |
+
+**Pay, leave and retirement**
+
+| Term | In English | See |
+|---|---|---|
+| Salary period | Agreed period for paying salary, at most one month (s 20(2)); salary due before the end of the 7th day after it (s 21(1)) | [3-6](#pcp-m-3-6) |
+| Overtime | Work beyond Part IV limits at the employer's request; at least 1.5 times the hourly basic rate, capped at 72 hours a month (s 38(4)–(5)) | [3-7](#pcp-m-3-7) |
+| Annual leave (s 88A) | Paid leave after 3 months' service: 7 days in the first year, rising to 14 | [3-8](#pcp-m-3-8) |
+| Hospitalisation leave (s 89) | Up to 60 days a year (including outpatient sick leave of up to 14 days) after 6 months' service | [3-9](#pcp-m-3-9) |
+| RRA | Retirement and Re-employment Act 1993; minimum retirement age 64 from 1 Jul 2026; no dismissal on ground of age before it (s 8) | [3-11](#pcp-m-3-11) |
+| Re-employment | Employer must offer eligible employees reaching 64 re-employment up to age 69 | [3-11](#pcp-m-3-11) |
+| EAP | Employment Assistance Payment; due where no suitable re-employment vacancy exists; not a retrenchment payment | [3-11](#pcp-m-3-11) |
+
+**Contract terms**
+
+| Term | In English | See |
+|---|---|---|
+| Express term | Term stated in the contract, usually the letter of appointment, which may incorporate a handbook | [3-14](#pcp-m-3-14) |
+| Restrictive covenant | Post-employment restriction (non-compete, non-solicitation); a restraint of trade, prima facie void unless it protects a legitimate interest, goes no further than reasonably necessary and is in the public interest | [3-14](#pcp-m-3-14) |
+| Non-compete; non-solicitation | Covenants against competing, or against soliciting clients, suppliers or staff, after leaving | [3-14](#pcp-m-3-14) |
+| Implied term | Term implied in law (confidence, care, good faith and fidelity, mutual trust and confidence) or by custom; cannot contradict an express term | [3-15](#pcp-m-3-15) |
+| IMTC | Implied term of mutual trust and confidence; can be modified or excluded by express wording | [3-15](#pcp-m-3-15) |
+| Variation | Change to terms; needs a variation clause, or consent with consideration and intention to create legal relations, or estoppel | [3-16](#pcp-m-3-16) |
+
+**Unions, harassment and fairness**
+
+| Term | In English | See |
+|---|---|---|
+| Trade union (TUA) | Association of workmen or employers regulating their relations (Trade Unions Act s 2); must register within one month | [3-18](#pcp-m-3-18) |
+| IRA | Industrial Relations Act 1960; governs recognition and collective bargaining | [3-19](#pcp-m-3-19) |
+| Collective agreement | Agreement negotiated by a recognised union; binds only once certified, and then only the employer and unionised employees | [3-19](#pcp-m-3-19) |
+| IAC (Industrial Arbitration Court) | Certifies collective agreements and interprets them on application | [3-19](#pcp-m-3-19) |
+| POHA | Protection from Harassment Act 2014; civil remedies and criminal sanctions against a harasser | [3-20](#pcp-m-3-20) |
+| FCF; TGFEP | Fair Consideration Framework; Tripartite Guidelines on Fair Employment Practices; no force of law, enforced by administrative penalties | [3-21](#pcp-m-3-21) |
+| FWA | Flexible work arrangement; employer must have a formal process and give written reasons for rejection but keeps the final say | [3-22](#pcp-m-3-22) |
+| WFA (Workplace Fairness Act 2025) | Passed but not yet in force (expected end-2027); bans discrimination on protected characteristics (s 17(1)); indirect discrimination not covered | [3-23](#pcp-m-3-23) |
+
+**Discipline and termination**
+
+| Term | In English | See |
+|---|---|---|
+| PIP | Performance improvement plan; must be genuine and reasonable, with a real chance to improve | [3-25](#pcp-m-3-25) |
+| Misconduct | Conduct inconsistent with express or implied conditions of service (e.g. repudiatory breach, wilful disobedience, negligence); allows dismissal without notice after due inquiry (s 14(1)) | [3-26](#pcp-m-3-26) |
+| Due inquiry | Fair process before dismissal: told the allegations and evidence, fair chance to be heard, unbiased decision-makers | [3-27](#pcp-m-3-27) |
+| Suspension (s 14(8)) | Up to one week during an inquiry (longer with Commissioner's approval) on at least half salary | [3-28](#pcp-m-3-28) |
+| Notice | Same length for both parties, fixed by the contract; if silent, s 10(3): 1 day, 1 week, 2 weeks or 4 weeks by length of service | [3-29](#pcp-m-3-29) |
+| Salary in lieu of notice | Payment at the gross rate to end the contract without waiting for notice to expire (s 11(1)); no duty to give reasons | [3-30](#pcp-m-3-30) |
+| Summary termination | Ending without notice: wilful breach (s 11(2)), unpaid salary (s 13(1)), absent over 2 days (s 13(2)), misconduct (s 14(1)) or common law repudiatory breach | [3-31](#pcp-m-3-31) |
+| Retrenchment / redundancy | A form of termination governed by the contract; MOM must be notified within 5 working days by an employer with at least 10 employees | [3-32](#pcp-m-3-32) |
+| Retrenchment benefit | No statutory right; only if contract or collective agreement gives one; none under 2 years' service (s 45) | [3-32](#pcp-m-3-32) |
+
+**Remedies**
+
+| Term | In English | See |
+|---|---|---|
+| Wrongful dismissal (s 14(2)) | Dismissal without just cause or excuse; claim reinstatement or compensation under s 13 ECA | [3-34](#pcp-m-3-34) |
+| Relevant employee (s 14(2A)) | Who may claim: manager or executive with 6 months' service dismissed with notice or pay in lieu, manager or executive dismissed without notice or pay, or any non-managerial employee | [3-34](#pcp-m-3-34) |
+| Reinstatement | Tribunal order to restore the employee with wages lost (s 14(3)) | [3-34](#pcp-m-3-34) |
+| Constructive dismissal | Employer's repudiatory breach lets the employee treat himself as discharged; he is treated as dismissed despite resigning | [3-35](#pcp-m-3-35) |
+| ECT limits and time limits | Wrongful dismissal $20,000 ($30,000 union-assisted); combined with salary claim $40,000 ($60,000); wrongful dismissal mediation request within 1 month of dismissal | [3-36](#pcp-m-3-36) |
+| Minimum obligation rule | Court damages assume the least onerous performance by the employer, so usually the notice pay | [3-37](#pcp-m-3-37) |
+
+*Source note: terms as defined in the blocks linked; Employment Act 1968, Employment Claims Act 2016, Retirement and Re-employment Act 1993, Workplace Fairness Act 2025, Trade Unions Act 1940, Industrial Relations Act 1960.*
 
 ### pcp-m-3-1 — Key legislation
 *Keywords: Employment Act 1968, EA, floor, minimum terms, contract of service, Employment of Foreign Manpower Act, CPF Act, Child Development Co-Savings Act, Industrial Relations Act, Trade Unions Act, Retirement and Re-employment Act, Work Injury Compensation Act, Workplace Safety and Health Act, Employment Claims Act 2016, Workplace Fairness Act 2025, Tripartite Advisories, Tripartite Guidelines*
@@ -3438,9 +3730,100 @@ Discrimination claims are separate (WFA: [3-24](#pcp-m-3-24)). The mediation req
 ## 4.I Legal framework and references
 
 - **Which laws apply to a PIPD claim? What must the claimant prove in negligence?** duty, breach, causation, damage → [4-1](#pcp-m-4-1)
+- **What does this PIPD term or abbreviation mean? (glossary: NIMA, MCF, MIB, FIDReC, PRS, SJE, CDR, ADCDR, UCO…)** → [4-35](#pcp-m-4-35)
 - **Contract and insurance law in PIPD (repairers, hospitals, insurer v insured)** → [4-2](#pcp-m-4-2)
 - **Reference works: Motor Accident Guide, Guidelines for General Damages, Blue Book, Actuarial Tables, MACO, BOLA** → [4-3](#pcp-m-4-3)
 - **What heads of claim go into a PI or NIMA claim? (general and special damages, loss of income, medical expenses, repairs, loss of use, rental)** → [4-4](#pcp-m-4-4)
+
+### pcp-m-4-35 — PIPD and motor accident terms in English (glossary)
+*Keywords: glossary, PIPD terms, motor accident terms, abbreviations, meaning, plain English, PIPD, PI, PIMA, NIMA, MVA, GIA, MCF, Motor Claims Framework, BOLA, MAG, MIB, FIDReC, ADR, WICA, Singapore Accident Report, OD claim, own damage, third-party claim, no-claim bonus, NCD, repudiation, insurer concerned, pre-action protocol, letter of claim, letter of demand, notice of accident, pre-repair survey, PRS, SJE, single joint expert, substantive reply, costs sanctions, MC, DC, High Court transfer, enhanced jurisdiction, CDR, ADCDR, PTC, bifurcated trial, interlocutory judgment, AD, AR, QIF, liability, quantum, general damages, special damages, loss of earning capacity, loss of future earnings, multiplier, actuarial tables, loss of use, rental, excess, write-off, COE, PARF, interim payment, limitation, date of knowledge, causation, Public Trustee, UCO, usual consequential orders, intervene*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Laws, bodies and schemes**
+
+| Term | In English | See |
+|---|---|---|
+| PIPD | Personal injury and property damage (motor accident) practice: the claims arising from collisions and similar accidents | [4-1](#pcp-m-4-1) |
+| PI / PIMA | Personal injury claim; PIMA is the personal injury motor accident claim (limitation 3 years) | [4-23](#pcp-m-4-23) |
+| NIMA | Non-injury motor accident claim, i.e. vehicle or property damage only (limitation 6 years) | [4-14](#pcp-m-4-14) |
+| GIA | General Insurance Association, which set the Motor Claims Framework | [4-6](#pcp-m-4-6) |
+| MCF (Motor Claims Framework) | Common practice for reporting motor accidents in three steps: exchange particulars, call the hotline for a tow truck, report within 24 hours | [4-6](#pcp-m-4-6) |
+| BOLA | The GIA's insurers' liability reference (like the MAG), used by all motor insurers | [4-3](#pcp-m-4-3) |
+| MAG (Motor Accident Guide) | Liability scenarios (junctions, straight roads, carparks, opening doors, cyclists, pedestrians, passengers) with cases | [4-3](#pcp-m-4-3) |
+| MIB (Motor Insurers' Bureau) | Pays compensation under the MIB Agreement where the defendant is untraced, unknown, or has void insurance | [4-12](#pcp-m-4-12) |
+| MVA | Motor Vehicles (Third-Party Risks and Compensation) Act; s 18(3) limits what a lawyer may receive in such claims | [4-31](#pcp-m-4-31) |
+| FIDReC | Financial Industry Disputes Resolution Centre: affordable ADR scheme where NIMA claims below $3,000 must be lodged first | [4-19](#pcp-m-4-19) |
+| ADR | Alternative dispute resolution, e.g. FIDReC; trying another ADR forum is a good reason for not complying with the protocol (para 15.1) | [4-18](#pcp-m-4-18) |
+| WICA | Work injury compensation scheme; an injured workman may claim under it or sue the employer at common law | [4-33](#pcp-m-4-33) |
+
+**At the scene and with the insurer**
+
+| Term | In English | See |
+|---|---|---|
+| Singapore Accident Report | Report that must be made whether or not the motorist wants to claim; report first, decide later | [4-7](#pcp-m-4-7) |
+| Own damage (OD) claim | Claim on the claimant's own policy: fuss-free, but he loses the no-claim bonus | [4-9](#pcp-m-4-9) |
+| Third-party claim | Claim against the other driver's insurer, for repairs or personal injury | [4-9](#pcp-m-4-9) |
+| Private settlement | Settling outside the pre-action protocol; must not amount to an admission of fault | [4-10](#pcp-m-4-10) |
+| NCD / no-claim bonus | No-claim discount; a late report (after 24 hours) may reduce it | [4-7](#pcp-m-4-7) |
+| Repudiation | An insurer's refusal to cover the insured or driver, e.g. drink driving, no valid licence, admitting fault, failing to notify | [4-11](#pcp-m-4-11) |
+| Insurer concerned | Where the defendant is uninsured, his last known motor insurer, whom the MIB asks to handle the claim | [4-12](#pcp-m-4-12) |
+| Intervention | An insurer that refuses to indemnify may apply, with the court's permission, to take part in the claim | [4-32](#pcp-m-4-32) |
+
+**Pre-action**
+
+| Term | In English | See |
+|---|---|---|
+| Pre-action protocol | Steps before suing, in State Courts PD 2021 Appendix B, for PI and NIMA claims from 1 Apr 2022 | [4-13](#pcp-m-4-13) |
+| State Courts PD 2014 App C / App E | The older NIMA and PI protocols, merged into App B for actions from 1 Apr 2022 | [4-34](#pcp-m-4-34) |
+| Notice of accident | Sent by the claimant to each potential defendant and insurer within 3 working days of the accident | [4-14](#pcp-m-4-14) |
+| Pre-repair survey (PRS) | Survey by a single joint expert checking the damage is consistent with the accident and limiting repairs to it | [4-14](#pcp-m-4-14) |
+| Letter of claim | Sent to every potential defendant and insurer with facts, injuries or damage, estimate of damages by head and witnesses (para 3.2) | [4-15](#pcp-m-4-15) |
+| Letter of demand | What is sent in practice for High Court claims that stay there, since the protocol does not apply | [4-13](#pcp-m-4-13) |
+| Substantive reply | Defendant's reply within 8 weeks of the letter of claim on liability and quantum or an offer (para 4.6) | [4-16](#pcp-m-4-16) |
+| Interim payment | Payment sought before action; defendant replies within 14 days and pays any sum offered within 28 days of that reply | [4-4](#pcp-m-4-4) |
+| Costs sanctions | Costs consequences, at the court's discretion, for non-compliance with the protocol; the claim is not dismissed | [4-18](#pcp-m-4-18) |
+| Limitation | Personal injury 3 years; other damage 6 years; or 3 years from the date of knowledge if later (s 24A) | [4-23](#pcp-m-4-23) |
+
+**Court process**
+
+| Term | In English | See |
+|---|---|---|
+| MC / DC | Magistrate's Court (limit $60,000) and District Court (limit $250,000) | [4-25](#pcp-m-4-25) |
+| Transfer Order 2016 | Specified PI actions up to $500,000 started in the High Court are transferred automatically to the District Court | [4-25](#pcp-m-4-25) |
+| Enhanced jurisdiction | Parties sign a memorandum so the District Court can hear a claim exceeding its limit (s 23(a) State Courts Act) | [4-27](#pcp-m-4-27) |
+| CDR | Court Dispute Resolution: mandatory in the State Courts, often asynchronous; the CDR judge gives an early neutral evaluation of fault as a percentage | [4-26](#pcp-m-4-26) |
+| ADCDR | After interlocutory judgment or settlement on liability: indicates a fair figure by head, using a Quantum Indication Form (QIF); free | [4-26](#pcp-m-4-26) |
+| PTC | Pre-trial conference (High Court); a Judge PTC sets trial dates and issues | [4-26](#pcp-m-4-26) |
+| Bifurcated trial | Trial split into liability, then assessment of damages; loss must still be proved at the liability stage | [4-29](#pcp-m-4-29) |
+| SJE (single joint expert) | One common expert for the parties (O 12 r 3 ROC 2021), also used pre-action for surveyors and medical experts | [4-28](#pcp-m-4-28) |
+| Interlocutory judgment | Judgment on liability (a percentage of damages), leaving damages to be assessed; may reserve causation by consent | [4-30](#pcp-m-4-30) |
+| Causation | That the breach caused the injury, damage or loss; one of the four elements of negligence | [4-1](#pcp-m-4-1) |
+
+**Damages**
+
+| Term | In English | See |
+|---|---|---|
+| Liability | Who is at fault, and by what percentage; decided before quantum in a bifurcated trial | [4-26](#pcp-m-4-26) |
+| Quantum | The amount of damages; for a PI claim, assessed with the Guidelines, the Blue Book and the Actuarial Tables | [4-3](#pcp-m-4-3) |
+| General damages | Damages for injuries, valued with the Guidelines from medical reports | [4-4](#pcp-m-4-4) |
+| Special damages | Proved out-of-pocket loss, e.g. medical expenses, loss of income, repairs, excess, rental | [4-4](#pcp-m-4-4) |
+| Loss of earning capacity / future earnings | Future losses calculated as a multiplier from the Actuarial Tables x annual loss | [4-4](#pcp-m-4-4) |
+| Multiplier | Figure from the Actuarial Tables used for future losses (earning capacity, future earnings, future medical expenses) | [4-3](#pcp-m-4-3) |
+| Loss of use / rental | Loss of use of the vehicle or hire of a substitute, proved at Appendix D benchmark rates | [4-4](#pcp-m-4-4) |
+| Insurance excess | The claimant's own payment under his policy, claimed as a head and proved by the excess bill or receipt | [4-4](#pcp-m-4-4) |
+| Write-off value | Value of a vehicle written off, proved by COE and PARF certificates | [4-4](#pcp-m-4-4) |
+
+**After judgment**
+
+| Term | In English | See |
+|---|---|---|
+| AD / AR | Assessment of damages; under $1m by an Assistant Registrar (AR), above $1m by a judge (High Court) | [4-26](#pcp-m-4-26) |
+| Usual consequential orders (UCO) | Standard orders after judgment or settlement; wording in Form 7, App A1 of State Courts PD 2021 | [4-31](#pcp-m-4-31) |
+| Public Trustee | Must agree or determine a lawyer's solicitor-and-client costs under s 18(3) MVA, where the sum exceeds $5,000 | [4-31](#pcp-m-4-31) |
+| Direct payment | The settlement or judgment sum is paid to the claimant; only the solicitor-and-client costs go to the lawyer | [4-31](#pcp-m-4-31) |
+
+*Source note: terms as defined in the blocks linked; State Courts PD 2021 Appendix B paras 1.2, 2, 3, 4, 11, 13-15, 17-20 and Appendices C and D; Limitation Act s 24A; Motor Vehicles (Third-Party Risks and Compensation) Act s 18; State Courts Act s 23.*
 
 ### pcp-m-4-1 — Tort: the four elements (non-core)
 *Keywords: negligence, tort, duty of care, breach of duty, causation, damage, personal injury, property damage, consequential loss, Tan Woo Thian*
