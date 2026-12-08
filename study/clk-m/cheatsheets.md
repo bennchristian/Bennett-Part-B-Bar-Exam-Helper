@@ -27,12 +27,102 @@ a `Conflict:` sentence.
   - Data, true or not, about an individual who can be identified from it alone or with other information the organisation has or is likely to access; facts and opinions → [0-1](#clk-m-0-1)
   - Business contact information not given solely for personal purposes: outside Parts 3–6A → [0-2](#clk-m-0-2)
   - Deceased: dead 10 years or less, only disclosure and s 24 apply; more than 10 years, none; records 100+ years old are out → [0-3](#clk-m-0-3)
+- **What does this data protection, cybersecurity, harassment and falsehoods term mean? (glossary: PDPC, DPO, CII, POHA orders, POFMA…)** → [0-100](#clk-m-0-100)
 - **Who must comply?**
   - Any organisation, including foreign companies and unincorporated associations → [0-5](#clk-m-0-5)
   - Excluded: individual in a personal or domestic capacity, employee in the course of employment, public agency → [0-4](#clk-m-0-4)
   - Data intermediary (DI): owes only protection, retention and telling the organisation of a breach; the organisation keeps everything else → [0-6](#clk-m-0-6)
 - **Does a contract, another law or a guideline change things?**
   - A contract is no excuse; other written law prevails where inconsistent; PDPC guidelines do not bind → [0-7](#clk-m-0-7)
+
+### clk-m-0-100 — Data protection, cybersecurity, harassment and falsehoods terms in English (glossary)
+*Keywords: glossary, abbreviations, acronyms, meaning, PDPA, PDPC, IMDA, DPO, DI, data intermediary, BCI, business contact information, DPIA, BCR, CBPR, PRP, DNC, Do Not Call, NRIC, Data Protection Appeal Panel, SGPDPC, deemed consent, legitimate interests, notifiable breach, C.A.R.E., EDP, expedited decision procedure, voluntary undertaking, anonymised, pseudonymised, re-identification, CYSA, Cybersecurity Act, CII, critical information infrastructure, essential service, Commissioner, designated provider, system of temporary cybersecurity concern, computer, computer system, IT, OT, CSA, SingCERT, C&C server, ransomware, phishing, zero-day, POHA, protection order, expedited protection order, statutory tort, enhanced damages, identity information, doxxing, stop publication order, correction order, disabling order, targeted correction order, general correction order, administrator order, prescribed internet intermediary, false statement of fact, POFMA, Competent Authority, POFMA Office, Part 3 Direction, Part 4 Direction, Correction Direction, Stop Communication Direction, Disabling Direction, declared online location, Account Restriction Direction, coordinated inauthentic behaviour, Prominence Code, OSRAA, Commissioner of Online Safety*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**PDPA: institutions and documents**
+
+| Term | In English | See |
+|---|---|---|
+| PDPA | Personal Data Protection Act 2012 | [0-1](#clk-m-0-1) |
+| PDPC | Personal Data Protection Commission, which administers the PDPA; IMDA is designated as the PDPC (s 5) | [0-76](#clk-m-0-76) |
+| IMDA | Info-communications Media Development Authority; designated as the PDPC, and home of the POFMA Office | [0-76](#clk-m-0-76), [0-97](#clk-m-0-97) |
+| Data Protection Appeal Panel | The body that hears appeals from PDPC decisions after reconsideration (s 48Q); then the High Court (s 48R) | [0-37](#clk-m-0-37) |
+| SGPDPC | Citation for a published PDPC enforcement decision, e.g. *Re Spize Concepts* [2019] SGPDPC 22 | [0-82](#clk-m-0-82) |
+| PDPC advisory guidelines | Guidance issued by the PDPC; not binding | [0-7](#clk-m-0-7) |
+
+**PDPA: people, data and obligations**
+
+| Term | In English | See |
+|---|---|---|
+| Personal data | Data, true or not, about an individual who can be identified from it alone or with other information the organisation has or is likely to access | [0-1](#clk-m-0-1) |
+| BCI (business contact information) | Name, title, business phone, address and email not given solely for personal purposes; outside Parts 3 to 6A | [0-2](#clk-m-0-2) |
+| DI (data intermediary) | An organisation processing personal data for another under a written contract; owes only protection, retention and breach notification to that organisation | [0-6](#clk-m-0-6) |
+| DPO (data protection officer) | The individual an organisation must designate to be responsible for its PDPA compliance (s 11(3)) | [0-21](#clk-m-0-21) |
+| DPIA (data protection impact assessment) | A risk assessment of the organisation's data handling; not an express PDPA requirement | [0-21](#clk-m-0-21) |
+| Deemed consent | Consent treated as given by conduct, by contractual necessity, or by notification with an opt-out period | [0-10](#clk-m-0-10), [0-11](#clk-m-0-11), [0-12](#clk-m-0-12) |
+| Legitimate interests | An exception to consent where the organisation's interests outweigh any adverse effect on the individual; never for marketing | [0-17](#clk-m-0-17) |
+| BCRs, CBPR, PRP | Binding corporate rules; CBPR and PRP certifications: ways an overseas recipient can be bound to a comparable standard of protection | [0-26](#clk-m-0-26) |
+| DNC (Do Not Call) register | The register a sender must check before sending specified marketing messages (s 43) | [0-27](#clk-m-0-27) |
+| NRIC | The Singapore identity card; in *RedMart*, photographing suppliers' IDs failed for lack of valid consent | [0-83](#clk-m-0-83) |
+| Anonymised, pseudonymised | Anonymised data is outside the PDPA but can be re-identified; pseudonymising is a basic control in AI development | [0-25](#clk-m-0-25), [0-75](#clk-m-0-75) |
+| Re-identification | Restoring the identity behind anonymised information; unauthorised re-identification is an offence (s 48F) | [0-38](#clk-m-0-38), [0-80](#clk-m-0-80) |
+
+**PDPA: breaches and enforcement**
+
+| Term | In English | See |
+|---|---|---|
+| Notifiable breach | A breach causing or likely to cause significant harm, or affecting 500 or more individuals | [0-42](#clk-m-0-42) |
+| C.A.R.E. | The PDPC guide's breach response: Contain, Assess, Report, Evaluate | [0-86](#clk-m-0-86) |
+| Voluntary undertaking | An organisation's undertaking, backed by a remediation plan, that the PDPC may accept instead of breach findings | [0-35](#clk-m-0-35), [0-81](#clk-m-0-81) |
+| EDP (expedited decision procedure) | The organisation admits liability upfront; shorter process, and counts in its favour on penalty | [0-81](#clk-m-0-81) |
+
+**Cybersecurity Act**
+
+| Term | In English | See |
+|---|---|---|
+| CYSA | Cybersecurity Act 2018 | [0-46](#clk-m-0-46) |
+| CII (critical information infrastructure) | A computer system necessary for the continuous delivery of an essential service, whose loss would be debilitating, located wholly or partly in Singapore (s 7) | [0-46](#clk-m-0-46) |
+| Essential service | A service listed in the First Schedule: 46 services in 11 sectors | [0-88](#clk-m-0-88) |
+| Commissioner | The Commissioner under the Cybersecurity Act, who designates CII, gives written directions and investigates incidents | [0-46](#clk-m-0-46), [0-54](#clk-m-0-54) |
+| Designated provider | An essential-service provider made responsible for a CII it does not own (s 16A) | [0-69](#clk-m-0-69) |
+| System of temporary cybersecurity concern | A system at high, short-term risk whose compromise would seriously harm Singapore; designated for up to 1 year (s 17) | [0-70](#clk-m-0-70) |
+| Computer; computer system | A data-processing device with its storage and communications facilities; interconnected computers for specific functions, including IT and OT systems (s 2) | [0-72](#clk-m-0-72) |
+| CSA | The agency that published the Singapore Cybersecurity Strategy 2021, the Singapore Cyber Landscape report and the CII Code of Practice | [0-89](#clk-m-0-89), [0-90](#clk-m-0-90) |
+| SingCERT; C&C servers | The body ransomware cases are reported to; command and control servers, counted in CSA's 2021 review | [0-90](#clk-m-0-90) |
+| Zero-day vulnerability | The kind of flaw, in a third party's appliance, for which Singtel was not liable: only the developer had the source code and could find and fix it | [0-84](#clk-m-0-84) |
+
+**Harassment: POHA**
+
+| Term | In English | See |
+|---|---|---|
+| POHA | Protection from Harassment Act 2014 | [0-55](#clk-m-0-55) |
+| Identity information; doxxing | Information identifying the target or a related person; publishing it to harass is an offence (ss 3, 6(1A)) | [0-55](#clk-m-0-55), [0-58](#clk-m-0-58) |
+| Statutory tort; enhanced damages | The s 11 civil claim for damages for ss 3, 4, 5 or 7 conduct; extra s 11A damages where online conduct was not addressed after a reasonable written request | [0-60](#clk-m-0-60) |
+| Protection order | A court order on a contravention of ss 3 to 7 that is likely to continue, where just and equitable (s 12(2)) | [0-61](#clk-m-0-61) |
+| Stop publication order (s 15A) | Stop publishing the false statement, and similar statements | [0-62](#clk-m-0-62) |
+| Correction order (s 15B) | The publisher must publish a correction notice | [0-63](#clk-m-0-63) |
+| Disabling order (s 15C) | An internet intermediary must disable Singapore users' access to the false statement | [0-64](#clk-m-0-64) |
+| Targeted correction order (s 15D) | An internet intermediary must send a correction notice to the Singapore users who accessed the statement; there is no "specific" correction order | [0-65](#clk-m-0-65) |
+| General correction order (s 15E) | A prescribed respondent must carry a correction notice to its own readers or users, where the statement caused or is likely to cause serious harm | [0-66](#clk-m-0-66) |
+| Administrator orders (ss 15CA, 15CB) | Stop publication or correction orders against the administrator of a website, chat group, channel, forum or page | [0-71](#clk-m-0-71) |
+| Prescribed internet intermediary | A platform named in the Regulations for the identical-copies, past-viewer and general correction orders | [0-93](#clk-m-0-93) |
+
+**Falsehoods and online safety: POFMA and OSRAA**
+
+| Term | In English | See |
+|---|---|---|
+| POFMA | Protection from Online Falsehoods and Manipulation Act 2019: works through ministerial directions, not court orders | [0-68](#clk-m-0-68) |
+| Competent Authority; POFMA Office | The POFMA Office in IMDA, which issues directions on a Minister's instruction and codes of practice | [0-94](#clk-m-0-94), [0-97](#clk-m-0-97) |
+| Part 3 Direction | A Correction Direction (s 11) or Stop Communication Direction (s 12) to the person who communicated a false statement of fact | [0-94](#clk-m-0-94) |
+| Part 4 Direction | A Targeted Correction, Disabling or General Correction Direction to intermediaries and the mass media (ss 21-23) | [0-95](#clk-m-0-95) |
+| Declared online location | A location with three or more statements subject to active Directions; a Declaration lasts up to 2 years (s 32) | [0-96](#clk-m-0-96) |
+| Account Restriction Direction; coordinated inauthentic behaviour | A direction to restrict inauthentic or bot-controlled accounts used for a false statement or coordinated inauthentic behaviour (s 40) | [0-96](#clk-m-0-96) |
+| Prominence Code | The code requiring prescribed intermediaries to give prominence to credible sources | [0-97](#clk-m-0-97) |
+| OSRAA; Commissioner of Online Safety | Online Safety (Relief and Accountability) Act 2025; the Commissioner to whom victims report online harmful activity, and who gives Part 5 directions | [0-99](#clk-m-0-99) |
+
+*Source note: terms as defined in the blocks linked; PDPA ss 2, 5, 11, 26, 43, 48F, 48Q; Cybersecurity Act 2018 ss 2, 7, 16A, 17, First Sch; POHA ss 3, 6, 11, 11A, 12, 15A-15E; POFMA ss 10-12, 20-23, 32, 40, 48; Act titles from `study/clk-m/authorities/INDEX.md`; CSA as author of the CII Code of Practice [outline CoP key: `G/PDPA/2. PDPA Statutes/Cyber_Security_Agency,_Cybersecurity_Code_of_Practice_for_Critical.pdf`].*
+
 
 ### clk-m-0-1 — What counts as personal data
 *Keywords: personal data, identifiable individual, true or not, opinion, PDPA s 2(1), another individual, more than one individual, living individuals, false or inaccurate*
@@ -1691,6 +1781,7 @@ They must report annually to the POFMA Office.
 
 - **What is the framing question?**
   - Does the problem lie with the law, the technology, or both? → [1-1](#clk-m-1-1)
+- **What does this law and technology term mean? (glossary: ETA, network effects, proof of work, LLM…)** → [1-64](#clk-m-1-64)
 - **Is "cyberlaw" a field of its own?**
   - Easterbrook, the Law of the Horse: no; it is shallow and misses unifying principles, so study general rules → [1-2](#clk-m-1-2)
   - Lessig: specialised study is useful, because cyberspace's architecture regulates → [1-4](#clk-m-1-4)
@@ -1698,6 +1789,86 @@ They must report annually to the POFMA Office.
   - Four constraints: law, norms, markets and architecture (code). Law threatens a sanction after the act; code makes behaviour possible or impossible in advance. "Code is law" → [1-3](#clk-m-1-3)
 - **Is law a technology?**
   - Elliot: the common law as cybernetic AI; it depends on how "law" and "technology" are defined → [1-5](#clk-m-1-5)
+
+### clk-m-1-64 — Law and technology terms in English (glossary)
+*Keywords: glossary, abbreviations, meaning, cyberlaw, Law of the Horse, code, architecture, four modalities, pathetic dot, ex ante regulation, ex post liability, quasi-regulation, self-regulation, technology-neutral, Collingridge dilemma, AV, automated vehicle, ETA, Electronic Transactions Act, UN Model Law, functional equivalence, electronic record, electronic signature, digital signature, invitation to offer, time of receipt, input error, automated system, electronic transferable record, prescribed electronic transaction system, network service provider, deterministic algorithm, unilateral mistake, BTC, ETH, transaction costs, network externalities, cross-side network effect, same-side network effect, critical mass, platform levers, platform worker, management control, PWA, Platform Workers Act, Tripartite Workgroup, publication, single publication rule, intentional participation, blockchain, double-spending, trust in code, hash, block, proof of work, mining, longest chain, 51% attack, proof of stake, slashing, BFT, hashgraph, public key, private key, tokens, NFTs, smart contracts, crypto asset, thing in action, AI, imitation game, symbolic AI, statistical AI, machine learning, learning, weights, coefficients, parameters, neural network, language model, LLM, large language model, generative AI, legal dispositionism, anthropomorphic bias, DABUS*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Regulation theory**
+
+| Term | In English | See |
+|---|---|---|
+| Law of the Horse | Easterbrook's point that grouping law around one technology is shallow and misses unifying principles | [1-2](#clk-m-1-2) |
+| Code (architecture) | In cyberspace, the software that sets the conditions of access in advance, making some behaviour possible and other behaviour impossible | [1-3](#clk-m-1-3) |
+| Four modalities (pathetic dot) | Lessig's four constraints on behaviour: market, architecture (including code), law and norms | [1-8](#clk-m-1-8) |
+| Ex ante regulation; ex post liability | Controlling conduct before harm (e.g. speed limits); responding after it (e.g. tort) | [1-6](#clk-m-1-6) |
+| Quasi-regulation; self-regulation | State-backed soft law such as codes of practice; rules set by industry itself | [1-7](#clk-m-1-7) |
+| Technology-specific, risk-specific, technology-neutral | Bennett Moses's three ways a rule can be framed | [1-9](#clk-m-1-9) |
+| Collingridge dilemma | Early on there is too little information to regulate well; later the technology is entrenched and costly to change | [1-11](#clk-m-1-11) |
+| AV (automated vehicle) | A vehicle with no human driver; Soh reads tort "control" as influence over risk | [1-62](#clk-m-1-62) |
+
+**Electronic transactions and algorithmic contracts**
+
+| Term | In English | See |
+|---|---|---|
+| ETA | Electronic Transactions Act 2010; clarified that familiar contract rules apply online; derived from the 1996 UN Model Law | [1-17](#clk-m-1-17) |
+| Functional equivalence | Electronic records, writing and signatures are treated like their paper equivalents (ss 6-8) | [1-23](#clk-m-1-23) |
+| Digital signature | A signature that shows no tampering and identifies the signer, justifying evidential presumptions | [1-23](#clk-m-1-23) |
+| Invitation to offer | A proposal generally accessible to the public, such as a website listing, unless it clearly shows an intention to be bound (s 14) | [1-20](#clk-m-1-20) |
+| Time of receipt | When a message is capable of being retrieved at a designated address (s 13) | [1-21](#clk-m-1-21) |
+| Input error | An error made in dealing with an automated system with no chance to correct it; that portion may be withdrawn (s 16) | [1-22](#clk-m-1-22) |
+| Electronic transferable record | The electronic form of a negotiable instrument or bill of lading, possible under Part 2A | [1-24](#clk-m-1-24) |
+| Prescribed electronic transaction system | The system in which land transactions may now be done electronically (Part 2B, from 19 Nov 2026) | [1-24](#clk-m-1-24) |
+| Network service provider | A provider not liable for third-party material it merely gives access to, but liable for content it adopts | [1-25](#clk-m-1-25) |
+| Deterministic algorithm | An algorithm that does only what it was programmed to do; the programmer's knowledge counts (*B2C2 v Quoine* [98]) | [1-27](#clk-m-1-27) |
+| BTC; ETH | The two crypto assets traded in *B2C2 v Quoine*: B2C2's orders were filled at 10 BTC per ETH, against about 0.04 | [1-26](#clk-m-1-26) |
+
+**Platforms**
+
+| Term | In English | See |
+|---|---|---|
+| Transaction costs | The costs platforms cut as middlemen, through concentration and scale, predictability and network externalities | [1-33](#clk-m-1-33) |
+| Network externalities; cross-side network effect | More participants on one side make the platform more valuable to the other side, raising its value for everyone | [1-34](#clk-m-1-34) |
+| Same-side network effect | Participants on the same side help or hurt each other | [1-35](#clk-m-1-35) |
+| Critical mass | The point beyond which each side of a platform attracts the other | [1-36](#clk-m-1-36) |
+| Platform levers | Membership and transaction fees, terms, norms and code that platforms use to steer behaviour | [1-37](#clk-m-1-37) |
+| PWA; platform worker | Platform Workers Act 2024; a person with an agreement with a platform operator, under its management control, paid, and in Singapore (s 5) | [1-42](#clk-m-1-42) |
+| Management control | All three limbs of s 6(1): data used for a specified purpose; no regular human intervention; a Second Schedule restriction | [1-43](#clk-m-1-43) |
+| Tripartite Workgroup | The group that recommended platform workers not be classed as employees but get basic protections | [1-41](#clk-m-1-41) |
+| Single publication rule | The US rule that publication occurs at the server; rejected in *Dow Jones v Gutnick* | [1-63](#clk-m-1-63) |
+| Intentional participation | For publication, participation that is voluntary and active, regardless of degree or knowledge of the content (*Fairfax v Voller*) | [1-47](#clk-m-1-47) |
+
+**Blockchain and crypto assets**
+
+| Term | In English | See |
+|---|---|---|
+| Double-spending | The problem blockchain was designed to solve, without a trusted third party ("trust in code") | [1-50](#clk-m-1-50) |
+| Block; hash | A packet of data; a hash turns readable input into gibberish that cannot be worked back, only guessed and checked | [1-51](#clk-m-1-51) |
+| Proof of work; mining; longest chain | Miners find a hash meeting a target; altering a block means redoing it and every later block; the longest chain wins | [1-51](#clk-m-1-51) |
+| 51% attack | An attacker with 50%+ of computing power wins the race to present the longest chain | [1-52](#clk-m-1-52) |
+| Proof of stake; slashing | Mining by putting up a deposit; slashing forfeits it if you cheat (non-core) | [1-53](#clk-m-1-53) |
+| BFT; hashgraph | Consensus by rounds of broadcasts (non-core) | [1-53](#clk-m-1-53) |
+| Public/private key | The cryptography used for identification and authentication; a separate system from proof of work | [1-53](#clk-m-1-53) |
+| Tokens, NFTs, smart contracts | Uses of blockchain the course names, beside land registers; Bitcoin is one "app". The course defines them no further | [1-53](#clk-m-1-53) |
+| Crypto asset | A thing in action: an incorporeal right of property enforceable in court (*ByBit v Ho Kai Xin*) | [1-54](#clk-m-1-54) |
+
+**Artificial intelligence**
+
+| Term | In English | See |
+|---|---|---|
+| Imitation game | Turing's replacement for "can machines think?" | [1-55](#clk-m-1-55) |
+| Symbolic AI | AI built on explicit rules and knowledge bases (e.g. Susskind's divorce expert system) | [1-56](#clk-m-1-56) |
+| Statistical AI; machine learning | AI that finds implicit patterns in data | [1-56](#clk-m-1-56) |
+| Learning; weights; parameters | Adjusting numerical coefficients (weights, or "parameters") in a model until the fit stabilises | [1-57](#clk-m-1-57) |
+| Neural network | Layers of such equations chained together | [1-57](#clk-m-1-57) |
+| Language model; LLM | A model trained to predict deleted words from a text corpus; "large" means a large number of parameters | [1-58](#clk-m-1-58) |
+| Generative AI | A subset of predictive AI; not new | [1-58](#clk-m-1-58) |
+| Legal dispositionism; anthropomorphic bias | Attributing intentions to AI instead of looking to the situation and the people behind it; personifying the maths | [1-59](#clk-m-1-59), [1-57](#clk-m-1-57) |
+| DABUS | The AI whose claims to be named inventor failed everywhere | [1-60](#clk-m-1-60) |
+
+*Source note: terms as defined in the blocks linked; Electronic Transactions Act 2010 ss 6-8, 13-16, 26, Parts 2A and 2B; Platform Workers Act 2024 ss 5-6; Act titles from `study/clk-m/authorities/INDEX.md`.*
+
 
 ### clk-m-1-1 — The Big Question
 *Keywords: Big Question, issue with the law, issue with the technology*
@@ -2387,11 +2558,83 @@ Know highlighted terms at a high level, in plain words.
   - Codes: the main source and first port of call → [2-1](#clk-m-2-1)
   - Judicial decisions: no stare decisis; uniform case law is persuasive (jurisprudence constante) → [2-2](#clk-m-2-2)
   - Doctrine (academic writing): a formally recognised source → [2-3](#clk-m-2-3)
+- **What does this civil-law (Indonesian, Thai, Latin, Dutch) term mean? (glossary: jurisprudence constante, delict, competence, ex aequo et bono…)** → [2-52](#clk-m-2-52)
 - **Which code?**
   - Indonesia: the 1847 Dutch Civil Code, four books; overridden by new statutes rather than amended → [2-4](#clk-m-2-4)
   - Indonesia: "Law No x of year"; implementing regulations; contracts without an Indonesian version (Language Law) → [2-5](#clk-m-2-5)
   - Thailand: the CCC, on a German model, six books → [2-6](#clk-m-2-6)
   - What the Obligations book covers → [2-7](#clk-m-2-7)
+
+### clk-m-2-52 — Civil law (Indonesia and Thailand) terms in English (glossary)
+*Keywords: glossary, foreign terms, Latin terms, Dutch terms, Indonesian terms, meaning, translation, civil law, codification, civil code, stare decisis, jurisprudence constante, doctrine, Indonesian Civil Code, Dutch Civil Code, Law No, implementing regulation, Language Law, CCC, Thai Civil and Commercial Code, Book of Obligations, SC judgment, juristic person, consideration, obligee, obligor, void, voidable, nullification, good faith, abuse of rights, delict, wrongful act, unlawful act, Art 1365, specific performance, positive damages, negative damages, dissolving condition, prescription, force majeure, competence, relative competence, absolute competence, exception, eksepsi, HIR, CPC, error in persona, niet ontvankelijk verklaard, tidak dapat diterima, ex aequo et bono, dwingende regels, Pancasila, privilege, confidentiality, sans prejudice, KPK, Arbitration Law, ICC*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Sources of law**
+
+| Term | In English | See |
+|---|---|---|
+| Codification; civil code | Civil law is codified: the code is the main source and first port of call, intended to be comprehensive | [2-1](#clk-m-2-1) |
+| Stare decisis | Binding precedent; civil law has none, and no single decision binds | [2-2](#clk-m-2-2) |
+| Jurisprudence constante | Uniform case law, which is persuasive; conflicting decisions carry no weight | [2-2](#clk-m-2-2) |
+| Doctrine | Academic writing: a significant, formally recognised source that shapes how codes are read | [2-3](#clk-m-2-3) |
+| Indonesian Civil Code | The Dutch Civil Code, applied in Indonesia since 1847; authoritative text in Dutch; four books | [2-4](#clk-m-2-4) |
+| "Law No x of year"; implementing regulations | How Indonesian statutes are cited; the regulations they need to operate, which may come late | [2-5](#clk-m-2-5) |
+| Language Law (24/2009) | The Indonesian law on contracts without an Indonesian version | [2-5](#clk-m-2-5) |
+| CCC | The Thai Civil and Commercial Code: civil and commercial law on a German model, in six books | [2-6](#clk-m-2-6) |
+| Book of Obligations | The code book covering obligations from contract, from law and relationships, and statutory and tort claims | [2-7](#clk-m-2-7) |
+| SC (e.g. SC 6599/2559) | A Thai Supreme Court judgment, cited by number and year | [2-12](#clk-m-2-12), [2-19](#clk-m-2-19) |
+
+**Contract**
+
+| Term | In English | See |
+|---|---|---|
+| Juristic person | A legal person, as distinct from a natural person (CCC Book 1, Title 2); its capacity is limited to acts useful for its purpose | [2-8](#clk-m-2-8) |
+| Consideration | Not required for a civil-law contract (consent, capacity and lawful, certain content are) | [2-8](#clk-m-2-8) |
+| Obligor; obligee | The party who bound himself (in doubt, read for him: s 11; compare Art 1349); the party owed performance, who must elect remedies on termination | [2-13](#clk-m-2-13), [2-11](#clk-m-2-11), [2-25](#clk-m-2-25) |
+| Void; voidable; nullification | Void (e.g. mistake as to an essential element, s 156) needs no step; voidable must be avoided within the s 181 limits; in Indonesia a defect of consent does not void the contract automatically: the affected party must claim nullification (Art 1449) | [2-46](#clk-m-2-46), [2-47](#clk-m-2-47) |
+| Good faith | Presumed (s 6); governs interpretation and performance, in contract and tort | [2-16](#clk-m-2-16), [2-18](#clk-m-2-18) |
+| Abuse of rights | Exercising a right whose only purpose is to injure another: a wrongful act (s 421) | [2-19](#clk-m-2-19) |
+| Specific performance | Being ordered to perform; preferred in civil law, refused only if performance is impossible | [2-20](#clk-m-2-20) |
+| Positive damages; negative damages | Damages as if the contract had been performed; damages as if it had never been made | [2-25](#clk-m-2-25) |
+| Dissolving condition | In an Indonesian reciprocal contract, non-performance is deemed one, but dissolution must still be asked of the court (Art 1266) | [2-48](#clk-m-2-48) |
+
+**Delict (non-contractual claims)**
+
+| Term | In English | See |
+|---|---|---|
+| Delict | The civil-law name for tort: non-contractual claims | [2-26](#clk-m-2-26) |
+| Unlawful act (Art 1365) | Indonesia: an unlawful act causing damage obliges the wrongdoer to compensate; needs fault, damage and causation | [2-26](#clk-m-2-26) |
+| Wrongful act (s 420) | Thailand: wilfully or negligently and unlawfully injuring the life, body, health, liberty, property or any right of another | [2-28](#clk-m-2-28) |
+| Force majeure | A defence for vehicle owners or controllers under s 437, beside the victim's fault | [2-29](#clk-m-2-29) |
+| Prescription | The time bar on a claim: for a Thai tort, 1 year from knowledge or 10 years from the act (s 448) | [2-31](#clk-m-2-31) |
+
+**Courts and procedure**
+
+| Term | In English | See |
+|---|---|---|
+| Relative competence | Geographical jurisdiction: sue in the district court of the defendant's domicile (HIR Art 118(1)) | [2-32](#clk-m-2-32) |
+| Absolute competence | Subject-matter jurisdiction; its absence can be raised at any time and must be recognised by the court of its own motion | [2-33](#clk-m-2-33) |
+| Exception (eksepsi) | The defendant's objection, e.g. to competence or to the wrong party being named | [2-32](#clk-m-2-32), [2-50](#clk-m-2-50) |
+| HIR | The Indonesian procedural rules the pack cites (Arts 118, 136, 181) | [2-32](#clk-m-2-32), [2-51](#clk-m-2-51) |
+| CPC | The Thai procedural code: sue where the cause arose or the defendant is domiciled (s 4) | [2-35](#clk-m-2-35) |
+| Error in persona | Naming the wrong defendant: the claim is defective in form | [2-50](#clk-m-2-50) |
+| Niet ontvankelijk verklaard (tidak dapat diterima) | The claim is declared inadmissible, ending the case without deciding the merits | [2-50](#clk-m-2-50) |
+| Arbitration Law; ICC | Indonesia's Law No 30 of 1999, under which an arbitration clause ousts the District Court; the ICC arbitration chosen in cl 18 of the fact pattern | [2-49](#clk-m-2-49) |
+
+**Fairness, evidence and confidentiality**
+
+| Term | In English | See |
+|---|---|---|
+| Ex aequo et bono | Deciding on justice and fairness rather than strictly on the law | [2-36](#clk-m-2-36), [2-37](#clk-m-2-37) |
+| Dwingende regels | Mandatory provisions, from which even arbitrators with an ex aequo et bono mandate may not depart | [2-37](#clk-m-2-37) |
+| Pancasila | The basis of justice in the Indonesian courts (Art 2(2)) | [2-36](#clk-m-2-36) |
+| Confidentiality, not privilege | Civil-law lawyers owe a duty of confidentiality (state secrets, trade secrets, client's private information) rather than the client having privilege | [2-42](#clk-m-2-42) |
+| Sans prejudice | Letters between Indonesian lawyers that are inadmissible | [2-43](#clk-m-2-43) |
+| KPK | An Indonesian regulator that can seize documents, with no right to withhold | [2-43](#clk-m-2-43) |
+
+*Source note: terms as defined in the blocks linked; Indonesian Civil Code Arts 1266, 1365; Thai CCC ss 6, 156-157, 420-421, 437, 448; HIR Arts 118, 136, 181; Thai CPC s 4; Indonesian Arbitration Law (Law No 30 of 1999) Arts 3, 11, 56(1); Cmp-1 p3, Cmp-1T p4, p9 (codes, doctrine, precedent); Cmp-1T p1 (delict as the civil-law name for tort); Cmp-1 (Thai CCC Book 1: natural and juristic persons).*
+
 
 ### clk-m-2-1 — Codification
 *Keywords: civil law, codified, civil code, first port of call, comprehensive*
@@ -2926,12 +3169,78 @@ Know highlighted terms at a high level, in plain words.
 
 - **Was a state's law chosen?**
   - Only a state's law counts; not non-state rules or soft law → [3-1](#clk-m-3-1)
+- **What does this conflict of laws term mean? (glossary: lex causae, lex fori, Spiliada, ASI, strong cause…)** → [3-47](#clk-m-3-47)
 - **Is the issue formation, agency or capacity?**
   - A similar 3-stage rule; capacity can also follow the defendant's domicile → [3-2](#clk-m-3-2)
 - **Which law governs the contract? (3 stages)**
   - Stage 1, express choice: applies if bona fide and legal (fails only if made solely to evade a foreign law) → [3-3](#clk-m-3-3)
   - Stage 2, implied choice: inferred from factors such as the jurisdiction clause, language and currency → [3-4](#clk-m-3-4)
   - Stage 3, objective choice: the place of performance and related transactions weigh most → [3-5](#clk-m-3-5)
+
+### clk-m-3-47 — Conflict of laws terms in English (glossary)
+*Keywords: glossary, Latin terms, abbreviations, meaning, choice of law, governing law, lex causae, lex fori, lex loci delicti, express choice, implied choice, objective choice, bona fide and legal, double actionability, flexible exception, purely fortuitous, procedure, substance, FLPA, Foreign Limitation Periods Act, forum mandatory rules, public policy, service in, presence, SCJA, service out, O 8 r 1, ROC 2021, PD 63, good arguable case, nexus, serious question on the merits, Spiliada, natural forum, forum conveniens, forum non conveniens, real risk of injustice, jurisdiction clause, exclusive jurisdiction clause, non-exclusive jurisdiction clause, strong cause, COCAA, Hague Choice of Court, Choice of Court Agreements Act, submission by conduct, notice to contest, ASI, anti-suit injunction, comity, vexatious or oppressive, recognition, international jurisdiction, final and conclusive, interlocutory order, natural justice, intrinsic fraud, extrinsic fraud, enforcement as a debt, issue estoppel, Henderson estoppel*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Choice of law**
+
+| Term | In English | See |
+|---|---|---|
+| Lex causae | The governing law: the law of a state that the choice of law rules select | [3-1](#clk-m-3-1) |
+| Express, implied and objective choice | The 3 stages for a contract: the law the parties chose; the law they actually but impliedly chose; the law reasonable businesspeople would have chosen | [3-3](#clk-m-3-3), [3-4](#clk-m-3-4), [3-5](#clk-m-3-5) |
+| Bona fide and legal | The only limit on an express choice: it fails only if its sole purpose was to evade a foreign law (*Peh Teck Quee*) | [3-3](#clk-m-3-3) |
+| Lex fori | The law of the forum: in a Singapore court, Singapore law | [3-6](#clk-m-3-6) |
+| Lex loci delicti | The law of the place of the tort: for negligence, where the conduct occurred; generally where in substance the cause of action arose | [3-7](#clk-m-3-7), [3-10](#clk-m-3-10) |
+| Double actionability | A tort claim succeeds only if it would succeed under both the lex fori and the lex loci delicti (*Rickshaw*) | [3-6](#clk-m-3-6) |
+| Flexible exception; purely fortuitous | Disapplying the lex fori, the lex loci delicti or both, only where the disapplied law's connection is purely fortuitous; rare | [3-11](#clk-m-3-11) |
+| Procedure | Governed only by the lex fori, including evidence and the availability of certain remedies | [3-12](#clk-m-3-12) |
+| FLPA | Foreign Limitation Periods Act 2012: limitation is mostly governed by the lex causae (ss 3-4) | [3-13](#clk-m-3-13) |
+| Forum mandatory rules; public policy | A Singapore statute that overrides the choice of law rules; a foreign rule disapplied because it offends Singapore's fundamental public policy | [3-14](#clk-m-3-14), [3-15](#clk-m-3-15) |
+
+**Jurisdiction: service in and service out**
+
+| Term | In English | See |
+|---|---|---|
+| Service in; presence | Jurisdiction from serving the defendant in Singapore (SCJA s 16(1)(a)(i)); an individual is present even fleetingly | [3-16](#clk-m-3-16) |
+| SCJA | Supreme Court of Judicature Act 1969, s 16: the heads of in personam jurisdiction | [3-16](#clk-m-3-16), [3-31](#clk-m-3-31) |
+| Service out; O 8 r 1 | Serving outside Singapore, which needs the Court's approval under ROC 2021 O 8 r 1(1) | [3-20](#clk-m-3-20) |
+| PD 63; good arguable case; nexus | The practice direction setting the test for service out: a good arguable case of sufficient nexus, forum conveniens, and a serious question on the merits; PD 63(3) lists the nexus heads | [3-20](#clk-m-3-20), [3-21](#clk-m-3-21) |
+| Spiliada | The natural-forum test: stage 1, the defendant shows another forum is more appropriate; stage 2, a real risk of injustice abroad | [3-18](#clk-m-3-18), [3-19](#clk-m-3-19) |
+| Natural forum; forum conveniens; forum non conveniens | The most appropriate forum; Singapore being it (needed for service out); a stay because another forum is more appropriate | [3-18](#clk-m-3-18), [3-20](#clk-m-3-20) |
+
+**Jurisdiction clauses and submission**
+
+| Term | In English | See |
+|---|---|---|
+| Exclusive jurisdiction clause | A clause choosing one court exclusively: Singapore will not stay a case brought under a Singapore clause, and will generally stay one brought in breach of a foreign clause, unless there is strong cause | [3-25](#clk-m-3-25), [3-26](#clk-m-3-26) |
+| Non-exclusive jurisdiction clause | A clause submitting to a court's non-exclusive jurisdiction: a Singapore one means no stay unless there is strong cause; a foreign one is only a factor in natural forum | [3-27](#clk-m-3-27), [3-28](#clk-m-3-28) |
+| Strong cause | The test for not enforcing a jurisdiction clause: forum non conveniens factors plus substantial justice and abuse of process; stricter than natural forum (*Vinmar*) | [3-25](#clk-m-3-25) |
+| COCAA (Hague Choice of Court) | Choice of Court Agreements Act 2016: applies to an exclusive choice of court agreement in an international civil or commercial case; not covered in the course | [3-30](#clk-m-3-30) |
+| Submission by conduct | A clear and unequivocal step inconsistent with objecting to jurisdiction, e.g. a defence on the merits (SCJA s 16(1)(b)) | [3-31](#clk-m-3-31), [3-32](#clk-m-3-32) |
+| Notice to contest | Filed under O 6 r 6(4); does not submit | [3-33](#clk-m-3-33) |
+
+**Anti-suit injunctions**
+
+| Term | In English | See |
+|---|---|---|
+| ASI (anti-suit injunction) | An order restraining a party from foreign proceedings, to prevent fragmentation and outflanking; needs jurisdiction over the respondent | [3-34](#clk-m-3-34) |
+| Contractual ASI | Readily granted where foreign proceedings breach a Singapore jurisdiction clause (*Sun Travels*) | [3-35](#clk-m-3-35) |
+| Comity; vexatious or oppressive | The reason Singapore courts are generally reluctant to grant an ASI without a Singapore clause; the unconscionable foreign suit (oppressive procedure, extreme inconvenience, bad faith) a non-contractual ASI needs | [3-37](#clk-m-3-37) |
+
+**Foreign judgments**
+
+| Term | In English | See |
+|---|---|---|
+| International jurisdiction | The four bases on which a foreign court had jurisdiction over the debtor: claimant, presence, submission, or a clause choosing it (*Giant Light*) | [3-38](#clk-m-3-38) |
+| Final and conclusive | A judgment the court that gave it cannot vary, reopen or set aside (*Bunga Melati 5*) | [3-39](#clk-m-3-39) |
+| Interim and interlocutory orders | Status-quo orders and good-arguable-case findings are not final; an interlocutory order is final only on the issues it had to finally decide (*Lakshmi*) | [3-40](#clk-m-3-40) |
+| Natural justice | Notice and a meaningful opportunity to be heard; their lack defeats recognition | [3-41](#clk-m-3-41) |
+| Intrinsic fraud; extrinsic fraud | Fraud from within the trial (forged evidence); fraud from outside it (bribing witnesses) | [3-42](#clk-m-3-42), [3-43](#clk-m-3-43) |
+| Enforcement as a debt | A recognised money judgment is enforced by an action for the debt, usually by summary judgment | [3-45](#clk-m-3-45) |
+| Issue estoppel; Henderson estoppel | Same parties and same issue finally decided; an issue that should have been raised, or a party who should have been joined | [3-46](#clk-m-3-46) |
+
+*Source note: terms as defined in the blocks linked; Supreme Court of Judicature Act 1969 s 16(1); ROC 2021 O 6 rr 6-7, O 8 r 1; PD 63; Foreign Limitation Periods Act 2012 ss 3-4; Choice of Court Agreements Act 2016; Act titles from `study/clk-m/authorities/INDEX.md`.*
+
 
 ### clk-m-3-1 — A choice of law must be a state's law
 *Keywords: lex causae, governing law, state law, soft law, model law*

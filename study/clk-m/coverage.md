@@ -44,7 +44,7 @@ failure).
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.I.1 | What counts as personal data | — | clk-m-0-1 |
+| 0.I.1 | What counts as personal data; glossary of data protection, cybersecurity, harassment and falsehoods terms | — | clk-m-0-1, clk-m-0-100 |
 | 0.I.2 | Business contact information | — | clk-m-0-2 |
 | 0.I.3 | Deceased individuals | — | clk-m-0-3 |
 | 0.I.4 | Excluded persons — domestic, employee, public agency | — | clk-m-0-4 |
@@ -197,7 +197,7 @@ Non-Core Topic: the learning plan marks Non-Core Knowledge in blue, and candidat
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 1.I.1 | The Big Question | — | clk-m-1-1 |
+| 1.I.1 | The Big Question; glossary of law and technology terms | — | clk-m-1-1, clk-m-1-64 |
 | 1.I.2 | Easterbrook — the Law of the Horse | — | clk-m-1-2 |
 | 1.I.3 | Lessig — the four constraints; code versus law | — | clk-m-1-3 |
 | 1.I.4 | Lessig — why cyberspace is special | — | clk-m-1-4 |
@@ -312,7 +312,7 @@ Non-Core Topic: the learning plan marks Non-Core Knowledge in blue, and candidat
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 2.I.1 | Codification | — | clk-m-2-1 |
+| 2.I.1 | Codification; glossary of civil law (Indonesia and Thailand) terms | — | clk-m-2-1, clk-m-2-52 |
 | 2.I.2 | Judicial decisions — no stare decisis | — | clk-m-2-2 |
 | 2.I.3 | Doctrine (academic writing) | — | clk-m-2-3 |
 | 2.I.4 | The Indonesian Civil Code | — | clk-m-2-4 |
@@ -405,7 +405,7 @@ Non-Core Topic: the learning plan marks Non-Core Knowledge in blue, and candidat
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 3.I.1 | A choice of law must be a state's law | — | clk-m-3-1 |
+| 3.I.1 | A choice of law must be a state's law; glossary of conflict of laws terms | — | clk-m-3-1, clk-m-3-47 |
 | 3.I.2 | Formation, agency and capacity | — | clk-m-3-2 |
 | 3.I.3 | Stage 1 — express choice and bona fides | — | clk-m-3-3 |
 | 3.I.4 | Stage 2 — implied choice | — | clk-m-3-4 |
