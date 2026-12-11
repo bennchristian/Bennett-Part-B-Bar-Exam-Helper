@@ -665,10 +665,19 @@ def main():
     args = sys.argv[1:]
     questions = "--questions" in args
     check = "--check" in args
+    topic = None  # --topic N: a pack of Subject N only (Bennett, 9 Dec), written to reference-pack-<N>.pdf
+    if "--topic" in args:
+        k = args.index("--topic")
+        topic = args[k + 1] if k + 1 < len(args) else ""
+        del args[k:k + 2]
+        if not topic.isdigit():
+            print("--topic needs a Subject number, e.g. --topic 0", file=sys.stderr)
+            return 2
+        topic = int(topic)
     args = [a for a in args if a not in ("--questions", "--check")]
     names = [p for p in PAPERS if p not in PACKS.values()] + list(PACKS)
-    if len(args) != 1 or args[0] not in names or (questions and check):
-        print(f"usage: python3 tools/build_pack.py <paper-id | pack folder> [--questions | --check]   (one of: {', '.join(names)})",
+    if len(args) != 1 or args[0] not in names or (questions and check) or (questions and topic is not None):
+        print(f"usage: python3 tools/build_pack.py <paper-id | pack folder> [--questions | --check | --topic N]   (one of: {', '.join(names)})",
               file=sys.stderr)
         return 2
     global FOLDER
@@ -685,6 +694,11 @@ def main():
     d = ROOT / "study" / FOLDER
     dst = d / "reference-pack.pdf"
     nsubj = len(PAPERS[paper][2])
+    if topic is not None:
+        if topic >= nsubj or FOLDER in PACKS:
+            print(f"--topic {topic}: {FOLDER} has no Subject {topic} to split out", file=sys.stderr)
+            return 2
+        dst = d / f"reference-pack-{topic}.pdf"
     if not (d / "coverage.md").exists():
         print(f"BUILD FAILED: {d / 'coverage.md'} does not exist; {dst} left unchanged", file=sys.stderr)
         return 1
@@ -744,6 +758,17 @@ def main():
         for term in b["kws"] + b["cases"]:
             index.setdefault(term, set()).add(i)
 
+    if topic is not None and not check and not ERRORS:  # checks ran on the whole Paper; print one Subject
+        rows = [r for r in rows if r["subj"] == topic]
+        blocks = {i: b for i, b in blocks.items() if b["subj"] == topic}
+        for part in parts:
+            part["sections"] = [s for s in part["sections"]
+                                if any(b["subj"] == topic for b in s["blocks"]) or s["title"].startswith(f"{topic}.")]
+        parts = [p for p in parts if p["sections"]]
+        index = {t: {i for i in ids if i in blocks} for t, ids in index.items()}
+        index = {t: ids for t, ids in index.items() if ids}
+        PAPERS[paper] = (f"{PAPERS[paper][0]}: {topic} {PAPERS[paper][2][topic]}",) + PAPERS[paper][1:]
+
     if check:
         print(f"{paper} — {PAPERS[paper][0]} (check only, no PDF)")
         report(paper, rows, blocks, parts, wide_verify, cov_verify)
@@ -798,7 +823,7 @@ def main():
             for e in ERRORS:
                 print(f"  {e}", file=sys.stderr)
             return 1
-        part_file = d / ".reference-pack.pdf.part"
+        part_file = d / f".{dst.name}.part"
         shutil.copyfile(pdf, part_file)
         os.replace(part_file, dst)  # replace only on success (AD-1)
         print(f"Built {dst.relative_to(ROOT)}: {len(reader.pages)} pages, {built}, page numbers stable")

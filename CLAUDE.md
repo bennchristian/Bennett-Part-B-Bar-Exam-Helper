@@ -48,6 +48,7 @@ tracker** artifact (<https://claude.ai/artifact/QKBF5HvcsMUjirCfmZAMzK>), which 
   `model-questions.md` the same way. Every paper gets both PDFs (Bennett, 5 Nov). For `eth-w`, `model-questions.md` is generated:
   run `python3 tools/assemble_eth_questions.py` after changing `model-answers.md`,
   `drills.md` or `pyp-facts.md`, never edit it by hand.
+- **Topic packs (Bennett, 9 Dec):** `python3 tools/build_pack.py <paper-id> --topic N` writes `reference-pack-N.pdf`, Subject N only (checks still run on the whole Paper). Rename it `<prefix>-N-<slug>-reference-pack-v<same version as the full pack>.pdf` (e.g. `ccp2-3-tax-reference-pack-v21.pdf`) and rebuild all of a Paper's Topic packs whenever its full pack is rebuilt. Single-Subject packs (`eth-w`, `drp-w-cl`, `drp-w-wa`) have none.
 - **Practice Pack (Bennett, 17 Nov):** `python3 tools/build_practice.py <paper-id>` writes
   `study/<folder>/<paper-id>-practice.pdf` (drp-w → `study/drp-w-cl/`, CL + WA merged): contents,
   past papers (2026 SQ, then years newest first, paper order, facts boxed), Drills (every other
@@ -78,7 +79,13 @@ tracker** artifact (<https://claude.ai/artifact/QKBF5HvcsMUjirCfmZAMzK>), which 
 
 ## 3. Gotchas that cost real time
 
-None recorded yet.
+- **Named-but-not-explained blocks fail in the exam (ccp-1 paper, 9 Dec).** Three things were
+  asked that the pack only gestured at: the liquidator's powers (2-17 said "s 144" without
+  listing them, in a non-core section), the key bond documents (0-35 named seven with a few
+  words each; the paper asked why each is made, who it's for, what it does) and "obligor" (in
+  no slide, only one reading). When writing or checking a block: set out any statutory list it
+  cites; give every named document, party, order or body a line on what it is, why, who and
+  what it does; don't leave non-core sections thin; glossary every term the course uses.
 
 Only observed mistakes belong here — something that actually went wrong, not something that
 looks like it might.

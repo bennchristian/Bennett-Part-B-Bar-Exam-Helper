@@ -51,6 +51,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | BF1 | `…/1. Banking & Fundraising /Video Lecture & Slides/1.Bank_Lending.pdf` (Allen & Overy) |
 | BF2 | `…/Video Lecture & Slides/2.Debt_Capital_Markets.pdf` |
 | BF3 | `…/Video Lecture & Slides/3.Equity_Financing.pdf` |
+| BF-CS2 | `…/1. Banking & Fundraising /Banking_&_Fundraising_Contact_Session_2.pdf` (Rajah & Tann, 47 slides; SILE announcement: examinable in full, more current than BF3; Mainboard profit test A revised from S$30m to S$10m) |
 | RL-Methods | `…/1. Banking & Fundraising /Reading List/Methods_of_raising_debt_finance.pdf` (Practical Law, English law) |
 | RL-Types | `…/Reading List/Types_of_lending_and_facilities.pdf` (Practical Law, English law) |
 | RL-Synd | `…/Reading List/Syndication.pdf` (Practical Law, English law) |
@@ -84,6 +85,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | INS-LP | `Modules/Corporate & Commercial Practice/3. Insolvency & Corporate Restructuring/Insolvency_and_Corporate_Restructuring_Learning_Plan_(B26S2).pdf` |
 | INS-SYL | `…/3. Insolvency & Corporate Restructuring/B26S2_Syllabus_Reading_List.pdf` (2026 Syllabus & Reading List; cases in blue are non-examinable) |
 | INS-CS1 | `…/3. Insolvency & Corporate Restructuring/B26S2_Insolvency_&_Corporate_Restructuring_Contact_Session_1.pdf` (11 Aug 2026) |
+| INS-CS1-A | `…/3. Insolvency & Corporate Restructuring/B26S2_Insolvency_&_Corporate_Restructuring_Contact_Session_1_Amended.pdf` (amended deck; only change: p20, insolvency set-off mutuality at the date of the winding-up order) |
 | INS1–INS6 | `…/Video Lecture & Slides/1.Liquidation.pdf`, `2.Bankruptcy.pdf`, `3.Judicial_Management.pdf`, `4.Avoidance_Provisions.pdf`, `5.Schemes_of_Arrangement.pdf`, `6.Cross-Border_Insolvency.pdf` |
 | IRDA-2018 | `Seniors Notes/Nic_s Part B Package/4. Nic Exam Go Pack/4a. CCP 1/Insolvency/2. Insolvency Statutes/IRDA (Whole).pdf` (Act 40 of 2018 as gazetted, cited by section; currency checks in Source notes) |
 | Cel-INS | `Seniors Notes/Nic_s Part B Package/4. Nic Exam Go Pack/4a. CCP 1/Insolvency/4. Peer Muggers/Cel- Insolv.pdf` (a peer's notes; fallback only; cited by PDF page) |
@@ -101,6 +103,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | ADM-LP | `Modules/Corporate & Commercial Practice/8. Admiralty /Admiralty_Learning_Plan_(B2026 S2).pdf` (folder name ends in a space) |
 | ADM1 | `…/8. Admiralty /Video Lecture & Slides/1._Admiralty_Live_Lecture .pdf` (2023 live lecture, Leong Kah Wah) |
 | ADM2 | `…/Video Lecture & Slides/2.2026_Basic_Admiralty_Practice.pdf` (Mohd Haireez, Max Lim; sample questions s15–23, no answers given) |
+| ADM-CS1 | `…/8. Admiralty /2026.07.10 - Admiralty CS1.pdf` (contact-session deck; same content as ADM2) |
 | HCAJA | High Court (Admiralty Jurisdiction) Act 1961, ss 3–4, read from `Seniors Notes/Nic_s Part B Package/4. Nic Exam Go Pack/4a. CCP 1/Admiralty/2. Admiralty Statutes/High Court (Admiralty Jurisdiction) Act 1961 (s3, 4).pdf` (SSO print of 9 Dec 2023); checked unchanged against SSO, current at 11 Nov 2026 |
 | ADM-Guide | `…/4a. CCP 1/Admiralty/4. ROC 2021 Admiralty Court Guide.pdf` (Admiralty Court Guide, Rules of Court 2021 edition; cited by paragraph) |
 | Cel-ADM | `…/4a. CCP 1/Admiralty/3. Cel- Admiralty.pdf` (a peer's notes of the 2023 lectures; fallback only) |
@@ -208,6 +211,13 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.IX.4 | The IPO prospectus: contents, preparation, responsibility | — | ccp-1-0-52 |
 | 0.IX.5 | IPO marketing: pre-IPO placements, cornerstone investors, roadshows, advertising | — | ccp-1-0-53 |
 | 0.IX.6 | Continuing obligations after listing; follow-on share issues | — | ccp-1-0-54 |
+| 0.IX.7 | Who regulates listings; the 2025 reforms toward a disclosure-based regime | — | ccp-1-0-57 |
+| 0.IX.8 | Pre-IPO restructuring; converting to a public company; Take-over Code | — | ccp-1-0-58 |
+| 0.IX.9 | Due diligence and the listing application | — | ccp-1-0-59 |
+| 0.IX.10 | Directors and management at listing | — | ccp-1-0-60 |
+| 0.IX.11 | Promoters' shares: sale restrictions and moratorium after listing | — | ccp-1-0-61 |
+| 0.IX.12 | Conflicts of interest; general meetings; foreign issuers | — | ccp-1-0-62 |
+| 0.IX.13 | Other ways to list: introduction, reverse takeover, transfer of listing status, SPAC | — | ccp-1-0-63 |
 
 ## 1 · Corporate Governance
 

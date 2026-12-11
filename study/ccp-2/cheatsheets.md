@@ -445,12 +445,17 @@ The *Staywell* test applies to an invalidation under s 8(2) as it does to infrin
 *Source note: IP1 s57; TMA s 23(1)–(4), (9)–(10); Cyril-IP §1.5.1; SQ p23 Q2.*
 
 ### ccp-2-0-15 — Revocation for non-use (s 22)
-*Keywords: revocation, non-use, s 22(1)(a), s 22(1)(b), 5 years, genuine use in the course of trade in Singapore, proper reasons for non-use, resumed use, s 22(3), 3 months before application, s 22(4), preparations before aware, use in differing form s 22(2), burden of proof s 105, effective date s 22(7), partial revocation s 22(6), worked example 2018 to 2023, common name, misleading*
+*Keywords: revocation, non-use, s 22(1)(a), s 22(1)(b), 5 years, s 22(1)(c) common name in the trade, generic, s 22(1)(d) liable to mislead the public, genuine use in the course of trade in Singapore, proper reasons for non-use, resumed use, s 22(3), 3 months before application, s 22(4), preparations before aware, use in differing form s 22(2), burden of proof s 105, effective date s 22(7), partial revocation s 22(6), worked example 2018 to 2023, common name, misleading*
 
 **End point:** A registration may be revoked for **5 years' non-use** with no proper reasons for non-use (s 22(1)(a)–(b) TMA):
 
 - (a) within 5 years after completion of the registration procedure, the mark has not been put to genuine use in the course of trade in Singapore by the proprietor or with consent for the registered goods/services; or
 - (b) such use has been suspended for an uninterrupted 5 years.
+
+**Two other revocation grounds** (s 22(1)(c)–(d) TMA):
+
+- **(c) Generic:** because of the proprietor's acts or inactivity, the mark has become the common name in the trade for the goods or services it is registered for.
+- **(d) Misleading:** because of the proprietor's use, or use with consent, the mark is liable to mislead the public, particularly as to the nature, quality or geographical origin of the goods or services.
 
 **Burden:** proving use is on the proprietor (s 105).
 
@@ -829,12 +834,17 @@ SQ p24 Q3 D is wrong: the test is the person skilled in the art, not a member of
 
 **End point:** Revoke a patent when it is cited against your own application, when you are sued (defence and counterclaim), or when it blocks your freedom to operate.
 
-**Grounds:** the court or Registrar may revoke on (only) the grounds in s 80(1) PA, including:
+**Grounds:** the court or Registrar may revoke on the application of any person on (but only on) the grounds in s 80(1) PA:
 
-- (a) the invention is not patentable (e.g. not new, not inventive);
+- (a) the invention is not a patentable invention (e.g. not new, not inventive, not industrially applicable: [0-20](#ccp-2-0-20));
 - (b) the patent was granted to a person not entitled to it;
-- (c) insufficiency;
-- (d) added matter.
+- (c) insufficiency: the specification does not disclose the invention clearly and completely enough for a person skilled in the art to perform it ([0-26](#ccp-2-0-26));
+- (d) added matter: the specification discloses matter extending beyond the application as filed (or the earlier application from which it takes its filing date and priority);
+- (e) an amendment or correction of the specification (of the patent or the application) was allowed that should not have been;
+- (f) the patent was obtained fraudulently, on a misrepresentation, or on non-disclosure or inaccurate disclosure of prescribed material information, whether or not the person under the duty knew of it;
+- (g) it is one of 2 or more patents for the same invention with the same priority date filed by the same party or its successor in title (double patenting).
+
+For grounds (a), (c), (d) and (e), the court or Registrar may have the patent re-examined by an Examiner (s 80(2)).
 
 **Process at IPOS** (s 82(1)(d), Rule 80): application → counter-statement (amendment of the specification may be filed with it) → applicant's evidence → proprietor's evidence → evidence in reply.
 
@@ -848,7 +858,7 @@ Re-examination (s 38A) is non-examinable.
 
 **Exam pattern — 2023 CCP 2 Q8:** a patent may be revoked on an application to the Registrar of Patents (I), on an application to the High Court (II) and on a counterclaim to an infringement action (III, [0-47](#ccp-2-0-47)). It need **not** be revoked in its entirety for all claims (IV false): where a ground invalidates the patent only to a limited extent, the patentee may amend the specification under s 83, and the patent is revoked only if it does not (s 80(5)(b)). Answer C.
 
-*Source note: IP4 s39–44; IP2 s15–16; PA s 80(1), (5), (7); Cyril-IP §2.6; also IP4 s40.*
+*Source note: IP4 s39–44; IP2 s15–16; PA s 80(1)–(2), (5), (7); Cyril-IP §2.6; also IP4 s40.*
 
 ## 0.IX Copyright: subject matter, protection criteria and ownership
 
@@ -1162,7 +1172,7 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 - (non-core) **What is a trade secret; Computer Misuse Act; factors for confidentiality; ex-employees; public interest; remedies (injunction, account, delivery up)** → [0-59](#ccp-2-0-59)
 
 ### ccp-2-0-48 — Protecting confidential information
-*Keywords: confidential information, trade secrets, two-thirds of IP value, non-disclosure agreement, NDA, confidentiality clause, technical protection measures, encryption, data room, authorised persons, marking documents confidential, records, on-boarding, off-boarding, employees, return of documents, compelled disclosure, group companies, affiliates, litigation detrimental, arbitration, need-to-know basis, train employees, documents left unattended, protect it as a patent, 2023 Q12*
+*Keywords: confidential information, trade secrets, two-thirds of IP value, non-disclosure agreement, NDA, confidentiality clause, technical protection measures, encryption, data room, authorised persons, marking documents confidential, records, on-boarding, off-boarding, employees, return of documents, compelled disclosure, group companies, affiliates, litigation detrimental, arbitration, need-to-know basis, train employees, documents left unattended, protect it as a patent, 2023 Q12, transfer of confidential information, not property*
 
 **End point:** Protect confidential information (any non-trivial information that is not public) by:
 
@@ -1177,12 +1187,14 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 - disclosure to group companies, affiliates or third parties;
 - whether litigating the agreement would itself expose the information (consider private dispute resolution).
 
+**Transfer:** although confidential information is not property as such, it is generally settled that it can be transferred.
+
 **Exam pattern — 2023 CCP 2 Q12 (how can confidential information be protected?):** confidentiality clauses in contracts (I), restricting access on a need-to-know basis (II) and training employees to keep it confidential, e.g. not leaving confidential documents unattended (IV, raising awareness), all protect it. Protecting it as a patent (III) does not: a patent is granted in exchange for public disclosure of the invention, which ends its confidentiality ([0-19](#ccp-2-0-19)). Answer D.
 
-*Source note: IP7 s2, s4–8; IP-TSG; Cyril-IP §5.1.*
+*Source note: IP7 s2, s4–8; IP-TSG; Cyril-IP §5.1; IP-CS1 p21.*
 
 ### ccp-2-0-49 — Breach of confidence: Coco v Clark and I-Admin
-*Keywords: breach of confidence, Coco v A N Clark, three elements, quality of confidence, obligation of confidence, unauthorised use or disclosure, I-Admin (Singapore) v Hong Ying Ting [2020] SGCA 32, wrongful loss, wrongful gain, Lim Oon Kuin v Rajah & Tann [2022] SGCA 29, information taken, burden shifts to defendant, conscience affected, accident, unaware, public interest, springboarding, reverse engineering, ex-employee copied server, Researcher M, equitable damages, value of the information to the defendant, time saved setting up business, what I-Admin decided, 2023 Q13*
+*Keywords: breach of confidence, Coco v A N Clark, three elements, quality of confidence, obligation of confidence, unauthorised use or disclosure, I-Admin (Singapore) v Hong Ying Ting [2020] SGCA 32, wrongful loss, wrongful gain, Lim Oon Kuin v Rajah & Tann [2022] SGCA 29, information taken, burden shifts to defendant, conscience affected, accident, unaware, public interest, springboarding, reverse engineering, ex-employee copied server, Researcher M, equitable damages, value of the information to the defendant, time saved setting up business, what I-Admin decided, 2023 Q13, taker case, recipient case, real and sensible possibility of misuse, pleadings identify information with sufficient detail, limited group, equity or contract*
 
 **End point:** The claimant must show (*Coco v Clark*):
 
@@ -1194,6 +1206,10 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
 |---|---|---|
 | **Wrongful loss** — loss of confidentiality per se, and the defendant has taken the information | *I-Admin* [2020] SGCA 32, as confined by *Lim Oon Kuin* [2022] SGCA 29 | Once (a) and (b) are shown, shifts to the defendant to show his conscience was not affected (e.g. he came across it by accident, did not know it was confidential, or there was a strong public interest in disclosure) |
 | **Wrongful gain** — from use or disclosure | Full *Coco* test | Claimant |
+
+**Taker or recipient — plead which:** in a **taker** case (information taken; wrongful loss) the burden shifts as above. In a **recipient** case (information imparted; wrongful gain) the claimant must show at least a real and sensible possibility of misuse to its detriment. Pleadings must identify the information with sufficient detail.
+
+**Quality of confidence:** any non-trivial information not generally known to the public; disclosure among a limited group does not necessarily preclude an action. The obligation may arise in contract or in equity, and the more detailed the contract, the less room for equity.
 
 **Obligations of confidence** arise in many relationships (doctor, lawyer, banker, employee) and where information is taken without consent (*I-Admin*).
 
@@ -1209,7 +1225,7 @@ SQ p26 Q8: the employer must still prove the information was confidential — on
 
 **Choose C by elimination:** A, B and D are each contradicted by the sources. The sources do not state *I-Admin*'s ruling on remedy, so do not treat C as a rule. They give only the springboarding facts (the defendants saved the expense of compiling the data themselves) and the general damages bases in [0-50](#ccp-2-0-50).
 
-*Source note: IP7 s9–13, s16; IP-LP p6 (I-Admin on reading list); Cyril-IP §5.2; SQ p26 Q8 (key A, p115).*
+*Source note: IP7 s9–13, s16; IP-LP p6 (I-Admin on reading list); Cyril-IP §5.2; IP-CS1 pp17–18; SQ p26 Q8 (key A, p115).*
 
 ### ccp-2-0-50 — Damages for breach of confidence
 *Keywords: damages for breach of confidence, cost of obtaining the information, open market value, capitalised royalties, licence fee, lost profits, Wrotham Park damages, alternative to injunction, outright purchase, Clearlab, psychiatric injury, hurt feelings, mental distress, loss of dignity, private individual*
@@ -1592,7 +1608,19 @@ SQ p31 Q7: the disclosure letter qualifies the warranties by disclosing matters 
 ### ccp-2-1-13 — Completion
 *Keywords: completion, share transfer forms, share certificates, board resolutions, approve transfer, appoint directors, stamp duty, ACRA lodgement, electronic register of members, business transfer, assignment, novation, physical delivery, ancillary agreements, share transfer form, stamp duty working sheet, notice of transfer, EROM, transfer effective, legally effected, 2023 Q57*
 
-**End point:** Share sale: share transfer forms with share certificates; target board resolutions approving the transfer and appointing new directors; payment of stamp duty; lodgement with ACRA to update the electronic register of members. Business sale: depends on each asset, liability and contract (assignment, novation, physical delivery). Other deliverables include ancillary agreements.
+**End point:** At completion each side delivers what the SPA lists, and the buyer pays.
+
+| Deliverable | What it does | Who, to whom |
+|---|---|---|
+| **Share transfer form + share certificates** (share sale) | The instrument transferring legal title to the shares; the certificates evidence the seller's title | Executed by the seller, delivered to the buyer |
+| **Target board resolutions** | Approve the share transfer, appoint the buyer's directors (and accept resignations) | Target's board, delivered to the buyer |
+| **Stamp duty** | Paid on the transfer instrument: 0.2% of the higher of price or value, within 14 days ([3-12](#ccp-2-3-12)) | Usually the buyer, to IRAS |
+| **Lodgement with ACRA** | Updates the electronic register of members (EROM); the transfer takes legal effect when it is updated | Target company, to ACRA |
+| **Assignment / novation** (business sale) | Moves each contract: assignment transfers the seller's rights only; novation replaces the contract so the buyer takes over rights and obligations, and needs the counterparty's consent | Seller, buyer (and counterparty for novation) |
+| **Physical delivery** (business sale) | Transfers movable assets | Seller to buyer |
+| **Ancillary agreements** | Other agreements the deal needs, signed at completion | Between the parties as the SPA requires |
+
+Business sale: what is needed depends on each asset, liability and contract.
 
 **Exam pattern — 2023 CCP 2 Q57 (transfer of shares in a private company):** (I) the seller executes and delivers a share transfer form; (II) stamp duty is assessed and paid on the transfer (0.2%, within 14 days, [3-12](#ccp-2-3-12)); (III) the transfer is lodged with ACRA, and it is legally effected when ACRA updates the electronic register of members (EROM). Answer D.
 
@@ -1778,7 +1806,17 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 - **"For the purpose of"** means one substantial purpose (s 76(3)).
 - **"In connection with"** means the company knew the assistance would help the acquisition (s 76(4)).
 
-**Exceptions** (s 76(8)–(9)) include lawful dividends, capital reductions, s 210 court orders, liabilities discharged in good faith on ordinary commercial terms, ordinary-course lending by banks, employee share schemes and buy-backs.
+**Exceptions** (s 76(8)–(9)) — nothing in s 76(1) or (1A) prohibits:
+
+- (a) lawful dividends; (aa) distributions in a winding up; (b) payments on a capital reduction under Div 3A;
+- (c) discharging a liability incurred in good faith on ordinary commercial terms;
+- (d) anything done under a s 210 court order; (e)–(f) anything under an arrangement under IRDA s 178 or a creditors' arrangement binding under IRDA s 187;
+- (g) a subsidiary of a borrowing corporation giving a guarantee or security for its borrowings, in good faith and in the ordinary course of commercial dealing;
+- (ga) representations, warranties or indemnities given in good faith in the ordinary course on a public offer of the company's shares;
+- (h) a purchase of its own shares under a court order;
+- (i) a lien on its partly-paid shares for amounts due on them; (j) an agreement letting a subscriber pay for shares by instalments;
+- (k) bonus shares; (l) redeeming redeemable shares under the constitution; (m) a listed company paying the costs of an odd-lot scheme;
+- (s 76(9)) (a) ordinary-course lending, guarantees or security by MAS-regulated banks, finance companies and insurers on ordinary commercial terms; (b) assistance to acquire shares to be held by or for employees (including salaried directors) of the company or a related corporation; (c) share buy-backs under ss 76B–76G.
 
 > **Whitewash routes**
 > - s 76(9A): board resolution; assistance (with other such assistance) not over 10% of paid-up capital and reserves; fair value received; all directors' solvency statement; notice to members within 10 business days; lodge with the Registrar.
@@ -1790,7 +1828,7 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 
 2023 CCP 2 Q54: a public target guaranteeing Bidco's acquisition loan, its subsidiary charging its assets, and the target charging its shares in the subsidiary are all caught (unless whitewashed).
 
-*Source note: Companies Act 1967 (2020 Rev Ed, consolidation in force 1 Jul 2023, in Nic's M&A statutes) ss 76, 76A; MA-LP p5 (optional reading list).*
+*Source note: Companies Act 1967 (2020 Rev Ed, consolidation in force 1 Jul 2023, in Nic's M&A statutes) ss 76 (incl. (8)–(9)), 76A; MA-LP p5 (optional reading list).*
 
 ### ccp-2-1-46 — Directors' power to issue shares needs prior approval (s 161 CA)
 *Keywords: s 161 Companies Act, issue of shares, prior approval in general meeting, general mandate, specific approval, until next AGM, ratification not allowed, issue void, consideration recoverable, director liable to compensate, 2 years*
@@ -1882,9 +1920,20 @@ See `ccp-2-1-44` (s 76 financial assistance), `ccp-2-1-45` (s 215 and ss 211–2
 
 **End point:** D: offeror announces its intention to make an offer. D+1: target's holding announcement; target appoints an IFA. D+14 to D+21 (= T): offer document posted. T+14: offeree circular. T+28: earliest closing date. T+60: latest date for the offer to become or be declared unconditional as to acceptances. Settlement within 7 business days after the offer becomes unconditional in all respects.
 
+> **The documents and parties in the timetable**
+>
+> | Document / party | What it is and why | Who issues it, to whom | When |
+> |---|---|---|---|
+> | **Offer announcement** (Rule 3.5) | Public notice of a **firm intention** to make an offer, stating the offer terms, the offeror's identity and ultimate controller, and holdings of the offeror and concert parties; once made, the offeror is committed to proceed | Offeror, to the market (SGX) | Day D |
+> | **Holding announcement** (Rule 3.2) | Tells the target's shareholders an offer has been notified so they can avoid acting hastily; the target board has primary responsibility for announcing once approached, if there are rumours or undue price movement, or if talks widen | Target board, to its shareholders and the market | D+1 |
+> | **IFA** (Rules 7.1, 24.1(b)) | An independent financial adviser the target board must appoint to give **competent independent advice** on the offer; the substance of its advice goes to shareholders; crucial in management buy-outs or offers by controlling shareholders | Appointed by the target board, advising the board and, through the circular, the shareholders | Appointed at D+1 |
+> | **Offer document** (Rules 22.1, 23) | The formal offer: its terms, the advisory statement to consult a professional adviser, the offeror's intentions for the target's business and employees, and other prescribed disclosures; shareholders accept on it | Offeror, posted to the target's shareholders | 14–21 days after the announcement (T) |
+> | **Offeree board circular** (Rules 22.2, 24) | The target board's opinion on the offer and its reasons, whether it recommends acceptance or rejection, its views on the offeror's plans, and the substance of the IFA's advice | Target board, to its shareholders | Within 14 days of the offer document (T+14) |
+> | **Irrevocable undertaking** ([1-27](#ccp-2-1-27)) | A target shareholder's binding promise to accept the offer, which gives the offeror deal certainty | Between the offeror and individual target shareholders | Usually before the announcement |
+
 So the offer document goes out no earlier than 14 days after the announcement, the offeree board gives its views within 14 days of posting, and the offer must stay open at least 28 days after posting (not 30). 2023 CCP 2 Q52: I and II true, III false (A).
 
-*Source note: MA3 s31; Cyril-MA §3.2.1.*
+*Source note: MA3 s31; Cyril-MA §3.2.1; Take-over Code (16 Jun 2026 ed) Rules 3.2, 3.5, 7.1, 22.1–22.3, 23.1–23.2, 24.1, `study/ccp-1/authorities/ccp-2 1 M&A/`.*
 
 ### ccp-2-1-27 — General points: irrevocables, equal treatment, cash and securities offers
 *Keywords: irrevocable undertakings, no special deals, equal treatment of shareholders, cash offer required, 10% or more bought for cash, 6 months before, securities offer required, more than 10% in exchange for securities, 3 months before*
@@ -2104,11 +2153,29 @@ SQ p28 Q2 and p32 Q9: I and II correct; III wrong — not by ordinary resolution
 - **Board composition, appointment/removal, quorum, approval thresholds; funding obligations, shareholder loans, security, default** → [1-38](#ccp-2-1-38)
 
 ### ccp-2-1-37 — Minority protection
-*Keywords: minority protection, statutory rights limited, more than 25% blocks special resolution 75%, requisition meetings, information, investigations, statutory derivative action, unfair prejudice, oppression, s 216, just and equitable winding up, negotiate, board representation, information rights, reserved matters, veto, anti-dilution, protection against dilution, safeguards against majority breaches, exit, 30% minority*
+*Keywords: minority protection, statutory rights limited, more than 25% blocks special resolution 75%, requisition meetings, information, investigations, statutory derivative action, unfair prejudice, oppression, s 216, just and equitable winding up, negotiate, board representation, information rights, reserved matters, veto, anti-dilution, protection against dilution, safeguards against majority breaches, exit, 30% minority, who can use each right, any member, one share, 10% requisition, contributory, s 124 IRDA, s 125(1)(i), voting levels, 50% deadlock, ordinary resolution*
 
 **End point:** Underlying statutory and corporate rights are limited, so **stronger rights must be negotiated**; what can be obtained depends on the size of the minority stake, its role and whether the JV is multi-party.
 
-**Statutory rights under the Companies Act:** a minority with more than 25% can block decisions needing 75% approval. It also has statutory rights to call meetings, obtain information or investigations, bring a statutory derivative action for directors' breaches, seek a remedy for unfairly prejudicial conduct, and seek winding up on just and equitable grounds.
+**Statutory rights under the Companies Act:** a minority with more than 25% can block decisions needing 75% approval. It also has statutory rights to:
+
+- **call a meeting:** members holding at least 10% of the paid-up voting shares can requisition an EGM, which the directors must convene within 2 months (s 176 CA);
+- obtain information or an investigation;
+- **bring a statutory derivative action** for directors' breaches, with the court's leave (s 216A CA);
+- **seek a remedy for oppression or unfairly prejudicial conduct** (s 216 CA);
+- seek winding up on just and equitable grounds.
+
+**Who can use each statutory right** (most need far less than 25%):
+
+| Right | Who can use it | Where |
+|---|---|---|
+| Block a special resolution (needs 75%) | Members holding more than 25% of the votes | — |
+| Call a meeting (requisition an EGM) | Members holding at least 10% of the paid-up voting shares | s 176 CA |
+| Claim oppression or unfair prejudice | Any member, even with one share (also debenture holders) | s 216(1) CA |
+| Bring a derivative action (sue the directors for a wrong done to the company) | Any member, with the court's leave | s 216A(1) CA |
+| Seek a just-and-equitable winding up | A contributory (broadly, a shareholder) | ss 124(1)(d), 125(1)(i) IRDA |
+
+**Voting levels:** a holder of less than 50% is a minority. Exactly 50% can block ordinary resolutions but not pass them (deadlock, [1-42](#ccp-2-1-42)); more than 50% passes ordinary resolutions; 75% passes special resolutions. The Take-over Code's 30% is a listed-company control test, not a JV voting level.
 
 **Negotiate for:**
 
@@ -2121,7 +2188,7 @@ SQ p28 Q2 and p32 Q9: I and II correct; III wrong — not by ordinary resolution
 
 SQ p29 Q3 and p32 Q10: reserved matters plus a board seat and information rights (key B); a call option or rights issue in the majority's favour does not protect the minority.
 
-*Source note: MA4 s16–19; Cyril-MA §4.3.3; SQ p29 Q3, p32 Q10 (key B, p115).*
+*Source note: MA4 s16–19; Cyril-MA §4.3.3; Companies Act 1967 ss 176(1), 216(1), 216A(1) (Nic's M&A statutes copy); IRDA ss 124(1)(d), 125(1)(i) (`study/ccp-1/authorities/ccp-1 2 Insolvency/`); SQ p29 Q3, p32 Q10 (key B, p115).*
 
 ### ccp-2-1-38 — Governance and financing
 *Keywords: governance, management, board composition, appointment and removal of directors, change in shareholding proportions, key management appointment rights, board and shareholder proceedings, quorum, notice, approval thresholds, financing, funding obligations, shareholder loans, outside loans, security, default*
@@ -2176,7 +2243,17 @@ SQ p29 Q3 and p32 Q10: reserved matters plus a board seat and information rights
 2. **Continuity mechanisms** — an additional (casting) vote, an independent director's swing vote, internal escalation, a dispute review panel, mediation or expert determination.
 3. **"Divorce" mechanisms** — winding up, sale of the JV company, put/call options, "shoot-out" procedures and "multi-choice" procedures.
 
-*Source note: MA4 s33–39; Cyril-MA §4.4.*
+| Divorce mechanism | What it does |
+|---|---|
+| **Sale of the JV company** | Both parties sell to a third party, ending the JV |
+| **Put/call options** | One party may sell its shares to (put) or buy the other's shares from (call) the other, on agreed triggers and pricing |
+| **"Shoot-out"** | The parties bid for each other's shares, so one buys the other out |
+| **"Multi-choice"** | Offers a menu of resolution routes to choose from |
+| **Winding up** | The last resort in a prolonged deadlock; slow and costly |
+
+**In practice** divorce clauses are rarely carried through in full: the threat of them pushes the parties to a commercial compromise.
+
+*Source note: MA4 s33–39; Cyril-MA §4.4 (divorce mechanisms described there; the slides name them only).*
 
 ### ccp-2-1-43 — Default
 *Keywords: default events, insolvency, breach, cross-default, change in control, default mechanisms, put option, call option, pricing at discount, unwinding arrangements*
@@ -2309,22 +2386,34 @@ As of June 2026 the CCS had issued 23 infringement decisions; there have been no
 *Source note: CL1 s3–7; CL-LP p1 (CCS = CCCS); Cyril-CL §1; Cyril-CL §1 (correct market failures; sectoral regimes: "telecommunications and media licensees, electricity and gas licensee").*
 
 ### ccp-2-2-2 — Undertakings; single economic unit
-*Keywords: undertaking, any person capable of commercial or economic activity, individual, body corporate, foreign-owned, Singapore-owned, government-owned companies, commercial activity, single economic unit, parent and subsidiary, economic independence, Government, statutory bodies excluded*
+*Keywords: undertaking, any person capable of commercial or economic activity, individual, body corporate, foreign-owned, Singapore-owned, government-owned companies, commercial activity, single economic unit, parent and subsidiary, economic independence, Government, statutory bodies excluded, attribute liability, parent liable for subsidiary, jointly and severally liable, Global Autoparts para 92, two uses of the doctrine*
 
 **End point:** The Act applies to **"undertakings"**: any person — individual, body corporate, unincorporated body or other entity — capable of commercial or economic activity, whether foreign- or Singapore-owned. Government-owned companies are covered when engaged in commercial and economic activity.
 
-**Single economic unit:** entities forming a single economic unit (e.g. a parent and a subsidiary with no real economic independence, judged by shareholding, board control and influence over commercial policy) are not separate undertakings, so agreements between them are outside s 34.
+**Single economic unit:** entities forming a single economic unit (e.g. a parent and a subsidiary with no real economic independence, judged by shareholding, board control and influence over commercial policy) are not separate undertakings, so agreements between them are outside s 34 (s34G para 2.7).
+
+**Second use — attributing liability:** the same doctrine makes a parent answer for its subsidiary's infringement. In *Global Autoparts (Ball Bearings)* (CCS 700/002/11) at [92], a parent and subsidiary forming a single economic unit are **jointly and severally liable** for the fine unless the parent adduces sufficient evidence that the subsidiary acts independently on the market or that they otherwise are not a single economic entity.
+
+Keep the two uses apart: an agreement **within** one undertaking is outside s 34; a cartel **between** undertakings infringes s 34, and the single economic entity doctrine then decides which group companies pay.
 
 **Not covered:** the Government, statutory bodies or persons acting on their behalf.
 
-*Source note: CL1 s8; Cyril-CL §1, §2.1.1.*
+*Source note: CL1 s8; Cyril-CL §1, §2.1.1; CL-CS2 pp13–17 (also cites CCS Guidelines para 6.23).*
 
 ### ccp-2-2-3 — The three prohibitions and the statutory exclusions
-*Keywords: three prohibitions, behavioural prohibitions, structural prohibition, section 34 prohibition anti-competitive agreements, section 47 prohibition abuse of dominant position, section 54 prohibition mergers substantial lessening of competition, Part 3 Division 2 3 4, Third Schedule exclusions ss 34 and 47, Fourth Schedule exclusions s 54*
+*Keywords: three prohibitions, behavioural prohibitions, structural prohibition, section 34 prohibition anti-competitive agreements, section 47 prohibition abuse of dominant position, section 54 prohibition mergers substantial lessening of competition, Part 3 Division 2 3 4, Third Schedule exclusions ss 34 and 47, Fourth Schedule exclusions s 54, overlap of prohibitions, same facts, dominance not required, agreement not required, fail under s 54 then s 34 or s 47, Third Schedule para 11*
 
 **End point:** Behavioural prohibitions: s 34 (anti-competitive agreements, "cartel-like" — Part 3 Div 2) and s 47 (abuse of a dominant position, "monopoly-like" — Part 3 Div 3). Structural prohibition: s 54 (mergers that substantially lessen competition — Part 3 Div 4). The Third Schedule excludes matters from ss 34 and 47; the Fourth Schedule excludes matters from s 54.
 
-*Source note: CL1 s9, s11; CL-LP p1, p4.*
+**Overlap:** the same facts can raise concerns under more than one prohibition, and the CCS may investigate them under several, but each has its own elements:
+
+- s 34 does not require dominance;
+- s 47 does not require an agreement or concerted practice;
+- s 54 does not require a separate s 34 or s 47 infringement.
+
+There is no published case of the CCS failing under s 54 and then proceeding under s 34 or s 47 on the same facts. Sections 34 and 47 do not apply to an agreement or conduct to the extent it results in a merger (Third Schedule para 11(1)–(2)).
+
+*Source note: CL1 s9, s11; CL-LP p1, p4; CL-CS2-QA Q2.*
 
 ## 2.II Section 34: anti-competitive agreements
 
@@ -2438,7 +2527,7 @@ To avoid liability a participant must leave while openly objecting to the others
 *Source note: CL2 s15; Cyril-CL §2.2–2.4. The Third Schedule list and block exemption criteria follow Cyril; the slides cite only para 9; Act s 35, Third Schedule paras 6, 10–11; s34G paras 2.29–2.30.*
 
 ### ccp-2-2-9 — Core s 34 cases; algorithms
-*Keywords: Distributors of Malaysian Broiler Chickens, CCCS 500/7002/14, 13 chicken suppliers, S$26.9 million, price-fixing, non-compete, Ferry Operators to Batam Industrial Zone, CCS 500/006/09, one-way provision of information, Global Autoparts Ball Bearings cartel, CCS 700/002/11, S$9,306,977, SIA ANA, CCCS 400/110/2021/001, commercial cooperation, joint venture framework agreement, SIN-TYO, conditional approval, commitments, dynamic pricing algorithms, conscious parallelism, Price Discussions, Non-Aggression Pact, Competition Appeal Board 2020, not proved, Poultry Merchants Association, single continuous infringement, JTEKT Koyo NSK NTN Nachi, aftermarket, immunity first leniency applicant, joint and several liability, international cartel, extraterritorial*
+*Keywords: Distributors of Malaysian Broiler Chickens, CCCS 500/7002/14, 13 chicken suppliers, S$26.9 million, price-fixing, non-compete, Ferry Operators to Batam Industrial Zone, CCS 500/006/09, one-way provision of information, Global Autoparts Ball Bearings cartel, CCS 700/002/11, S$9,306,977, SIA ANA, CCCS 400/110/2021/001, commercial cooperation, joint venture framework agreement, SIN-TYO, conditional approval, commitments, dynamic pricing algorithms, conscious parallelism, algorithms take each other's prices into account, neither necessary nor sufficient, publicly available prices, Price Discussions, Non-Aggression Pact, Competition Appeal Board 2020, not proved, Poultry Merchants Association, single continuous infringement, JTEKT Koyo NSK NTN Nachi, aftermarket, immunity first leniency applicant, joint and several liability, international cartel, extraterritorial*
 
 **End point:**
 - **Broiler Chickens** (CCCS 500/7002/14): 13 fresh-chicken distributors fined a record S$26.9m for price-fixing and agreeing not to compete for each other's customers (information exchange).
@@ -2446,7 +2535,7 @@ To avoid liability a participant must leave while openly objecting to the others
 - **Ball Bearings** (CCS 700/002/11): international price-fixing cartel; penalties S$9,306,977.
 - **SIA/ANA** (CCCS 400/110/2021/001): commercial cooperation on scheduling, pricing and sales; the claimed benefits did not outweigh concerns on the Singapore–Tokyo route, so the CCS granted conditional approval on 21 Mar 2025 after accepting commitments.
 
-SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, developed independently, is not itself a s 34 infringement; concern arises only with evidence of communication or coordination about the algorithms (key A).
+SQ p33 Q2: two dominant suppliers using similar dynamic-pricing algorithms, developed independently, is not itself a s 34 infringement; concern arises only with evidence of communication or coordination about the algorithms (key A). Option C ("only if the algorithms explicitly take into account each other's prices") is wrong: that may be relevant to coordination but is **neither necessary nor sufficient** for an infringement, because a business may independently monitor and respond to competitors' publicly available prices. Direct communication about the algorithms points to an agreement or concerted practice.
 
 > **Case detail**
 > - **Broiler (fresh) chickens** (CCCS 500/7002/14, ID 12 Sep 2018): 13 distributors (over 90% of fresh chicken supply; all members of the Poultry Merchants' Association) infringed s 34 in a single continuous infringement from Sep 2007 to Aug 2014 by (i) **Price Discussions** — coordinating the amount and timing of price increases (price fixing) and (ii) a **Non-Aggression Pact** — agreeing not to compete for each other's customers (market sharing). Total penalties S$26,948,639, plus an undertaking not to use any trade association as a platform for anti-competitive conduct; four parties had applied for leniency. On appeal ([2020] SGCAB 1), the Competition Appeal Board found the Non-Aggression Pact **not proved** against the appellants (insufficient evidence they took part) but upheld the price-fixing finding, and reduced their penalties; one appellant (Prestige Fortune) lost all its appeals.
@@ -2919,17 +3008,24 @@ SQ p35 Q6: a merged platform controlling a payment gateway and logistics rivals 
 - **Statutory route: confidential advice (s 55A), notification (ss 57–58), Ministerial exemption, interim measures (s 58A), immunity after clearance (ss 59–60), commitments (ss 60A–60B)** → [2-35](#ccp-2-2-35)
 
 ### ccp-2-2-20 — Filing: voluntary, non-suspensory, risks; cross-border
-*Keywords: voluntary merger control regime, mandatory self-assessment, filing not optional, no suspensory effect, approval not required before completion, notify before completion, post-closing filing, CCS may investigate instead, order to unwind, evergreen risk, higher penalties if thresholds crossed, commitments rejected, mandatory regimes US EU China India Indonesia Australia 2026, cross-border merger, own assessment of effects in Singapore*
+*Keywords: voluntary merger control regime, mandatory self-assessment, filing not optional, no suspensory effect, approval not required before completion, notify before completion, post-closing filing, CCS may investigate instead, order to unwind, evergreen risk, higher penalties if thresholds crossed, commitments rejected, mandatory regimes US EU China India Indonesia Australia 2026, cross-border merger, own assessment of effects in Singapore, defensive filing, whether to file, nothing to declare, market share subjective, turnover objective, deal detectability, horizon scanning, timeline certainty, completion certainty, multi-jurisdictional strategy, early wins, preferred market definitions*
 
 **End point:** Singapore's regime is **voluntary** (unlike the mandatory regimes of e.g. the US, EU, China, India, Indonesia and Australia from 1 Jan 2026), **but voluntary does not mean filing is optional**: parties must self-assess and decide what risk to take if they do not file — an order to unwind (an "evergreen" risk) and higher penalties if the thresholds were crossed.
 
 **No suspensory effect:** CCS approval is not needed before completion. Parties are strongly encouraged to notify before completion, leaving more scope for remedies; a post-closing filing may be refused in favour of an investigation, and parties who complete first risk infringing the Act and having their commitments rejected.
 
+**Whether to file ("defensive filing"):** a voluntary regime turns on market definition and market shares, which are subjective (mandatory regimes use objective turnover thresholds), so the parties' view of what must be "declared" may differ from the CCS's. Factors:
+
+- how detectable the deal is by the CCS's horizon scanning of public information;
+- timeline certainty;
+- completion certainty;
+- in a multi-jurisdictional filing strategy: early wins, and clearances based on the parties' preferred market definitions.
+
 SQ p34 Q3: closing a 45% merger without notifying is not itself a breach, but the CCS may later unwind it (key B).
 
 **Foreign-to-foreign mergers** with Singapore customers: the CCS makes its own assessment of effects on competition in Singapore regardless of other authorities' decisions (SQ p37 Q8, key A).
 
-*Source note: CL4 s14–17; Cyril-CL §4.3; Cyril-CL-T 00:21:43–00:24:15; SQ p34 Q3, p37 Q8 (keys B, A, p115).*
+*Source note: CL4 s14–17; Cyril-CL §4.3; Cyril-CL-T 00:21:43–00:24:15; CL-CS2 p5; SQ p34 Q3, p37 Q8 (keys B, A, p115).*
 
 ### ccp-2-2-21 — Remedies: directions and commitments
 *Keywords: remedies, directions, prohibit merger, modify merger, dispose of operations or assets, commitments, structural remedies, divestment, behavioural remedies, monitoring trustee, conditionally cleared, application withdrawn, proportionality, restore pre-merger structure, s 69(2) directions list, performance bond, commitments clear-cut readily implemented small overlap, approval of purchaser before sale, independent trustee, behavioural remedy supporting divestment, non-solicitation of customers, divestment costs ignored*
@@ -3013,20 +3109,31 @@ The CCS may use reasonably necessary force, search premises and take copies, sea
 *Source note: CL4 s24, s26–27; Cyril-CL §5.2; Act ss 61A–66, 75–78, 83.*
 
 ### ccp-2-2-24 — Penalties, directions, appeals, private actions
-*Keywords: financial penalty, intentional or negligent infringement, up to 10% of annual turnover in Singapore, each year of infringement, maximum 3 years, s 69, nullity, agreement void, directions to modify or terminate, Competition Appeal Board, General Division of the High Court, Court of Appeal, right of private action, after infringement decision and appeals exhausted*
+*Keywords: financial penalty, intentional or negligent infringement, up to 10% of annual turnover in Singapore, each year of infringement, maximum 3 years, s 69, s 69(2) directions modify or terminate agreement modify or cease conduct, s 71 appeal to CAB, appeal not suspensory except penalty, s 86 private action, loss directly, after decision established, 2 years, final and conclusive, injunction declaration damages, nullity, agreement void, directions to modify or terminate, Competition Appeal Board, General Division of the High Court, Court of Appeal, right of private action, after infringement decision and appeals exhausted*
 
 **End point:** For intentional or negligent infringement the CCS may impose a **financial penalty of up to 10% of the undertaking's annual turnover in Singapore for each year of infringement, up to a maximum of 3 years** (s 69).
 
-**Directions:** it can direct that infringements end, including modifying or terminating the offending agreement or conduct; an infringing agreement is void.
+**Directions (s 69(1)–(2)):** after an infringement decision the CCS may give any person directions to bring the infringement to an end, remedy, mitigate or eliminate its adverse effects, and prevent its recurrence. In particular:
 
-**Appeals:** to the Competition Appeal Board, then the General Division of the High Court and the Court of Appeal.
+- **s 34:** require the parties to **modify or terminate the agreement** (s 69(2)(a));
+- **s 47:** require the person to **modify or cease the conduct** (s 69(2)(b));
+- **s 54:** prohibit an anticipated merger, or require a completed merger to be dissolved or modified, plus modifying related agreements or conduct (s 69(2)(c)–(d); details in [2-21](#ccp-2-2-21)).
 
-**Civil action:** a person who suffers loss or damage directly from an infringement may bring a civil action (after the infringement is established and appeals exhausted).
+An agreement that infringes s 34 is void.
 
-*Source note: CL4 s28; Cyril-CL §2.5, §5. Conflict: SQ p38 Q10 states the statutory maximum as "10% of global turnover" for that question; the slides and Cyril state 10% of Singapore turnover for up to 3 years, which is followed.*
+**Appeals (s 71):** a party to the agreement, the person whose conduct, or a party to the (anticipated) merger, may appeal within the prescribed period to the **Competition Appeal Board** against the CCS's decision, including any direction under s 58A, 67 or 69 and any financial penalty or its amount; a non-party given a direction may also appeal against that direction. **An appeal does not suspend the decision, except an appeal against the imposition or amount of a financial penalty** (s 71(3)). Further appeals go to the General Division of the High Court and then the appellate court (s 74).
+
+**Private action (s 86):**
+
+- **Who:** any person who suffers loss or damage **directly** from an infringement of s 34, 47 or 54, against any undertaking that was a party to it (s 86(1)). A party to an infringing s 34 agreement has no right of action (s 86(9)).
+- **When:** only after a decision of the CCS, the CAB, the High Court or the appellate court has established the infringement, and not while an appeal can still be brought or is pending (s 86(2)–(5)); within **2 years** after that period ends (s 86(6)).
+- **Effect:** the court treats the decision establishing infringement as final and conclusive (s 86(7)).
+- **Relief:** injunction or declaration, damages, or other relief the court thinks fit (s 86(8)).
+
+*Source note: CL4 s28; Cyril-CL §2.5, §5; Act ss 69(1)–(2), 71, 74, 86. Conflict: SQ p38 Q10 states the statutory maximum as "10% of global turnover" for that question; the slides and Cyril state 10% of Singapore turnover for up to 3 years, which is followed.*
 
 ### ccp-2-2-25 — Six-step penalty calculation
-*Keywords: six-step approach, base penalty, seriousness percentage, relevant turnover in Singapore, affected product and geographic market, last business year, financial year preceding year infringement ended, duration multiplier, aggravating factors, mitigating factors, deterrence, statutory maximum s 69(4), immunity, leniency, fast track discount, turnover not profit not assets, worked example Company Y, Company X specialty chemicals, rounded down to nearest month, 6.83 years, leniency immunity first applicant, reduction up to 50%, passive role not mitigating*
+*Keywords: six-step approach, base penalty, seriousness percentage, relevant turnover in Singapore, affected product and geographic market, last business year, financial year preceding year infringement ended, duration multiplier, aggravating factors, mitigating factors, deterrence, statutory maximum s 69(4), immunity, leniency, fast track discount, turnover not profit not assets, worked example Company Y, Company X specialty chemicals, rounded down to nearest month, 6.83 years, leniency immunity first applicant, reduction up to 50%, passive role not mitigating, statutory maximum turnover year, business year preceding decision, Competition (Financial Penalties) Order 2007 Order 3(1), decision date, two different years*
 
 **End point:**
 > **Six steps**
@@ -3041,7 +3148,11 @@ The CCS may use reasonably necessary force, search premises and take copies, sea
 > - Aggravating: leader or instigator; directors or senior management involved; coercion of others; intentional rather than negligent.
 > - Mitigating: severe duress; genuine uncertainty whether it was an infringement; adequate compliance programme; ending the infringement once the CCS intervenes; cooperation.
 
-Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore turnover S$70m × 12% = S$8.4m; × 2.5 years = S$21m; less 5% for voluntary notification = S$19.95m; below the maximum. Sample Question: S$50m × 15% = S$7.5m × 3.25 years = S$24.375m; less 10% cooperation = S$21,937,500, below the stated cap. Sample Question: the starting point is turnover in the relevant market (key D) — not assets, profit or equity.
+Worked example: infringement 1 Jan 2022–30 Jun 2024; relevant 2023 Singapore turnover S$70m × 12% = S$8.4m; × 2.5 years = S$21m; less 5% for voluntary notification = S$19.95m; below the maximum (next paragraph).
+
+**Step 5 uses a different year from step 1:** the s 69(4) maximum is based on turnover in the business year **preceding the date of the CCS's decision** (or, if figures are not available for that year, the year before it) — Competition (Financial Penalties) Order 2007, Order 3(1) — not the year before the infringement ended. In the worked example, with the decision on 28 Feb 2025, 2024 Singapore turnover of S$80m gives a maximum of S$80m × 10% × 2.5 years = S$20m, which exceeds S$19.95m, so no reduction.
+
+Sample Question: S$50m × 15% = S$7.5m × 3.25 years = S$24.375m; less 10% cooperation = S$21,937,500, below the stated cap. Sample Question: the starting point is turnover in the relevant market (key D) — not assets, profit or equity.
 
 **Duration and leniency in practice:**
 
@@ -3209,7 +3320,22 @@ Expenses relating to exempt income are not deductible.
 - (d) bad debts of a trade;
 - (e) obligatory employer pension/CPF contributions.
 
-**Section 15(1) disallows**, among others, (b) expenses not wholly and exclusively laid out to acquire the income and (c) capital withdrawn or employed as capital — so capital expenditure is not deductible (relief comes through capital allowances), though s 15(1) may not restrict the specific deductions (e.g. s 14(1)(a), see [3-19](#ccp-2-3-19)).
+> **Section 15(1) ITA — no deduction for:**
+> - (a) domestic or private expenses (except s 14(1)(g));
+> - (b) expenses not wholly and exclusively laid out to acquire the income;
+> - (c) capital withdrawn or employed (or intended to be employed) as capital (except s 14(1)(h));
+> - (d) capital employed in improvements (other than replanting a plantation);
+> - (e) sums recoverable under insurance or a contract of indemnity;
+> - (f) rent or repairs of premises not used to produce the income;
+> - (g), (ga) income tax in Singapore (including MTT and DTT) or tax on income abroad; excluded top-up tax or QDMTT;
+> - (h) GST the person should have registered for, or can claim as input tax;
+> - (i) payments to provident or similar funds, except obligatory CPF and the other employer contributions listed;
+> - (j) s 12(6) payments between non-residents, unless exempt or tax withheld under s 45;
+> - (k) private car expenses (cars for up to 7 passengers), except taxis, hire cars, driving school cars and the other listed cases;
+> - (l) expenses on designated unit trusts; (m) GST output tax borne that is creditable as input tax (not reverse-charge output tax);
+> - (p)–(q) certain costs of share options and share awards; (r) payments in connection with corruption offences.
+
+**The two heads that matter most:** (b) expenses not wholly and exclusively laid out to acquire the income and (c) capital — so capital expenditure is not deductible (relief comes through capital allowances), though s 15(1) may not restrict the specific deductions (e.g. s 14(1)(a), see [3-19](#ccp-2-3-19)).
 
 SQ p39 Q3: I, II and IV are incorrect — meeting s 14(1) is not enough if s 15 bars it, capital expenditure is not deductible, and some non-interest borrowing costs are deductible (key C).
 

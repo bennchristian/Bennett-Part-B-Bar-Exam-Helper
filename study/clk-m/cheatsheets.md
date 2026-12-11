@@ -36,7 +36,7 @@ a `Conflict:` sentence.
   - A contract is no excuse; other written law prevails where inconsistent; PDPC guidelines do not bind → [0-7](#clk-m-0-7)
 
 ### clk-m-0-100 — Data protection, cybersecurity, harassment and falsehoods terms in English (glossary)
-*Keywords: glossary, abbreviations, acronyms, meaning, PDPA, PDPC, IMDA, DPO, DI, data intermediary, BCI, business contact information, DPIA, BCR, CBPR, PRP, DNC, Do Not Call, NRIC, Data Protection Appeal Panel, SGPDPC, deemed consent, legitimate interests, notifiable breach, C.A.R.E., EDP, expedited decision procedure, voluntary undertaking, anonymised, pseudonymised, re-identification, CYSA, Cybersecurity Act, CII, critical information infrastructure, essential service, Commissioner, designated provider, system of temporary cybersecurity concern, computer, computer system, IT, OT, CSA, SingCERT, C&C server, ransomware, phishing, zero-day, POHA, protection order, expedited protection order, statutory tort, enhanced damages, identity information, doxxing, stop publication order, correction order, disabling order, targeted correction order, general correction order, administrator order, prescribed internet intermediary, false statement of fact, POFMA, Competent Authority, POFMA Office, Part 3 Direction, Part 4 Direction, Correction Direction, Stop Communication Direction, Disabling Direction, declared online location, Account Restriction Direction, coordinated inauthentic behaviour, Prominence Code, OSRAA, Commissioner of Online Safety*
+*Keywords: glossary, abbreviations, acronyms, meaning, PDPA, PDPC, IMDA, DPO, DI, data intermediary, BCI, business contact information, DPIA, BCR, CBPR, PRP, DNC, Do Not Call, NRIC, Data Protection Appeal Panel, SGPDPC, deemed consent, legitimate interests, notifiable breach, C.A.R.E., EDP, expedited decision procedure, voluntary undertaking, anonymised, pseudonymised, re-identification, CYSA, Cybersecurity Act, CII, critical information infrastructure, essential service, Commissioner, designated provider, system of temporary cybersecurity concern, computer, computer system, IT, OT, CSA, SingCERT, C&C server, ransomware, phishing, zero-day, POHA, protection order, expedited protection order, statutory tort, enhanced damages, identity information, doxxing, stop publication order, correction order, disabling order, targeted correction order, general correction order, administrator order, prescribed internet intermediary, false statement of fact, POFMA, Competent Authority, POFMA Office, Part 3 Direction, Part 4 Direction, Correction Direction, Stop Communication Direction, Disabling Direction, declared online location, Account Restriction Direction, coordinated inauthentic behaviour, Prominence Code, OSRAA, Commissioner of Online Safety, applicable individual, business asset transaction, news activity, evaluative purpose, derived personal data, user activity data, data in transit, prescribed personal data, account identifier, Appeal Committee, incident response officer, severity threshold, risk register, Security-by-Design, defence-in-depth, least privilege, segregation of duties, zero trust, stalking, offending communication, expedited protection order, access blocking order*
 
 **End point:** **What each term means, and where the pack deals with it.**
 
@@ -67,6 +67,13 @@ a `Conflict:` sentence.
 | NRIC | The Singapore identity card; in *RedMart*, photographing suppliers' IDs failed for lack of valid consent | [0-83](#clk-m-0-83) |
 | Anonymised, pseudonymised | Anonymised data is outside the PDPA but can be re-identified; pseudonymising is a basic control in AI development | [0-25](#clk-m-0-25), [0-75](#clk-m-0-75) |
 | Re-identification | Restoring the identity behind anonymised information; unauthorised re-identification is an offence (s 48F) | [0-38](#clk-m-0-38), [0-80](#clk-m-0-80) |
+| Applicable individual | In a business asset transaction: a contractor, customer, director, employee, officer or shareholder of the organisation | [0-18](#clk-m-0-18) |
+| Business asset transaction | The purchase, sale, lease, merger, amalgamation, or other acquisition, disposal or financing of an organisation, an interest in it, or its business or assets | [0-18](#clk-m-0-18) |
+| News activity | Gathering, preparing or disseminating news, observations on news or current affairs to the public | [0-16](#clk-m-0-16) |
+| Evaluative purpose | Deciding a person's suitability, eligibility or qualifications, e.g. for employment, promotion or removal from office | [0-29](#clk-m-0-29) |
+| Derived personal data | Personal data an organisation derives in the course of business from other personal data it holds | [0-29](#clk-m-0-29) |
+| User activity data | Personal data created through the individual's use of the organisation's product or service | [0-29](#clk-m-0-29) |
+| Data in transit | Personal data passing through Singapore on its way overseas, not accessed, used or disclosed here except for that transport | [0-26](#clk-m-0-26) |
 
 **PDPA: breaches and enforcement**
 
@@ -76,6 +83,9 @@ a `Conflict:` sentence.
 | C.A.R.E. | The PDPC guide's breach response: Contain, Assess, Report, Evaluate | [0-86](#clk-m-0-86) |
 | Voluntary undertaking | An organisation's undertaking, backed by a remediation plan, that the PDPC may accept instead of breach findings | [0-35](#clk-m-0-35), [0-81](#clk-m-0-81) |
 | EDP (expedited decision procedure) | The organisation admits liability upfront; shorter process, and counts in its favour on penalty | [0-81](#clk-m-0-81) |
+| Prescribed personal data | The classes in the Data Breach Notification Regulations Schedule (e.g. financial, health, insurance, adoption data); with a name or ID number, a breach of them is deemed to cause significant harm | [0-42](#clk-m-0-42) |
+| Account identifier | An account name or number (including a bank or finance company account number); with its password or access code, a breach is deemed to cause significant harm | [0-42](#clk-m-0-42) |
+| Appeal Committee | 3 or more members of the Data Protection Appeal Panel, nominated by its Chairperson to hear an appeal | [0-37](#clk-m-0-37) |
 
 **Cybersecurity Act**
 
@@ -91,6 +101,12 @@ a `Conflict:` sentence.
 | CSA | The agency that published the Singapore Cybersecurity Strategy 2021, the Singapore Cyber Landscape report and the CII Code of Practice | [0-89](#clk-m-0-89), [0-90](#clk-m-0-90) |
 | SingCERT; C&C servers | The body ransomware cases are reported to; command and control servers, counted in CSA's 2021 review | [0-90](#clk-m-0-90) |
 | Zero-day vulnerability | The kind of flaw, in a third party's appliance, for which Singtel was not liable: only the developer had the source code and could find and fix it | [0-84](#clk-m-0-84) |
+| Incident response officer | The Commissioner, Deputy or Assistant Commissioner, or a cybersecurity or authorised officer exercising the s 19 or s 20 investigation powers (s 19(9)) | [0-54](#clk-m-0-54) |
+| Severity threshold | The level a threat or incident must reach before the s 20 powers apply: risk of significant harm to a CII or disruption of an essential service, a threat to national interests, or severe harm | [0-54](#clk-m-0-54) |
+| Risk register | The Code of Practice record of every cybersecurity risk to a CII: scenarios, measures, ratings, treatment plan and risk owner | [0-53](#clk-m-0-53) |
+| Security-by-Design | CSA's framework for building security into every phase of a system's development life cycle | [0-53](#clk-m-0-53) |
+| Defence-in-depth; least privilege; segregation of duties | Code of Practice principles: several layers of controls; the least access needed; critical duties split between people | [0-53](#clk-m-0-53) |
+| Zero trust | Code of Practice principle: every access request is authenticated, authorised and checked before access is granted | [0-53](#clk-m-0-53) |
 
 **Harassment: POHA**
 
@@ -107,6 +123,9 @@ a `Conflict:` sentence.
 | General correction order (s 15E) | A prescribed respondent must carry a correction notice to its own readers or users, where the statement caused or is likely to cause serious harm | [0-66](#clk-m-0-66) |
 | Administrator orders (ss 15CA, 15CB) | Stop publication or correction orders against the administrator of a website, chat group, channel, forum or page | [0-71](#clk-m-0-71) |
 | Prescribed internet intermediary | A platform named in the Regulations for the identical-copies, past-viewer and general correction orders | [0-93](#clk-m-0-93) |
+| Stalking | A course of conduct associated with stalking (following, repeated contact, loitering, online presence, surveillance) that causes harassment, alarm, distress or humiliation | [0-59](#clk-m-0-59) |
+| Offending communication | A communication or statement made in contravention of POHA | [0-61](#clk-m-0-61) |
+| Expedited protection order | A protection order made quickly on prima facie evidence, where a contravention is imminent and likely to have a substantial adverse effect | [0-61](#clk-m-0-61) |
 
 **Falsehoods and online safety: POFMA and OSRAA**
 
@@ -120,6 +139,7 @@ a `Conflict:` sentence.
 | Account Restriction Direction; coordinated inauthentic behaviour | A direction to restrict inauthentic or bot-controlled accounts used for a false statement or coordinated inauthentic behaviour (s 40) | [0-96](#clk-m-0-96) |
 | Prominence Code | The code requiring prescribed intermediaries to give prominence to credible sources | [0-97](#clk-m-0-97) |
 | OSRAA; Commissioner of Online Safety | Online Safety (Relief and Accountability) Act 2025; the Commissioner to whom victims report online harmful activity, and who gives Part 5 directions | [0-99](#clk-m-0-99) |
+| Access blocking order | An order, made through the IMDA, that internet access service providers block Singapore users' access to an online location, used when a POFMA Direction is ignored | [0-68](#clk-m-0-68) |
 
 *Source note: terms as defined in the blocks linked; PDPA ss 2, 5, 11, 26, 43, 48F, 48Q; Cybersecurity Act 2018 ss 2, 7, 16A, 17, First Sch; POHA ss 3, 6, 11, 11A, 12, 15A-15E; POFMA ss 10-12, 20-23, 32, 40, 48; Act titles from `study/clk-m/authorities/INDEX.md`; CSA as author of the CII Code of Practice [outline CoP key: `G/PDPA/2. PDPA Statutes/Cyber_Security_Agency,_Cybersecurity_Code_of_Practice_for_Critical.pdf`].*
 
@@ -295,14 +315,27 @@ a `Conflict:` sentence.
 
 **End point:** No consent is needed where processing is clearly in the individual's interests and consent cannot be obtained in time or would not reasonably be withheld (notify as soon as practicable), in emergencies threatening life or health, or to contact next of kin.
 
-*Source note: PDPA p95-96 (First Sch Pt 1)*
+> **PDPA First Schedule Part 1: vital interests of individuals (no consent needed)**
+> - **Para 1, clearly in the individual's interests:** the processing is necessary for a purpose clearly in the individual's interests, and either (a) consent cannot be obtained in a timely way, or (b) the individual would not reasonably be expected to withhold consent. The organisation must then notify the individual of the processing and its purpose as soon as practicable (para 1(2)).
+> - **Para 2, emergency:** necessary to respond to an emergency that threatens the life, health or safety of the individual or another individual.
+> - **Para 3, serious risk to health or safety:** consent cannot be obtained in a timely way, and there are reasonable grounds to believe the health or safety of the individual or another individual will be seriously affected.
+> - **Para 4, next-of-kin:** to contact the next-of-kin or a friend of an injured, ill or deceased individual.
+
+*Source note: PDPA p95-96 (First Sch Pt 1). Gap fill (9 Dec): SSO-PDPA First Sch Pt 1.*
 
 ### clk-m-0-16 — Matters affecting the public
 *Keywords: publicly available, national interest, news activity, artistic, archival, historical, First Schedule Part 2*
 
 **End point:** Publicly available data, the national interest, solely artistic or literary purposes, archival or historical purposes (unless too sensitive) and news activity by a news organisation are exceptions.
 
-*Source note: PDPA p96-97 (First Sch Pt 2)*
+> **PDPA First Schedule Part 2: matters affecting the public (no consent needed)**
+> 1. The personal data is **publicly available**.
+> 2. The processing is in the **national interest**.
+> 3. It is **solely for artistic or literary purposes**.
+> 4. It is **solely for archival or historical purposes**, if a reasonable person would not consider the data too sensitive to the individual to be processed at that time.
+> 5. A **news organisation** processes it solely for its **news activity** (gathering, preparing or disseminating news, observations on news or current affairs to the public). A "news organisation" is one whose business includes news activity for a licensed broadcasting service, a newswire service or a newspaper, or a licensed broadcaster (para 6).
+
+*Source note: PDPA p96-97 (First Sch Pt 2). Gap fill (9 Dec): SSO-PDPA First Sch Pt 2.*
 
 ### clk-m-0-17 — Legitimate interests — must outweigh adverse effects; never for marketing
 *Keywords: legitimate interests, legitimate interests exception, outweigh, adverse effect, balancing, assessment, mitigation, marketing carve-out, not for marketing, applicable purpose, investigation, debt recovery, legal services, evaluative purpose, credit bureau, First Schedule Part 3, para 1(4), PDPR reg 15*
@@ -335,21 +368,61 @@ a `Conflict:` sentence.
 
 **End point:** Data may be processed without consent in a business asset transaction, subject to conditions such as limiting it to necessary data and destroying or returning it if the deal fails.
 
-*Source note: PDPA p100-102 (First Sch Pt 4)*
+> **PDPA First Schedule Part 4 para 1: business asset transactions (X buys from or deals with Y)**
+> - **What is covered (para 1(1)):** X, a party or prospective party to a business asset transaction with Y, may collect personal data about Y's "applicable individuals" (contractors, customers, directors, employees, officers, shareholders: para 3) from Y, use or disclose it in relation to the transaction, and Y may disclose it to X.
+> - **"Business asset transaction" (para 3):** a purchase, sale, lease, merger, amalgamation, or other acquisition, disposal or financing of an organisation, a part of it, an interest in it, or its business or assets; it includes intra-group amalgamations and transfers.
+> - **Part of a business (para 1(2)):** if only part of Y's business is involved, the data must relate directly to that part.
+> - **Before the deal, X is only a prospective party (para 1(3)):**
+>   - only data necessary for X to decide whether to proceed may change hands;
+>   - X and Y must have an agreement that X will use or disclose it solely for purposes related to the transaction.
+> - **If the deal goes ahead (para 1(4)):**
+>   - X may use or disclose the data only for the purposes Y could have;
+>   - X must destroy or return data that does not relate to the part of the business acquired;
+>   - X or Y must notify the individuals that the transaction has taken place and their data has been disclosed to X.
+> - **If the deal fails (para 1(5)):** X must destroy or return to Y all the data collected.
+> - **Para 2** applies the same conditions where X deals with Y over Y's interest in a third organisation Z.
+
+*Source note: PDPA p100-102 (First Sch Pt 4). Gap fill (9 Dec): SSO-PDPA First Sch Pt 4.*
 
 ### clk-m-0-19 — Business improvement
 *Keywords: business improvement, related corporation, personalise, First Schedule Part 5, Second Schedule Part 2 Division 2*
 
 **End point:** Data may be used, or shared within related corporations, without consent to improve goods, services or methods, or to understand or personalise for customers, if identifiable form is needed and a reasonable person would find it appropriate; not for marketing.
 
-*Source note: PDPA p103-105 (First Sch Pt 5), p106 (Second Sch Pt 2 Div 2)*
+> **PDPA business improvement: two routes**
+> - **Within one organisation (Second Schedule Part 2 Division 2):** the organisation may use, without consent, personal data about P for any of these purposes:
+>   - (a) improving or enhancing its goods or services, or developing new ones;
+>   - (b) improving or enhancing its methods or processes, or developing new ones;
+>   - (c) learning about and understanding the behaviour and preferences of P or another individual in relation to its goods or services;
+>   - (d) identifying goods or services that may suit P or another individual, or personalising or customising them.
+> - Conditions (para 1(2)): the purpose cannot reasonably be achieved without identifiable data, and a reasonable person would consider the use appropriate.
+> - **Between related corporations (First Schedule Part 5):** a corporation X may collect personal data from a related corporation Y, and use it, for the same four purposes. Extra conditions for collection and disclosure (para 1(3)):
+>   - identifiable form is necessary;
+>   - a reasonable person would consider it appropriate;
+>   - X and Y are bound by a contract, agreement or binding corporate rules requiring the recipient to keep appropriate safeguards.
+> - For purposes (c) and (d), P must be an existing customer of Y and an existing or prospective customer of X (para 1(5)).
+> - **Never for marketing:** neither route covers sending a message for an "applicable purpose" under s 37(6), i.e. marketing (Second Sch Pt 2 Div 2 para 1(3); First Sch Pt 5 para 1(6)).
+
+*Source note: PDPA p103-105 (First Sch Pt 5), p106 (Second Sch Pt 2 Div 2). Gap fill (9 Dec): SSO-PDPA First Sch Pt 5, Second Sch Pt 2 Div 2.*
 
 ### clk-m-0-20 — Research
 *Keywords: research, public benefit, impracticable to seek consent, Second Schedule*
 
 **End point:** Use for research needs identifiable form to be necessary, a clear public benefit, no decisions about the individual, and no identification in published results; disclosure for research also needs consent to be impracticable.
 
-*Source note: PDPA p106-108 (Second Sch)*
+> **PDPA Second Schedule: research**
+> - **Use for research** (Part 2 Division 3), including historical or statistical research, without consent, if:
+>   - (a) the research purpose cannot reasonably be accomplished unless the data is used in identifiable form;
+>   - (b) there is a clear public benefit;
+>   - (c) the results will not be used to make any decision that affects the individual; and
+>   - (d) any published results do not identify the individual.
+> - **Disclosure for research** (Part 3 Division 2) needs all of those, **plus** that it is impracticable to seek the individual's consent.
+> - The other Second Schedule grounds, for comparison:
+>   - collecting or using data disclosed by a public agency, consistently with the purpose of that disclosure (Part 1; Part 2 Division 1);
+>   - disclosure to a public agency where necessary in the public interest, or of students' or patients' data to a public agency for policy formulation or review (Part 3 Division 1 paras 1-3);
+>   - disclosure to an officer of a prescribed law enforcement agency on written authorisation from its head (Part 3 Division 1 para 4).
+
+*Source note: PDPA p106-108 (Second Sch). Gap fill (9 Dec): SSO-PDPA Second Sch.*
 
 ## 0.III Other organisational obligations
 
@@ -370,7 +443,19 @@ a `Conflict:` sentence.
 
 **End point:** An organisation must designate a DPO and publish their business contact details, develop and communicate policies and practices, set up a complaints process, and make information available on request; a data inventory or DPIA is not an express requirement.
 
-*Source note: PDPA p19-20 (ss 11-12); SampleQs p90 Q4, key p130; DP-1 p28 (lists a data inventory only as a measure that may be taken)*
+> **PDPA ss 11-12: the accountability obligations (Part 3)**
+> - **s 11(1):** in meeting its responsibilities, consider what a reasonable person would consider appropriate in the circumstances.
+> - **s 11(2):** the organisation is responsible for personal data in its possession or under its control.
+> - **s 11(3)-(5A):** designate one or more individuals (the data protection officer) to ensure compliance; they may delegate; make the business contact information of at least one of them available to the public.
+> - **s 11(6):** designating a DPO does not relieve the organisation of any obligation.
+> - **s 12:** the organisation must:
+>   - (a) develop and implement policies and practices necessary to meet its obligations;
+>   - (b) develop a process to receive and respond to complaints;
+>   - (c) communicate its policies and practices to its staff;
+>   - (d) make information available on request about those policies and practices and the complaints process.
+> - Breach of ss 11-12 cannot found a private action under s 48O ([0-33](#clk-m-0-33)).
+
+*Source note: PDPA p19-20 (ss 11-12); SampleQs p90 Q4, key p130; DP-1 p28 (lists a data inventory only as a measure that may be taken). Gap fill (9 Dec): SSO-PDPA ss 11-12.*
 
 ### clk-m-0-22 — Purpose limitation
 *Keywords: purpose limitation, reasonable person, appropriate, PDPA s 18*
@@ -411,7 +496,23 @@ a `Conflict:` sentence.
 
 **End point:** Data may go overseas only if the recipient is bound by legally enforceable obligations of a comparable standard (law, contract, binding corporate rules, CBPR or PRP certification), or on valid consent, contractual necessity or in transit.
 
-*Source note: PDPA p33-34 (s 26); PDPR p10-14 (Part 3, regs 10-12). Conflict: Cyril-Exam DP §1.2.2 cites "s 10 PDPR"; it is reg 10.*
+> **PDPA s 26 and PDPR regs 10-12: transferring personal data overseas**
+> - **The duty (reg 10(1)):** before transferring, take appropriate steps to ascertain and ensure that the recipient is bound by legally enforceable obligations to give the data a standard of protection at least comparable to the PDPA.
+> - **Taken to be satisfied (reg 10(2)) if:**
+>   - (a) the individual consents to the transfer (but see reg 10(3) below);
+>   - (b) the individual is deemed to consent under s 15(3)-(8) (e.g. contractual necessity);
+>   - (c) the transfer is necessary for a use or disclosure under First Schedule Part 1 (vital interests) or Part 2 para 2 (national interest), and reasonable steps are taken so the recipient uses it for nothing else;
+>   - (d) the data is in transit; or
+>   - (e) the data is publicly available in Singapore.
+> - **Consent does not count (reg 10(3)) if** the individual was not first given a reasonable written summary of how the data will be protected overseas, consent was made a condition of a product or service beyond what is reasonably necessary, or it was obtained by false or misleading information or deceptive practices.
+> - **Legally enforceable obligations (reg 11)** include obligations under:
+>   - (a) any law;
+>   - (b) a contract requiring comparable protection and specifying the countries the data may go to;
+>   - (c) binding corporate rules, for related recipients only, specifying the recipients, countries, and rights and obligations;
+>   - (d) any other legally binding instrument.
+> - **Certification (reg 12):** a recipient holding a specified certification is taken to be bound: the APEC or Global Cross-Border Privacy Rules (CBPR) System, or, for a data intermediary, also the APEC or Global Privacy Recognition for Processors (PRP) System.
+
+*Source note: PDPA p33-34 (s 26); PDPR p10-14 (Part 3, regs 10-12). Conflict: Cyril-Exam DP §1.2.2 cites "s 10 PDPR"; it is reg 10.. Gap fill (9 Dec): SSO-PDPR regs 10-12.*
 
 ### clk-m-0-27 — Do Not Call
 *Keywords: Do Not Call, DNC register, specified message, calling line identity, PDPA s 43, s 44, s 45*
@@ -444,7 +545,29 @@ a `Conflict:` sentence.
 
 **End point:** Fifth Schedule items (e.g. evaluative opinions, exam scripts, privileged material, confidential commercial information) need not be provided; data must not be provided if it threatens safety or health, causes grave harm, reveals another individual's data or harms the national interest; keep a copy after refusing.
 
-*Source note: PDPA p29-30 (s 21(3)-(4)), p32 (s 22A), p108-109 (Fifth Sch)*
+> **PDPA Fifth Schedule: access need not be given (s 21(2))**
+> - (a) opinion data kept solely for an evaluative purpose;
+> - (b) examinations by an education institution, exam scripts, and exam results before release;
+> - (c) personal data of beneficiaries of a private trust kept solely to administer the trust;
+> - (d) data kept by an arbitral institution or mediation centre solely for proceedings it administers;
+> - (e) a document related to a prosecution not yet completed;
+> - (f) data subject to legal privilege;
+> - (g) data that would reveal confidential commercial information that could harm the organisation's competitive position;
+> - (h) data collected without consent for an investigation (First Schedule Part 3 para 3) while the investigation and related proceedings are not completed;
+> - (i) data collected or created by a mediator or arbitrator in a mediation or arbitration;
+> - (j) a request that is repetitious or systematic and would unreasonably interfere with operations, unreasonably burdensome or disproportionate, for information that does not exist or cannot be found, trivial, or otherwise frivolous or vexatious.
+>
+> **PDPA s 21(3): access must not be given** if it could reasonably be expected to:
+> - (a) threaten the safety or physical or mental health of another individual;
+> - (b) cause immediate or grave harm to the safety or physical or mental health of the requester;
+> - (c) reveal personal data about another individual;
+> - (d) reveal the identity of someone who provided data about another individual and does not consent; or
+> - (e) be contrary to the national interest.
+> - (c) and (d) do not apply to user activity data or user-provided data of the requester (s 21(3A)).
+> - Where the excluded material can be removed, the rest must be provided (s 21(5)).
+> - Never tell the individual of a disclosure to a prescribed law enforcement agency made without consent (s 21(4)).
+
+*Source note: PDPA p29-30 (s 21(3)-(4)), p32 (s 22A), p108-109 (Fifth Sch). Gap fill (9 Dec): SSO-PDPA s 21, Fifth Sch.*
 
 ### clk-m-0-30 — Correction requests
 *Keywords: correction, error or omission, annotate, opinion, no fee, PDPA s 22*
@@ -576,21 +699,55 @@ Shortcut: **everything except Part 3 (ss 11–12)**. So s 48O covers far more th
 
 **End point:** The PDPC investigates under s 50 (and may suspend or discontinue it, e.g. on settlement or an accepted undertaking) and may refer to mediation, review access or correction responses, issue directions, impose penalties and accept voluntary undertakings.
 
-*Source note: PDPA p61-70 (ss 48G-48L), p77 (s 50); DP-1 p35*
+> **PDPA Part 9C: the PDPC's enforcement tools**
+> - **Mediation (s 48G):** refer a complaint to mediation under a dispute resolution scheme, even without the parties' consent, or direct them to resolve it in a set way.
+> - **Review (s 48H):** on a complainant's application, review a refusal or failure to give access (s 21), correct (s 22) or port (s 26H), or a fee charged; then confirm the refusal or direct access, correction or porting, or confirm, reduce or disallow the fee.
+> - **Directions (s 48I):** for non-compliance with Part 3, 4, 5, 6, 6A or 6B (or Part 9 or s 48B(1)), any direction to ensure compliance, including to:
+>   - (a) stop collecting, using or disclosing data in contravention of the Act;
+>   - (b) destroy data collected in contravention of the Act;
+>   - (c) comply with a direction under s 48H(2).
+> - **Financial penalties (s 48J):** for intentional or negligent contraventions (cap: [0-36](#clk-m-0-36)).
+> - **Procedure (s 48K):** before a direction or penalty, written notice of the proposed action, each instance of non-compliance, and time for written representations.
+> - **Voluntary undertakings (s 48L):** where the PDPC has reasonable grounds to believe there is or will be non-compliance, the organisation may give, and the PDPC accept, a written undertaking to take or refrain from specified action, or to publicise it. Breach can lead to directions (s 48L(4)).
+> - **Investigation (s 50, Ninth Schedule):** on complaint or of its own motion. It may suspend, discontinue or refuse to conduct one (s 50(3)), e.g. where the complainant ignored a s 48G(2) direction, the parties settled, legal proceedings were started, it accepted a voluntary undertaking, another regulator is better placed, or the complaint is frivolous, vexatious or not in good faith.
+
+*Source note: PDPA p61-70 (ss 48G-48L), p77 (s 50); DP-1 p35. Gap fill (9 Dec): SSO-PDPA ss 48G-48L, 50.*
 
 ### clk-m-0-36 — Financial penalty cap
 *Keywords: financial penalty, 10% of turnover, $1 million, intentional or negligent, PDPA s 48J*
 
 **End point:** The maximum is 10% of annual Singapore turnover if turnover exceeds $10 million, otherwise $1 million, and only for intentional or negligent breaches that are not themselves offences.
 
-*Source note: PDPA p64-65 (s 48J(3)); DP-1 p35. Conflict: DP-1 p35 and Cyril-Exam DP §1.4 say "10% or $1 million, whichever is higher"; same result, statute wording followed.*
+> **PDPA s 48J: the penalty cap and the factors**
+> - **Who:** an organisation that intentionally or negligently contravened Part 3, 4, 5, 6, 6A or 6B; or a person who contravened Part 9 (Do Not Call) or s 48B(1) (s 48J(1)). Not for a contravention that is itself an offence (s 48J(2)).
+> - **Cap for an organisation (s 48J(3)):** 10% of annual Singapore turnover if that turnover exceeds $10 million; otherwise $1 million.
+> - **Cap for Part 9 (s 48J(4)):** $200,000 for an individual; $1 million otherwise. **For s 48B(1) (s 48J(4A)):** $200,000 for an individual; 5% of Singapore turnover above $20 million; otherwise $1 million.
+> - **Turnover** comes from the most recent audited accounts available when the penalty is imposed (s 48J(5A)).
+> - **Factors the PDPC must consider (s 48J(6)):**
+>   - (a) the nature, gravity and duration of the non-compliance;
+>   - (b) the type and nature of the personal data affected;
+>   - (c) any financial benefit gained or loss avoided;
+>   - (d) action taken to mitigate, and how timely and effective it was;
+>   - (e) adequate and appropriate compliance measures in place despite the breach;
+>   - (f) previous non-compliance;
+>   - (g) compliance with any direction to remedy or mitigate;
+>   - (h) whether the penalty is proportionate and effective for compliance and deterrence;
+>   - (i) its likely impact on the organisation, including its ability to carry on;
+>   - (j) any other relevant matter.
+
+*Source note: PDPA p64-65 (s 48J(3)); DP-1 p35. Conflict: DP-1 p35 and Cyril-Exam DP §1.4 say "10% or $1 million, whichever is higher"; same result, statute wording followed.. Gap fill (9 Dec): SSO-PDPA s 48J.*
 
 ### clk-m-0-37 — Reconsideration and appeals
 *Keywords: reconsideration, Data Protection Appeal Panel, Appeal Committee, High Court, PDPA s 48N, s 48Q, s 48R*
 
 **End point:** A PDPC decision may be reconsidered (s 48N), then appealed to the Data Protection Appeal Panel (s 48Q) and on to the High Court (s 48R).
 
-*Source note: PDPA p71-75 (ss 48N-48R)*
+> **PDPA ss 48N-48R: challenging a PDPC decision**
+> - **Reconsideration (s 48N):** an organisation or person (including a complainant) aggrieved by a direction under s 48G(2), 48H(2), 48I or 48L(4), or by a financial penalty or its amount, may apply in writing to the PDPC within the prescribed period, setting out the grounds. It does not suspend a direction (unless the PDPC decides otherwise), but it does suspend a penalty (s 48N(3)).
+> - **Appeal (s 48Q):** within the prescribed period, to the Chairperson of the Data Protection Appeal Panel, against the same directions and decisions, a reconsideration decision, or a penalty. An Appeal Committee of 3 or more Panel members hears it (Seventh Schedule para 2B). If reconsideration was applied for, an appeal on the same matter is deemed withdrawn (s 48Q(3)).
+> - **Further appeal (s 48R):** to the General Division of the High Court, only on a point of law or as to the amount of a financial penalty. It may confirm, modify or reverse the decision.
+
+*Source note: PDPA p71-75 (ss 48N-48R). Gap fill (9 Dec): SSO-PDPA ss 48N-48R, Seventh Sch.*
 
 ### clk-m-0-38 — Offences by individuals (Part 9B)
 *Keywords: unauthorised disclosure, improper use, re-identification, anonymised, $5,000, 2 years, PDPA s 48D, s 48E, s 48F*
@@ -854,7 +1011,22 @@ These are distinct from the Part 9B offences by individuals (clk-m-0-38).
 
 **End point:** A breach is notifiable if it causes or is likely to cause significant harm, or affects 500 or more individuals; harm is deemed for a name or ID number plus prescribed data, or an account identifier plus password.
 
-*Source note: PDPA p34-35 (s 26B); DBNR p2 (regs 3-4). Conflict: Cyril-Exam DP §2.1.2 lists name, account identifier and credentials separately; DBNR reg 3 requires the combinations.*
+> **PDPA s 26B and the Data Breach Notification Regulations: what makes a breach notifiable**
+> - **Significant harm (s 26B(1)(a), (2)):** a breach that results or is likely to result in significant harm to an affected individual. Harm is deemed where the breach relates to (reg 3(1)):
+>   - (a) the individual's full name, alias or identification number, **plus** any item in Part 1 of the Schedule; or
+>   - (b) an account identifier (e.g. account name or number) **plus** the password, security code, access code, security answer, biometric data or other data needed to access the account.
+> - **Schedule Part 1, the prescribed data (summarised):**
+>   - money: wages, salary or other remuneration; income from sales; credit, charge or debit card numbers; bank or finance company account numbers; net worth; deposits and withdrawals; loans and other credit facilities; payments received; creditworthiness; investments in capital markets products; debts owed by or to the individual;
+>   - insurance: terms, premiums, benefits and claims under an accident and health policy or life policy;
+>   - health: diagnosis or treatment of sexually transmitted diseases, HIV, schizophrenia or delusional disorder, or substance abuse; egg or sperm donation, contraceptive procedures or abortion; organ donation and transplants; suicide or attempted suicide;
+>   - vulnerable people: identification of children in investigations, arrests, care or court proceedings; of vulnerable adults under protection; of victims of specified sexual offences and witnesses; of residents of a place of safety; domestic, child or sexual abuse;
+>   - adoption details;
+>   - a private key used for secure electronic records or signatures.
+> - **Schedule Part 2:** the prescribed data excludes data that is publicly available (but not if it became public only because of the breach) or disclosed as required or permitted by written law.
+> - **Significant scale (s 26B(1)(b), (3)(a)):** deemed where it affects 500 or more individuals (reg 4).
+> - **Within the organisation (s 26B(4)):** a breach relating only to unauthorised access, collection, use, disclosure, copying or modification within the organisation is deemed not notifiable ([0-41](#clk-m-0-41)).
+
+*Source note: PDPA p34-35 (s 26B); DBNR p2 (regs 3-4). Conflict: Cyril-Exam DP §2.1.2 lists name, account identifier and credentials separately; DBNR reg 3 requires the combinations.. Gap fill (9 Dec): SSO-PDPA s 26B; SSO-DBNR regs 3-4, Schedule.*
 
 ### clk-m-0-43 — Assessing a suspected breach
 *Keywords: assessment, reasonable and expeditious, 30 days, data intermediary, without undue delay, PDPA s 26C*
@@ -1024,7 +1196,18 @@ The designation lasts at most one year (s 17(2)(d)). The owner must then furnish
 
 **End point:** A CII owner must furnish information on request and report material changes within 30 days (s 10), and report a change in beneficial or legal ownership within 7 days (s 13).
 
-*Source note: SSO-CYSA ss 10(5), 13; CYSA p17-18 (s 10), p20 (s 13)*
+> **Cybersecurity Act s 10: information a CII owner must furnish on notice**
+> - **On the Commissioner's notice, within the period it sets (s 10(1)):**
+>   - (a) the design, configuration and security of the CII;
+>   - (b) the design, configuration and security of any other system under the owner's control that is interconnected with or communicates with the CII;
+>   - (c) information on how the CII, and those connected systems, operate;
+>   - (d) any other information the Commissioner needs to ascertain the CII's level of cybersecurity.
+> - **Sanction (s 10(2)):** failing without reasonable excuse is an offence: up to $100,000 and/or 2 years, plus up to $5,000 a day for a continuing offence.
+> - **Privilege (s 10(3)-(4)):** legal privilege and similar protections are kept, but a contractual obligation is no excuse; good-faith disclosure is not a breach of contract.
+> - **Material changes (s 10(5)-(6)):** notify the Commissioner within 30 days of a change to the design, configuration, security or operation that affects or may affect the CII's cybersecurity or the owner's ability to respond to a threat or incident.
+> - **Change of ownership (s 13):** notify within 7 days of the change of beneficial or legal ownership.
+
+*Source note: SSO-CYSA ss 10(5), 13; CYSA p17-18 (s 10), p20 (s 13). Gap fill (9 Dec): SSO-CYSA ss 10, 13.*
 
 ### clk-m-0-48 — Reporting cybersecurity incidents
 *Keywords: cybersecurity incident, prescribed incident, interconnected system, supplier, detection mechanisms, Cybersecurity Act s 14*
@@ -1064,7 +1247,15 @@ The owner must also report any other incident the Commissioner specifies, and ke
 
 **End point:** A CII owner must take part in a cybersecurity exercise when directed (s 16). Designations (including under ss 16A and 17), written directions and codes of practice can be appealed to the Minister within 30 days (s 35B).
 
-*Source note: SSO-CYSA ss 16, 35B; CYSA p24-25 (ss 16-17). Conflict: DP-2 p27 and Cyril-Exam DP §2.2.1 cite s 15(7)-(8) for the exercise offence; it is s 16(3). The library's 2022 CYSA puts appeals in s 17; since 31 Oct 2025 they are in s 35B, and s 17 designates systems of temporary cybersecurity concern.*
+> **Cybersecurity Act ss 16 and 35B**
+> - **Exercises (s 16):** the Commissioner may run cybersecurity exercises to test how ready CII owners are to respond to significant incidents. An owner directed in writing must take part; failing without reasonable excuse is an offence (fine up to $100,000).
+> - **Appeals to the Minister (s 35B):** a person aggrieved may appeal against:
+>   - a designation (CII, s 7(1) or (1A); third-party-owned CII provider, s 16A(1); system of temporary cybersecurity concern, s 17(1)) or an extension of one;
+>   - an order or written direction of the Commissioner under Parts 3 to 3D;
+>   - a code of practice or standard of performance issued, approved or amended by the Commissioner.
+> - The appeal must be made within 30 days of the notice, order, direction or code (or longer if the Minister allows), stating the grounds and submitting the facts, evidence and arguments (s 35B(3)-(4)). The decision must be complied with until the appeal is decided (s 35B(7)). The Minister may confirm, vary or reverse it, or direct the Commissioner to reconsider (s 35B(8)).
+
+*Source note: SSO-CYSA ss 16, 35B; CYSA p24-25 (ss 16-17). Conflict: DP-2 p27 and Cyril-Exam DP §2.2.1 cite s 15(7)-(8) for the exercise offence; it is s 16(3). The library's 2022 CYSA puts appeals in s 17; since 31 Oct 2025 they are in s 35B, and s 17 designates systems of temporary cybersecurity concern.. Gap fill (9 Dec): SSO-CYSA ss 16, 35B.*
 
 ### clk-m-0-51 — Audits and risk assessments
 *Keywords: audit, risk assessment, once every 2 years, once a year, 30 days, Cybersecurity Act s 15*
@@ -1087,14 +1278,62 @@ The owner must also report any other incident the Commissioner specifies, and ke
 
 **End point:** The board and senior management must include a member with cybersecurity knowledge; there must be a risk framework and a risk register for each CII, policies reviewed every 12 months, and the owner stays responsible when outsourcing or using the cloud.
 
-*Source note: CoP p17-24 (section 3); DP-2 p35-36*
+> **CSA Cybersecurity Code of Practice for CII (Second Edition), section 3: governance**
+> - **What it is:** a code issued by the Commissioner under the Cybersecurity Act ([0-49](#clk-m-0-49)), setting the minimum cybersecurity standards CII owners must meet. It has no legislative effect, but owners must comply unless it is waived.
+> - **3.1 Leadership and oversight:**
+>   - set out the cybersecurity roles in writing: structure, no conflicts of interest, what each role may approve, formally approved (3.1.1);
+>   - at least one board member (3.1.2) and one senior manager (3.1.3) with knowledge and awareness of cybersecurity.
+> - **3.2 Risk management:**
+>   - a risk management framework covering risk culture, roles and reporting lines, the risk assessment method, timely reporting to senior management, risk appetite and residual-risk limits (and process hazard analysis for OT systems) (3.2.1);
+>   - the assessment has four steps: identify, analyse, evaluate, respond (3.2.2);
+>   - keep a risk register for each CII: scenarios, dates identified, existing measures, current ratings, treatment plan, progress, residual ratings, risk owner (3.2.4); review it regularly (3.2.5).
+> - **3.3 Policies, standards, guidelines and procedures:** align them with the Code and sector rules; publish them to staff and outsiders with access; review at least every 12 months; make practice match them.
+> - **3.4 Security-by-design:** adopt CSA's Security-by-Design Framework across the system development life cycle, documenting any parts that do not apply.
+> - **3.5 Design principles:** must adopt defence-in-depth, least privilege and segregation of duties; adopt where possible defence-by-diversity and zero trust.
+> - **3.6 Change management:** a process to identify, authorise, implement and validate every change to the CII.
+> - **3.7 Cloud:**
+>   - the owner stays responsible;
+>   - it must tell the Commissioner of plans to put any part of the CII on the cloud;
+>   - before doing so: a risk assessment, formally accepted and submitted to the Commissioner within 30 days of completion, with any rectification done;
+>   - the cloud provider must appoint a person in Singapore to accept service.
+> - **3.8 Outsourcing:**
+>   - the owner stays responsible and keeps oversight;
+>   - contracts must state the vendor's access, its duty to protect the CII and report incidents, and the owner's audit rights;
+>   - the owner must check compliance.
+
+*Source note: CoP p17-24 (section 3); DP-2 p35-36. Gap fill (9 Dec): CoP section 3 (clauses 3.1-3.8).*
 
 ### clk-m-0-54 — Investigation and serious-incident powers (Part 4)
 *Keywords: investigation powers, serious cybersecurity incident, severity threshold, privilege, Cybersecurity Act s 19, s 20*
 
 **End point:** Under s 19 the Commissioner may require anyone to attend, answer and produce records (privilege respected, contracts no excuse); for serious incidents meeting the severity threshold, s 20 adds remedial directions, entry, scanning and seizure.
 
-*Source note: CYSA p28-34 (ss 19-20); DP-2 p29-31*
+> **Cybersecurity Act Part 4: investigating threats and incidents**
+> - **s 19, any threat or incident:** the Commissioner (or an authorised officer) may investigate to assess its impact, prevent harm, or prevent a further incident. The powers (s 19(2)):
+>   - (a) require a person, by written notice, to attend, answer questions or give a signed statement;
+>   - (b) require production of records, documents or information;
+>   - (c) inspect, copy and take extracts from them;
+>   - (d) examine orally anyone acquainted with the facts.
+> - **s 19 safeguards and sanctions:**
+>   - legal privilege is kept, but a contract is no excuse (s 19(6));
+>   - non-attendance can be reported to a Magistrate, who may order attendance (s 19(5));
+>   - misstating or refusing without reasonable excuse is an offence: up to $5,000 and/or 6 months (s 19(8)).
+> - **s 20, severity threshold met:** the threshold (s 20(3)) is met if the threat or incident:
+>   - (a) creates a risk of significant harm to a CII;
+>   - (b) risks disrupting an essential service;
+>   - (c) threatens national security, defence, foreign relations, economy, public health, safety or order; or
+>   - (d) is severe in the harm it may cause in Singapore, or in the number of computers or value of information at risk.
+> - **Extra s 20(2) powers:**
+>   - all the s 19 powers;
+>   - direct remedial measures, or stopping activities, on an affected system (e.g. removing malware, installing updates, disconnecting infected computers, redirecting malicious traffic);
+>   - require the owner to preserve the system, monitor it, scan it, or let the officer connect equipment or install programs;
+>   - enter premises after reasonable notice;
+>   - access, inspect and search an affected system;
+>   - scan a system for vulnerabilities;
+>   - copy electronic records or programs;
+>   - with the owner's consent, take possession of equipment for analysis.
+
+*Source note: CYSA p28-34 (ss 19-20); DP-2 p29-31. Gap fill (9 Dec): SSO-CYSA ss 19-20.*
 
 ### clk-m-0-87 — Emergency measures, technical experts and ID cards (CYSA ss 21-23)
 *Keywords: emergency cybersecurity measures, certificate under the Minister's hand, serious and imminent threat, essential service, national security, specified person, real-time information, overrides contract and professional rules, legal privilege, $50,000, 10 years, immunity for good faith, cybersecurity technical expert, identification card, incident response officer, Cybersecurity Act s 21, s 22, s 23*
@@ -1237,7 +1476,18 @@ For both, the accused must know or ought reasonably to know the victim's capacit
 
 Since 29 Jun 2026 the examples include online activity in places the victim visits, and making a presence felt online (s 7(3)(ca)-(cb)). The penalty is a fine up to $5,000 and/or up to 12 months; reasonable conduct is a defence.
 
-*Source note: SSO-POHA s 7; POHA p15-17 (s 7); DP-Plan p5. Conflict: Cyril-Exam DP omits s 7; it is core. The Go Pack copy predates Act 23 of 2025, which added "humiliation" and the online examples.*
+> **POHA s 7(3): acts associated with stalking (examples)**
+> - (a) following the victim or a related person;
+> - (b) communicating, or trying to, by any means: to them, about them, or purporting to come from them;
+> - (c) entering or loitering in any place, public or private, near their home, workplace or a place they often go;
+> - (ca) online activity in any online location they visit (since 29 Jun 2026);
+> - (cb) making a presence felt to them in any online location (since 29 Jun 2026);
+> - (d) interfering with property in their possession, even if the accused has an interest in it;
+> - (e) giving or sending them material, or leaving it where they will find it;
+> - (f) keeping them under surveillance.
+> - The Act's illustrations include repeatedly sending a subordinate emails with suggestive comments, sending flowers daily after being asked to stop, and repeatedly circulating a classmate's revealing photographs.
+
+*Source note: SSO-POHA s 7; POHA p15-17 (s 7); DP-Plan p5. Conflict: Cyril-Exam DP omits s 7; it is core. The Go Pack copy predates Act 23 of 2025, which added "humiliation" and the online examples.. Gap fill (9 Dec): SSO-POHA s 7(3).*
 
 ### clk-m-0-60 — Statutory tort and abolition of the common-law tort
 *Keywords: statutory tort, damages, enhanced damages, online activity, written request, common-law tort of harassment abolished, POHA s 11, s 11A, s 14*
@@ -1256,7 +1506,25 @@ Enhanced damages are separate from punitive and aggravated damages.
 
 **End point:** The court may grant a protection order if satisfied of a contravention of ss 3 to 7, that it is likely to continue or be repeated, and that an order is just and equitable (deemed on conviction or voluntarily causing hurt); none lies against passive network or search providers (non-core Order).
 
-*Source note: SSO-POHA s 12; POHA p24-26 (s 12); DP-3 p17, p24. Since 29 Jun 2026 a protection order can also require the respondent to stop publishing an offending communication (s 12(2B)(b)).*
+> **POHA ss 12-13: protection orders**
+> - **Who applies (s 12(1)):** the victim of an alleged contravention of s 3, 4, 5, 6 or 7.
+> - **Test (s 12(2)), on the balance of probabilities:**
+>   - (a) the respondent contravened one of those sections against the victim; and
+>   - (b) the respondent is likely to continue, or to commit another contravention;
+>   - and an order is just and equitable.
+> - **Deemed contravention (s 12(2A)):** if the respondent was convicted of the offence (or a Schedule offence) against the victim, or voluntarily caused hurt to the victim.
+> - **What the order can do (s 12(2B)-(2C)):**
+>   - (a) prohibit the respondent from doing specified things in relation to the victim or a related person, including excluding them from a shared home;
+>   - (b) since 29 Jun 2026, require the respondent to stop publishing an offending communication, or anything similar;
+>   - (c) refer the parties to counselling or mediation.
+> - **Against others (s 12(2E)-(2F)):** a third party likely to publish the offending communication can be ordered to stop. An internet intermediary can be ordered to disable access in Singapore (and to identical copies, for a prescribed intermediary).
+> - **Expedited protection order (s 13):** made quickly, on prima facie evidence that:
+>   - (i) the respondent contravened s 3, 4, 5, 6 or 7;
+>   - (ii) the contravention is likely to continue, or another is imminent;
+>   - (iii) it is likely to have a substantial adverse effect on the victim or their day-to-day activities;
+>   - and an expedited order is just and equitable. It can contain anything a protection order can.
+
+*Source note: SSO-POHA s 12; POHA p24-26 (s 12); DP-3 p17, p24. Since 29 Jun 2026 a protection order can also require the respondent to stop publishing an offending communication (s 12(2B)(b)).. Gap fill (9 Dec): SSO-POHA ss 12-13.*
 
 ### clk-m-0-91 — Lai Kwok Kin v Teo Zien Jackson [2020] SGHC 95 (non-core)
 *Keywords: Lai Kwok Kin, Teo Zien Jackson, WeR1, protection order, likely to continue, just and equitable, conjunctive requirements, pre-emptive approach rejected, conduct after filing, expedited protection order, de-escalation, genuine contrition, game the system, without prejudice, POHA s 12(2)*
@@ -1338,7 +1606,15 @@ Enhanced damages are separate from punitive and aggravated damages.
 
 **End point:** The court may order the respondent publisher, or any other individual or entity, to stop publishing the false statement and not to publish any similar (including identical) statement, by a specified time. "Publishing" excludes intermediary, telco, internet-access and computing resource services.
 
-*Source note: SSO-POHA s 15A; POHA p38-40 (s 15A); DP-3 p19-20. Conflict: the Go Pack copy and DP-3 predate Act 23 of 2025 (in force 29 Jun 2026), which widened s 15A(3) from "substantially similar" to "similar" statements, including identical ones (s 15A(5)).*
+> **POHA s 15A: stop publication order, at a glance**
+> - **What it is:** a court order that a false statement stop being published.
+> - **Why:** to stop a false statement of fact about the applicant from continuing to spread.
+> - **Who applies, and against whom:** the subject of the statement, against the person who published it. The order can also bind "any other individual or entity" (s 15A(3)).
+> - **What it does:** the respondent, or anyone else named, must stop publishing the statement, and must not publish any similar statement, including an identical one, by a specified time.
+> - **When:** the court is satisfied, on the balance of probabilities, that the respondent published the statement and that it is a false statement of fact, and an order is just and equitable (s 15A(1)). The respondent need not know it is false (s 15A(2)).
+> - **Not "publishing":** acts done merely to provide an internet intermediary, telecommunication, internet-access or computing resource service (s 15A(4)(b)). Those providers are reached by a disabling order ([0-64](#clk-m-0-64)).
+
+*Source note: SSO-POHA s 15A; POHA p38-40 (s 15A); DP-3 p19-20. Conflict: the Go Pack copy and DP-3 predate Act 23 of 2025 (in force 29 Jun 2026), which widened s 15A(3) from "substantially similar" to "similar" statements, including identical ones (s 15A(5)).. Gap fill (9 Dec): SSO-POHA s 15A; DP-3 p19-20.*
 
 ### clk-m-0-71 — Administrator orders (ss 15CA, 15CB)
 *Keywords: administrator, online location, chat group, channel, forum, social media page, group admin, stop publication (administrator) order, correction (administrator) order, POHA s 15CA, s 15CB*
@@ -1356,14 +1632,31 @@ An administrator is whoever develops, maintains or manages the location, control
 
 **End point:** The court may order the publisher to publish a correction notice.
 
-*Source note: POHA p39 (s 15B); DP-3 p21. Conflict: DP-3 p21 and Cyril-Exam DP §4.1.2 label it "(SPO)"; the statute name is correction order.*
+> **POHA s 15B: correction order, at a glance**
+> - **What it is:** a court order that the publisher put out a correction notice.
+> - **Why:** where stopping publication is not enough, so that people who saw the false statement learn the truth.
+> - **Who applies, and against whom:** the subject of the statement, against the person who published it.
+> - **When:** the respondent published the statement, it is a false statement of fact, and an order is just and equitable (s 15B(1)). The respondent need not know it is false (s 15B(2)).
+> - **What it does (s 15B(3)):** the respondent must publish a correction notice in Singapore within a specified time, to specified persons, in a specified form and manner, e.g. at a specified online location, in a newspaper, or next to every copy of the statement it publishes.
+> - **Contents (s 15B(4)):** either or both of:
+>   - (a) a statement that the court has found the statement false;
+>   - (b) a statement correcting it, or a reference to where the correction can be found.
+
+*Source note: POHA p39 (s 15B); DP-3 p21. Conflict: DP-3 p21 and Cyril-Exam DP §4.1.2 label it "(SPO)"; the statute name is correction order.. Gap fill (9 Dec): SSO-POHA s 15B.*
 
 ### clk-m-0-64 — Disabling order (s 15C)
 *Keywords: disabling order, internet intermediary, end-users in Singapore, POHA s 15C*
 
 **End point:** The court may order an internet intermediary to disable access by end-users in Singapore to the false statement (and identical copies, for prescribed intermediaries).
 
-*Source note: POHA p40-41 (s 15C); DP-3 p22. Conflict: DP-3 p22 labels it "correction order (DO)"; the statute name is disabling order.*
+> **POHA s 15C: disabling order, at a glance**
+> - **What it is:** a court order to an internet intermediary to block access to the false statement.
+> - **Why:** intermediaries do not "publish" for s 15A ([0-62](#clk-m-0-62)), so a separate order reaches the platform carrying the material.
+> - **Who applies, and against whom:** the subject of the statement, against the internet intermediary whose service carries it.
+> - **When (s 15C(1)):** material containing the statement has been or is being published through the respondent's service, the statement is a false statement of fact, and an order is just and equitable.
+> - **What it does (s 15C(2)):** the intermediary must disable access by its end-users in Singapore, within a specified time, to the specified material. A prescribed internet intermediary must also disable identical copies.
+
+*Source note: POHA p40-41 (s 15C); DP-3 p22. Conflict: DP-3 p22 labels it "correction order (DO)"; the statute name is disabling order.. Gap fill (9 Dec): SSO-POHA s 15C.*
 
 ### clk-m-0-65 — Targeted correction order (s 15D) — not a "specific" correction order
 *Keywords: targeted correction order, TCO, internet intermediary, notify users who saw it, end-users in Singapore, specific correction order (no such order), POHA s 15D*
@@ -1421,7 +1714,21 @@ An administrator is whoever develops, maintains or manages the location, control
 
 **End point:** POFMA works through ministerial directions (correction, stop communication, access blocking, directions to intermediaries) rather than court orders; s 7 makes it an offence to communicate a known falsehood likely to cause specified harms.
 
-*Source note: DP-3 p27; POFMA p13-15; DP-Plan p6*
+**POFMA's instruments at a glance.** Every Direction rests on the same base: a false statement of fact communicated in Singapore, and a Minister who thinks the Direction is in the public interest (ss 10, 20). Unlike POHA's court orders, POFMA's are ministerial, issued through the Competent Authority (the POFMA Office in IMDA).
+
+| Instrument | Goes to | What it does | Why or when | Block |
+|---|---|---|---|---|
+| Correction Direction (s 11) | The person who communicated the statement | Publish a correction notice, e.g. next to every copy | To put the truth beside the falsehood | [0-94](#clk-m-0-94) |
+| Stop Communication Direction (s 12) | The person who communicated it | Stop communicating it and substantially similar statements; may add a correction notice | Where correction alone is not enough | [0-94](#clk-m-0-94) |
+| Access blocking order (ss 16, 28) | The IMDA, which orders internet access service providers | Block Singapore users' access to the online location | When a Part 3 or Part 4 Direction is not complied with | [0-94](#clk-m-0-94), [0-95](#clk-m-0-95) |
+| Targeted Correction Direction (s 21) | An internet intermediary | Send a correction notice to Singapore users who accessed the material | To reach the people the platform showed it to | [0-95](#clk-m-0-95) |
+| Disabling Direction (s 22) | An internet intermediary | Disable Singapore users' access to the material | To take the material off the platform for Singapore | [0-95](#clk-m-0-95) |
+| General Correction Direction (s 23) | A prescribed intermediary, newspaper, broadcaster or telco | Publish a correction notice to its own users or audience | To reach the public widely, even if that body never carried the statement | [0-95](#clk-m-0-95) |
+| Declaration of online location (s 32) | The online location (its operator may have to tell users) | Declares it for up to 2 years; access blocking and bars on benefiting from it follow | 3 or more Directed statements on it, at least 3 within 6 months | [0-96](#clk-m-0-96) |
+| Account Restriction Direction (s 40) | A prescribed internet intermediary | Restrict specified inauthentic or bot accounts | Accounts used for false statements or coordinated inauthentic behaviour | [0-96](#clk-m-0-96) |
+| Codes of practice, e.g. the Prominence Code (s 48) | Prescribed internet intermediaries | Due diligence on paid political content, inauthentic behaviour and prominence of credible sources; annual reports | Standing rules, not tied to one statement | [0-97](#clk-m-0-97) |
+
+*Source note: DP-3 p27; POFMA p13-15; DP-Plan p6. Gap fill (9 Dec): summary of clk-m-0-94 to 0-97 (SSO-POFMA).*
 
 ### clk-m-0-93 — POHA (Prescribed Internet Intermediaries and Others) Regulations 2020 (non-core)
 *Keywords: prescribed internet intermediary, prescribed respondent, disabling order identical copies, targeted correction order, general correction order, Facebook, Instagram, Twitter, HardwareZone, WeChat, YouTube, Google Search, Baidu, Singapore Press Holdings, Mediacorp, StarHub Cable Vision, SingNet, Singtel Mobile, StarHub Mobile, M1, POHA Regs reg 2, reg 3, reg 4*
@@ -1791,7 +2098,7 @@ They must report annually to the POFMA Office.
   - Elliot: the common law as cybernetic AI; it depends on how "law" and "technology" are defined → [1-5](#clk-m-1-5)
 
 ### clk-m-1-64 — Law and technology terms in English (glossary)
-*Keywords: glossary, abbreviations, meaning, cyberlaw, Law of the Horse, code, architecture, four modalities, pathetic dot, ex ante regulation, ex post liability, quasi-regulation, self-regulation, technology-neutral, Collingridge dilemma, AV, automated vehicle, ETA, Electronic Transactions Act, UN Model Law, functional equivalence, electronic record, electronic signature, digital signature, invitation to offer, time of receipt, input error, automated system, electronic transferable record, prescribed electronic transaction system, network service provider, deterministic algorithm, unilateral mistake, BTC, ETH, transaction costs, network externalities, cross-side network effect, same-side network effect, critical mass, platform levers, platform worker, management control, PWA, Platform Workers Act, Tripartite Workgroup, publication, single publication rule, intentional participation, blockchain, double-spending, trust in code, hash, block, proof of work, mining, longest chain, 51% attack, proof of stake, slashing, BFT, hashgraph, public key, private key, tokens, NFTs, smart contracts, crypto asset, thing in action, AI, imitation game, symbolic AI, statistical AI, machine learning, learning, weights, coefficients, parameters, neural network, language model, LLM, large language model, generative AI, legal dispositionism, anthropomorphic bias, DABUS*
+*Keywords: glossary, abbreviations, meaning, cyberlaw, Law of the Horse, code, architecture, four modalities, pathetic dot, ex ante regulation, ex post liability, quasi-regulation, self-regulation, technology-neutral, Collingridge dilemma, AV, automated vehicle, ETA, Electronic Transactions Act, UN Model Law, functional equivalence, electronic record, electronic signature, digital signature, invitation to offer, time of receipt, input error, automated system, electronic transferable record, prescribed electronic transaction system, network service provider, deterministic algorithm, unilateral mistake, BTC, ETH, transaction costs, network externalities, cross-side network effect, same-side network effect, critical mass, platform levers, platform worker, management control, PWA, Platform Workers Act, Tripartite Workgroup, publication, single publication rule, intentional participation, blockchain, double-spending, trust in code, hash, block, proof of work, mining, longest chain, 51% attack, proof of stake, slashing, BFT, hashgraph, public key, private key, tokens, NFTs, smart contracts, crypto asset, thing in action, AI, imitation game, symbolic AI, statistical AI, machine learning, learning, weights, coefficients, parameters, neural network, language model, LLM, large language model, generative AI, legal dispositionism, anthropomorphic bias, DABUS, secure electronic record, secure electronic signature, commercially reasonable, specified security procedure, membership fee, transaction fee, platform work agreement, incentive, penalty, subordination, WICA*
 
 **End point:** **What each term means, and where the pack deals with it.**
 
@@ -1823,6 +2130,10 @@ They must report annually to the POFMA Office.
 | Network service provider | A provider not liable for third-party material it merely gives access to, but liable for content it adopts | [1-25](#clk-m-1-25) |
 | Deterministic algorithm | An algorithm that does only what it was programmed to do; the programmer's knowledge counts (*B2C2 v Quoine* [98]) | [1-27](#clk-m-1-27) |
 | BTC; ETH | The two crypto assets traded in *B2C2 v Quoine*: B2C2's orders were filled at 10 BTC per ETH, against about 0.04 | [1-26](#clk-m-1-26) |
+| Secure electronic record | An electronic record verified, by a specified or agreed commercially reasonable security procedure, as unaltered since a point in time; presumed unaltered | [1-23](#clk-m-1-23) |
+| Secure electronic signature | A signature verified as unique to the signer, identifying them, under their sole control and linked to the record; presumed theirs and intended | [1-23](#clk-m-1-23) |
+| Commercially reasonable security procedure | Judged by the transaction, the parties' sophistication, volume, alternatives rejected, cost and procedures in general use | [1-23](#clk-m-1-23) |
+| Specified security procedure | A security procedure listed in the ETA Second Schedule | [1-23](#clk-m-1-23) |
 
 **Platforms**
 
@@ -1838,6 +2149,11 @@ They must report annually to the POFMA Office.
 | Tripartite Workgroup | The group that recommended platform workers not be classed as employees but get basic protections | [1-41](#clk-m-1-41) |
 | Single publication rule | The US rule that publication occurs at the server; rejected in *Dow Jones v Gutnick* | [1-63](#clk-m-1-63) |
 | Intentional participation | For publication, participation that is voluntary and active, regardless of degree or knowledge of the content (*Fairfax v Voller*) | [1-47](#clk-m-1-47) |
+| Membership fee; transaction fee | What a platform charges for entry, and for each use | [1-37](#clk-m-1-37) |
+| Platform work agreement | A written or oral, express or implied agreement under which a platform worker performs tasks in Singapore for a platform operator; not a contract of service | [1-42](#clk-m-1-42), [1-44](#clk-m-1-44) |
+| Incentive; penalty (PWA) | Any benefit or privilege given or withheld, or measure raising or cutting earnings, used systematically to keep a worker working or doing more tasks | [1-44](#clk-m-1-44) |
+| Subordination | Being under another's control and dependent on them; shown by control in *Uber v Aslam* | [1-39](#clk-m-1-39), [1-40](#clk-m-1-40) |
+| WICA | The Work Injury Compensation Act, whose level of compensation platform workers get | [1-41](#clk-m-1-41) |
 
 **Blockchain and crypto assets**
 
@@ -2112,7 +2428,23 @@ They must report annually to the POFMA Office.
 
 **End point:** Electronic records, writing and signatures are treated like their paper equivalents (ss 6-8); digital signatures show no tampering and identify the signer, which justifies evidential presumptions.
 
-*Source note: LT-4 p4, p6; Nic-ETA p10-11*
+> **Electronic Transactions Act: electronic records and signatures**
+> - **s 6, legal recognition:** information is not denied legal effect, validity or enforceability solely because it is an electronic record.
+> - **s 7, writing:** a rule requiring writing is satisfied by an electronic record if the information is accessible so as to be usable for later reference.
+> - **s 8, signature:** a rule requiring a signature is satisfied for an electronic record if:
+>   - (a) a method is used to identify the person and indicate their intention about the information; and
+>   - (b) the method is either as reliable as appropriate for the purpose in all the circumstances, or proven in fact to have done (a).
+> - **s 9, retention:** electronic retention satisfies a rule if the information stays accessible, is kept in its original format (or one shown to be accurate), origin, destination and time data are kept, and any agency requirements are met.
+> - **s 10, originals:** an electronic record satisfies a rule requiring an original if there is reliable assurance of the information's integrity since it was first made final, and it can be displayed.
+> - **s 17, secure electronic record:** where a specified, or agreed commercially reasonable, security procedure properly verifies that the record has not been altered since a point in time.
+> - **s 18, secure electronic signature:** where such a procedure verifies that the signature was, when made, (a) unique to the person, (b) capable of identifying them, (c) made in a way or by a means under their sole control, and (d) linked to the record so that any change to the record would invalidate it.
+> - **"Commercially reasonable" (s 17(2))** depends on the nature of the transaction, the parties' sophistication, the volume of similar transactions, alternatives offered and rejected, their cost, and procedures in general use.
+> - **s 19, presumptions:**
+>   - a secure electronic record is presumed unaltered since the point in time of its secure status;
+>   - a secure electronic signature is presumed to be the signature of the person it correlates to, affixed with the intention of signing or approving the record;
+>   - both presumptions yield to contrary evidence; without secure status, there is no presumption.
+
+*Source note: LT-4 p4, p6; Nic-ETA p10-11. Gap fill (9 Dec): SSO-ETA ss 6-10, 17-19; LT-4 p4, p6 (Second Reading extract).*
 
 ### clk-m-1-24 — Excluded matters
 *Keywords: wills, trusts, power of attorney, lasting power of attorney, immovable property, land, conveyance, sale of land, prescribed electronic transaction system, Part 2B, ss 16T-16Y, Act 20 of 2025, 19 Nov 2026, negotiable instruments, bills of lading, First Schedule, ETA s 4, electronic transferable records, Part 2A*
@@ -2148,7 +2480,20 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** A network service provider is not liable for third-party material it merely provides access to, but remains liable for content it adopts; contractual duties and court orders to remove content are unaffected.
 
-*Source note: LT-4 p7; Nic-ETA p24-25 (s 26)*
+> **ETA s 26: network service provider liability**
+> - **No liability (s 26(1)):** a network service provider is not subject to civil or criminal liability for third-party electronic material to which it merely provides access, if the liability is founded on:
+>   - (a) making, publishing, disseminating or distributing the material or a statement in it; or
+>   - (b) infringing rights in the material.
+> - **PDPA too (s 26(2)):** no PDPA liability for such third-party material.
+> - **Unaffected (s 26(3)):**
+>   - (a) contractual obligations;
+>   - (b) obligations under a licensing or regulatory regime;
+>   - (c) obligations under written law or a court order to remove, block or deny access to material;
+>   - (d) liability under the Copyright Act 2021 for a rights infringement.
+> - **"Provides access" (s 26(4)):** providing the technical means by which third-party material may be accessed.
+> - **Why:** when the Bill was passed, the concern was that network service providers act like common carriers and should not be exposed to liability for content they only carry. They remain liable for their own content, and for third-party content they adopt.
+
+*Source note: LT-4 p7; Nic-ETA p24-25 (s 26). Gap fill (9 Dec): SSO-ETA s 26; LT-4 Second Reading extract.*
 
 ## 1.V Algorithmic contracting — B2C2 v Quoine
 
@@ -2258,7 +2603,16 @@ Negotiable instruments and bills of lading are no longer excluded under either v
 
 **End point:** Platforms steer behaviour with membership and transaction fees, terms, norms and code; each platform is its own "cyberspace".
 
-*Source note: LT-5 p7-8*
+**The levers a platform can pull:**
+
+- **Membership fees:** the price of entry;
+- **Transaction fees:** the price of use. A platform can charge either side of the market, but may not want to;
+- **Other "regulations":** its terms of entry and use, and social norms;
+- **Code architecture,** especially for technology platforms.
+
+All platforms' central value lies in coordination and reducing transaction costs ([1-33](#clk-m-1-33)).
+
+*Source note: LT-5 p7-8. Gap fill (9 Dec): LT-5 p7-8.*
 
 ### clk-m-1-38 — What network externalities are not
 *Keywords: externality, smoking, harm to others, networking, jobseekers, external parties, smoking and vaping*
@@ -2301,14 +2655,30 @@ The court then commented on control because of the case's "wider importance":
 
 **End point:** With three parties, the focus stays on the driver–Uber relationship, and who sets the passenger's price is "particularly important" ([92]). Uber fixed pay, constrained ride acceptance, controlled delivery (vetting, ratings) and restricted driver-passenger contact ([93]), so drivers were workers; employee status was left open. Platforms "always cry no control", but code-as-law reveals it.
 
-*Source note: LT-5 p19-20; LT-CS2 p10-11; LT-CS2n p2*
+> **Uber v Aslam [2021] UKSC 5: the five aspects of control ([93]-[101])**
+> 1. **Uber fixes pay** ([94]): it sets the fares and its own service fee, and decides refunds. The driver's freedom to charge less only costs the driver.
+> 2. **Uber dictates the contract terms** ([95]): drivers must accept Uber's standard form, and have no say in the terms on which they carry passengers.
+> 3. **Uber constrains ride acceptance** ([96]-[97]): it withholds the passenger's destination until pick-up, and monitors acceptance and cancellation rates. Drivers who fall short are warned and then logged off for ten minutes, which Uber itself called a "penalty".
+> 4. **Uber controls how the service is delivered** ([98]-[99]): it vets cars, owns the app that directs the route, and uses passenger ratings as an internal performance tool, leading to warnings and termination. That is "a classic form of subordination".
+> 5. **Uber restricts driver-passenger contact** ([100]): no choice of driver, communication only through the app, no exchange of contact details, and Uber handles fares, payments and complaints.
+> - **Result** ([101]): a tightly defined and controlled service in which drivers are substantially interchangeable, and Uber, not the drivers, gains the benefit of customer loyalty.
+
+*Source note: LT-5 p19-20; LT-CS2 p10-11; LT-CS2n p2. Gap fill (9 Dec): Uber v Aslam [2021] UKSC 5 [93]-[101] (authorities copy).*
 
 ### clk-m-1-41 — The Singapore policy — not employees
 *Keywords: Tripartite Workgroup, Platform Workers Act 2024, not employees, work injury compensation, WICA, 20,000 platform workers consulted*
 
 **End point:** The Tripartite Workgroup recommended that platform workers not be classed as employees, but that platforms with management control give basic protections such as work-injury compensation; the government accepted all 12 recommendations and passed the PWA.
 
-*Source note: LT-5 p21; LT-CS2 p12; LT-CS2n p2*
+**The Tripartite Workgroup's key recommendations** (government, platform companies, labour groups and businesses; it consulted over 20,000 platform workers):
+
+- platform workers should not be classified as employees;
+- platform companies that exert a significant level of management control should give them basic protections;
+- such companies should provide the same scope and level of work injury compensation as employees get under the Work Injury Compensation Act.
+
+The government accepted all 12 recommendations and passed the Platform Workers Act 2024.
+
+*Source note: LT-5 p21; LT-CS2 p12; LT-CS2n p2. Gap fill (9 Dec): LT-5 p21; LT-CS2 p12.*
 
 ### clk-m-1-42 — Who is a platform worker (s 5)
 *Keywords: platform worker, platform operator, PWA s 5, oral agreement, prescribed class*
@@ -2329,7 +2699,23 @@ The court then commented on control because of the case's "wider importance":
 
 **End point:** Second Schedule restrictions cover how, when or how well work is done, price negotiation, building one's own clientele, hours or number of tasks, and systematic incentives or penalties; requirements under written law don't count, and control is presumed from a platform work agreement plus tasks accessed through the operator's app or website.
 
-*Source note: LT-5 p24-25; LT-CS2 p15-16*
+> **Platform Workers Act s 6 and Second Schedule: management control**
+> - **Specified purposes (s 6(2)):** using data to:
+>   - (a) decide whether B is eligible to provide the service;
+>   - (b) allocate tasks to B, or decide which tasks B may choose;
+>   - (c) decide B's payment or benefit in kind;
+>   - (d) any other prescribed purpose.
+> - **Second Schedule para 1: the requirements, prohibitions and restrictions A imposes on B:**
+>   - (a) a requirement to follow A's rules, guidelines or standards on when and how the service is provided, or its quality or standard;
+>   - (b) a prohibition or restriction, express or implied, on B negotiating with service users the amount or terms of payment;
+>   - (c) a prohibition or restriction on B establishing or keeping B's own clientele;
+>   - (d) a prohibition or restriction on B deciding when, or for how long, B works, or how many tasks B does;
+>   - (e) incentives or penalties applied systematically to encourage B to keep working or do more tasks, or to discourage B from stopping or doing fewer.
+> - **Incentive and penalty (para 2):** any benefit or privilege given or withheld, or any measure that raises or reduces B's earnings, benefits or privileges, or B's ability to earn them.
+> - **Written law excluded (s 6(3)):** a requirement imposed under or to comply with written law does not count.
+> - **Presumption (s 6(4)):** A is presumed, unless proven otherwise, to exercise management control if (a) B works under a platform work agreement with A, and (b) A requires B to access tasks through an app or website A provides or specifies.
+
+*Source note: LT-5 p24-25; LT-CS2 p15-16. Gap fill (9 Dec): SSO-PWA s 6, Second Sch.*
 
 ### clk-m-1-45 — Escaping the Act
 *Keywords: rebut presumption, ride-hailing, delivery, why spell out management control, First Schedule, future entrants*
@@ -2680,7 +3066,18 @@ Know highlighted terms at a high level, in plain words.
 
 **End point:** The 2017 Constitution is supreme and statute is the main source; the CCC combines civil and commercial law on a German model in six books: general principles; obligations (torts in Title 5); specific contracts; property; family; succession.
 
-*Source note: Cmp-1 p11-12; Cmp-1T p6-8*
+> **Thai Civil and Commercial Code: the six books**
+> - **Book 1, General Principles:** general provisions; persons (natural and juristic); things; juristic acts; periods of time; prescription.
+> - **Book 2, Obligations:**
+>   - Title 1, general provisions: subject and effects of obligations, plurality of debtors and creditors, transfer of claims, extinction of obligations;
+>   - Title 2, contracts;
+>   - Title 3, management of affairs without mandate;
+>   - Title 4, unjust enrichment;
+>   - Title 5, torts ([2-28](#clk-m-2-28) to [2-31](#clk-m-2-31)).
+> - **Book 3, Specific Contracts:** sale, exchange, gift, hire of property, hire-purchase, hire of services, hire of work, carriage, loan, deposit, suretyship, mortgage, pledge, warehousing, agency, brokerage, compromise, gambling and betting, current account, insurance, bills, and partnerships and companies.
+> - **Book 4, Property. Book 5, Family. Book 6, Succession.**
+
+*Source note: Cmp-1 p11-12; Cmp-1T p6-8. Gap fill (9 Dec): Cmp-1 p11-13.*
 
 ### clk-m-2-7 — What the Obligations book covers
 *Keywords: obligations, book of obligations, contract, tort, statutory claims*
@@ -3178,7 +3575,7 @@ Know highlighted terms at a high level, in plain words.
   - Stage 3, objective choice: the place of performance and related transactions weigh most → [3-5](#clk-m-3-5)
 
 ### clk-m-3-47 — Conflict of laws terms in English (glossary)
-*Keywords: glossary, Latin terms, abbreviations, meaning, choice of law, governing law, lex causae, lex fori, lex loci delicti, express choice, implied choice, objective choice, bona fide and legal, double actionability, flexible exception, purely fortuitous, procedure, substance, FLPA, Foreign Limitation Periods Act, forum mandatory rules, public policy, service in, presence, SCJA, service out, O 8 r 1, ROC 2021, PD 63, good arguable case, nexus, serious question on the merits, Spiliada, natural forum, forum conveniens, forum non conveniens, real risk of injustice, jurisdiction clause, exclusive jurisdiction clause, non-exclusive jurisdiction clause, strong cause, COCAA, Hague Choice of Court, Choice of Court Agreements Act, submission by conduct, notice to contest, ASI, anti-suit injunction, comity, vexatious or oppressive, recognition, international jurisdiction, final and conclusive, interlocutory order, natural justice, intrinsic fraud, extrinsic fraud, enforcement as a debt, issue estoppel, Henderson estoppel*
+*Keywords: glossary, Latin terms, abbreviations, meaning, choice of law, governing law, lex causae, lex fori, lex loci delicti, express choice, implied choice, objective choice, bona fide and legal, double actionability, flexible exception, purely fortuitous, procedure, substance, FLPA, Foreign Limitation Periods Act, forum mandatory rules, public policy, service in, presence, SCJA, service out, O 8 r 1, ROC 2021, PD 63, good arguable case, nexus, serious question on the merits, Spiliada, natural forum, forum conveniens, forum non conveniens, real risk of injustice, jurisdiction clause, exclusive jurisdiction clause, non-exclusive jurisdiction clause, strong cause, COCAA, Hague Choice of Court, Choice of Court Agreements Act, submission by conduct, notice to contest, ASI, anti-suit injunction, comity, vexatious or oppressive, recognition, international jurisdiction, final and conclusive, interlocutory order, natural justice, intrinsic fraud, extrinsic fraud, enforcement as a debt, issue estoppel, Henderson estoppel, necessary or proper party, amenable to jurisdiction*
 
 **End point:** **What each term means, and where the pack deals with it.**
 
@@ -3207,6 +3604,7 @@ Know highlighted terms at a high level, in plain words.
 | PD 63; good arguable case; nexus | The practice direction setting the test for service out: a good arguable case of sufficient nexus, forum conveniens, and a serious question on the merits; PD 63(3) lists the nexus heads | [3-20](#clk-m-3-20), [3-21](#clk-m-3-21) |
 | Spiliada | The natural-forum test: stage 1, the defendant shows another forum is more appropriate; stage 2, a real risk of injustice abroad | [3-18](#clk-m-3-18), [3-19](#clk-m-3-19) |
 | Natural forum; forum conveniens; forum non conveniens | The most appropriate forum; Singapore being it (needed for service out); a stay because another forum is more appropriate | [3-18](#clk-m-3-18), [3-20](#clk-m-3-20) |
+| Necessary or proper party | A person abroad who can be served out because a claim against someone duly served also involves them (PD 63(3)(c)) | [3-20](#clk-m-3-20) |
 
 **Jurisdiction clauses and submission**
 
@@ -3226,6 +3624,7 @@ Know highlighted terms at a high level, in plain words.
 | ASI (anti-suit injunction) | An order restraining a party from foreign proceedings, to prevent fragmentation and outflanking; needs jurisdiction over the respondent | [3-34](#clk-m-3-34) |
 | Contractual ASI | Readily granted where foreign proceedings breach a Singapore jurisdiction clause (*Sun Travels*) | [3-35](#clk-m-3-35) |
 | Comity; vexatious or oppressive | The reason Singapore courts are generally reluctant to grant an ASI without a Singapore clause; the unconscionable foreign suit (oppressive procedure, extreme inconvenience, bad faith) a non-contractual ASI needs | [3-37](#clk-m-3-37) |
+| Amenable to jurisdiction | Within the Singapore court's jurisdiction; *Lakshmi* factor (a) and a prerequisite to any ASI | [3-34](#clk-m-3-34) |
 
 **Foreign judgments**
 
@@ -3448,7 +3847,30 @@ Know highlighted terms at a high level, in plain words.
 
 **End point:** Service out needs the Court's approval (ROC 2021 O 8 r 1(1)) on a showing of a good arguable case of sufficient nexus, that Singapore is the forum conveniens, and a serious question on the merits (PD 63(2)); the claimant bears the burden on natural forum (Spiliada). More than one state may have a nexus.
 
-*Source note: CoL-3 p16-17, p20*
+> **Supreme Court Practice Directions 2021 para 63(3): the nexus factors (non-exhaustive)**
+> - (a) relief against a person domiciled, ordinarily resident or carrying on business in Singapore, or with property here;
+> - (b) an injunction to do or refrain from doing anything in Singapore;
+> - (c) a person outside Singapore is a necessary or proper party to a claim against someone duly served;
+> - (d) contract claims: a contract made in Singapore (or by an essential step here), through an agent here, governed by Singapore law, or with a Singapore jurisdiction clause ([3-21](#clk-m-3-21));
+> - (e) breach committed in Singapore ([3-22](#clk-m-3-22));
+> - (f) tort: an act or omission in Singapore, or damage suffered in Singapore ([3-23](#clk-m-3-23), [3-24](#clk-m-3-24));
+> - (g) the whole subject matter is immovable property in Singapore;
+> - (h) construing, rectifying, setting aside or enforcing an instrument or obligation affecting immovable property in Singapore;
+> - (i) a debt secured on Singapore immovable property, or rights in movable property in Singapore;
+> - (j) executing trusts of a written instrument that ought to be executed under Singapore law;
+> - (k) administering the estate of a person who died domiciled in Singapore;
+> - (l) an administration action under ROC O 32;
+> - (m) enforcing a judgment, arbitral award or SOP adjudication determination ([3-45](#clk-m-3-45));
+> - (n) claims under the Confiscation of Benefits Act, the Terrorism (Suppression of Financing) Act or other written law;
+> - (o) restitutionary claims, or claims against a trustee or fiduciary, arising from an act done in Singapore;
+> - (p) a cause of action arising in Singapore ([3-23](#clk-m-3-23));
+> - (q) contribution or indemnity for a liability enforceable in Singapore;
+> - (r) the defendant has submitted or agreed to submit to the Court's jurisdiction ([3-29](#clk-m-3-29));
+> - (s) the construction, effect or enforcement of written law;
+> - (t) a committal order under ROC O 23;
+> - (u) production of documents or information to identify possible parties, trace property, or in the interests of justice.
+
+*Source note: CoL-3 p16-17, p20. Gap fill (9 Dec): SCPD 2021 para 63(3) (authorities copy).*
 
 ### clk-m-3-21 — Contract heads — PD 63(3)(d)
 *Keywords: PD 63(3)(d)(i), (d)(ii), (d)(iii), (d)(iv), contract made in Singapore, essential step, DJS Solutions, governing law, jurisdiction clause*
@@ -3500,7 +3922,16 @@ Know highlighted terms at a high level, in plain words.
 
 **End point:** Singapore will not stay unless there is strong cause (Vinmar): the forum non conveniens factors plus substantial justice and abuse of process, with only factors unforeseeable when contracting carrying real weight — stricter than natural forum.
 
-*Source note: CoL-3 p25-26*
+> **Strong cause: the Vinmar factors**
+> - **Parties' connections:** as at forum non conveniens stage 1 ([3-18](#clk-m-3-18)).
+> - **Availability of witnesses and evidence:** as at stage 1.
+> - **Governing law:** as at stage 1.
+> - **Other proceedings:** as at stage 1.
+> - **Substantial justice:** as at stage 2 ([3-19](#clk-m-3-19)).
+> - **Abuse of process:** does the defendant rely on the clause only to avoid the consequences of liability it has already conceded?
+> - **Weight:** only factors unforeseeable when the parties made the clause carry significant weight, given "party autonomy and commercial certainty". So strong cause is stricter than natural forum, and a stay is harder to get.
+
+*Source note: CoL-3 p25-26. Gap fill (9 Dec): CoL-3 p25-26.*
 
 ### clk-m-3-26 — Exclusive foreign clause — stay unless strong cause
 *Keywords: exclusive foreign jurisdiction clause, stay, strong cause, Country X, Country Y, construction, natural forum, neither party incorporated in Singapore*
@@ -3632,7 +4063,19 @@ Know highlighted terms at a high level, in plain words.
 
 **End point:** An ASI restrains foreign proceedings to prevent fragmentation and outflanking; the Lakshmi factors are not a test, and jurisdiction over the respondent is a prerequisite for any interim injunction.
 
-*Source note: CoL-4 p3-5*
+> **Lakshmi: the five ASI factors, and how they really work**
+> - (a) whether the defendant is amenable to the Singapore court's jurisdiction;
+> - (b) the natural forum for the dispute;
+> - (c) the alleged vexation or oppression to the claimant if the foreign proceedings continue;
+> - (d) the alleged injustice to the defendant, since an injunction would deprive it of the advantages it seeks abroad;
+> - (e) whether the foreign proceedings breach a jurisdiction agreement between the parties.
+>
+> **Not a single test:**
+> - factor (a), jurisdiction, is a **prerequisite**: without jurisdiction over the parties, no interim injunction, ASI or otherwise, can issue;
+> - factors (b)-(d) are the route to a **non-contractual** ASI ([3-37](#clk-m-3-37));
+> - factor (e) is the route to a **contractual** ASI ([3-35](#clk-m-3-35), [3-36](#clk-m-3-36)).
+
+*Source note: CoL-4 p3-5. Gap fill (9 Dec): CoL-4 p4-5.*
 
 ### clk-m-3-35 — Contractual ASIs — readily granted
 *Keywords: contractual anti-suit injunction, Singapore jurisdiction clause, Sun Travels, strong cause, delay, exclusive jurisdiction in favour of Singapore, declaration, shareholders' agreement, governing law, incorporated*

@@ -63,6 +63,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | IP8 | `…/Video Lecture & Slides/8.IP_in_Business.pdf` |
 | TMA, PA, CA | `…/4. Intellectual Property/Reading List/1.Trade_Marks_Act_1998.pdf`, `2.Patents_Act_1994.pdf`, `3._Copyright_Act_2021.pdf` (SSO PDFs, current at 6 Jan 2025); cited by section |
 | IP-TSG | `…/Reading List/7.Trade_Secrets_Enterprise_Guide.pdf` |
+| IP-CS1 | `…/4. Intellectual Property/2026_IP_Contact_Session_1_Slides.pdf` (7 Sep 2026) |
 | Cyril-IP | `Seniors Notes/Cyril - Part B/For exam/finalised muggers/Corporate and Commercial Practice (CCP)/Paper 2 - Intellectual Property Master Notes.docx` (cited by section §) |
 
 ### Sources for Subject 1
@@ -83,6 +84,8 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | CL-LP | `Modules/Corporate & Commercial Practice/6. Competition Law /Competition_Law_Learning_Plan _(B26S2).pdf` (timetable pp3–4, Core Knowledge reading list pp4–5) |
 | CL1–CL4 | `…/6. Competition Law /Video Lecture & Slides/1. Antitrust_and_Merger_Control_Lecture 1.pdf`, `2.Antitrust_and_Merge_Control_Lecture_2.pdf`, `3.Antitrust_and_Merger_Contro_Lecture_3.pdf`, `4.Antitrust_and_Merger_Control_Lecture_4.pdf` |
 | CL-CS1 | `…/6. Competition Law /B26S2_Competition_Law_Contact_Session_1.pdf` |
+| CL-CS2 | `…/6. Competition Law /B26S2_Competition_Law_Contact_Session_2.pdf` |
+| CL-CS2-QA | `…/6. Competition Law /B26S2_Competition_Law_CS2_Live_Q&A.pdf` |
 | MCS | `…/6. Competition Law /Merger_Control_in_Singapore_(pages_69_to_97).pdf` — D Shiau & E Chen, *Merger Control in Singapore: Law and Practice* (1st ed, LexisNexis 2011), ch 3.2, pp 69–97 (Core Knowledge reading). Scanned; read from rendered page images. Cited by book page (`MCS p74`). Cyril's `Stuff/…/6. Competition/Merger Control in Singapore.pdf` is the same file |
 | Cyril-CL | `Seniors Notes/Cyril - Part B/For exam/finalised muggers/Corporate and Commercial Practice (CCP)/Paper 2 - Competition Law Master Notes.docx` (cited by section §) |
 | s34G, s47G, MDG, MG | `Seniors Notes/Nic_s Part B Package/4. Nic Exam Go Pack/4b. CCP 2/Competition/3. CCCS Guides/`: CCCS Guidelines on the s 34 Prohibition, the s 47 Prohibition and Market Definition (all in force 1 Feb 2022), and on the Substantive Assessment of Mergers (2016); cited by paragraph |

@@ -24,11 +24,11 @@ Self-study only: never use this file with a live quiz, the Mock Exam or another 
 
 | Subject | Real questions | Own questions | Total |
 |---|---|---|---|
-| 0 Banking & Fundraising | 28 (SQ 10; 2023 18) | 38 | 66 |
+| 0 Banking & Fundraising | 28 (SQ 10; 2023 18) | 47 | 75 |
 | 1 Corporate Governance | 27 (SQ 10; 2023 17) | 43 | 70 |
 | 2 Insolvency & Corporate Restructuring | 57 (SQ 10; 2023 14; 2021 INS 33) | 46 | 103 |
 | 3 Admiralty | 28 (SQ 10; 2023 2; ADM2 8; ADM1 8) | 10 | 38 |
-| **Total** | **140** (SQ 40; 2023 51; 2021 INS 33; ADM2 8; ADM1 8) | **137** | **277** |
+| **Total** | **140** (SQ 40; 2023 51; 2021 INS 33; ADM2 8; ADM1 8) | **146** | **286** |
 
 Part 2 has 14 Drills.
 
@@ -969,6 +969,18 @@ D. Neither board accepts companies without profits.
 **Answer: B.** Catalist suits smaller, fast-growing companies and is sponsor-supervised with no minimum quantitative criteria; the Mainboard has profitability or market-cap tests (A wrong). C: S$300m is Mainboard test C. D: Mainboard test C needs only revenue and market cap.
 *Cite: BF3 s12; RL-ECM p2, p4; `ccp-1-0-49`*
 
+**Q0-41** · `0.IX.1` · own question · `ccp-1-0-49`
+
+A company is listing on Catalist. Where is its IPO document lodged, and who confirms it is suitable for listing?
+
+A. A prospectus is lodged on MAS's OPERA and registered by MAS; SGX-ST confirms suitability.
+B. An offer document is lodged with SGX-ST, acting on behalf of MAS, and uploaded on Catalodge; the sponsor confirms the applicant is suitable and complies with the rules.
+C. No IPO document is needed on Catalist because it has no quantitative entry criteria.
+D. An offer document is lodged with ACRA; the issue manager confirms suitability.
+
+**Answer: B.** On Catalist the offer document (with disclosure similar to a prospectus) is lodged with SGX-ST as MAS's agent and uploaded on Catalodge, and the sponsor confirms suitability. A describes the Mainboard. C: an offer document is still required. D: ACRA plays no part.
+*Cite: BF-CS2 s12, s20; `ccp-1-0-49`*
+
 ### 0.IX.2 — Mainboard admission criteria
 
 **Q0-35** · `0.IX.2` · own question · `ccp-1-0-50`
@@ -980,8 +992,32 @@ B. Yes, test A: pre-tax profit of at least S$10 million in the latest financial 
 C. No; every test needs market capitalisation of at least S$150 million.
 D. Yes, but only test C.
 
-**Answer: B.** Current Rule 210(2)(a) requires S$10m pre-tax profit (older readings and Cyril give S$30m; the current figure is followed, so A is out of date). C: only test B (S$150m) and test C (S$300m) have market-cap thresholds. D: test C needs S$300m market cap.
-*Cite: SGX Mainboard Rule 210(2) (current at 11 Nov 2026); RL-ECM p4–7; `ccp-1-0-50`*
+**Answer: B.** Test A requires S$10m pre-tax profit; the old S$30m figure was cut to S$10m, so A is out of date. C: only test B (S$150m) and test C (S$300m) have market-cap thresholds. D: test C needs S$300m market cap.
+*Cite: BF-CS2 s8; SILE Banking & Fundraising announcement (S$30m revised to S$10m); SGX Mainboard Rule 210(2) (current at 11 Nov 2026); RL-ECM p4–7; `ccp-1-0-50`*
+
+**Q0-39** · `0.IX.2` · own question · `ccp-1-0-50`
+
+A company will have a market capitalisation of S$350 million at its Mainboard IPO. What shareholding spread must it have at listing?
+
+A. At least 25% of its post-invitation share capital held by at least 500 public shareholders.
+B. At least 20% of its post-invitation share capital held by at least 500 public shareholders.
+C. At least 15% held by at least 200 public shareholders.
+D. At least 12% held by at least 500 public shareholders.
+
+**Answer: B.** For a market capitalisation of S$300m to under S$400m, at least 20% must be held by at least 500 public shareholders. A applies below S$300m; C is Catalist; D applies at S$1bn or more.
+*Cite: BF-CS2 s9; `ccp-1-0-50`*
+
+**Q0-40** · `0.IX.2` · own question · `ccp-1-0-50`
+
+A Mainboard IPO has a total offer size of S$50 million. Which distribution requirement applies?
+
+A. None, because the offer is under S$75 million.
+B. At least 20% of the invitation shares, to investors each allotted no more than 0.4%.
+C. At least S$15 million worth of the invitation shares (the lower of 40% and S$15 million) must go to investors each allotted no more than 0.8% of the invitation shares or S$300,000 worth, whichever is lower.
+D. Each investor must subscribe at least S$200.
+
+**Answer: C.** For an offer under S$75m, at least 40% of the invitation shares or S$15m, whichever is lower, must be distributed; 40% of S$50m is S$20m, so S$15m. A: there is no requirement only at S$120m or more. B applies to offers of S$75m to under S$120m. D: the Mainboard minimum subscription is S$500 (S$200 is Catalist).
+*Cite: BF-CS2 s10–11; `ccp-1-0-50`*
 
 ### 0.IX.3 — Key steps and timetable of an IPO
 
@@ -1057,6 +1093,86 @@ D. Up to 10%, all by placement.
 
 **Answer: B.** Under Mainboard Rule 806(2) a general mandate allows up to 50% of issued shares, with no more than 20% other than on a pro rata basis.
 *Cite: SGX Mainboard Rule 806(2) (current at 11 Nov 2026); RL-ECM p13; `ccp-1-0-54`*
+
+**Q0-47** · `0.IX.6` · own question · `ccp-1-0-54`
+
+After a placement by a controlling shareholder, only 8% of a listed company's shares are in public hands. Which statement is CORRECT?
+
+A. Nothing happens until the next annual report.
+B. The company must announce this as soon as practicable; SGX may suspend trading, and may allow 3 months (or longer) to restore the public float to at least 10%, after which the company may be removed from the Official List.
+C. The company is delisted immediately.
+D. The public float rule applies only at listing.
+
+**Answer: B.** At least 10% of a listed class must be in public hands at all times. A fall below 10% must be announced promptly and SGX may suspend trading and allow 3 months or longer to fix it. C: removal follows only a failure to restore it. D: the 10% rule is continuing.
+*Cite: BF-CS2 s35; `ccp-1-0-54`*
+
+### 0.IX.7 — Who regulates listings; the 2025 reforms toward a disclosure-based regime
+
+**Q0-42** · `0.IX.7` · own question · `ccp-1-0-57`
+
+Which statement about the 2025 reforms to Singapore's equity market is CORRECT?
+
+A. The Mainboard profit test (test A) has been raised to S$30 million.
+B. The reforms move away from a disclosure-based regime toward more merit-based review.
+C. The Mainboard profit test has been cut from S$30 million to S$10 million, and it has been proposed that the listing-suitability and prospectus-review functions be consolidated in SGX RegCo, with MAS overseeing SGX RegCo.
+D. SGX RegCo will in future issue more public trading queries.
+
+**Answer: C.** Test A is now S$10m, and MAS's consultation of 29 Oct 2025 proposed consolidating listing review in SGX RegCo. A reverses the change. B: the shift is toward disclosure-based regulation. D: the proposal is private engagement instead of public queries.
+*Cite: BF-CS2 s6, s40–44; SILE Banking & Fundraising announcement; `ccp-1-0-57`*
+
+### 0.IX.8 — Pre-IPO restructuring; converting to a public company; Take-over Code
+
+**Q0-43** · `0.IX.8` · own question · `ccp-1-0-58`
+
+A private company preparing for an IPO converts to a public company. It is not yet listed and will have 60 shareholders and net tangible assets of S$8 million. Which statement is CORRECT?
+
+A. It converts by board resolution alone, and the Take-over Code cannot apply until it lists.
+B. It converts by lodging with ACRA a special resolution (with a suitable change of name), a statement in lieu of prospectus and a s 61(2)(b) declaration; and as an unlisted public company with more than 50 shareholders and NTA of S$5 million or more, the Take-over Code applies to it.
+C. It must first list on Catalist before converting.
+D. The Take-over Code has the force of law and applies to every company.
+
+**Answer: B.** Section 31(2) CA sets out what is lodged, and the Take-over Code extends to unlisted public companies with more than 50 shareholders and NTA of at least S$5m. A: a special resolution is needed. C: a company must be public before it can offer shares to the public. D: the Code is non-statutory and has a defined scope.
+*Cite: BF-CS2 s18–19; `ccp-1-0-58`*
+
+### 0.IX.10 — Directors and management at listing
+
+**Q0-44** · `0.IX.10` · own question · `ccp-1-0-60`
+
+A foreign company plans a Mainboard listing. Which statement about its board and management is CORRECT?
+
+A. It needs only one independent director, who need not live in Singapore.
+B. At least 2 of its independent directors must be resident in Singapore, it must have an Audit, a Nominating and a Remuneration Committee, and its CFO should be in place for at least 6 months before the listing application.
+C. Its CFO must have been in place for 3 years.
+D. Committees are optional on the Mainboard.
+
+**Answer: B.** A foreign Mainboard issuer needs at least 2 Singapore-resident independent directors (1 on Catalist), the three committees, and a CFO in place 6 months before the application. A: at least 2 independent directors are needed. C: the 3-year point is about substantially the same management under the profit tests.
+*Cite: BF-CS2 s24–25; `ccp-1-0-60`*
+
+### 0.IX.11 — Promoters' shares: sale restrictions and moratorium after listing
+
+**Q0-45** · `0.IX.11` · own question · `ccp-1-0-61`
+
+A company lists on the Mainboard under the market capitalisation test. What moratorium applies to its promoters' shares?
+
+A. None.
+B. Their entire shareholding for 6 months, then at least 50% of their original shareholding for the next 6 months.
+C. Their entire shareholding for 6 months only.
+D. 50% of their shareholding for 3 years.
+
+**Answer: B.** Under the market capitalisation test the whole holding is locked up for 6 months and at least 50% for the next 6. C is the rule for the profit tests. Catalist follows the market capitalisation rule.
+*Cite: BF-CS2 s27; `ccp-1-0-61`*
+
+**Q0-46** · `0.IX.11` · own question · `ccp-1-0-61`
+
+At a Catalist IPO, the promoters will together own 55% of the issued capital. They want to sell vendor shares in the IPO that would take them to 48%. May they?
+
+A. Yes; there are no restrictions on promoters selling vendor shares.
+B. No; on Catalist promoters may not sell vendor shares if the sale would take their collective shareholding below 50% of the issued capital at listing.
+C. Yes, if the sponsor agrees.
+D. No; promoters may never sell vendor shares on any board.
+
+**Answer: B.** The Catalist rule bars sales that would take the promoters below 50%. A is the Mainboard position. D: the Mainboard has no such restriction.
+*Cite: BF-CS2 s26; `ccp-1-0-61`*
 
 ## 1 · Corporate Governance
 
@@ -2601,13 +2717,13 @@ D. S$100,000
 
 At what date is the account for insolvency set-off taken in a compulsory winding up?
 
-A. The date of the winding-up order.
-B. The commencement of the winding up, i.e. the date of the application (*Good Property Land v Société Générale*); insolvency set-off is mandatory and displaces contractual set-off (*Park Hotel CQ v Law Ching Hung*).
+A. The date of the winding-up order; insolvency set-off is mandatory and displaces contractual set-off (*Park Hotel CQ v Law Ching Hung*).
+B. The commencement of the winding up, i.e. the date of the application.
 C. The date the creditor lodges its proof.
 D. The date of dissolution.
 
-**Answer: B.** Debts incurred after the creditor had notice of the pending application are excluded.
-*Cite: INS1 s31–34; INS-CS1 p20–21; `ccp-1-2-23`*
+**Answer: A.** Mutuality is determined at the date of the winding-up order (Annotated Guide to the Singapore Insolvency Legislation at 11.009–11.012; Parliamentary Debates, 1 Oct 2018). B is the older view (*Good Property Land v Société Générale*), supported only obiter in *Lau Lee Sheng v Envy Asset Management* [2026] 1 SLR 964 at [156]. Debts incurred after the creditor had notice of the pending application are still excluded.
+*Cite: INS-CS1-A p20 (amended deck); INS1 s31–34; `ccp-1-2-23`*
 
 ### 2.VI.5 — Interest on debts (s 222); foreign currency claims
 

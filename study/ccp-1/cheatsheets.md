@@ -810,7 +810,9 @@ Exam pattern: "which regulators would be involved in a bond offering to the publ
 - institutional investors (s 274 SFA); or
 - accredited investors and other "relevant persons" (s 275(1) SFA; s 275(1A) also covers offers of at least S$200,000 per transaction),
 
-**provided the offer is not accompanied by an advertisement** making or calling attention to it. Such wholesale offers use an information memorandum, which carries no prospectus liability.
+**provided the offer is not accompanied by an advertisement** making or calling attention to it. Such wholesale offers use an information memorandum (or offering memorandum), which carries no prospectus liability. It gives the necessary but less comprehensive information, outlining the business, the risks and the terms of the placement, to help accredited or institutional investors decide.
+
+**Institutional investors** include the Government, statutory boards, licensed banks and merchant banks, finance companies, capital markets services licence holders, investment fund companies and approved exchanges.
 
 **Accredited investor**, e.g. (having opted in to AI status):
 - an individual with net personal assets over S$2m (primary residence counted only up to S$1m), net financial assets over S$1m or income of at least S$300,000 in the last 12 months; or
@@ -818,7 +820,7 @@ Exam pattern: "which regulators would be involved in a bond offering to the publ
 
 **Resale:** securities so acquired generally may be resold within 6 months only to institutional investors or s 275 persons.
 
-*Source note: BF2 s16; Cyril-BF §2.4.2; RL-DCM p2–3 (primary residence cap); RL-ECM p32; SFA ss 4A(1)(a), 274, 275 (SSO, current at 11 Nov 2026).*
+*Source note: BF-CS2 s5; BF2 s16; Cyril-BF §2.4.2; RL-DCM p2–3 (primary residence cap); RL-ECM p32; SFA ss 4A(1)(a), 274, 275 (SSO, current at 11 Nov 2026).*
 
 ### ccp-1-0-40 — Small offers (S$5m) and private placements (50 persons)
 *Keywords: small offer exemption, S$5 million, 12 months, private placement exemption, 50 persons, 12 months, no advertisement, s 272A SFA, s 272B SFA, friends and family, start-up*
@@ -864,7 +866,14 @@ Exam pattern (2023 Q12, C): the frameworks let issuers meeting higher standards 
 
 **End point:** Factors favouring issuing shares: the amount of existing debt, restrictions on further borrowing, the availability and cost of debt finance, and how the company's shares are rated (valued). Equity need not be repaid but dilutes ownership. Common methods: private investment by subscription agreement (e.g. venture capital, for early-stage companies) and a public offer of shares (e.g. IPO, for mature companies).
 
-*Source note: BF3 s4–5; Cyril-BF §3.1.*
+| | Private equity fundraising | Public equity fundraising |
+|---|---|---|
+| Investors | Specific individuals or institutions | The general public, or institutional and accredited investors |
+| Liquidity | Relatively illiquid; may include lock-up periods | Traded on public markets; lock-ups only for certain founders or pre-IPO investors |
+| Documents | Subscription or investment agreement or share purchase agreement; shareholders' agreement; subscription letter or share transfer forms; pre-emption waivers; directors' and shareholders' resolutions | Prospectus or offer information statement; product highlights sheet; information or private placement memorandum; directors' and shareholders' resolutions |
+| Companies | Unlisted, private, early-stage or developing | Companies going public; mature companies with minimum profit, revenue or track record |
+
+*Source note: BF-CS2 s2; BF3 s4–5; Cyril-BF §3.1.*
 
 ### ccp-1-0-44 — Sources of private equity investment
 *Keywords: friends and family round, angel investors, government schemes, Startup SG, accredited start-up incubators, corporate venture capital*
@@ -926,39 +935,113 @@ Exam pattern (2023 Q15, D): the documents in a VC deal without a public offering
 
 ## 0.IX Public offer of shares (IPO)
 
-- **Mainboard or Catalist? Sponsor?** → [0-49](#ccp-1-0-49)
-- **Does the company qualify for the Mainboard? Profit test S$30m; profit + S$150m market cap; S$300m market cap; shareholding spread** → [0-50](#ccp-1-0-50)
+- **Who reviews an IPO (SGX RegCo, MAS)? The 2025 reforms: disclosure-based regime, profit test cut to S$10m, proposals on watch-list and queries** → [0-57](#ccp-1-0-57)
+- **Mainboard or Catalist? Sponsor? Who registers the offer document? Secondary listings, REITs, SPACs, dual-class shares** → [0-49](#ccp-1-0-49)
+- **Does the company qualify for the Mainboard? Profit test S$10m (was S$30m); profit + S$150m market cap; S$300m market cap; shareholding spread 25% / 20% / 15% / 12%; distribution; S$500 minimum subscription** → [0-50](#ccp-1-0-50)
+- **Converting from private to public company (s 31(2) CA); pre-IPO restructuring; does the Take-over Code apply to an unlisted public company?** → [0-58](#ccp-1-0-58)
+- **Due diligence (Rule 112B, ABS guidelines); key parties; listing application and eligibility-to-list letter** → [0-59](#ccp-1-0-59)
+- **Board at listing: independent directors, resident IDs for foreign issuers, AC / NC / RC, CFO 6 months** → [0-60](#ccp-1-0-60)
+- **Can promoters sell in the IPO? How long are their shares locked up (6 months; 6 + 6 at 50%)?** → [0-61](#ccp-1-0-61)
+- **Conflicts of interest in the prospectus; general meetings in Singapore; foreign issuer primary v secondary listing** → [0-62](#ccp-1-0-62)
+- **Listing without an IPO: introduction, reverse takeover, transfer of listing status, SPAC** → [0-63](#ccp-1-0-63)
 - **Steps and timetable of an IPO: draft prospectus to SGX with the Listing Admissions Pack, lodged and registered with MAS, marketed after registration; registration 7–21 days, listing about 33 days** → [0-51](#ccp-1-0-51)
 - **What goes in the IPO prospectus? Who prepares it? Experts** → [0-52](#ccp-1-0-52)
 - **Marketing the IPO: pre-IPO placements, cornerstone investors, roadshows, advertising before lodgement** → [0-53](#ccp-1-0-53)
-- **Once listed: disclosure, half-yearly reports, IPTs 3% / 5%, acquisitions 5% / 20% / 100%, comply or explain; general mandate 50% / 20%** → [0-54](#ccp-1-0-54)
+- **Once listed: disclosure, half-yearly reports, IPTs 3% / 5%, acquisitions 5% / 20% / 100%, comply or explain; public float 10% at all times; general mandate 50% / 20%** → [0-54](#ccp-1-0-54)
+
+### ccp-1-0-57 — Who regulates listings; the 2025 reforms (disclosure-based regime)
+*Keywords: SGX RegCo, Singapore Exchange Regulation, regulator for market participants, MAS, Mainboard IPO review by SGX RegCo and MAS, Equity Capital Markets Review Group, 21 February 2025, supply initiatives, demand initiatives, regulatory measures, tax rebate 20% primary listing 10% secondary listing, 5% concessionary rate fund managers, EQDP, Equity Market Development Programme, Global Investor Programme, GIP, GEMS, Grant for Equity Market Singapore, consultation paper 15 May 2025, A Shift to a More Disclosure-Based Regime, consultation paper 29 October 2025, consolidate listing suitability and prospectus review in SGX RegCo, merit-based to disclosure-based, qualitative admission criteria streamlined, conflicts of interest disclosure, internal control weaknesses, leasehold properties, compliance with laws, profit test S$30 million removed or reduced, S$10 million, life science companies 2 years, financial watch-list removed, three consecutive years pre-tax losses, trading queries private engagement, trade-with-caution 2 weeks, trading suspension going concern*
+
+**End point:** **SGX RegCo regulates market participants. A Mainboard IPO is currently reviewed by both SGX RegCo (eligibility to list) and MAS (the prospectus).** Since 2025 Singapore has been moving to a less prescriptive, more **disclosure-based** regime: more reliance on market discipline and investors' own judgment, backed by relevant, robust disclosure and high standards of governance.
+
+**The steps:**
+
+| Date | Step |
+|---|---|
+| 21 Feb 2025 | MAS publishes the first measures proposed by the Equity Capital Markets Review Group, aimed at low liquidity, falling IPO numbers and limited investor participation |
+| 15 May 2025 | SGX RegCo consultation paper, "A Shift to a More Disclosure-Based Regime" |
+| 29 Oct 2025 | MAS consultation paper proposing to consolidate the listing-suitability and prospectus-review functions in SGX RegCo, with MAS overseeing SGX RegCo's performance |
+
+**Review Group measures (21 Feb 2025):**
+- **Supply** (attract quality listings): a 20% corporate income tax rebate for new primary listings and 10% for new secondary listings with share issuance (Singapore tax-resident companies and business trusts); an enhanced 5% concessionary tax rate for new fund manager listings; Budget 2025 support for local enterprises as a listing pipeline.
+- **Demand** (deepen liquidity): the Equity Market Development Programme (EQDP); tax incentives for fund managers investing substantially in Singapore-listed equities; limiting the Global Investor Programme's qualifying investments to equities on approved Singapore exchanges; expanding the GEMS grant to research on pre-IPO, mid-cap and small-cap companies.
+- **Regulatory:** consolidate listing-suitability and prospectus review in SGX RegCo; reduce merit-based judgment by streamlining the qualitative admission criteria; streamline prospectus requirements and listing processes; take a more targeted approach to queries, alerts and suspensions (removing the "Watchlist").
+
+**SGX RegCo's proposals (15 May 2025):**
+
+| Area | Proposal |
+|---|---|
+| Qualitative admission criteria | Replace requirements with disclosure: **disclose** material conflicts of interest (instead of resolving or mitigating them); **disclose** material internal-control weaknesses and remediation (instead of confirming none is material); drop the cap on short-lease properties for property companies (disclose the issues instead); **disclose** approval, legal and compliance issues (instead of confirming full compliance) |
+| Quantitative admission criteria | Remove or reduce the S$30m profit test (a S$10m–12m range was proposed). **It has since been reduced to S$10m** ([0-50](#ccp-1-0-50)). Life science companies: 3-year operating record cut to 2 years, if primarily engaged in laboratory R&D on their identified products in the year before listing and at least one product has developed beyond the concept stage |
+| Post-listing | Remove the Financial Watch-list (but still announce pre-tax losses for a 3rd consecutive financial year); engage privately rather than issue public trading queries; trade-with-caution alerts valid for 2 weeks; consider trading suspension only on clear evidence of going-concern issues, such as formal insolvency or restructuring proceedings |
+
+Apart from the S$10m profit test, these are **proposals**; the course materials do not say which have been implemented.
+
+*Source note: BF-CS2 s6, s38–45 (2026 contact-session slides; SILE has said they are examinable in full); SILE Banking & Fundraising announcement (test A revised from S$30m to S$10m; refer to the CS2 slides where in doubt).*
 
 ### ccp-1-0-49 — Mainboard v Catalist
-*Keywords: SGX-ST, Mainboard, Catalist, established companies, quantitative criteria, profitability, market capitalisation, sponsor-supervised, approved sponsor, no minimum quantitative criteria, growth companies, full sponsor three years*
+*Keywords: SGX-ST, Mainboard, Catalist, established companies, quantitative criteria, profitability, market capitalisation, sponsor-supervised, approved sponsor, no minimum quantitative criteria, growth companies, full sponsor three years, continuing sponsor, introducing activities, primary listing, secondary listing, REITs, business trusts, SPACs, dual-class share structures, offer document, Catalodge, OPERA, lodged with SGX-ST on behalf of MAS, sponsor confirmation of suitability, flexibility for fund raising acquisitions disposals, private v public equity*
 
-**End point:** SGX-ST has two boards. Mainboard: for established companies, with higher entry and listing requirements, including profitability or market capitalisation tests. Catalist: for smaller, fast-growing companies, with no minimum quantitative entry criteria; suitability is assessed by approved sponsors (a full sponsor must remain continuing sponsor for at least 3 years after listing).
+**End point:** **SGX-ST has two boards: the Mainboard for established companies that meet financial entry tests, and Catalist, a sponsor-supervised board with no minimum quantitative criteria.**
 
-*Source note: BF3 s12; Cyril-BF §3.3; RL-ECM p2, p4.*
+| | Mainboard | Catalist |
+|---|---|---|
+| For | Larger, more established companies that meet the financial entry requirements ([0-50](#ccp-1-0-50)) | Fast-growing local and international companies |
+| Listings | Primary and secondary; vehicles include REITs, business trusts and SPACs; dual-class share structures allowed | Primary listings only |
+| Entry criteria | Profit or market capitalisation tests | No minimum earnings, track record or capitalisation; suitability is decided by the sponsor |
+| Approval | Reviewed and approved by SGX-ST **and MAS** | Reviewed and approved by SGX-ST |
+| IPO document | **Prospectus**, lodged on MAS's OPERA and registered by MAS; MAS reviews disclosure, SGX-ST assesses eligibility | **Offer document** (disclosure similar to a prospectus), lodged with SGX-ST acting for MAS and uploaded on Catalodge; the sponsor confirms the applicant is suitable and complies with the rules |
+| Sponsor | Not required | A **full sponsor** (authorised by SGX to conduct introducing activities) must be appointed and act as **continuing sponsor for at least 3 years** |
+| After listing | — | Greater flexibility for later fund raising, acquisitions and disposals |
+
+Both boards give liquidity on a public market, with lock-ups only for certain founders and pre-IPO investors ([0-61](#ccp-1-0-61)); private fundraising is relatively illiquid ([0-43](#ccp-1-0-43)).
+
+*Source note: BF-CS2 s2, s7, s12, s20 (2026 contact-session slides; SILE has said they are examinable in full); BF3 s12; Cyril-BF §3.3; RL-ECM p2, p4.*
 
 ### ccp-1-0-50 — Mainboard admission criteria
-*Keywords: Mainboard listing criteria, profitability test A S$10 million pre-tax profit, S$30 million (old figure), three-year track record, profitability test B, market capitalisation S$150 million, market capitalisation test S$300 million operating revenue, same business same management, positive operating cash flow, shareholding spread, 500 shareholders, public float 12% to 25%, working capital 12 months, independent directors*
+*Keywords: Mainboard listing criteria, Rule 210(2), going concern, successor of a going concern, Profits Criteria 1, profitability test A, S$10 million pre-tax profit, S$30 million old figure, three-year operating track record, Profits Criteria 2, profitability test B, market capitalisation S$150 million, Market Capitalisation Criteria, test C, S$300 million, operating revenue actual or pro forma, non-recurrent income excluded, same business same management, shareholding spread, public float 25% 20% 15% 12%, S$400 million, S$1 billion, 500 public shareholders, Catalist 15% 200 shareholders, public definition, existing public shareholders 5%, distribution requirements, offer size S$75 million S$120 million, 40% of invitation shares, S$15 million, 0.8%, S$300,000, 20% of invitation shares, 0.4%, orderly secondary market, corner, minimum subscription S$500, S$200, board lot, working capital 12 months*
 
-**End point:** **A Mainboard issuer needs at least a 1-year track record and must meet one of three tests:**
+**End point:** **A Mainboard issuer must be a going concern (or the successor of one) and meet one of three tests (Rule 210(2)):**
 
 | Test | Profit / revenue | Track record | Market capitalisation |
 |---|---|---|---|
-| (A) | Pre-tax profit of at least S$10m in the latest financial year | 3-year operating track record | — |
-| (B) | Profitable in the latest financial year | 3-year operating track record | At least S$150m at listing |
-| (C) | Operating revenue in the latest financial year | — | At least S$300m |
+| (A) Profits Criteria 1 | Consolidated pre-tax profit of at least **S$10m** in the latest financial year (full-year audited accounts) | At least 3 years | — |
+| (B) Profits Criteria 2 | Pre-tax profit in the latest financial year | At least 3 years | At least S$150m |
+| (C) Market Capitalisation Criteria | Operating revenue (actual or pro forma) in the latest completed financial year | — | At least S$300m |
 
-Under A and B, the business and management must be substantially the same throughout the track record and the group must be financially healthy (positive operating cash flow).
+Market capitalisation is measured at the issue price on the post-invitation issued share capital. **Catalist** has no minimum earnings, track record or capitalisation.
 
-**Other requirements:**
-- a shareholding spread (at least 500 shareholders and a public float of 12–25% depending on size);
-- sufficient working capital for 12 months;
-- at least two independent directors.
+**S$10m, not S$30m:** the test A threshold was cut from S$30m to S$10m (see [0-57](#ccp-1-0-57)). Older materials still say S$30m.
 
-*Source note: Cyril-BF "Misc. stuff from the readings"; RL-ECM p4–7 (law at 1 Feb 2022); SGX Rulebook Mainboard Rule 210(2) (rulebook.sgx.com, current at 11 Nov 2026). Conflict: Cyril-BF and RL-ECM give test A as S$30m consolidated pre-tax profit; the current Rule 210(2)(a) requires S$10m, which is followed. Tests B and C are unchanged.*
+**Profit tests (A and B):** non-recurrent income and items from activities outside the ordinary course of business are excluded, and the issuer must have carried on substantially the same business, under substantially the same management, throughout the 3-year track record.
+
+**Shareholding spread at listing:**
+
+| Market capitalisation | Post-invitation share capital held by the public | Public shareholders |
+|---|---|---|
+| Less than S$300m | At least 25% | At least 500 |
+| S$300m to under S$400m | At least 20% | At least 500 |
+| S$400m to under S$1bn | At least 15% | At least 500 |
+| S$1bn or more | At least 12% | At least 500 |
+| Catalist (any size) | At least 15% | At least 200 |
+
+"Public" means anyone other than the directors, CEO, substantial shareholders or controlling shareholders of the issuer and its subsidiaries, and their associates. Existing public shareholders count only up to 5% of the post-invitation share capital, and only if their shares are not under moratorium.
+
+**Distribution (Mainboard):**
+
+| Total offer size | Requirement |
+|---|---|
+| Less than S$75m | At least 40% of the invitation shares or S$15m, whichever is lower, distributed to investors each allotted no more than 0.8% of the invitation shares or S$300,000 worth, whichever is lower |
+| S$75m to under S$120m | At least 20% of the invitation shares distributed to investors each allotted no more than 0.4% of them |
+| S$120m or more | None |
+
+Catalist has no quantitative distribution requirement, but the distribution should give an orderly secondary market and be unlikely to lead to a corner.
+
+**Minimum subscription per investor at IPO:** S$500 on the Mainboard and S$200 on Catalist, in integral multiples of a board lot.
+
+**Also needed:** sufficient working capital for 12 months, and the board and committees in [0-60](#ccp-1-0-60).
+
+*Source note: BF-CS2 s8–11 (2026 contact-session slides; SILE has said they are examinable in full); SILE Banking & Fundraising announcement (test A revised from S$30m to S$10m; "where in doubt, please refer to the uploaded CS2 slides"); SGX Rulebook Mainboard Rule 210(2) (rulebook.sgx.com, current at 11 Nov 2026); RL-ECM p4–7 (law at 1 Feb 2022; working capital); Cyril-BF "Misc. stuff from the readings". Conflict: RL-ECM and Cyril-BF give test A as S$30m and a 1-year minimum track record; the 2026 slides and the SILE announcement are followed.*
 
 ### ccp-1-0-51 — Key steps and timetable of an IPO
 *Keywords: IPO steps, steps of an IPO, draft prospectus submitted to SGX, registered with the MAS not SGX, marketed to the public after registration, pre-IPO restructuring, due diligence, prospectus drafting, listing application, Listing Admissions Pack, SGX-ST review 2 to 4 months, MAS pre-lodgement review, lodgement, OPERA, registration lodgement plus 7 to 21 days, underwriting agreement, pricing and allocation, public offer about 28 days, listing about 33 days, 6 to 12 months*
@@ -975,7 +1058,18 @@ Under A and B, the business and management must be substantially the same throug
 9. pricing and allocation of shares;
 10. admission to the Official List and listing and quotation.
 
-**Timetable:**
+**What an IPO involves:** pre-IPO restructuring ([0-58](#ccp-1-0-58)); the IPO document, a prospectus or (Catalist) offer document ([0-52](#ccp-1-0-52)); due diligence and the listing application ([0-59](#ccp-1-0-59)); directors and management ([0-60](#ccp-1-0-60)); restrictions on promoters' shares and the moratorium ([0-61](#ccp-1-0-61)); conflicts of interest, general meetings and foreign companies ([0-62](#ccp-1-0-62)).
+
+**Typical Mainboard timeline (with an offering):**
+
+| Stage | Next step, and how long |
+|---|---|
+| Preparation; Section (A) of the listing application to SGX-ST, which assesses key issues | Section (B) of the listing application to SGX-ST and the draft prospectus to MAS: 3–6 weeks later |
+| SGX-ST review and MAS pre-lodgement review | Lodgement of the preliminary prospectus with MAS: 6–8 weeks later |
+| Public comment | Registration of the final prospectus with MAS: 1–4 weeks later |
+| Registration and launch | Close of offer: 1–2 weeks later, then trading starts |
+
+**Older timetable:**
 
 | Event | When |
 |---|---|
@@ -988,21 +1082,26 @@ The whole process takes about 6–12 months.
 
 Exam pattern (2023 Q17, D): the draft prospectus goes to **SGX-ST** with the Listing Admissions Pack; after review the prospectus is **lodged with and registered by MAS** (never registered by SGX); the shares are offered to the public **after registration**. Advertising the IPO before lodgement with MAS is prohibited ([0-53](#ccp-1-0-53)).
 
-*Source note: BF3 s13; Cyril-BF §3.3.2 and "Timeline for SGX Mainboard Listing"; RL-ECM p9, p23 (Admissions Pack submitted to SGX-ST "together with the draft prospectus"), p20 (no advertisement before lodgement).*
+*Source note: BF-CS2 s13, s16 (2026 timeline and IPO process list; the Catalist timeline slide is a picture with no text); BF3 s13; Cyril-BF §3.3.2 and "Timeline for SGX Mainboard Listing"; RL-ECM p9, p23 (Admissions Pack submitted to SGX-ST "together with the draft prospectus"), p20 (no advertisement before lodgement).*
 
 ### ccp-1-0-52 — The IPO prospectus: contents, preparation, responsibility
-*Keywords: IPO prospectus, all information reasonably required, informed assessment, rights and liabilities attaching to shares, assets and liabilities, profits and losses, financial position, prospects, prepared by issuer and advisers, experts reports, valuers, criminal and civil liability, omissions, misleading statements*
+*Keywords: IPO prospectus, all information reasonably required, informed assessment, rights and liabilities attaching to shares, assets and liabilities, profits and losses, financial position, prospects, prepared by issuer and advisers, experts reports, valuers, criminal and civil liability, omissions, misleading statements, s 240 SFA, s 243 SFA, ss 253 254 SFA, new circumstance since lodgement, offer document*
 
 **End point:** **The prospectus must contain all information that investors and their professional advisers would reasonably require to make an informed assessment of the shares**, including the rights and liabilities attaching to them and the issuer's assets and liabilities, profits and losses, financial position and performance, and prospects.
 
 **Preparation:** by the issuer and its advisers (with expert reports, e.g. valuers or industry consultants, where relevant), after due diligence to verify key statements.
 
-**Responsibility:** the issuer and its directors face criminal and civil liability for omissions and misleading statements (see [0-38](#ccp-1-0-38)).
+**The SFA rules:**
+- **s 240:** an offer of securities must be made in or accompanied by a prospectus prepared under that section, lodged with and registered by MAS, and complying with MAS's requirements;
+- **s 243:** contents, as above, plus the matters MAS prescribes;
+- **ss 253–254:** the issuer and its directors, among others, face criminal and civil liability where the prospectus contains a **false or misleading statement**, **omits** information s 243 requires, or omits a **new circumstance** that has arisen since lodgement and would have had to be included had it arisen before (see [0-38](#ccp-1-0-38)).
 
-*Source note: BF3 s14; Cyril-BF §3.3.1.*
+**Catalist:** an offer document with disclosure similar to a prospectus ([0-49](#ccp-1-0-49)).
+
+*Source note: BF-CS2 s4, s20; BF3 s14; Cyril-BF §3.3.1.*
 
 ### ccp-1-0-53 — IPO marketing
-*Keywords: IPO marketing, pre-IPO placements, cornerstone investors, IPO price, roadshows, institutional and accredited investors, after lodgement, advertising, retail offer, no advertising before lodgement, research reports exception*
+*Keywords: IPO marketing, pre-IPO placements, cornerstone investors, IPO price, roadshows, institutional and accredited investors, after lodgement, advertising, retail offer, no advertising before lodgement, research reports exception, s 251 SFA, advertising restriction, normal advertising of business, preliminary document, institutional investors, relevant persons*
 
 **End point:** Four methods:
 1. **pre-IPO placements** to early investors, building the issuer's credentials;
@@ -1010,21 +1109,151 @@ Exam pattern (2023 Q17, D): the draft prospectus goes to **SGX-ST** with the Lis
 3. **roadshows** for institutional and accredited investors after the prospectus is lodged;
 4. **advertising and other publicity**, relevant to retail offers only. Advertising before the prospectus is lodged with MAS is prohibited, subject to exceptions (e.g. certain research reports).
 
-*Source note: BF3 s15; Cyril-BF §3.3.3; RL-ECM p20.*
+**s 251 SFA:** where a prospectus is required, no one may advertise the offer or intended offer, or publish a statement that refers to it or is reasonably likely to induce people to subscribe or buy, unless the section allows it.
+- **Relevant factors:** whether the statement is part of the business's normal advertising, genuinely aimed at keeping or attracting customers; and whether it deals materially with the entity's affairs and is likely to encourage investment decisions on the statement rather than on the prospectus.
+- **Preliminary document:** before MAS registers the prospectus, a lodged preliminary document may be given to institutional investors and relevant persons (including accredited investors) without breaching s 251, if it meets the prescribed requirements.
+
+*Source note: BF-CS2 s21; BF3 s15; Cyril-BF §3.3.3; RL-ECM p20.*
 
 ### ccp-1-0-54 — Continuing obligations after listing; follow-on share issues
-*Keywords: continuing obligations, disclosure of material information, false market, periodic financial reporting, 45 days, 60 days, interested person transactions 3% 5%, acquisitions and realisations 5% 20% 100%, corporate governance comply or explain, general mandate 50% 20% pro rata, rights issue, placement 10% discount*
+*Keywords: continuing obligations, disclosure of material information, false market, periodic financial reporting, 45 days, 60 days, interested person transactions 3% 5%, acquisitions and realisations 5% 20% 100%, corporate governance comply or explain, general mandate 50% 20% pro rata, rights issue, placement 10% discount, public float 10% at all times, treasury shares excluded, suspension, 3 months to restore, removal from Official List, dealing in securities, black-out period, sustainability reporting, financial assistance*
 
 **End point:** Once listed the issuer must:
 1. disclose material information (to avoid a false market or that would materially affect price) and clarify rumours;
 2. report financial results periodically (half-year within 45 days, full year within 60 days; quarterly where risk-based conditions apply);
 3. comply with the IPT rules (announce at 3% of NTA, shareholders' approval at 5%);
 4. announce acquisitions and disposals exceeding 5% of the relative figures, with shareholder approval above 20% (and more above 100%);
-5. comply or explain against the Code of Corporate Governance.
+5. comply or explain against the Code of Corporate Governance;
+6. keep **at least 10% of the listed class** (excluding treasury shares, preference shares and convertible equity securities) **in public hands at all times**. If it falls below 10%, the issuer must announce this as soon as practicable and SGX may suspend trading; SGX may allow 3 months (or longer) to restore it, after which the company may be removed from the Official List;
+7. state in the annual report whether and how it has followed the best practices on dealings in securities: its own internal compliance code, no dealing by officers on short-term considerations, and no dealing in the black-out periods (two weeks before each of the first three quarterly results where it reports quarterly; one month before half-year and full-year results where it doesn't) ([1-54](#ccp-1-1-54)).
+
+**Immediate announcements** cover significant transactions (acquisitions, disposals and financial assistance), IPTs and material information ([1-8](#ccp-1-1-8)); **periodic reporting** covers financial statements, the annual report and sustainability reporting; and **shareholders' approval** is needed for some significant transactions and IPTs.
 
 **Follow-on equity:** a Mainboard general mandate allows issuing up to 50% of issued shares, of which no more than 20% other than pro rata to existing shareholders. Details are in Subject 1.
 
-*Source note: BF3 s16; Cyril-BF §3.3.4; RL-ECM p13, p27–28; SGX Rulebook Mainboard Rule 806(2) (current at 11 Nov 2026). Corporate Governance blocks [1-8](#ccp-1-1-8), [1-17](#ccp-1-1-17), [1-26](#ccp-1-1-26), [1-34](#ccp-1-1-34).*
+*Source note: BF-CS2 s33–36 (s36 cites Rule 1204(19); the Mainboard rule in the Reading List is Rule 1207(19)); BF3 s16; Cyril-BF §3.3.4; RL-ECM p13, p27–28; SGX Rulebook Mainboard Rule 806(2) (current at 11 Nov 2026). Corporate Governance blocks [1-8](#ccp-1-1-8), [1-17](#ccp-1-1-17), [1-26](#ccp-1-1-26), [1-34](#ccp-1-1-34).*
+
+### ccp-1-0-58 — Pre-IPO restructuring; converting to a public company; Take-over Code
+*Keywords: pre-IPO restructuring, conversion from private to public company, s 18 Companies Act, private company restrictions, transfer restrictions, 50 members, no invitation to the public, s 31(2) Companies Act, special resolution, change of name, statement in lieu of prospectus, Sixth Schedule, s 61(2)(b) declaration, ACRA lodgement, share split, share swap, group restructuring, single corporation, parent with subsidiaries, non-core assets taken out, tax, dividend flow, Singapore Code on Take-overs and Mergers, s 321 SFA, non-statutory, fair and equal treatment, unlisted public company more than 50 shareholders, NTA S$5 million, Securities Industry Council waiver*
+
+**End point:** **Before an IPO the company usually restructures: it converts from private to public, may split or swap shares, and reorganises the group so that the business sits in one company or a parent with subsidiaries.** Activities, assets and liabilities outside the core business are taken out of the listing group. Tax on a cross-border structure and the flow of dividends should be considered.
+
+**Why convert:** a private company's constitution must restrict share transfers, limit its members to 50, and prohibit any invitation to the public to subscribe for its shares or debentures (s 18 CA). It cannot offer shares to the public.
+
+**How to convert (s 31(2) CA):** lodge with ACRA:
+- (a) the special resolution to convert, with a suitable change to its name;
+- (b) a statement in lieu of prospectus (in the form in the Sixth Schedule); and
+- (c) a declaration that s 61(2)(b) has been complied with.
+
+On conversion, the s 18(1) restrictions cease to form part of the constitution.
+
+**Singapore Code on Take-overs and Mergers:**
+- issued by MAS under s 321 SFA; it is non-statutory, with no force of law;
+- primary objective: fair and equal treatment of all shareholders in a take-over or merger;
+- applies to corporations with a primary listing of equity securities in Singapore, business trusts with a primary listing of units in Singapore, and REITs;
+- **also applies to unlisted public companies (and unlisted registered business trusts) with more than 50 shareholders (or unitholders) and net tangible assets of S$5m or more;**
+- the Securities Industry Council may waive its application, considering e.g. the number of Singapore shareholders, the extent of trading in Singapore, and protection under any foreign take-over law.
+
+*Source note: BF-CS2 s17–19 (2026 contact-session slides; SILE has said they are examinable in full); CA ss 18, 31(2) as stated in the slides. The slides say "Securities Industries Council"; the body is the Securities Industry Council.*
+
+### ccp-1-0-59 — Due diligence and the listing application
+*Keywords: due diligence, Rule 112B Listing Manual, Association of Banks in Singapore, ABS Listings Due Diligence Guidelines, issue manager, sponsor, reasonably extensive process of checking and verifying, no false or misleading statement, no omission of material information, scope of due diligence, type of issuer, nature of securities, industry, jurisdiction, listing application, Rules 245 and 246, eligibility-to-list letter, conditions, lodged prospectus not materially different, Catalist pre-admission notification, sponsor primary responsibility, absolute discretion, MAS Notice SFA 04-N21 corporate finance advisers, key parties, issue manager, underwriter, reporting accountants, auditors, valuers, industry consultants, tax consultants, lawyers for issuer, lawyers for issue manager*
+
+**End point:** **SGX-ST has regard to the Association of Banks in Singapore (ABS) due diligence guidelines when assessing whether due diligence was adequate (Rule 112B).**
+
+**Who does it:** the issue manager (or, on Catalist, the sponsor), helped by the other advisers and experts, must carry out a reasonably extensive process of checking and verifying that the prospectus contains no false or misleading statement and omits no material information, before it is submitted to SGX-ST and lodged with MAS (or SGX-ST).
+
+**Scope depends on:** the type of issuer, the nature of the securities, the nature of the industry and business, and the jurisdiction(s) in which the issuer operates. Due diligence covers legal, financial, business, tax and management matters.
+
+**Key parties in an IPO:** the issuer; the issue manager(s) and underwriter(s); lawyers for the issuer; lawyers for the issue manager(s) and underwriter(s); auditors and reporting accountants; tax consultants; valuers, industry consultants and other experts.
+
+**Listing application:**
+
+| Mainboard | Catalist |
+|---|---|
+| The listing application is prepared under Rules 245 and 246 | The sponsor submits a pre-admission notification under the Catalist Rules |
+| SGX-ST decides whether the listing requirements are met and whether to issue an **eligibility-to-list letter**, with or without conditions | The sponsor has primary responsibility for assessing suitability; SGX may require it to do more due diligence |
+| The prospectus is lodged with MAS and a copy given to SGX-ST; it should not differ materially from the one the eligibility-to-list letter was based on | SGX normally admits the applicant on receiving conforming documents from the sponsor, but may in its absolute discretion impose conditions, or delay or refuse admission |
+
+**Regulatory regime:** the SFA and the Securities and Futures (Offers of Investments) (Securities and Securities-based Derivatives Contracts) Regulations 2018; the Listing Manual (with practice notes and guidance); the Code of Corporate Governance 2018 (comply or explain); the ABS guidelines; and MAS Notice SFA 04-N21 on business conduct of corporate finance advisers.
+
+*Source note: BF-CS2 s3, s15, s22–23.*
+
+### ccp-1-0-60 — Directors and management at listing
+*Keywords: directors at listing, board composition, non-executive majority, independent majority if Chairman not independent, at least 2 independent directors, free of material business or financial connection, foreign issuer, resident in Singapore, 2 Mainboard, 1 Catalist, Audit Committee, Nominating Committee, Remuneration Committee, independence tests, three financial years, immediate family, nine years, experience and expertise, character and integrity, controlling shareholders, substantially same management, CFO six months before listing application*
+
+**End point:** **At listing the board must include at least 2 non-executive independent directors free of any material business or financial connection with the issuer, and the issuer must have an Audit Committee, a Nominating Committee and a Remuneration Committee.**
+
+- Non-executive directors should be a majority of the board, and independent directors a majority where the Chairman is not independent (see [1-38](#ccp-1-1-38)).
+- **Foreign issuers:** at least 2 of the independent directors (Mainboard), or 1 (Catalist), must be resident in Singapore.
+- **Independence:** the mandatory tests (employment in the last three financial years; an immediate family member whose pay the RC sets; more than nine years' service) are in [1-37](#ccp-1-1-37). The Code adds the general test: independent in conduct, character and judgment, with no relationship that could interfere, or reasonably be perceived to interfere, with independent business judgment.
+- Directors and executive officers should have the experience and expertise to manage the group's business.
+- Directors, management and controlling shareholders must have the **character and integrity** expected of a listed issuer.
+- Mainboard issuers listing under a **profit test** should have had substantially the same management throughout the 3-year track record.
+- **The CFO should be in place for at least 6 months before the listing application.**
+
+*Source note: BF-CS2 s24–25; LM r 210(5)(c)–(e) and CODE Provision 2.1 as summarised there.*
+
+### ccp-1-0-61 — Promoters' shares: sale restrictions and moratorium after listing
+*Keywords: promoters, controlling shareholders and associates, executive directors 5% or more, vendor shares, Catalist 50% restriction, Mainboard no restriction, moratorium, lock-up, 6 months entire shareholding, 50% for next 6 months, Profits Criteria, Market Capitalisation Criteria, pre-IPO investors, investors connected to issue manager or sponsor, bonus issue, sub-division, consolidation*
+
+**End point:** **Promoters' shares are locked up after listing; how long depends on the board and the admission test.**
+
+**Who are promoters:**
+- controlling shareholders and their associates; and
+- executive directors with an interest in 5% or more of the issued share capital (excluding subsidiary holdings) at listing.
+
+**Selling vendor shares in the IPO:**
+- **Mainboard:** no restriction.
+- **Catalist:** promoters must not sell vendor shares if they together own less than 50% of the issued capital at listing, or if the sale would take them below 50%.
+
+**Moratorium after listing:**
+
+| Issuer | Locked up |
+|---|---|
+| Mainboard, profit test (A or B) | Promoters' entire shareholding at listing, for the first 6 months |
+| Mainboard, market capitalisation test (C) | The entire shareholding for the first 6 months, **then at least 50%** of the original holding (adjusted for bonus issues, sub-divisions or consolidations) for the next 6 months |
+| Catalist | As for the Mainboard market capitalisation test |
+
+The moratorium also applies to pre-IPO investors and to investors connected with the issue manager (Mainboard) or sponsor (Catalist).
+
+*Source note: BF-CS2 s26–27.*
+
+### ccp-1-0-62 — Conflicts of interest; general meetings; foreign issuers
+*Keywords: conflicts of interest, interested person, directors CEO controlling shareholders associates, same business, similar products, prospectus disclosure, measures to resolve or mitigate, general meetings in Singapore, information meetings, foreign company, primary listing comply in full, English, change in law of place of incorporation, secondary listing Mainboard only, home exchange, undertakings*
+
+**End point:**
+
+**Conflicts of interest:** a conflict arises where an interested person (a director, the CEO, a controlling shareholder, or an associate of any of them) has an interest in an entity or group carrying on the same business, or dealing in similar products, as the issuer or its group. The prospectus must disclose:
+- the name of that entity (or the immediate holding entity of the group) and a description of its business;
+- the interested person involved, and the nature and extent of the interest or involvement in its management;
+- the conflict that arises;
+- any measures to resolve or mitigate it, and if none, why not.
+
+**General meetings:** an issuer with a primary listing on either board must hold all its general meetings in Singapore, unless the law of its place of incorporation prohibits this. If it meets abroad, it should hold information meetings in Singapore and let Singapore-based shareholders follow the proceedings.
+
+**Foreign issuers:**
+
+| Primary listing | Secondary listing (Mainboard only) |
+|---|---|
+| Must comply with the listing rules in full | Need not comply with the listing rules, if it undertakes to: (i) release all information and documents to SGX-ST in English at the same time as to its home exchange; (ii) tell SGX-ST of any issue of further securities in a listed class and the home exchange's decision; and (iii) comply with any other listing rules SGX-ST applies |
+| Releases everything to SGX-ST in English, and confirms it will announce any change in the law of its place of incorporation that may affect shareholders' rights or obligations | — |
+
+*Source note: BF-CS2 s28–30.*
+
+### ccp-1-0-63 — Other ways to list: introduction, reverse takeover, transfer of listing status, SPAC
+*Keywords: other listing options, listing by way of introduction, secondary listing, no offer of securities, shareholding spread, reverse takeover, RTO, M&A between listed company and target, transfer of listing status, scheme of arrangement, special purpose acquisition company, SPAC, business combination, de-SPAC, merger, share exchange, asset acquisition*
+
+**End point:** Besides an IPO with an offer, a company can list by:
+
+| Route | What it is |
+|---|---|
+| Secondary listing / listing by way of introduction | Listing without any offer of securities; the shareholding spread requirements must still be met |
+| Reverse takeover | An M&A transaction between a listed company and a target company |
+| Transfer of listing status | The listed company's status passes to another company, e.g. by a scheme of arrangement |
+| SPAC / business combination (de-SPAC) | A SPAC acquires an operating business or assets, e.g. by merger, share exchange, asset or share acquisition, or reorganisation |
+
+*Source note: BF-CS2 s31.*
 
 ## 1.I Introduction to corporate governance
 
@@ -2590,13 +2819,15 @@ Liquidator v judicial manager (2021 INS Q30: A): a judicial manager has power to
 *Source note: INS1 s28–30; INS-SYL p4 (s 218); Cyril-INS §1.5.2.*
 
 ### ccp-1-2-23 — Insolvency set-off (s 219)
-*Keywords: insolvency set-off, s 219 IRDA, mutual credits mutual debts mutual dealings, mandatory, net balance provable, account taken at commencement date of application, personally liable, beneficially own, clear and ascertainable, contingent claims, excluded debts after notice, displaces contractual and equitable set-off, Good Property Land v Societe Generale, Park Hotel CQ v Law Ching Hung, Feima misfeasance not a dealing*
+*Keywords: insolvency set-off, s 219 IRDA, mutual credits mutual debts mutual dealings, mandatory, net balance provable, mutuality at date of winding up order, Annotated Guide, Parliamentary Debates 1 October 2018, Lau Lee Sheng v Envy Asset Management obiter, date of application older view, personally liable, beneficially own, clear and ascertainable, contingent claims, excluded debts after notice, displaces contractual and equitable set-off, Good Property Land v Societe Generale, Park Hotel CQ v Law Ching Hung, Feima misfeasance not a dealing*
 
 **End point:** **Where there have been mutual credits, mutual debts or other mutual dealings between the company and a creditor, an account is taken and only the net balance is provable (s 219(2))**; e.g. creditor owes $10, company owes $40, creditor proves for $30.
 
 **Mandatory:** insolvency set-off displaces all other set-off, legal, equitable or contractual (*Park Hotel CQ v Law Ching Hung* [2024] 5 SLR 138).
 
-**Date:** the account is taken as at the commencement of winding up, the date of the application (*Good Property Land v Société Générale* [1996] 1 SLR(R) 884), though later events may be considered for valuation.
+**Date:** mutuality is determined at the **date of the winding-up order** (Annotated Guide to the Singapore Insolvency Legislation at 11.009–11.012; Singapore Parliamentary Debates, Vol 94, Sitting No 83, 1 Oct 2018). Later events may be considered for valuation.
+- **The other view:** the date of the application, the commencement of the winding up (*Good Property Land v Société Générale* [1996] 1 SLR(R) 884). *Lau Lee Sheng v Envy Asset Management* [2026] 1 SLR 964 at [156] points that way, but only obiter.
+- **For the exam, take the date of the winding-up order.**
 
 **Mutuality:** each party must be personally liable for the debt owed to the other, and own beneficially the debt owed to it, clearly and without inquiry.
 
@@ -2605,7 +2836,7 @@ Liquidator v judicial manager (2021 INS Q30: A): a judicial manager has power to
 - debts incurred after the creditor had notice of the pending application;
 - a liquidator's misfeasance claim is not a "dealing" (*Feima International v Kyen Resources* [2022] SGHC 304).
 
-*Source note: INS1 s31–34; INS-CS1 p17, p20–21, p62; INS-SYL p4; Cyril-INS §1.5.3. Conflict: INS1 s32 first says the account is taken at "the date of the winding up order", then corrects it to the date of the application; INS-CS1 p20 and s 126 support the application date, which is followed.*
+*Source note: INS1 s31–34; INS-CS1 p17, p20–21, p62; INS-SYL p4; Cyril-INS §1.5.3. Conflict: the original INS-CS1 p20 gave the application date (Good Property Land, affirmed in Lau Lee Sheng at [156]); INS-CS1-A p20 (amended deck) replaced it with the date of the winding-up order, citing the Annotated Guide and the 2018 Parliamentary Debates, with Lau Lee Sheng as "cf. … albeit obiter". INS1 s32 also says "the date of the winding up order" before mentioning the application date. The amended deck is followed.*
 
 ### ccp-1-2-24 — Interest on debts (s 222); foreign currency claims
 *Keywords: interest on debts, s 222 IRDA, prescribed rate, written instrument payable at certain time, written demand with notice of interest, period up to commencement, foreign currency conversion date, Re Lehman Brothers Finance Asia, date of winding up order, secured creditor interest realise within 12 months s 223*
@@ -3774,7 +4005,7 @@ The claimant must still issue an in rem claim within the time bar.
 ### ccp-1-3-14 — Duty of full and frank disclosure
 *Keywords: full and frank disclosure, ex parte application, material facts, knock-out blow, The Eagle Prestige, defences on the merits not generally required, abuse of process, The Vasiliy Golovnin prior arrest or action for same claim, The Xin Chang Shu agent or principal, The Ocean Winner restructuring orders, arbitration agreement, set aside warrant, damages*
 
-**End point:** **An arrest is applied for ex parte, so the claimant must make full and frank disclosure of all material facts, including facts that are disadvantageous or fatal to its application.**
+**End point:** **An arrest is applied for ex parte, so the claimant must make full and frank disclosure of all material facts, including facts that are disadvantageous or fatal to its application.** This means all the evidence, points of law and circumstances that could influence the Court's decision.
 
 **Scope:** given the low merits threshold, it need not generally disclose defences the owner may raise; but it must disclose matters of such weight as to deliver a "knock-out blow" to the claim, or facts showing the arrest would be an abuse of process (*The Eagle Prestige* [2010] SGHC 93).
 
@@ -3785,7 +4016,7 @@ The claimant must still issue an in rem claim within the time bar.
 
 **Breach:** the Court may set aside the warrant, and if the failure was deliberate or malicious the claimant may be liable for substantial damages for wrongful arrest.
 
-*Source note: ADM2 s11; ADM1 s12; ADM-LP p4 (Eagle Prestige, Xin Chang Shu); Cel-ADM (lecture 2, quoting The Eagle Prestige at [84]–[85]); Cyril-ADM §3.2.*
+*Source note: ADM2 s11 (repeated in ADM-CS1 s11, the 2026 contact-session deck); ADM1 s12; ADM-LP p4 (Eagle Prestige, Xin Chang Shu); Cel-ADM (lecture 2, quoting The Eagle Prestige at [84]–[85]); Cyril-ADM §3.2.*
 
 ### ccp-1-3-15 — Pre-arrest preparation; caveats against arrest
 *Keywords: ship watch, tracking, ownership searches, Seaweb, Portnet, registry, list of vessels under arrest, deposit for Sheriff's expenses, caveat against arrest, Form 52, undertaking to provide security, caveat search*
@@ -3844,6 +4075,8 @@ Arrests can be made after hours in urgent cases.
 
 **End point:** **After arrest the owner must provide security to obtain release. The claimant may demand security for its reasonably arguable best case — principal, plus interest (usually up to 3 years) and costs (*The Moschanthy*) — but not more than the value of the arrested ship.**
 
+**Purpose:** once posted, the security is a secure fund from which the claimant can be paid after it obtains judgment, and the ship is released.
+
 **Justification:** it must quantify and explain the demand with a breakdown (*The H156*; *The Evpo Agsa*); how much supporting documentation is needed varies with the case (*The Arktis Fighter* [2001] 3 SLR(R) 394).
 
 **Conduct:** the arresting party must act with expedition, not abuse the arrest by acting oppressively or unreasonably, and act in good faith. A claimant cannot insist on security for its principal only being inadequate, nor demand more than this.
@@ -3854,7 +4087,7 @@ Arrests can be made after hours in urgent cases.
 - security answerable only to a foreign (e.g. English) court's judgment;
 - the claim quantum "only", leaving out interest and costs.
 
-*Source note: ADM2 s12, s20 (sample question; no answer given); ADM1 s9; Cyril-ADM §4.1 (must not abuse the power of arrest by acting oppressively or unreasonably); Cel-ADM (lecture 3). Treating a 48-hour take-it-or-leave-it deadline as oppressive is this pack's application of that rule.*
+*Source note: ADM2 s12, s20 (sample question; no answer given); ADM-CS1 s12 (the 2026 contact-session deck repeats ADM2: purpose of security); ADM1 s9; Cyril-ADM §4.1 (must not abuse the power of arrest by acting oppressively or unreasonably); Cel-ADM (lecture 3). Treating a 48-hour take-it-or-leave-it deadline as oppressive is this pack's application of that rule.*
 
 ### ccp-1-3-19 — Acceptable forms of security
 *Keywords: acceptable security, bank guarantee first class Singapore bank, letter of undertaking reputable P&I Club, H&M underwriters, The Arcadia Spirit, The Arktis Fighter, financial information of club, payment into court, bail bond O 33 r 16, The Piya Bhum, foreign club no assets, solicitors' letter of undertaking, wording, final judgment of English court, Fillberth Side P&I Club*
