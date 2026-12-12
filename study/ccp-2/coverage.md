@@ -26,7 +26,9 @@ feeds `ccp-2-2-10`, `ccp-2-2-17` and the new `ccp-2-2-26` and `ccp-2-2-27` (2.II
 s 54 definition of a merger, the Fourth Schedule, the SLC theories of harm, notification or remedies; those blocks still
 rest on the slides, Cyril and the 2025 lecture transcript.
 
-**Audit fill (18–19 Nov 2026, from `audits/ccp-2-audit.md`):** every thin or missing item the audit confirmed was filled, core and optional-guide alike, giving 20 new Sub-points and 20 new blocks (`ccp-2-0-54`–`0-59`, `1-44`–`1-46`, `2-28`–`2-35`, `3-23`–`3-25`), with many existing blocks extended. New sources: the Acts (Companies Act 2020 Rev Ed, consolidation in force 1 Jul 2023; ITA consolidation to 1 Jan 2024; Competition Act consolidation in force 1 Apr 2022), the Take-over Code (24 Jan 2019 version), the CCCS Guidelines (`s34G`, `s47G`, `MDG`, `MG`), CCCS decisions in Nic's `4. CCCS Cases`, IRAS pages and e-Tax Guides, and the Taxation Learning Plan cases read on eLitigation. Where the held statute is older than current law (s 13W after Budget 2025; the M&A allowance extended to 31 Dec 2030), the block says so and follows the current position. Skipped as non-examinable: the three Taxation instruments the Learning Plan marks "for reference only" (Automation Equipment Rules, QDS and QPDS Regulations), slide content marked non-examinable, and the Competition texts the Learning Plan lists only as FYI or further reading (other Guidelines chapters, Whish & Bailey).
+**Audit fill (18–19 Nov 2026, from `archive/2026-S2/audits/ccp-2-audit.md`):** every thin or missing item the audit confirmed was filled, core and optional-guide alike, giving 20 new Sub-points and 20 new blocks (`ccp-2-0-54`–`0-59`, `1-44`–`1-46`, `2-28`–`2-35`, `3-23`–`3-25`), with many existing blocks extended. New sources: the Acts (Companies Act 2020 Rev Ed, consolidation in force 1 Jul 2023; ITA consolidation to 1 Jan 2024; Competition Act consolidation in force 1 Apr 2022), the Take-over Code (24 Jan 2019 version), the CCCS Guidelines (`s34G`, `s47G`, `MDG`, `MG`), CCCS decisions in Nic's `4. CCCS Cases`, IRAS pages and e-Tax Guides, and the Taxation Learning Plan cases read on eLitigation. Where the held statute is older than current law (s 13W after Budget 2025; the M&A allowance extended to 31 Dec 2030), the block says so and follows the current position. Skipped as non-examinable: the three Taxation instruments the Learning Plan marks "for reference only" (Automation Equipment Rules, QDS and QPDS Regulations), slide content marked non-examinable, and the Competition texts the Learning Plan lists only as FYI or further reading (other Guidelines chapters, Whish & Bailey).
+
+**Guide sweep (12 Dec 2026):** the four optional IP overview guides the Learning Plan lists (IP-LP p6: TM Infopack, Patents Infopack, Copyright 101 Infopack, Trade Secrets Enterprise Guide) were read page by page against the Subject 0 blocks. Missing or only-named points were added with their TMA, PA or CA sections, labelled non-core unless the core lectures, Contact Session or core reading list also cover them, and glossed in `ccp-2-0-60`. Two new blocks: `ccp-2-0-61` (managing, licensing and assigning trade secrets; NDA checklist) and `ccp-2-0-62` (copyright offences). No Sub-points were added; where a guide and the Act differ, the block follows the Act and records the conflict.
 
 | Subject | Topics | Rows | Covered by an ID | none | Unwritten |
 |---|---|---|---|---|---|
@@ -62,7 +64,10 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | IP7 | `…/Video Lecture & Slides/7.Confidential_Information.pdf` |
 | IP8 | `…/Video Lecture & Slides/8.IP_in_Business.pdf` |
 | TMA, PA, CA | `…/4. Intellectual Property/Reading List/1.Trade_Marks_Act_1998.pdf`, `2.Patents_Act_1994.pdf`, `3._Copyright_Act_2021.pdf` (SSO PDFs, current at 6 Jan 2025); cited by section |
-| IP-TSG | `…/Reading List/7.Trade_Secrets_Enterprise_Guide.pdf` |
+| TM Infopack | `…/Reading List/4.Trade_Marks_Infopack.pdf` (optional overview guide; IP-LP p6 lists pp 4, 5, 7–10, 19–20; PDF page = printed page) |
+| Patents Infopack | `…/Reading List/5.Patents_Infopack.pdf` (optional overview guide; IP-LP p6 lists pp 6–9, 11–15; PDF page = printed page) |
+| Copyright 101 Infopack | `…/Reading List/6.Copyright_101_Infopack.pdf` (optional overview guide; IP-LP p6 lists pp 5, 7–16, 18–21; PDF page = printed page) |
+| IP-TSG | `…/Reading List/7.Trade_Secrets_Enterprise_Guide.pdf` (optional overview guide; IP-LP p6 lists pp 4–14; also cited as "Trade Secrets Enterprise Guide", by printed page = PDF page − 2) |
 | IP-CS1 | `…/4. Intellectual Property/2026_IP_Contact_Session_1_Slides.pdf` (7 Sep 2026) |
 | Cyril-IP | `Seniors Notes/Cyril - Part B/For exam/finalised muggers/Corporate and Commercial Practice (CCP)/Paper 2 - Intellectual Property Master Notes.docx` (cited by section §) |
 
@@ -117,7 +122,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.I.5 | Absolute grounds: s 7(1)(b) devoid of distinctive character, s 7(1)(c) descriptive; acquired distinctiveness s 7(2) | — | ccp-2-0-5 |
 | 0.I.6 | Spectrum of marks (fanciful to generic); Han's, Love & Co, Marvelous | — | ccp-2-0-5 |
 | 0.I.7 | Why trade marks (origin, quality, just desserts); trade marks v patents v copyright compared | — | ccp-2-0-54 |
-| 0.I.8 | Certification and collective marks; who may file; no time limit; marks common to the trade, immoral or deceptive (TM Infopack) (non-core) | — | ccp-2-0-55 |
+| 0.I.8 | Certification and collective marks; who may file; no time limit; marks common to the trade, immoral or deceptive; government agency logos (r 13) (non-core) | — | ccp-2-0-55 |
 
 ### 0.II Trade marks: relative grounds and the Staywell test
 
@@ -175,7 +180,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.VII.3 | Pre-filing: keep invention confidential, filing strategy, searches | — | ccp-2-0-29 |
 | 0.VII.4 | Employees' inventions (ss 49, 50) | — | ccp-2-0-30 |
 | 0.VII.5 | Patent as personal property; assignments, licences and registration (ss 41, 43, 75) | — | ccp-2-0-31 |
-| 0.VII.6 | First to file; foreign-filing authorisation (s 34); application contents; "patent pending" (non-core) | — | ccp-2-0-56 |
+| 0.VII.6 | First to file; who may apply; foreign-filing authorisation (s 34); application contents; "patent pending" and false claims (ss 99–100); groundless threats (s 77) (non-core) | — | ccp-2-0-56 |
 
 ### 0.VIII Patents: infringement, defences and revocation
 
@@ -201,7 +206,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 |---|---|---|---|
 | 0.X.1 | Copyright is a negative right; exclusive rights by type of work (reproduce, publish, communicate, perform, adapt) | — | ccp-2-0-40 |
 | 0.X.2 | Duration: life + 70 years; sound recordings and films | — | ccp-2-0-41 |
-| 0.X.3 | Infringement: Global Yellow Pages three questions; substantial part; causal connection; authorisation (RecordTV); commercial dealing (ss 146–148) | — | ccp-2-0-42 |
+| 0.X.3 | Infringement: Global Yellow Pages three questions; substantial part; causal connection; authorisation (RecordTV); commercial dealing (ss 146–148) | — | ccp-2-0-42, ccp-2-0-62 |
 | 0.X.4 | Permitted uses: fair use (ss 190–191); exclusion by contract (ss 186–187); examinations, judicial proceedings, legal advice | — | ccp-2-0-43 |
 | 0.X.5 | Limitation: 6 years (s 154) | — | ccp-2-0-42 |
 | 0.X.6 | Collective management organisations; © symbol; equitable remuneration for public performance of sound recordings | — | ccp-2-0-57 |
@@ -223,7 +228,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 | 0.XII.1 | Protecting confidential information: contract, access, awareness; NDA considerations | — | ccp-2-0-48 |
 | 0.XII.2 | Breach of confidence: Coco v Clark elements; I-Admin modified approach (Lim Oon Kuin) | — | ccp-2-0-49 |
 | 0.XII.3 | Damages for breach of confidence; Wrotham Park | — | ccp-2-0-50 |
-| 0.XII.4 | Trade secrets: qualities, Computer Misuse Act, confidentiality factors, employees, public interest, remedies (non-core) | — | ccp-2-0-59 |
+| 0.XII.4 | Trade secrets: qualities, Computer Misuse Act, confidentiality factors, employees, public interest, remedies; managing, licensing and assigning trade secrets; NDA checklist (non-core) | — | ccp-2-0-59, ccp-2-0-61 |
 
 ### 0.XIII IP in business
 

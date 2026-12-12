@@ -20,17 +20,22 @@ read `<subject>.<Topic>`.
 
 - **IP terms in plain English: what do TMA, Nice class, priority date, state of the art, authorial work, CMO, springboarding, sole licence mean? (glossary)** → [0-60](#ccp-2-0-60)
 - **Is this a trade mark? Word, numeral, label, shape, colour, sound?** Any sign capable of graphical representation and of distinguishing → [0-1](#ccp-2-0-1)
+  - (non-core) Word v figurative v composite mark; 3D shape, colour, packaging, sound, movement or hologram mark → [0-1](#ccp-2-0-1)
 - **Using ® on an unregistered mark; is ® compulsory?** Offence (s 51); ® not compulsory; TM means nothing legally → [0-2](#ccp-2-0-2)
 - **Why register? Is registration compulsory?** Property right (s 4), register prima facie evidence (s 101), infringement, opposition, invalidation; unregistered marks → passing off → [0-3](#ccp-2-0-3)
+  - **How can the owner exploit a registered mark? License (franchise), sell (company acquisition), raise equity** → [0-3](#ccp-2-0-3)
+  - (non-core) Unregistered mark: what must the owner prove in passing off? Reputation and goodwill → [0-3](#ccp-2-0-3)
 - **Client about to file: budget, classes, countries, searches; what happens after filing (examination, publication, opposition)?** → [0-4](#ccp-2-0-4)
 - **Examiner objects: mark not distinctive / descriptive ("LOVE" for jewellery; "Fresh & Crunchy" for apples)** → s 7(1)(b), (c); saved by acquired distinctiveness s 7(2) → [0-5](#ccp-2-0-5)
   - Invented word v arbitrary v suggestive v descriptive v generic; are s 7(1)(b) and (c) the same? → [0-5](#ccp-2-0-5)
   - Descriptive objection in examination, opposition or invalidity? "MARVELOUS!"; newly derived descriptive sign; decorative colour → [0-5](#ccp-2-0-5)
+  - (non-core) Examples of acquired distinctiveness: "Sharp" for televisions, "Digital" for computers → [0-5](#ccp-2-0-5)
 - **Why do trade marks exist? How do trade marks, patents and copyright differ?** → [0-54](#ccp-2-0-54)
+- **Forms of IP: which need registration (trade marks, patents, designs, plant varieties, geographical indications) and which arise on creation (copyright, trade secrets)?** → [0-54](#ccp-2-0-54)
 - (non-core) **Certification v collective marks; who may file; any time limit; marks common to the trade, immoral or deceptive** → [0-55](#ccp-2-0-55)
 
 ### ccp-2-0-60 — IP terms in English (glossary)
-*Keywords: glossary, IP terms, meaning, plain English, TMA, PA, CA, IPOS, sign, trade mark, ®, TM, Nice class, specification, absolute grounds, relative grounds, distinctive, descriptive, acquired distinctiveness, earlier trade mark, Staywell, average consumer, opposition, invalidation, revocation, non-use, disclaimer, recordal, certification mark, collective mark, passing off, patent, state of the art, novelty, priority date, Paris Convention, grace period, inventive step, Windsurfing, person skilled in the art, industrial application, sufficiency, specification, claims, purposive construction, doctrine of equivalents, mosaicking, first to file, patent pending, authorial work, non-authorial work, originality, material form, connecting factor, qualified individual, compilation, exclusive rights, substantial part, authorisation, secondary infringement, permitted use, fair use, CMO, COMPASS, equitable remuneration, account of profits, additional damages, statutory damages, election of remedies, delivery up, innocent infringer, quality of confidence, Coco v Clark, I-Admin, wrongful loss, wrongful gain, springboarding, reverse engineering, Wrotham Park damages, NDA, trade secret, SWOT, exclusive licence, sole licence, non-exclusive licence, cross-licensing, franchising, background IP, foreground IP, securitisation, collateralisation, IP due diligence*
+*Keywords: glossary, IP terms, meaning, plain English, TMA, PA, CA, IPOS, sign, trade mark, ®, TM, Nice class, specification, absolute grounds, relative grounds, distinctive, descriptive, acquired distinctiveness, earlier trade mark, Staywell, average consumer, opposition, invalidation, revocation, non-use, disclaimer, recordal, certification mark, collective mark, passing off, patent, state of the art, novelty, priority date, Paris Convention, grace period, inventive step, Windsurfing, person skilled in the art, industrial application, sufficiency, specification, claims, purposive construction, doctrine of equivalents, mosaicking, first to file, patent pending, authorial work, non-authorial work, originality, material form, connecting factor, qualified individual, compilation, exclusive rights, substantial part, authorisation, secondary infringement, permitted use, fair use, CMO, COMPASS, equitable remuneration, account of profits, additional damages, statutory damages, election of remedies, delivery up, innocent infringer, quality of confidence, Coco v Clark, I-Admin, wrongful loss, wrongful gain, springboarding, reverse engineering, Wrotham Park damages, NDA, trade secret, SWOT, exclusive licence, sole licence, non-exclusive licence, cross-licensing, franchising, background IP, foreground IP, securitisation, collateralisation, IP due diligence, registrable IP, registered design, plant variety right, geographical indication, layout-design, word mark, figurative mark, non-conventional mark, Madrid Protocol, well-known mark, counterfeit trade mark, alteration, cancellation, Trade Marks Rules r 13, declaration of priority, Patents Form 1, abstract, provisional application, address for service, unauthorised claim, groundless threats, IPOS Digital Hub, Singapore resident, performer, performers' rights, published edition, made available to the public, primary infringement, access device, copyright offences, creator, rights owner, user, © notice, actual damages, audit rights, survival clause, exit interview*
 
 **End point:** **What each term means, and where the pack deals with it.**
 
@@ -40,14 +45,24 @@ read `<subject>.<Topic>`.
 |---|---|---|
 | TMA; PA; CA | Trade Marks Act 1998; Patents Act 1994; Copyright Act 2021 | [0-1](#ccp-2-0-1), [0-19](#ccp-2-0-19), [0-36](#ccp-2-0-36) |
 | IPOS | Intellectual Property Office of Singapore: registers marks and patents; hears oppositions and revocations | [0-35](#ccp-2-0-35) |
+| Registrable v non-registrable IP | Rights that exist only by registration (trade marks, patents, registered designs, plant variety rights, geographical indications) v rights that exist once created (copyright, trade secrets, know-how, data) | [0-54](#ccp-2-0-54) |
+| (non-core) Registered design; plant variety right; geographical indication; layout-design | Protects a design applied to an article or non-physical product; a new plant variety; a sign linking goods' qualities to their place of origin; the layout of an integrated circuit (no registration) | [0-54](#ccp-2-0-54) |
+| (non-core) Patents Rules; Patents (Patent Agents) Rules; Patents (Composition of Offences) Regulations | The subsidiary legislation that, with the Patents Act (in force 23 Feb 1995), makes up patent law | [0-19](#ccp-2-0-19) |
+| (non-core) IPOS Digital Hub; IPOS Go | IPOS's online portal and mobile app, with basic patent search tools | [0-29](#ccp-2-0-29) |
 
 **Trade marks**
 
 | Term | In English | See |
 |---|---|---|
 | Sign; trade mark | Any word, logo, shape, colour etc.; a trade mark is a sign that can be shown graphically and tells one trader's goods from another's (s 2(1)) | [0-1](#ccp-2-0-1) |
+| (non-core) Word, figurative, composite mark; non-conventional mark | Words only; pictures or graphics; words with images; a 3D shape, colour, packaging, sound, movement or hologram mark | [0-1](#ccp-2-0-1) |
 | TM; ® | "TM" only claims use as a mark; "®" means registered, and using it on an unregistered mark is an offence (s 51) | [0-2](#ccp-2-0-2) |
-| Nice class; specification | The international class of goods/services; the list of goods/services the mark is registered for | [0-8](#ccp-2-0-8) |
+| Nice class; specification | The international class of goods/services under the Nice Agreement (classes 1–34 goods, 35–45 services; s 6); the list of goods/services the mark is registered for | [0-8](#ccp-2-0-8) |
+| (non-core) Madrid Protocol | The international system for applying to register a mark in several countries; its applications use the Nice classes | [0-8](#ccp-2-0-8) |
+| (non-core) Well-known mark | A mark well known in Singapore, protected against some later marks and uses even for dissimilar goods (ss 8(4), 27(3)) | [0-6](#ccp-2-0-6), [0-16](#ccp-2-0-16) |
+| (non-core) Counterfeit trade mark | A sign so like the registered mark as to deceive, applied without consent to pass goods off as genuine (s 3(6)) | [0-44](#ccp-2-0-44) |
+| (non-core) Alteration; cancellation (TM) | Changing only the owner's name or address in a registered mark (s 20); the owner giving up the registration for some or all goods (s 21) | [0-10](#ccp-2-0-10) |
+| (non-core) Trade Marks Rules r 13 | IPOS's database of government agency logos: an applicant for a similar mark must get the agency's consent | [0-55](#ccp-2-0-55) |
 | Absolute grounds | Refusal because of the mark itself: not distinctive, descriptive (s 7) | [0-5](#ccp-2-0-5) |
 | Relative grounds | Refusal because of a clash with an earlier mark (s 8) | [0-6](#ccp-2-0-6) |
 | Acquired distinctiveness | A plain or descriptive mark that has come to mean one trader through use (s 7(2)) | [0-5](#ccp-2-0-5) |
@@ -60,7 +75,7 @@ read `<subject>.<Topic>`.
 | Disclaimer | Giving up exclusive rights in one element of a mark (s 30) | [0-11](#ccp-2-0-11) |
 | Recordal | Registering an assignment or licence so it binds third parties (s 39) | [0-12](#ccp-2-0-12) |
 | (non-core) Certification mark; collective mark | Shows goods are certified by the owner; shows goods come from members of an association | [0-55](#ccp-2-0-55) |
-| Passing off | The protection an unregistered mark may still have outside the TMA (non-examinable) | [0-3](#ccp-2-0-3) |
+| Passing off | The protection an unregistered mark may still have outside the TMA, which needs proof of reputation and goodwill (non-examinable) | [0-3](#ccp-2-0-3) |
 
 **Patents**
 
@@ -70,6 +85,7 @@ read `<subject>.<Topic>`.
 | Novelty | The invention is not already in the state of the art (s 14) | [0-21](#ccp-2-0-21) |
 | Mosaicking | Combining several prior documents to attack novelty; not allowed | [0-21](#ccp-2-0-21) |
 | Priority date | The cut-off date for prior art: the filing date, or an earlier Paris Convention/WTO filing within 12 months (s 17) | [0-22](#ccp-2-0-22) |
+| Declaration of priority | The statement, made when the later application is filed, that claims an earlier application's priority date (s 17(2)) | [0-22](#ccp-2-0-22) |
 | Grace period | Disclosures in the 12 months before filing that are disregarded (s 14(4)) | [0-23](#ccp-2-0-23) |
 | Inventive step | Not obvious to a person skilled in the art (s 15); tested by *Windsurfing* | [0-24](#ccp-2-0-24) |
 | Person skilled in the art | The notional ordinary worker in the field, with common general knowledge | [0-26](#ccp-2-0-26) |
@@ -79,6 +95,11 @@ read `<subject>.<Topic>`.
 | Purposive construction | Reading claims as the skilled person would understand them | [0-33](#ccp-2-0-33) |
 | Doctrine of equivalents | Infringement by a functional equivalent; rejected in Singapore (*Maka*) | [0-33](#ccp-2-0-33) |
 | (non-core) First to file; patent pending | The earliest filing date wins; a product may be marked "patent pending" once filed | [0-56](#ccp-2-0-56) |
+| (non-core) Patents Form 1; abstract | The request for grant; the technical summary used when the application is published, which is not prior art (s 25(3), (7)) | [0-56](#ccp-2-0-56) |
+| (non-core) Provisional application | In some countries, an application filed without claims; Singapore gets the same effect by letting claims follow the filing date | [0-56](#ccp-2-0-56) |
+| (non-core) Address for service | The Singapore address a non-resident applicant must give for correspondence, usually its patent agent's | [0-56](#ccp-2-0-56) |
+| (non-core) Unauthorised claim of patent rights | Falsely marking goods "patented" or "patent pending": an offence (ss 99–100) | [0-56](#ccp-2-0-56) |
+| (non-core) Groundless threats | Unjustified threats of patent infringement proceedings; anyone aggrieved can sue for a declaration, injunction and damages (s 77) | [0-56](#ccp-2-0-56) |
 | Revocation (patent) | Cancelling a granted patent on a s 80 ground; effective from grant | [0-35](#ccp-2-0-35) |
 
 **Copyright**
@@ -90,12 +111,21 @@ read `<subject>.<Topic>`.
 | Compilation | A collection protected only for its original selection or arrangement (ss 13–14) | [0-36](#ccp-2-0-36) |
 | Originality; material form | The author's own intellectual effort; recorded in some form, not just an idea | [0-37](#ccp-2-0-37) |
 | Connecting factor; qualified individual | The link to Singapore that gives protection; a Singapore citizen or resident | [0-37](#ccp-2-0-37) |
+| Singapore resident | Someone resident here, or living here on a valid pass for other than a temporary purpose (s 79) | [0-37](#ccp-2-0-37) |
 | Exclusive rights | The acts only the owner may do or authorise: reproduce, publish, communicate, perform, adapt | [0-40](#ccp-2-0-40) |
+| (non-core) Performer; protected performance; performers' rights | Who gives a live dramatic, musical, literary, dance or variety performance; one given live in Singapore or by a qualified individual; the right to stop it being recorded, broadcast, copied or put online without consent (ss 37, 173–177) | [0-40](#ccp-2-0-40) |
+| (non-core) Published edition | The typographical arrangement of a published work; only copying it is restricted, for 25 years (ss 118–119) | [0-40](#ccp-2-0-40), [0-41](#ccp-2-0-41) |
+| Made available to the public | Performed, communicated, published, exhibited or offered to the public; can start a copyright term (ss 114, 116) | [0-41](#ccp-2-0-41) |
+| Primary infringement | Doing, without licence, an act within the owner's exclusive rights (s 146) | [0-42](#ccp-2-0-42) |
 | Substantial part | An important part of what is protected; copying it infringes | [0-42](#ccp-2-0-42) |
 | Authorisation | Authorising another to do an infringing act; itself infringes (s 146(1)(a)) | [0-42](#ccp-2-0-42) |
 | Secondary infringement | Importing or dealing in infringing copies, knowing they infringe (ss 147–148) | [0-42](#ccp-2-0-42) |
 | Permitted use; fair use | Acts that do not infringe (s 183); fair use is one, judged on four factors (s 191) | [0-43](#ccp-2-0-43) |
+| (non-core) Access device (s 150) | A device or paid service, e.g. an illicit streaming box, that gives access to content communicated without authority | [0-42](#ccp-2-0-42) |
+| (non-core) Copyright offences | Crimes of dealing in, distributing or advertising infringing copies, or of wilful or significant infringement (ss 444–452) | [0-62](#ccp-2-0-62) |
 | (non-core) CMO (e.g. COMPASS) | Collective management organisation: licenses works and collects royalties for many owners | [0-57](#ccp-2-0-57) |
+| (non-core) Creator; rights owner; user | Who makes content; who owns it or may sue over it; who reproduces, performs, adapts or communicates it | [0-57](#ccp-2-0-57) |
+| (non-core) © notice | "© year owner": shows who claims copyright and when the content was published; not needed for protection | [0-57](#ccp-2-0-57) |
 | Equitable remuneration | Sound recording owners' right to be paid for public performance (s 121(b)) | [0-57](#ccp-2-0-57) |
 
 **Remedies**
@@ -105,6 +135,7 @@ read `<subject>.<Topic>`.
 | Account of profits | Handing over the infringer's actual profit from the infringement | [0-45](#ccp-2-0-45) |
 | Additional damages | Extra, punitive-type damages for flagrant copyright infringement (s 307) | [0-45](#ccp-2-0-45) |
 | Statutory damages | A sum fixed within statutory caps, without proving actual loss | [0-44](#ccp-2-0-44) |
+| Actual damages | Compensation for loss the owner proves, e.g. lost licence fees; the alternative to statutory damages | [0-44](#ccp-2-0-44) |
 | Election of remedies | Choosing between damages, account of profits and statutory damages: no double recovery | [0-46](#ccp-2-0-46) |
 | Delivery up | Order to hand over infringing goods | [0-58](#ccp-2-0-58) |
 | Innocent infringer | A defendant who did not know of the right; damages may be barred | [0-58](#ccp-2-0-58) |
@@ -120,6 +151,8 @@ read `<subject>.<Topic>`.
 | *Wrotham Park* damages | A notional fee in place of an injunction; the defendant is treated as having bought the information | [0-50](#ccp-2-0-50) |
 | NDA | Non-disclosure (confidentiality) agreement | [0-48](#ccp-2-0-48) |
 | (non-core) Trade secret | Secret, valuable because secret, and protected by reasonable steps | [0-59](#ccp-2-0-59) |
+| (non-core) Audit rights; survival clause | The licensor's right to inspect a trade secret licensee's records and measures; a term keeping secrecy duties alive after the licence ends | [0-61](#ccp-2-0-61) |
+| (non-core) Exit interview | A meeting reminding a departing employee that the duty of confidence continues, to return confidential information, and that misuse may be sued on | [0-61](#ccp-2-0-61) |
 | SWOT | Strengths and weaknesses (internal), opportunities and threats (external) | [0-51](#ccp-2-0-51) |
 | Exclusive; sole; non-exclusive licence | Licensee only, owner excluded; licensee and owner; owner may license others too | [0-52](#ccp-2-0-52) |
 | Cross-licensing; franchising | Swapping licences, usually of patents; licensing IP plus a business system | [0-52](#ccp-2-0-52) |
@@ -127,10 +160,10 @@ read `<subject>.<Topic>`.
 | Collateralisation; securitisation | IP as loan security; royalty income turned into tradeable securities | [0-52](#ccp-2-0-52) |
 | IP due diligence | Checking ownership, validity, scope and encumbrances before an IP deal | [0-53](#ccp-2-0-53) |
 
-*Source note: compiled from the pack's own end points (ccp-2-0-1 to 0-59) and the Learning Plan reading list; IPOS from IP4 (Patents Part 2) and IP7. No new law.*
+*Source note: compiled from the pack's own end points (ccp-2-0-1 to 0-62) and the Learning Plan reading list; IPOS from IP4 (Patents Part 2) and IP7. No new law.*
 
 ### ccp-2-0-1 — Definition of trade mark and sign
-*Keywords: trade mark definition, sign, s 2(1) TMA, capable of being represented graphically, capable of distinguishing, word mark, device mark, composite mark, letter, numeral, label, shape, colour, aspect of packaging, sound mark*
+*Keywords: trade mark definition, sign, s 2(1) TMA, capable of being represented graphically, capable of distinguishing, word mark, device mark, composite mark, letter, numeral, label, shape, colour, aspect of packaging, sound mark, figurative mark, conventional marks, non-conventional marks, 3D shape mark, colour mark, packaging mark, movement mark, hologram mark*
 
 **End point:** A trade mark is **any sign capable of being represented graphically and capable of distinguishing** goods or services dealt with or provided in the course of trade by one person from those of others (s 2(1) TMA).
 
@@ -138,13 +171,15 @@ read `<subject>.<Topic>`.
 
 **Types:** word, device and composite marks (sound marks are non-examinable).
 
+(non-core) **Conventional and non-conventional marks:** conventional marks are word marks (words or characters that can be typed), figurative marks (pictures, images or graphics) and composite marks (words with images). Non-conventional marks include 3D shapes of goods or packaging (shown by line drawings or photos of different views), a colour or colours with no pictures or words, an aspect of packaging (the container the goods are sold in), and sound, movement or hologram marks; each needs a graphical representation. Collective and certification marks: [0-55](#ccp-2-0-55).
+
 SQ p23 Q1 statement I ("a trade mark can be a word, numeral or label") is correct (key B).
 
 > **s 2(1) TMA**
 > - "trade mark": any sign capable of being represented graphically and capable of distinguishing goods or services dealt with or provided in the course of trade by a person from goods or services so dealt with or provided by any other person.
 > - "sign": includes any letter, word, name, signature, numeral, device, brand, heading, label, ticket, shape, colour, aspect of packaging or any combination thereof.
 
-*Source note: IP1 s3, s7; TMA s 2(1); Cyril-IP §1.1; SQ p23 Q1 (key B, p115).*
+*Source note: IP1 s3, s7; TMA s 2(1); Cyril-IP §1.1; SQ p23 Q1 (key B, p115); TM Infopack pp 4–5 (types of mark; optional guide, LP p6).*
 
 ### ccp-2-0-2 — TM and ® symbols
 *Keywords: TM symbol, ® symbol, registered symbol, R in a circle, s 51 TMA, falsely representing registered, offence, not compulsory to use ®*
@@ -154,7 +189,7 @@ SQ p23 Q1 statement I ("a trade mark can be a word, numeral or label") is correc
 *Source note: IP1 s6; TMA s 51(1); Cyril-IP §1.1.*
 
 ### ccp-2-0-3 — Benefits of registration
-*Keywords: benefits of registration, not compulsory to register, passing off, statutory property right, s 4(1) TMA, s 101(a) register prima facie evidence, statutory monopoly, infringement action, opposition, invalidation*
+*Keywords: benefits of registration, not compulsory to register, passing off, statutory property right, s 4(1) TMA, s 101(a) register prima facie evidence, statutory monopoly, infringement action, opposition, invalidation, exploit the mark, market share, license, franchise, sell outright, company acquisition, raise equity, unregistered mark, common law rights, reputation, goodwill, new business*
 
 **End point:** **Registration is not compulsory**; an unregistered mark may still be protected by passing off (non-examinable).
 
@@ -164,7 +199,11 @@ SQ p23 Q1 statement I ("a trade mark can be a word, numeral or label") is correc
 - (b) stop a later identical/similar mark for same/similar goods from being registered (opposition);
 - (c) stop it remaining registered (invalidation).
 
-*Source note: IP1 s8–10; TMA ss 4(1), 101(a); Cyril-IP §1.2.1.*
+**Exploiting the mark:** the owner can protect its market share by stopping others copying the mark, license it for commercial returns (e.g. through a franchise), sell it outright (e.g. in a company acquisition) or use it to raise equity ([0-52](#ccp-2-0-52)).
+
+(non-core) **Unregistered marks:** using a mark in business gives common law rights through its use and reputation, but they are enforced only by passing off, which needs proof of reputation and goodwill; that is hard where the business or the mark is new. A registered owner relies on the registration itself as proof of the right to the mark and sues for infringement.
+
+*Source note: IP1 s8–10; TMA ss 4(1), 101(a); Cyril-IP §1.2.1; IP8 s14–28 (ways to extract value from IP); TM Infopack pp 7–8 (exploitation; unregistered marks; optional guide, LP p6).*
 
 ### ccp-2-0-4 — Practical considerations; registration and opposition process
 *Keywords: practical considerations, budget, mark variations, Nice classification, classes of goods and services, countries, jurisdictions, searches, earlier marks, use by licensees, records, revocation for non-use, formalities examination, substantive examination, Trade Marks Journal, publication, opposition period*
@@ -184,13 +223,15 @@ SQ p23 Q1 statement I ("a trade mark can be a word, numeral or label") is correc
 *Source note: IP1 s11–14; Cyril-IP §1.2.2–1.2.3.*
 
 ### ccp-2-0-5 — Absolute grounds: s 7(1)(b), (c) and s 7(2); spectrum of marks
-*Keywords: absolute grounds for refusal, s 7(1)(b) devoid of distinctive character, s 7(1)(c) descriptive, kind, quality, quantity, intended purpose, value, geographical origin, s 7(2) acquired distinctiveness, inherent distinctiveness, invented word, Han's (F & B) v Gusttimo, Love & Co v The Carat Club, LOVE, jewellery, Marvelous AQL, fanciful, arbitrary, suggestive, descriptive, generic, Kodak, Apple, Jaguar, newly derived sign, colour for aesthetic reasons, MARVELOUS!, computer games, arcade games, examination opposition invalidity, 2023 Q1, 2023 Q3*
+*Keywords: absolute grounds for refusal, s 7(1)(b) devoid of distinctive character, s 7(1)(c) descriptive, kind, quality, quantity, intended purpose, value, geographical origin, s 7(2) acquired distinctiveness, inherent distinctiveness, invented word, Han's (F & B) v Gusttimo, Love & Co v The Carat Club, LOVE, jewellery, Marvelous AQL, fanciful, arbitrary, suggestive, descriptive, generic, Kodak, Apple, Jaguar, newly derived sign, colour for aesthetic reasons, MARVELOUS!, computer games, arcade games, examination opposition invalidity, 2023 Q1, 2023 Q3, Sharp televisions, Digital computers, substantial prior use*
 
 **End point:** A mark is not registered if it is **devoid of any distinctive character** (s 7(1)(b)) or **consists exclusively of descriptive signs** (s 7(1)(c)): signs that may serve in trade to designate the kind, quality, quantity, intended purpose, value, geographical origin, time of production or other characteristics of the goods or services.
 
 **How the two grounds relate:** each ground operates independently though they may overlap, and failing any one is enough. s 7(1)(b) is a catch-all that includes descriptive marks, but the converse is not necessarily true (*Love & Co* at [44]–[45]). "LOVE" for jewellery was both devoid of distinctive character (unimaginative design, widespread use in the trade) and descriptive of the intended purpose (s 7(1)(c)).
 
 **Acquired distinctiveness:** a mark is not refused under s 7(1)(b) or (c) if before the application date it has in fact acquired distinctive character through use (s 7(2)).
+
+(non-core) Examples of marks registered on substantial prior use that made consumers associate them with one company: "Sharp" for televisions and "Digital" for computers.
 
 SQ p23 Q1: II correct; III and IV wrong (key B).
 
@@ -234,10 +275,10 @@ The wrong halves of the other pairs:
 
 **Choose D anyway:** I, II and IV are each true on the sources, and D is the only option that contains all three.
 
-*Source note: IP1 s16–23; TMA s 7(1)(b)–(c), (2); Cyril-IP §1.2.4; SQ p23 Q1 (key B, p115); also IP1 s23; exam patterns: IP1 s14 (absolute and relative grounds relevant in both examination and opposition), IP7 s4–8 (technical protection measures); 2023 CCP 2 Q1, Q3.*
+*Source note: IP1 s16–23; TMA s 7(1)(b)–(c), (2); Cyril-IP §1.2.4; SQ p23 Q1 (key B, p115); also IP1 s23; exam patterns: IP1 s14 (absolute and relative grounds relevant in both examination and opposition), IP7 s4–8 (technical protection measures); 2023 CCP 2 Q1, Q3; TM Infopack pp 9–10 (Sharp, Digital; optional guide, LP p6).*
 
 ### ccp-2-0-54 — Why trade marks; trade marks v patents v copyright
-*Keywords: rationale of trade marks, why trade marks, guarantee of origin, guarantee of quality, short cut for consumers, search costs, just desserts, investment in goodwill, attractive power, dilution non-examinable, comparison of IP rights, registration needed, automatic protection, term of protection, 10 years renewable, 20 years from filing, life plus 70 years, distinguish trade marks patents copyright*
+*Keywords: rationale of trade marks, why trade marks, guarantee of origin, guarantee of quality, short cut for consumers, search costs, just desserts, investment in goodwill, attractive power, dilution non-examinable, comparison of IP rights, registration needed, automatic protection, term of protection, 10 years renewable, 20 years from filing, life plus 70 years, distinguish trade marks patents copyright, forms of IP, registrable, non-registrable, registered design, plant variety rights, geographical indication, know-how, data, layout-designs of integrated circuits*
 
 **End point:** Trade marks are protected because they (i) guarantee origin and quality and give consumers a short cut that saves search time and cost; (ii) reward the trader's investment in building recognition ("just desserts"); and (iii) carry attractive power (well-known marks and dilution are non-examinable).
 
@@ -248,9 +289,13 @@ The wrong halves of the other pairs:
 | Term | 10 years from the filing date, renewable indefinitely (ss 15(2), 18 TMA) | 20 years from filing, subject to renewal fees (s 36 PA) | Life + 70 years for identified authors; 70 years for sound recordings and films (ss 114, 122, 125 CA) |
 | Challenge | Opposition, invalidation, revocation for non-use | Revocation (s 80); validity counterclaim | No register: originality or subsistence contested in the action |
 
-*Source note: IP1 s5–10, s47–49; IP4 s15; IP5 s8; TMA ss 2(1), 15(2), 18; PA ss 13, 36; CA ss 114, 122, 125; TM Infopack pp 7–8; Patents Infopack p 8. The comparison table is assembled from the Acts and slides (LP competency 1); no slide gives one.*
+**Forms of IP:** some rights exist only through an official registration process, with an official term of protection and renewals: trade marks, patents, registered designs, plant variety rights and geographical indications. Others exist once created, with no registration: copyright, trade secrets and confidential information, know-how and data (some are protected through non-disclosure agreements).
 
-### ccp-2-0-55 — Certification and collective marks; filing; other unregistrable marks (TM Infopack) (non-core)
+(non-core) **What the other rights protect:** a registered design protects a design applied to an article or a non-physical product; a plant variety right protects a new plant variety; a geographical indication identifies goods whose particular characteristics are linked to their geographical origin, and is protected even without registration. Layout-designs of integrated circuits are also protected without registration.
+
+*Source note: IP1 s5–10, s47–49; IP4 s15; IP5 s8; TMA ss 2(1), 15(2), 18; PA ss 13, 36; CA ss 114, 122, 125; TM Infopack pp 7–8; Patents Infopack p 8. The comparison table is assembled from the Acts and slides (LP competency 1); no slide gives one. Forms of IP: IP-CS1 p7 (registrable v non-registrable); TM Infopack p4 and Patents Infopack p6 (what each right protects; optional guides, LP p6).*
+
+### ccp-2-0-55 — Certification and collective marks; filing; other unregistrable marks (non-core)
 *Keywords: certification mark, collective mark, association, members, regulations governing use, 9 months, Rule 13 government agency logos, who may file, intention to use, address for service in Singapore, no nationality requirement, no time limit to file, marks already in use, common to the trade, customary, escalator, contrary to public policy or morality, deceptive mark, geographical origin, s 7(1)(d), s 7(4)*
 
 **End point:**
@@ -260,13 +305,15 @@ The wrong halves of the other pairs:
 | **Certification mark** | Goods or services are certified by its owner (origin, material, quality, method, performance) | Authorised users, not the owner; the owner should not itself trade in the certified goods |
 | **Collective mark** | Goods or services of members of an association, distinguished from non-members | Members of the association |
 
-Applications for either must be followed by regulations governing use within 9 months of filing. Government agency logos are protected under Rule 13 (TM Infopack p6, p15).
+Applications for either must be followed by regulations governing use within 9 months of filing.
+
+**Government agency logos (Trade Marks Rules r 13):** IPOS keeps a separate database of logos of government bodies, statutory boards and institutions, which may not qualify as trade marks because they are not used in the course of trade or no goods or services are provided. If a mark applied for is identical or similar to such a logo, IPOS asks the applicant to get the consent of the body with an interest in it.
 
 **Who may file:** any individual, firm or company claiming to own the mark that uses or intends to use it in business; no nationality or residence requirement, but an address for service in Singapore is needed.
 
-**No time limit:** a mark already in use may be registered at any time, but an infringement action needs registration, and rights run from the filing date (p8).
+**No time limit:** unlike a patent or registered design, a mark already in use may be registered at any time, but an infringement action needs registration, and rights run from the filing date.
 
-**Also unregistrable** (p9):
+**Also unregistrable:**
 
 - marks common to the trade (customary terms, e.g. "escalator");
 - marks contrary to public policy or morality;
@@ -277,13 +324,14 @@ Applications for either must be followed by regulations governing use within 9 m
 ## 0.II Trade marks: relative grounds and the Staywell test
 
 - **Later application v earlier registered/applied-for mark; what is an "earlier trade mark"?** s 2(1); s 8(2)(a)/(b) needs likelihood of confusion → [0-6](#ccp-2-0-6)
+  - (non-core) Identical mark for identical goods (s 8(1), no confusion needed); earlier well-known mark (s 8(4)) → [0-6](#ccp-2-0-6)
 - **Staywell three-step test: order? can marks-similarity make up for dissimilar goods?** Steps 1 and 2 are thresholds, then step 3 → [0-6](#ccp-2-0-6)
   - **Are the marks similar? (Nutella/Nutello; St Regis/Park Regis; average consumer; imperfect recollection)** → [0-7](#ccp-2-0-7)
-  - **Are the goods similar? Same Nice class? British Sugar factors** → [0-8](#ccp-2-0-8)
+  - **Are the goods similar? Same Nice class? How many classes (34 goods, 11 services)? British Sugar factors** → [0-8](#ccp-2-0-8)
   - **Likelihood of confusion: can price, packaging, marketing be considered? reputation?** → [0-9](#ccp-2-0-9)
 
 ### ccp-2-0-6 — Relative grounds: earlier trade mark and s 8(2)
-*Keywords: relative grounds for refusal, earlier trade mark, s 2(1) TMA, s 8(2)(a), s 8(2)(b), identical mark similar goods, similar mark identical or similar goods, likelihood of confusion, Staywell three-step test, threshold requirements, step-by-step, opposition, most common objection*
+*Keywords: relative grounds for refusal, earlier trade mark, s 2(1) TMA, s 8(2)(a), s 8(2)(b), identical mark similar goods, similar mark identical or similar goods, likelihood of confusion, Staywell three-step test, threshold requirements, step-by-step, opposition, most common objection, s 8(1) identical mark identical goods, s 8(4) well-known mark, connection with proprietor, damage interests, dilution, unfair advantage*
 
 **End point:** A mark is not registered if, **because of** one of the following, **there exists a likelihood of confusion** on the part of the public (s 8(2) TMA):
 
@@ -296,13 +344,17 @@ Applications for either must be followed by regulations governing use within 9 m
 
 Well-known marks (s 8(4)) and passing off (s 8(7)(a)) are non-examinable.
 
+(non-core) **Identical mark, identical goods:** a mark identical with an earlier trade mark and for identical goods or services is refused with no need to show confusion (s 8(1)).
+
+(non-core) **Earlier well-known mark (applications from 1 Jul 2004):** a mark whose whole or an essential part is identical with or similar to an earlier mark well known in Singapore is refused if its use for the goods or services applied for would indicate a connection with the earlier mark's proprietor and is likely to damage his interests; or, where the earlier mark is well known to the public at large, would dilute its distinctive character in an unfair manner or take unfair advantage of it (s 8(4)).
+
 > **s 8(2) TMA**
 > - A trade mark shall not be registered if because —
 >   - (a) it is identical with an earlier trade mark and is to be registered for goods or services similar to those for which the earlier trade mark is protected; or
 >   - (b) it is similar to an earlier trade mark and is to be registered for goods or services identical with or similar to those for which the earlier trade mark is protected,
 > - there exists a likelihood of confusion on the part of the public.
 
-*Source note: IP1 s24–29; TMA ss 2(1), 8(2); Staywell [2014] 1 SLR 911 at [15], [55]; Cyril-IP §1.2.5; SQ p25 Q6 (key D, p115).*
+*Source note: IP1 s24–29; TMA ss 2(1), 8(2); Staywell [2014] 1 SLR 911 at [15], [55]; Cyril-IP §1.2.5; SQ p25 Q6 (key D, p115); TMA s 8(1), (4) and TM Infopack p10 (identical marks; well-known marks; optional guide, LP p6).*
 
 ### ccp-2-0-7 — Staywell step 1: marks-similarity
 *Keywords: marks-similarity, visual similarity, aural similarity, conceptual similarity, mark-for-mark comparison, no external matter, trade-offs, technical distinctiveness, Nutella, Nutello, dominant and distinctive components, overall impression, more similar than dissimilar, average consumer, imperfect recollection, Hai Tong v Ventree, St Regis, Park Regis, syllables, qualitative, quantitative, composite mark, device*
@@ -324,9 +376,13 @@ Well-known marks (s 8(4)) and passing off (s 8(7)(a)) are non-examinable.
 *Source note: IP1 s30–37; Staywell [2014] 1 SLR 911; Hai Tong [2013] 2 SLR 941; Cyril-IP §1.2.5 (Step 1).*
 
 ### ccp-2-0-8 — Staywell step 2: goods/services similarity
-*Keywords: goods similarity, services similarity, specification, identical goods, Nice classification, class 25 clothing, class 36 financial services, classes 1-34 goods, classes 35-45 services, class number not determinative, British Sugar factors, uses, users, physical nature, trade channels, supermarket shelves, competitive*
+*Keywords: goods similarity, services similarity, specification, identical goods, Nice classification, class 25 clothing, class 36 financial services, classes 1-34 goods, classes 35-45 services, class number not determinative, British Sugar factors, uses, users, physical nature, trade channels, supermarket shelves, competitive, Nice Agreement, 34 classes of goods, 11 classes of services, s 6 TMA, Registrar decides class, scope of protection, Madrid Protocol*
 
 **End point:** Identify and compare the specifications. If the specifications are the same, the goods/services are identical and the second element is met (*Staywell* at [40]–[41]); otherwise assess similarity. The Nice class is relevant but not determinative (class 9 covers very different goods); look at the actual specifications. Use the *British Sugar* factors to see how the goods are regarded in trade.
+
+**Nice Classification:** goods and services are classified for registration under a prescribed system, and the Registrar's decision on which class goods or services fall in is final (s 6 TMA). Singapore uses the International Classification of Goods and Services under the Nice Agreement, to which it is a party: classes 1–34 are goods and 35–45 services (34 goods classes and 11 services classes). The goods or services a mark is registered for set the scope of its protection.
+
+(non-core) The Nice Classification is used in more than 140 countries and in international applications under the Madrid Protocol.
 
 > **British Sugar factors (*British Sugar v James Robertson* [1996] RPC 281)**
 > - (a) respective uses of the goods/services;
@@ -336,7 +392,7 @@ Well-known marks (s 8(4)) and passing off (s 8(7)(a)) are non-examinable.
 > - (e) for self-serve consumer items, where they are found in supermarkets, and whether on the same or different shelves;
 > - (f) the extent to which they are competitive, including how the trade classifies them.
 
-*Source note: IP1 s38–41; Cyril-IP §1.2.5 (Step 2).*
+*Source note: IP1 s38–41; Cyril-IP §1.2.5 (Step 2); TMA s 6; TM Infopack p8 (Nice Agreement, 140 countries, Madrid Protocol; optional guide, LP p6).*
 
 ### ccp-2-0-9 — Staywell step 3: likelihood of confusion; extraneous factors
 *Keywords: likelihood of confusion, step 3, notional fair use, actual use, opposition, infringement, permissible extraneous factors, impermissible extraneous factors, pricing differentials, packaging, marketing choices, differentiating steps, reputation, expensive goods, fastidiousness, specialist knowledge, Staywell [84]-[96]*
@@ -362,15 +418,18 @@ SQ p25 Q6: D correct; C wrong.
 ## 0.III Trade marks: term, renewal, exclusive rights and dealings
 
 - **When is a mark registered as of? How long does it last? Renewal?** Date of application; 10 years; renew every 10 years → [0-10](#ccp-2-0-10)
+  - (non-core) Change the registered mark (owner's new address in the mark)? Cancel it for some goods? s 20, s 21 → [0-10](#ccp-2-0-10)
 - **What rights does the owner have? From when can he sue? Disclaimer of a device element?** s 26, s 30 → [0-11](#ccp-2-0-11)
 - **Assigning or licensing a mark; formalities; unrecorded assignment; buyer wants damages for past infringements** ss 36, 38, 39, 42 → [0-12](#ccp-2-0-12)
 
-### ccp-2-0-10 — Registration date, 10-year term and renewal
-*Keywords: date of registration, s 15(2) TMA, registered as of date of application, 10 years, s 18(1), renewal, s 18(2), further periods of 10 years, licensed mark expiry, worked example 2 February 2024*
+### ccp-2-0-10 — Registration date, 10-year term and renewal; alteration and cancellation
+*Keywords: date of registration, s 15(2) TMA, registered as of date of application, 10 years, s 18(1), renewal, s 18(2), further periods of 10 years, licensed mark expiry, worked example 2 February 2024, alteration of registered mark, s 20, proprietor's name or address, identity of the mark, cancellation, s 21, some or all goods or services*
 
 **End point:** A mark is registered as of the date of the application, which is deemed the date of registration (s 15(2) TMA). Registration lasts 10 years from that date (s 18(1)) and may be renewed for further periods of 10 years each (s 18(2)). Example: filed 2 Feb 2024, published 8 Aug 2024, no opposition by 8 Oct 2024 → registered until 2 Feb 2034. Weigh cost against benefit before renewing; if the mark is licensed, make sure it is renewed if it expires during the licence.
 
-*Source note: IP1 s48–49; TMA ss 15(2), 18; Cyril-IP §1.3.*
+(non-core) **Alteration:** a registered mark may not be altered on the register, during registration or on renewal, except that the Registrar may, at the proprietor's request, allow a change limited to the proprietor's name or address included in the mark, if it does not substantially affect the mark's identity (s 20(1)–(2)). **Cancellation:** the proprietor may cancel the registration for some or all of the goods or services it covers (s 21(1)).
+
+*Source note: IP1 s48–49; TMA ss 15(2), 18; Cyril-IP §1.3; TMA ss 20, 21(1) and TM Infopack pp 19–20 (alteration, cancellation; optional guide, LP p6).*
 
 ### ccp-2-0-11 — Exclusive rights; disclaimers and limitations
 *Keywords: why disclaim, purpose of disclaimer, non-distinctive element, chef's hat device, composite mark, overcome objection, exclusive rights, s 26 TMA, use the trade mark, authorise other persons, rights accrue from date of registration, no infringement proceedings before mark in fact registered, s 26(4)(a), disclaimer, limitation, s 30, non-distinctive device*
@@ -479,11 +538,12 @@ The *Staywell* test applies to an invalidation under s 8(2) as it does to infrin
 
 - **Identical sign, identical goods** → s 27(1), no confusion needed → [0-16](#ccp-2-0-16)
 - **Identical sign on similar goods / similar sign on identical or similar goods** → s 27(2), confusion needed; Staywell applies → [0-16](#ccp-2-0-16)
+  - (non-core) Well-known mark used on dissimilar goods (s 27(3)); who must police the mark? → [0-16](#ccp-2-0-16)
 - **Is it "use"? Offering for sale, importing, invoices, advertising; printer of labels who didn't know** → s 27(4), s 27(5) → [0-17](#ccp-2-0-17)
 - **Defences: own name, descriptive use, spare parts, earlier continuous use, own registered mark, comparative advertising, non-commercial use, news** → s 28 → [0-18](#ccp-2-0-18)
 
 ### ccp-2-0-16 — Infringement (s 27(1) and (2))
-*Keywords: trade mark infringement, s 27(1) TMA, identical sign identical goods, s 27(2)(a), s 27(2)(b), likelihood of confusion, without consent, in the course of trade, Staywell applies to infringement, notional fair use, actual use, Busy Bees*
+*Keywords: trade mark infringement, s 27(1) TMA, identical sign identical goods, s 27(2)(a), s 27(2)(b), likelihood of confusion, without consent, in the course of trade, Staywell applies to infringement, notional fair use, actual use, Busy Bees, s 27(3) well-known mark, dissimilar goods, indicate a connection, damage to interests, police the mark, act promptly*
 
 **End point:** A person infringes if, **without the proprietor's consent, he uses in the course of trade**:
 
@@ -504,7 +564,11 @@ SQ p25 Q7 A: offering skin care for sale under "Busy Bees" without consent infri
 >   - (b) the sign is similar to the mark and used for identical or similar goods/services,
 > - there exists a likelihood of confusion on the part of the public.
 
-*Source note: IP1 s62, s65; TMA s 27(1)–(2); Cyril-IP §1.6.1; SQ p25 Q7 (key D, p115).*
+(non-core) **Well-known marks on dissimilar goods:** a person also infringes a mark well known in Singapore if, without consent, he uses in the course of trade an identical or similar sign for goods or services not similar to those registered, and that use would indicate a connection with the proprietor, there is a likelihood of confusion because of it, and the proprietor's interests are likely to be damaged by it (s 27(3)). All four conditions must be met.
+
+(non-core) **Policing the mark:** it is for the proprietor to prevent misuse of the registered mark, and to act promptly once he detects an infringer.
+
+*Source note: IP1 s62, s65; TMA s 27(1)–(2); Cyril-IP §1.6.1; SQ p25 Q7 (key D, p115); TMA s 27(3) and TM Infopack p19 (well-known marks; policing; optional guide, LP p6). Conflict: the Infopack lists confusion, connection and damage as alternatives ("or"); s 27(3) makes them cumulative, which is followed here.*
 
 ### ccp-2-0-17 — What counts as "use" (s 27(4), (5))
 *Keywords: use of a sign, s 27(4), applies to goods or packaging, offers or exposes for sale, puts on the market, stocks, imports, exports, invoice, wine list, catalogue, business paper, price list, advertising, s 27(5), labelling or packaging material, did not know or have reason to believe, no consent*
@@ -539,19 +603,23 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 ## 0.VI Patents: what a patent is and patentability
 
 - **What is a patent? Why grant one? Does a Singapore patent protect in China?** Monopoly up to 20 years for disclosure; territorial → [0-19](#ccp-2-0-19)
+  - **What can the owner do with a patent? Assign, license, mortgage, raise funds, sell** → [0-19](#ccp-2-0-19)
+  - (non-core) When did the Patents Act come into force; what subsidiary legislation goes with it? → [0-19](#ccp-2-0-19)
 - **Is it a patentable invention?** New + inventive step + industrial application (s 13(1)), plus sufficiency (s 25(4)); not offensive/immoral (s 13(2)–(3)) → [0-20](#ccp-2-0-20)
   - Novelty only + industrial application enough? No → [0-20](#ccp-2-0-20)
 - **Novelty: prior art anywhere in the world; one copy in a library; lecture; combining two documents; vague disclosure** → [0-21](#ccp-2-0-21)
   - **Who is the person skilled in the art?** → [0-21](#ccp-2-0-21)
   - **Known drug, new medical use** → s 14(10) → [0-21](#ccp-2-0-21)
 - **Priority date; claiming priority from an earlier foreign application (12 months, Paris/WTO)** → [0-22](#ccp-2-0-22)
+  - **How is priority claimed? Declaration on filing the later application** → [0-22](#ccp-2-0-22)
+  - (non-core) Singapore filing first, then abroad within 12 months; does the first filing need a search report? → [0-22](#ccp-2-0-22)
 - **Inventor disclosed before filing (exhibition, learned society, breach of confidence, own disclosure) — grace period?** → s 14(4), 12 months → [0-23](#ccp-2-0-23)
 - **Inventive step / obvious? Windsurfing; simple invention; commercial success; long-felt want** → [0-24](#ccp-2-0-24)
 - **Industrial application; surgery, therapy or diagnosis method; drug for use in the method** → s 16 → [0-25](#ccp-2-0-25)
 - **Sufficiency: performed by whom? member of the public?** Person skilled in the art; two-step test → [0-26](#ccp-2-0-26)
 
 ### ccp-2-0-19 — What a patent is; rationale; territorial
-*Keywords: patent, monopoly, State grant, novel products or processes, inventive step, industrial application, 20 years, patent bargain, social contract, disclosure, Patents Register, territorial, separate protection each jurisdiction, contrast confidential information*
+*Keywords: patent, monopoly, State grant, novel products or processes, inventive step, industrial application, 20 years, patent bargain, social contract, disclosure, Patents Register, territorial, separate protection each jurisdiction, contrast confidential information, rights throughout Singapore, challenged by anyone, assign, license, mortgage, raise funds, sell, Patents Act in force 23 February 1995, Patents Rules, Patents (Patent Agents) Rules, Patents (Composition of Offences) Regulations*
 
 **End point:** A patent is a **monopoly granted by the State** for a novel product or process that involves an inventive step and is capable of industrial application, generally for up to 20 years.
 
@@ -561,7 +629,11 @@ SQ p25 Q7 C: Colin's use of "Busy Bees" on a perfume prop in an in-house Christm
 
 **Contrast** confidential information, which protects only so long as the information is kept secret.
 
-*Source note: IP3 s4, s8–9; Cyril-IP §2.1.*
+**Scope and use:** a Singapore patent's rights extend throughout Singapore for its term ([0-28](#ccp-2-0-28)), and once granted it may be challenged by anyone, e.g. on the ground that the invention is not patentable ([0-35](#ccp-2-0-35)). It is property: it can be assigned, licensed or mortgaged ([0-31](#ccp-2-0-31)), and the owner can use it to raise funds, license it for returns or sell it ([0-52](#ccp-2-0-52)).
+
+(non-core) **Legislation:** the Patents Act came into force on 23 Feb 1995 and gave Singapore its own patent system. With its subsidiary legislation (the Patents Rules, the Patents (Patent Agents) Rules and the Patents (Composition of Offences) Regulations) it forms Singapore's patent law.
+
+*Source note: IP3 s4, s8–9; Cyril-IP §2.1; PA s 41 (property); Patents Infopack pp 6–7 (scope, uses, legislation; optional guide, LP p6); PA commencement note (23 Feb 1995).*
 
 ### ccp-2-0-20 — Patentable invention: the requirements
 *Keywords: patentable invention, s 13(1) Patents Act, new, s 14, inventive step, s 15, capable of industrial application, s 16, sufficiency, s 25(4), offensive, immoral, anti-social behaviour, s 13(2), s 13(3), prohibited by law not enough*
@@ -604,7 +676,7 @@ SQ p24 Q3 A ("patentable as long as novel and industrially applicable") is wrong
 *Source note: IP3 s12–30, s17; PA s 14(1)–(2), (10); Cyril-IP §2.2.1; PA s 14(3).*
 
 ### ccp-2-0-22 — Priority date and claiming priority
-*Keywords: priority date, s 17(1) date of filing, claiming priority, s 17(2), earlier application, Paris Convention country, WTO member, preceding 12 months, supports the invention, cut-off date for prior art, later application cannot found priority*
+*Keywords: priority date, s 17(1) date of filing, claiming priority, s 17(2), earlier application, Paris Convention country, WTO member, preceding 12 months, supports the invention, cut-off date for prior art, later application cannot found priority, declaration of priority, same day as filing, first filed in Singapore, priority claimed abroad, Australia, search and examination report not needed*
 
 **End point:** The priority date is generally **the cut-off for the state of the art**. It is the filing date of the application (s 17(1) PA), unless priority is claimed from an earlier application that (s 17(2), (3), (9), (10)):
 
@@ -614,9 +686,13 @@ SQ p24 Q3 A ("patentable as long as novel and industrially applicable") is wrong
 
 A priority date earlier than the filing date excludes more prior art.
 
+**Declaring priority:** priority is claimed by a declaration, made in or in connection with the later application, that specifies the earlier application(s) (s 17(2)). Make it on the day the later application is filed, within the 12-month period. Outside that period priority can be claimed only if the Registrar grants a request to declare late, which needs the failure to have occurred despite due care or to have been unintentional (s 17(3)(b), (4)–(6)).
+
 SQ p24 Q3 B is wrong: priority comes from an earlier application, not a later one.
 
-*Source note: IP3 s18–20; IP4 s12; PA s 17; Cyril-IP §2.2.1; SQ p24 Q3.*
+(non-core) **Either direction:** a first filing in Singapore can equally found priority for a later application in a Paris Convention or WTO country filed within 12 months of it, e.g. Singapore filing 1 Aug 2014, Australian filing claiming it 1 Aug 2015: priority date 1 Aug 2014. A later filing can claim priority whether or not a search and examination report has issued on the first.
+
+*Source note: IP3 s18–20; IP4 s12; PA s 17; Cyril-IP §2.2.1; SQ p24 Q3; PA s 17(2)–(6) and Patents Infopack pp 14–15 (declaration on the day of filing; either direction; optional guide, LP p6).*
 
 ### ccp-2-0-23 — Grace period: disclosures disregarded (s 14(4))
 *Keywords: grace period, s 14(4), 12 months before filing, disclosure disregarded, obtained unlawfully, breach of confidence, international exhibition, learned society paper, disclosure by inventor in other circumstances, s 14(4)(e), not all jurisdictions have grace period, international exhibition, learned society, s 14(4)(e) inventor disclosure, s 14(5), s 14(6)*
@@ -686,9 +762,11 @@ SQ p24 Q3 D is wrong: the test is the person skilled in the art, not a member of
 - **Filing date; when is the application published; can it be published early; effect of publication (lose confidentiality; damages from publication)** → [0-27](#ccp-2-0-27)
 - **How long does a patent last; renewal fees from when?** 20 years from filing; annual fees from end of 4th year → [0-28](#ccp-2-0-28)
 - **Client wants to present the invention before filing; where and how to file; searches** → [0-29](#ccp-2-0-29)
+  - (non-core) Showing it to a marketing consultant first; translation and professional fees abroad; IPOS Digital Hub, IPOS Go → [0-29](#ccp-2-0-29)
 - **Employee invented something: who owns it?** s 49, s 50; contract → [0-30](#ccp-2-0-30)
 - **Assigning or licensing a patent; unregistered assignment; exclusive licensee's damages before registration** → ss 41, 43, 75 → [0-31](#ccp-2-0-31)
-- (non-core) **First to file; filing abroad first; what must be in the application; "patent pending"** → [0-56](#ccp-2-0-56)
+- (non-core) **First to file; who may apply (foreign applicant, address for service); filing abroad first; what must be in the application (Form 1, description, claims, abstract); "patent pending"** → [0-56](#ccp-2-0-56)
+  - (non-core) Product falsely marked "patented" or "patent pending": offence? ss 99, 100 → [0-56](#ccp-2-0-56)
 
 ### ccp-2-0-27 — Filing date, publication and its effect
 *Keywords: filing date, s 26 Patents Act, priority date, publication, 18 months, s 27, Patents Rule 29(1), early publication s 27(2), loss of confidential information, QB Net v Earnson, prior art worldwide, damages from date of publication, s 76, preliminary examination, search and examination, supplementary examination, notice of intention to refuse, examination review, notice of eligibility, certificate of grant, notice of refusal, appeal to High Court, divisional application*
@@ -727,11 +805,15 @@ SQ p24 Q3 D is wrong: the test is the person skilled in the art, not a member of
 *Source note: IP4 s15; PA s 36(1); Cyril-IP §2.3 (Step 4); PA ss 36(2)–(3), 39.*
 
 ### ccp-2-0-29 — Pre-filing: confidentiality, filing strategy, searches
-*Keywords: pre-filing considerations, disclosure of invention before filing, keep confidential, grace period not universal, filing strategy, business objectives, budget, where to file, how to file, IP due diligence, patent literature, non-patent literature, prior art search*
+*Keywords: pre-filing considerations, disclosure of invention before filing, keep confidential, grace period not universal, filing strategy, business objectives, budget, where to file, how to file, IP due diligence, patent literature, non-patent literature, prior art search, marketing consultant, disclose in confidence, which countries, translation fees, professional fees, IPOS Digital Hub, IPOS Go, commercial search tools, patent professionals*
 
 **End point:** Keep the invention confidential before filing: pre-filing disclosure can destroy novelty and inventive step, and although s 14(4) gives a broad 12-month grace period, not all jurisdictions do. Filing strategy (where and how to file) follows the business objectives and budget. Due diligence before filing: search patent literature (granted patents and pending applications) and non-patent literature (journals) to assess patentability and avoid infringement.
 
-*Source note: IP4 s16–19, s22; Cyril-IP §2.4.1–2.4.2, 2.4.4.*
+(non-core) **If it must be shown before filing** (e.g. to a marketing consultant), disclose it in confidence so that the disclosure is not fatal to the patent. Once a filing date is obtained, the invention may be called "patent pending" and disclosed as described in the application ([0-56](#ccp-2-0-56)).
+
+(non-core) **Where to file** is a commercial decision: patent requirements differ from country to country, and costs include translation and professional fees. **Searches:** IPOS offers basic search tools through IPOS Digital Hub and the IPOS Go mobile app; because a disclosure anywhere in the world can destroy novelty, more thorough searches should be done with patent professionals using commercial search tools.
+
+*Source note: IP4 s16–19, s22; Cyril-IP §2.4.1–2.4.2, 2.4.4; Patents Infopack pp 6–9 (confidential pre-filing disclosure, where to file, search tools; optional guide, LP p6).*
 
 ### ccp-2-0-30 — Employees' inventions (ss 49, 50)
 *Keywords: employee invention, s 49 Patents Act, belongs to employer, normal duties, specifically assigned duties, invention might reasonably be expected, special obligation to further employer's interests, senior employee, director, s 50(1), mainly employed in Singapore, s 50(4), contract prevails*
@@ -764,26 +846,53 @@ SQ p24 Q3 D is wrong: the test is the person skilled in the art, not a member of
 
 *Source note: IP-LP p5 (reading list ss 41, 43); PA ss 41, 43, 75 (course copy, SSO current at 6 Jan 2025). The slides do not cover these sections; the block states the statute.*
 
-### ccp-2-0-56 — First to file; foreign-filing authorisation (s 34); application contents; "patent pending" (non-core)
-*Keywords: first-to-file system, date of filing priority, foreign filing licence, s 34 PA, Singapore resident, written authority of Registrar, file in Singapore 2 months before, criminal offence, application contents, Patents Form 1, description, claims within 12 months, abstract, drawings, declaration of priority at filing, patent pending, false claim patented offence, groundless threats*
+### ccp-2-0-56 — First to file; who may apply; foreign filing (s 34); application contents; "patent pending" and false claims (ss 99–100); groundless threats (s 77) (non-core)
+*Keywords: first-to-file system, date of filing priority, who may apply, s 19 PA, any person alone or jointly, inventor, joint inventors, employer, successor in title, assignee, no nationality or residence requirement, address for service in Singapore, non-resident applicant, patent agent, foreign filing licence, s 34 PA, Singapore resident, written authority of Registrar, file in Singapore 2 months before, criminal offence, application contents, s 25(3), request for grant, Patents Form 1, description, claims, s 25(5), drawings, sequence listing, abstract, s 25(7), provisional application, s 26(1) date of filing, claims within 12 months, abandoned, declaration of priority at filing, patent pending, patent applied for, false claim patented offence, unauthorised claim of patent rights, s 99, s 100, $10,000 fine, 12 months imprisonment, due diligence defence, groundless threats, s 77, person aggrieved, circulars, advertisements, declaration unjustifiable, injunction against threats, damages for threats, mere notification of patent, advocate and solicitor not liable*
 
-**End point:** Singapore is **first to file**: the earliest Date of Filing generally wins (Patents Infopack p8).
+**End point:** Singapore is **first to file**: in general the first to file has priority over others for the same invention, judged by the Date of Filing each application is given.
 
-**Foreign filing:** a Singapore resident may not file abroad without the Registrar's written authority unless the same invention was filed in Singapore at least 2 months earlier and no secrecy direction under s 33 is in force (s 34(1) PA); breach is a criminal offence (Infopack p30).
+**Who may apply:** any person, alone or jointly (s 19(1) PA). The patent may be granted primarily to the inventor or joint inventors; in preference to them, to anyone entitled to the whole property in the invention when it was made (e.g. an employer under s 49, [0-30](#ccp-2-0-30), or under an agreement made with the inventor before the invention); and in any event to their successors in title, such as an assignee (s 19(2)). There is no nationality or residence requirement, but an applicant not resident in Singapore must give the Registrar an address for service in Singapore, which is the patent agent's practice address if one acts.
 
-**Filing date:** needs Form 1 and a description; claims and the abstract may follow, but claims must generally be filed within 12 months of the priority or filing date (or 2 months from filing, if later) or the application is treated as abandoned.
+**Foreign filing:** a Singapore resident may not file abroad without the Registrar's written authority unless the same invention was filed in Singapore at least 2 months earlier and no secrecy direction under s 33 is in force (s 34(1) PA); breach is a criminal offence. Filing in Singapore first is not otherwise required.
 
-**Priority:** a priority claim (within 12 months of an earlier Paris Convention or WTO filing) must be declared when the later application is filed (pp 13–15).
+**What a complete application contains** (s 25(3)):
 
-**"Patent pending":** once a filing date is obtained, the product may be marked "patent pending"; falsely claiming that a product is patented or patent pending is an offence (pp 8, 12).
+| Part | What it is and does |
+|---|---|
+| Request for grant (Patents Form 1) | The application form asking for a patent |
+| Description | Describes at least one way of carrying out the claimed invention, with examples where appropriate and by reference to any drawings; must be sufficient (s 25(4), [0-26](#ccp-2-0-26)) |
+| Claims | Define the scope of protection sought; must be clear, concise and supported by the description, and relate to one invention or one inventive concept (s 25(5)) |
+| Drawings | Any drawing referred to in the description or a claim |
+| Sequence listing | Part of the specification or for reference only, if the invention needs one |
+| Abstract | A summary giving technical information, used when the application is published; it does not become prior art under s 14(3) (s 25(7)) |
 
-*Source note: PA s 34(1); Patents Infopack pp 7–8, 12–15, 30–31 (optional guide, LP p6).*
+**Filing date:** the documents need only show that a patent is sought, identify the applicant and contain something that is or appears to be a description (s 26(1)); claims and the abstract may follow, much like a provisional application in other countries. Claims must be filed within 12 months of the declared priority date or 2 months of the filing date, whichever expires later (12 months from the filing date if no priority is claimed), or the application is treated as abandoned.
+
+**Priority:** declared when the later application is filed ([0-22](#ccp-2-0-22)).
+
+**"Patent pending" and false claims:** once a filing date is obtained, the invention may be described as "patent pending" and disclosed as set out in the application. It is an offence (fine up to $10,000, jail up to 12 months, or both):
+
+- to falsely represent that anything disposed of for value is a patented product; selling an article marked "patent" or "patented" counts as that representation (s 99(1)–(2));
+- to represent that a patent has been applied for (e.g. "patent pending" or "patent applied for" on an article disposed of for value) where no application was made, or it was refused, withdrawn or abandoned (s 100(1), (3)).
+
+It is a defence to prove due diligence to prevent the offence, and there is a reasonable period to stop after a patent expires or is revoked or an application ends (ss 99(3)–(4), 100(2), (4)).
+
+**Groundless threats** (s 77): anyone threatened with patent infringement proceedings, by circulars, advertisements or otherwise, and anyone else aggrieved by the threats may sue the person making them for (s 77(1), (3)):
+
+- (a) a declaration that the threats are unjustifiable;
+- (b) an injunction against their continuance; and
+- (c) damages for any loss caused by them.
+
+The claimant succeeds unless the defendant proves that the acts threatened infringe, and the claimant does not show the patent invalid in a relevant respect (s 77(2)). No action lies for threats about making or importing a product or using a process (s 77(4)); a mere notice that a patent exists is not a threat (s 77(5)); and an advocate and solicitor acting for a client is not liable (s 77(6)).
+
+*Source note: PA ss 19, 25(3)–(5), (7), 26(1), 34(1), 77, 99–100; Patents Infopack pp 6–8, 11–15, 30–31 (optional guide, LP p6). The address for service and the claims deadline come from the Infopack (pp 11, 13–14); the Act's copy does not set them out.*
 
 ## 0.VIII Patents: infringement, defences and revocation
 
 - **Which acts infringe a product patent? a process patent? importing a product made by the process?** s 66(1) → [0-32](#ccp-2-0-32)
 - **How wide is the patent? Claim read literally or purposively? Doctrine of equivalents?** Maka: purposive, equivalents rejected → [0-33](#ccp-2-0-33)
 - **Defences: private non-commercial use, experiments; patent not in force; defendant didn't know of the patent ("patented" without the number)** → [0-34](#ccp-2-0-34)
+- (non-core) **Competitor threatens patent infringement proceedings without basis: groundless threats (s 77)** → [0-56](#ccp-2-0-56)
 - **Revoke a blocking patent / counterclaim; grounds; IPOS process; from when? Revoked in its entirety or only some claims?** s 80 → [0-35](#ccp-2-0-35)
 
 ### ccp-2-0-32 — Acts of infringement (s 66(1))
@@ -868,6 +977,7 @@ Re-examination (s 38A) is non-examinable.
 - **Who owns it? Author; employee's work; freelancer/commissioned work; contract** → [0-38](#ccp-2-0-38)
   - **Employee illustrator, contract silent** → employer owns all copyright (s 134(3)); periodicals exception; written agreement can vary → [0-38](#ccp-2-0-38)
 - **Assigning copyright (incl. future copyright); exclusive licence; buyer of copyright bound by an existing licence?** → [0-39](#ccp-2-0-39)
+  - (non-core) Can an exclusive licensee sue an infringer? Copyright as loan collateral → [0-39](#ccp-2-0-39)
 
 ### ccp-2-0-36 — Works protected; what is not protected
 *Keywords: work, s 8 Copyright Act 2021, authorial work, literary work, compilation, computer program, database, dramatic work, mime, dance, film script, musical work, artistic work, painting, sculpture, photograph, building, non-authorial work, sound recording, film, broadcast, cable programme, published edition, ideas, concepts, discoveries, procedures, methods, fixation, rights subsist independently, compilation s 14 selection or arrangement, intellectual creation, sound recording definition s 21, excludes film soundtrack, maker owns first record s 23, film definition s 24, maker of film arrangements s 26, artistic craftsmanship s 20, designer furniture*
@@ -896,7 +1006,7 @@ SQ p24 Q4: a compilation, a computer program, a work of mime and a film script a
 *Source note: IP5 s2–6; CA ss 8, 9, 15; Cyril-IP §3.1.1; SQ p24 Q4 (key D, p115); CA ss 13–14, 20–26; Copyright 101 Infopack p8.*
 
 ### ccp-2-0-37 — Criteria: automatic protection, originality, authorship, material form, connecting factors
-*Keywords: copyright subsists only by the Act, automatic protection, no registration, originality, Global Yellow Pages v Promedia, intellectual effort, authorial creation, fact and degree, PropertyGuru v 99, derived work, material alteration or embellishment, human author, Asia Pacific Publishing v Pioneers & Leaders, reduction to material form, s 16, s 20, connecting factor, qualified individual, Singapore citizen or resident, first published in Singapore, reciprocating country, Berne Convention, WTO, unpublished work s 109, qualified individual s 77, qualified person s 78, body corporate incorporated in Singapore, sound recording s 120, film s 123, Government works*
+*Keywords: copyright subsists only by the Act, automatic protection, no registration, originality, Global Yellow Pages v Promedia, intellectual effort, authorial creation, fact and degree, PropertyGuru v 99, derived work, material alteration or embellishment, human author, Asia Pacific Publishing v Pioneers & Leaders, reduction to material form, s 16, s 20, connecting factor, qualified individual, Singapore citizen or resident, first published in Singapore, reciprocating country, Berne Convention, WTO, unpublished work s 109, qualified individual s 77, qualified person s 78, body corporate incorporated in Singapore, sound recording s 120, film s 123, Government works, Singapore resident s 79, valid pass, Immigration Act 1959, temporary purpose, temporary absence s 80, unscripted speech not recorded, territorial, TRIPS Agreement, reciprocity, registration abroad*
 
 **End point:** Copyright **arises automatically** under the Act; there is no registration. Requirements:
 
@@ -909,9 +1019,15 @@ SQ p24 Q4: a compilation, a computer program, a work of mime and a film script a
 - The work must originate from the author, and a work derived from another needs material alteration or embellishment (*PropertyGuru v 99* [2018] SGHC 52).
 - The author must be human: with no human author there is no original work (*Asia Pacific Publishing* [2011] 4 SLR 381).
 
-**Material form:** literary, dramatic and musical works must be reduced to writing or other material form (s 16), artistic works implicitly (s 20); computer storage counts.
+**Material form:** literary, dramatic and musical works must be reduced to writing or other material form (s 16), artistic works implicitly (s 20); computer storage counts. Fixation gives certainty about what is protected: a speech that is only spoken, and not scripted or otherwise recorded, is not protected.
 
 **Connecting factor:** a published authorial work qualifies if the author was a qualified individual (Singapore citizen or resident) at first publication, or it was first published in Singapore or in a reciprocating country (Berne or WTO). In practice, challenges are about originality, not connecting factors.
+
+**Singapore resident** (s 79): an individual resident in Singapore, or residing here under a valid pass lawfully issued under the Immigration Act 1959 to enter and remain for any purpose other than a temporary purpose. A person ordinarily resident here who is temporarily absent is treated as resident throughout (s 80).
+
+**Territorial:** copyright arising in Singapore protects only in Singapore, but the Berne Convention and the TRIPS Agreement extend protection on reciprocity: Singapore protects works from member countries, and they protect Singapore works.
+
+(non-core) Registering copyright abroad, where a country offers it, is usually not needed for protection but can make ownership easier to prove in a dispute.
 
 **Other connecting factors:**
 
@@ -921,7 +1037,7 @@ SQ p24 Q4: a compilation, a computer program, a work of mime and a film script a
 | Sound recording | Its maker was a qualified person (a qualified individual or a Singapore-incorporated company, s 78) when it was made, or it was made or first published in Singapore | s 120 |
 | Film | On the same lines: maker qualified for the whole or a substantial part of the making; made or first published in Singapore | s 123 |
 
-*Source note: IP5 s8–16; CA ss 16, 20; Cyril-IP §3.1; CA ss 77–78, 109, 120, 123.*
+*Source note: IP5 s8–16; CA ss 16, 20; Cyril-IP §3.1; CA ss 77–80, 109, 120, 123; IP-CS1 p15 (Berne/TRIPS); Copyright 101 Infopack pp 10–12 (resident, territorial, unrecorded speech, registration abroad; optional guide, LP p6).*
 
 ### ccp-2-0-38 — Ownership: author, contract, employees, commissioned works
 *Keywords: first owner, s 133(1)(a) author, s 133(3) contract, s 140 future copyright, employee, contract of service, course of employment, s 134(3) employer first owner, s 134(4) periodical newspaper magazine, s 134(5) written agreement, independent contractor, commissioned work, s 135, before 21 November 2021, appointed day, Employer J Employee K illustrations, joint authorship s 10, collaboration, contributions not separate, author means all authors s 11, identified author s 12, pseudonym*
@@ -950,7 +1066,7 @@ SQ p27 Q10: Employer J (a book publisher, not a periodical) owns all copyright i
 *Source note: IP5 s18–21; CA ss 133, 134, 135, 140; Cyril-IP §3.2.1–3.2.2; SQ p27 Q10 (key C, p115); CA ss 10–12.*
 
 ### ccp-2-0-39 — Assignment and licences
-*Keywords: assignment of copyright, s 138 in writing signed by assignor, partial assignment, s 139, limited by type of right, part of right, part of duration, jurisdiction, future copyright s 140, exclusive licence, s 142 in writing signed by licensor, licence binds successors in title, s 143, bona fide purchaser for value without notice, government or public body licence, s 137 transmission, testamentary disposition, operation of law, s 141 licence of future copyright*
+*Keywords: assignment of copyright, s 138 in writing signed by assignor, partial assignment, s 139, limited by type of right, part of right, part of duration, jurisdiction, future copyright s 140, exclusive licence, s 142 in writing signed by licensor, licence binds successors in title, s 143, bona fide purchaser for value without notice, government or public body licence, s 137 transmission, testamentary disposition, operation of law, s 141 licence of future copyright, copyright as security, collateral for a loan, exclusive licensee may sue, s 159 same remedies and defences, s 158 joinder*
 
 **End point:**
 
@@ -965,22 +1081,32 @@ SQ p27 Q10: Employer J (a book publisher, not a periodical) owns all copyright i
 
 Copyright passes as personal property by assignment, will or operation of law (s 137). A licence of future copyright may be granted by the person who will own it, and binds successors like any licence (s 141).
 
-*Source note: IP5 s22–23; CA ss 138–140, 142–143; Cyril-IP §3.2.3; CA ss 137, 141.*
+(non-core) **Security; exclusive licensee's action:** copyright can also be used as security, e.g. as collateral for a loan ([0-52](#ccp-2-0-52)). Where both the owner and an exclusive licensee may sue, the exclusive licensee has the same remedies as the owner, concurrently with the owner's, and the defendant has the same defences (s 159). Either may sue without joining the other unless the Court orders otherwise (s 158).
+
+*Source note: IP5 s22–23; CA ss 138–140, 142–143; Cyril-IP §3.2.3; CA ss 137, 141, 157–159; Copyright 101 Infopack pp 5, 19 (security; exclusive licensee may sue; optional guide, LP p6).*
 
 ## 0.X Copyright: exclusive rights, duration, infringement and permitted uses
 
 - **What rights does the owner have? Does copyright let him do the act?** Negative right; rights by type of work → [0-40](#ccp-2-0-40)
   - Reproduce (incl. substantial part, 2D↔3D), publish (unpublished works), communicate (streaming), perform in public, adapt (translation, dramatisation, comic) → [0-40](#ccp-2-0-40)
+  - **Which rights does each type of work carry? (no public performance right for artistic works; no publication right for films)** → [0-40](#ccp-2-0-40)
+  - (non-core) Live concert recorded or streamed without the performer's consent: performers' rights → [0-40](#ccp-2-0-40)
 - **How long does copyright last?** Life + 70 years from end of year of death; recordings and films 70 years from publication → [0-41](#ccp-2-0-41)
+  - **Author not identified; published more than 50 years after making; never published** → [0-41](#ccp-2-0-41)
+  - (non-core) Old manuscript of an author who died long ago, published now; Government works; published editions (25 years); performances → [0-41](#ccp-2-0-41)
 - **Has copyright been infringed? Directory/database copied; two identical photographs; access + similarity** → [0-42](#ccp-2-0-42)
   - **Platform/service lets users copy — authorisation liability (RecordTV factors)** → [0-42](#ccp-2-0-42)
   - **Importing or selling pirated copies; knowledge** → ss 147, 148 → [0-42](#ccp-2-0-42)
+  - (non-core) Selling illicit streaming devices or set-top boxes → s 150 → [0-42](#ccp-2-0-42)
   - **Sued 7 years after the copying** → s 154, 6 years → [0-42](#ccp-2-0-42)
+- (non-core) **Is copyright infringement a crime? Selling pirated copies; penalties; company offenders** → [0-62](#ccp-2-0-62)
 - **Defences: fair use (4 factors); exam papers; court proceedings; legal advice; can a contract exclude them?** → [0-43](#ccp-2-0-43)
+  - (non-core) Other categories of permitted use: education, print disabilities, cultural and heritage institutions → [0-43](#ccp-2-0-43)
 - **Collecting societies (COMPASS, MRSS, CLASS, MPLC); is © needed; playing recorded music in a shop** → [0-57](#ccp-2-0-57)
+  - (non-core) Who are the creators, rights owners, users and CMOs? Why use a © notice? → [0-57](#ccp-2-0-57)
 
 ### ccp-2-0-40 — Nature of copyright and the exclusive rights
-*Keywords: negative right, s 108(1)(a), exclusive right to do and authorise, equitable remuneration s 108(2), s 112, s 113 authorial works, s 121 sound recordings, s 124 films, right of reproduction ss 41-50, substantial part, 2D to 3D, temporary copy, right of publication ss 53-60, unpublished work, right to communicate to the public s 61, streaming, Spotify, right to perform in public s 67, lecture, right of adaptation ss 17-19, s 112(1)(f), translation, dramatisation, comic, copy of sound recording s 44, copy of film s 45, publication s 53, colourable publication, 30 days first publication s 58, unauthorised publication ignored, s 60*
+*Keywords: negative right, s 108(1)(a), exclusive right to do and authorise, equitable remuneration s 108(2), s 112, s 113 authorial works, s 121 sound recordings, s 124 films, right of reproduction ss 41-50, substantial part, 2D to 3D, temporary copy, right of publication ss 53-60, unpublished work, right to communicate to the public s 61, streaming, Spotify, right to perform in public s 67, lecture, right of adaptation ss 17-19, s 112(1)(f), translation, dramatisation, comic, copy of sound recording s 44, copy of film s 45, publication s 53, colourable publication, 30 days first publication s 58, unauthorised publication ignored, s 60, rights by type of work, licence needed, artistic work no public performance right, film no publication right, commercial rental, published edition copy only s 118, broadcast s 127, cable programme s 131, paying audience, performance, performer, performers' rights, qualifying performance s 37, protected performance s 173, 70 years s 174, infringing use s 175, recording a live concert, bootleg, s 176, s 177, PDPA, defamation*
 
 **End point:** Copyright is a negative right: the exclusive right to do, and authorise others to do, the acts in the Act (s 108(1)(a) CA), not a positive right to do them. Rights are set by type of work: authorial works ss 112–113, sound recordings s 121, films s 124 (others non-examinable).
 
@@ -991,6 +1117,27 @@ Copyright passes as personal property by assignment, will or operation of law (s
 > - Public performance (s 67): visual/aural presentation, delivering a lecture; for films, causing images/sounds to be seen/heard in public (s 124(b)–(c)).
 > - Adaptation (ss 17–19; s 112(1)(f)): e.g. translation, converting non-dramatic to dramatic form or vice versa, telling a story mainly in pictures; rights extend to the adaptation.
 
+**Rights by type of work** (who may need a licence for what):
+
+| Work | Copy | Publish (if unpublished) | Perform, show or play in public | Communicate to the public | Section |
+|---|---|---|---|---|---|
+| Literary, dramatic, musical | Yes | Yes | Yes | Yes | s 112 (also adaptation; rental of computer programs) |
+| Artistic | Yes | Yes | No | Yes | s 113 |
+| Film | Yes | No | Yes: images seen, sounds heard | Yes | s 124 |
+| Sound recording | Yes | Yes | No exclusive right; equitable remuneration for public playing of a recording published for commercial purposes ([0-57](#ccp-2-0-57)) | Yes | s 121 (also commercial rental) |
+| (non-core) Broadcast; cable programme | Yes | No | To a paying audience only (television broadcasts and cable programmes) | Yes | ss 127, 131 |
+| (non-core) Published edition | Yes | No | No | No | s 118 |
+
+**Performances** are protected as well as works (Part 4 CA): a recorded song may carry rights in the lyrics, the melody, the sound recording and the singer's performance.
+
+> (non-core) **Performers' rights (ss 37, 173–177 CA)**
+> - Protected performance: a qualifying performance given live in Singapore or by a qualified individual (s 173). Qualifying: a performance of a dramatic work (including puppetry) or a musical work, including improvisations; a reading, recitation or delivery of a literary work; a dance; or a circus, variety or similar act. Not: music performed by an educational institution's students or staff in its activities, reading the news, sport, being in the audience, or the National Day Parade (s 37).
+> - Duration: 70 years from the end of the year the performance is given (s 174).
+> - Infringing use, if done in Singapore while protected and without the rights owner's authority (s 175): while it is live, recording it, communicating it to the public, or causing it to be seen or heard in public; copying a recording of it; publishing a recording if none has been published; making a recording available to the public on demand.
+> - Commercial dealing in unauthorised recordings is also an infringing use (s 176); the rights owner may sue (s 177).
+
+(non-core) Copyright sits alongside other laws that may apply to the same content, e.g. the Personal Data Protection Act 2012 for personal data and the law of defamation for defamatory content.
+
 **Copies:** a copy of a sound recording is a record embodying it (or a substantial part) derived from the original record (s 44); a copy of a film is any article in which its images or sounds are embodied (s 45).
 
 **Publication:** a work is published only when copies are supplied to the public (s 53).
@@ -1000,23 +1147,39 @@ Copyright passes as personal property by assignment, will or operation of law (s
 - Unauthorised acts are ignored in deciding whether and when a work was published (s 58).
 - s 60 lists acts (e.g. by libraries and archives) that are not publication.
 
-*Source note: IP6 s2–11; CA ss 108, 112–113, 121, 124; Cyril-IP §3.3; CA ss 44–45, 53, 58, 60; also IP6 s5–11.*
+*Source note: IP6 s2–11; CA ss 108, 112–113, 121, 124; Cyril-IP §3.3; CA ss 44–45, 53, 58, 60; also IP6 s5–11. Rights by type: CA ss 112–113, 118, 121, 124, 127, 131 and Copyright 101 Infopack pp 7–10 (table; optional guide, LP p6). Performances: IP-CS1 p15 (copyright protects performances); CA ss 37, 173–177 and Copyright 101 Infopack p9. Other laws: Copyright 101 Infopack p5.*
 
 ### ccp-2-0-41 — Duration of copyright
-*Keywords: duration, s 114, life of author plus 70 years, end of calendar year of death, published authorial work, author not identified, sound recording s 122, film s 125, 70 years after first publication, calendar year, posthumous works, Government works duration, photographs, 31 Dec 2022 cut-off, s 115*
+*Keywords: duration, s 114, life of author plus 70 years, end of calendar year of death, published authorial work, author not identified, sound recording s 122, film s 125, 70 years after first publication, calendar year, posthumous works, Government works duration, photographs, 31 Dec 2022 cut-off, s 115, 50 years after making, made available to the public, s 116, never published, 70 years after making, transitional, 21 November 2021, BookCo, unpublished manuscript, author died 1940, 2092, 2010, published edition 25 years, s 119, performance 70 years, s 174, Government artistic work s 115(3)*
 
-**End point:** For a published authorial work, copyright lasts for the life of the author plus 70 years, running from the end of the calendar year in which the author died (s 114; if the author is not identified, 70 years from the end of the year of first publication). Sound recordings (s 122) and films (s 125): 70 years from the end of the calendar year of the relevant event, generally first publication (or making, if not published within 50 years).
+**End point:** For a published authorial work, copyright lasts for the life of the author plus 70 years, running from the end of the calendar year in which the author died (s 114). Copyright always expires; every term below runs from the end of a calendar year.
 
-> (non-core) **Duration exceptions (works first published or made available by 31 Dec 2022; Copyright 101 pp 13–15)**
-> - Posthumous work (author died before 21 Nov 2021): 70 years after first made available (s 115(1)).
-> - Government work: 70 years after first publication.
-> - Photographs, and works with no identified author: 70 years after first publication (s 115(2)).
-> - Films: s 125(2) (first published by 31 Dec 2022: 70 years after first publication).
+| Work | Expires 70 years after the end of the year in which … | Section |
+|---|---|---|
+| Authorial work, author identified | the author dies | s 114 |
+| Authorial work, author not identified | it is first published, if published within 50 years of making; otherwise it is first made available to the public, if that happens within those 50 years; otherwise it is made | s 114(1)(b), (2)(b), (3)(b) |
+| Sound recording | it is first published, if within 50 years of making; otherwise it is made | s 122(1) |
+| Film | it is first published, if within 50 years of making; otherwise it is first made available to the public, if within those 50 years; otherwise it is made | s 125(1) |
 
-*Source note: IP6 s12; CA ss 114, 122, 125 (course copy, SSO current at 6 Jan 2025); Cyril-IP §3.4; CA ss 115, 125(2); Copyright 101 Infopack pp 13–15.*
+**Why the 50-year rule:** the longer term rewards owners who make content available to the public. A work is "made available to the public" when, for example, it is performed or communicated to the public or published, an artistic work is exhibited in public, or records of it are offered to the public (s 116(2)); a film, when it is communicated to the public, shown or played in public, or published (s 125(3)). An author is identified if his identity is generally known or reasonably ascertainable ([0-38](#ccp-2-0-38)).
+
+> (non-core) **Transitional exceptions (the Act took effect on 21 Nov 2021; cut-off date 31 Dec 2022)**
+> - Literary, dramatic or musical work or engraving, author identified by 31 Dec 2022 and died before 21 Nov 2021, first made available to the public after the death and on or before 31 Dec 2022: 70 years after first made available (s 115(1)).
+> - Work first published on or before 31 Dec 2022 with no identified author by then: 70 years after first publication (s 115(2)(a)).
+> - Photograph first published on or before 31 Dec 2022: 70 years after first publication (s 115(2)(b)).
+> - Literary, dramatic or musical work or engraving made or first published on or before 31 Dec 2022 by or under the Government's direction or control: 70 years after first publication (s 115(2)(c)).
+> - Other artistic work made by or under the Government's direction or control before 21 Nov 2021: 70 years after it was made (s 115(3)).
+> - Sound recording or film first published on or before 31 Dec 2022: 70 years after first publication (ss 122(2), 125(2)).
+> - Example: BookCo owns the unpublished manuscript of Samuel, who died in 1940. If BookCo published it in 2022, before the cut-off, copyright expires in 2092 (70 years after publication). If it never publishes it, or publishes only after 31 Dec 2022, copyright expired in 2010 (70 years after Samuel's death).
+
+> (non-core) **Other terms**
+> - Published edition of an authorial work: 25 years after the end of the year it is first published (s 119).
+> - Protected performance: 70 years after the end of the year it is given (s 174).
+
+*Source note: IP6 s12; CA ss 114, 122, 125 (course copy, SSO current at 6 Jan 2025); Cyril-IP §3.4; CA ss 115–116, 119, 125(3), 174; Copyright 101 Infopack pp 13–18 (duration table, BookCo illustration; optional guide, LP p6).*
 
 ### ccp-2-0-42 — Infringement: three questions, substantial part, authorisation, commercial dealing, limitation
-*Keywords: copyright infringement, Global Yellow Pages v Promedia [2017] SGCA 28, three questions, subsistence, prima facie infringement, defences, expression not ideas, facts, data, selection and arrangement, thin protection, substantial part, s 146, causal connection, access, close similarity, independent creation, two photographs, authorisation, s 146(1)(a), RecordTV v MediaCorp, four authorisation factors, commercial dealing, s 73, ss 147, 148, import, sell, knows or ought reasonably to know, limitation 6 years, s 154*
+*Keywords: copyright infringement, Global Yellow Pages v Promedia [2017] SGCA 28, three questions, subsistence, prima facie infringement, defences, expression not ideas, facts, data, selection and arrangement, thin protection, substantial part, s 146, causal connection, access, close similarity, independent creation, two photographs, authorisation, s 146(1)(a), RecordTV v MediaCorp, four authorisation factors, commercial dealing, s 73, ss 147, 148, import, sell, knows or ought reasonably to know, limitation 6 years, s 154, primary infringement, authorising infringement, secondary infringement, s 150, illicit streaming device, set-top box, access device, service facilitating access, unauthorised content*
 
 **End point:** Ask three questions (*Global Yellow Pages* [2017] SGCA 28 at [14]):
 
@@ -1032,16 +1195,18 @@ Copyright passes as personal property by assignment, will or operation of law (s
 
 **Limitation:** no action after 6 years from the infringement (s 154).
 
+(non-core) **Access devices and services (s 150):** where a work is communicated to the public without the owner's authority, copyright is also infringed by a person who makes a device for commercial advantage, deals commercially in or imports one for commercial dealing, distributes one to an extent that prejudices the owner, or offers or provides a service for payment or with the sale of a device, if the device or service can facilitate access to the work and he knows or ought reasonably to know that it can facilitate access to such works and has only a limited commercially significant other use. It targets illicit streaming devices and set-top boxes; it is also an offence (s 445(b), [0-62](#ccp-2-0-62)).
+
 > **Authorisation factors (*RecordTV v MediaCorp* [2011] 1 SLR 830 at [50])**
 > - Control over the means of infringement, and power to prevent it;
 > - Nature of the relationship between alleged authoriser and actual infringer;
 > - Whether reasonable steps were taken to prevent or avoid infringement;
 > - Actual or constructive knowledge of the infringement or its likelihood.
 
-*Source note: IP6 s14–21, s26; CA ss 73, 146–148, 154; Cyril-IP §3.5 (RecordTV factors from Cyril; the slide names the four factors without listing them).*
+*Source note: IP6 s14–21, s26; CA ss 73, 146–148, 154; Cyril-IP §3.5 (RecordTV factors from Cyril; the slide names the four factors without listing them); CA s 150 and Copyright 101 Infopack p18 (access devices; optional guide, LP p6).*
 
 ### ccp-2-0-43 — Permitted uses: fair use and others
-*Keywords: permitted use, s 183(1) not an infringement, s 184 independent, s 186 exclusion by contract, individually negotiated, fair and reasonable, s 187 cannot be excluded, computer programs, judicial proceedings, legal advice, public collections, computational data analysis, fair use, s 190(1), s 191 four factors, purpose and character, commercial, non-profit educational, nature of work, amount and substantiality, effect on market, examination s 202, judicial proceedings s 290, legal advice s 291*
+*Keywords: permitted use, s 183(1) not an infringement, s 184 independent, s 186 exclusion by contract, individually negotiated, fair and reasonable, s 187 cannot be excluded, computer programs, judicial proceedings, legal advice, public collections, computational data analysis, fair use, s 190(1), s 191 four factors, purpose and character, commercial, non-profit educational, nature of work, amount and substantiality, effect on market, examination s 202, judicial proceedings s 290, legal advice s 291, general exception, any purpose, educational uses, machine learning, print disabilities, intellectual disabilities, cultural and heritage institutions*
 
 **End point:** A **permitted use is not an infringement** (s 183(1) CA), and the permitted uses are independent of each other (s 184).
 
@@ -1052,9 +1217,11 @@ Copyright passes as personal property by assignment, will or operation of law (s
 - computational data analysis;
 - judicial proceedings and legal advice.
 
-**Fair use** is a permitted use (s 190(1)); the four non-exhaustive factors are in s 191.
+**Fair use** is a permitted use (s 190(1)); the four non-exhaustive factors are in s 191. It is a general exception for any purpose: a use outside every specific permitted use may still be fair use, which the court decides on the factors.
 
 **Other examinable permitted uses:** acts for examinations (s 202), judicial proceedings (s 290) and seeking or giving legal advice (s 291).
+
+(non-core) The Act's other categories of permitted use, allowed where public benefit justifies them, include educational uses, computational data analysis (including machine learning), uses for persons with print or intellectual disabilities, and uses by cultural and heritage institutions; most are non-examinable.
 
 > **s 191 fair use factors**
 > - (a) purpose and character of the use, including whether it is commercial or for non-profit educational purposes;
@@ -1062,34 +1229,65 @@ Copyright passes as personal property by assignment, will or operation of law (s
 > - (c) amount and substantiality of the portion used in relation to the whole;
 > - (d) effect of the use on the potential market for, or value of, the work or performance.
 
-*Source note: IP6 s22–25; CA ss 183–184, 186–187, 190–191, 202, 290–291; Cyril-IP §3.5.3.*
+*Source note: IP6 s22–25; CA ss 183–184, 186–187, 190–191, 202, 290–291; Cyril-IP §3.5.3; Copyright 101 Infopack p19 (fair use as a general exception; categories of permitted use; optional guide, LP p6).*
 
-### ccp-2-0-57 — Collective management organisations; © symbol; equitable remuneration
-*Keywords: collective management organisation, CMO, COMPASS, MRSS, CLASS, MPLC, class licensing scheme, IPOS, copyright symbol, © not required, equitable remuneration, public performance of sound recordings, s 121(b), restaurants hotels shops, licence for musical works and sound recordings*
+### ccp-2-0-57 — Who's who in copyright; collective management organisations; © symbol; equitable remuneration
+*Keywords: collective management organisation, CMO, COMPASS, MRSS, CLASS, MPLC, class licensing scheme, IPOS, copyright symbol, © not required, equitable remuneration, public performance of sound recordings, s 121(b), restaurants hotels shops, licence for musical works and sound recordings, key players, copyright ecosystem, creator, rights owner, user, royalties, transaction costs, copyright notice, All Rights Reserved, asserted ownership, presumption of authorship, s 166, s 167, fully licensed, lyrics melody sound recording*
 
-**End point:** (non-core) Rights owners appoint CMOs to license and collect royalties at scale:
+**End point:** (non-core) **Who's who in copyright:**
+
+- (non-core) **Creators** make content, a work or a performance, e.g. authors, artists, publishers, performers and photographers; a creator is often, but not always, also the rights owner.
+- (non-core) **Rights owners** own the copyright works, or are entitled to sue for infringing uses of protected performances.
+- (non-core) **Users** reproduce, perform, adapt or communicate content to the public; creators are users too when they use others' content.
+- (non-core) **CMOs** (collective management organisations) are appointed by rights owners to license use and collect royalties at scale and to enforce copyright, which cuts transaction costs for users (e.g. restaurants, cinemas and malls that play music) and gets royalties to creators.
+
+(non-core) **The main CMOs:**
 
 - (non-core) **COMPASS** — copying and public performance of musical works and lyrics; karaoke.
 - (non-core) **MRSS** — copying and public performance of sound recordings and music videos.
 - (non-core) **CLASS** — copying literary works in books and journals.
 - (non-core) **MPLC** — public performance of films.
 
-(non-core) A class licensing scheme for CMOs, run by IPOS, is not yet in force (Copyright 101 pp 6–7). The © symbol is not needed and does not create copyright; it signals the claimed owner and year (p12).
+(non-core) A class licensing scheme for CMOs, run by IPOS, is not yet in force.
 
-Sound recording owners have a right to equitable remuneration for public performance of their recordings (s 121(b) CA), so a shop or restaurant playing recorded music may need a licence for the sound recordings as well as for the underlying musical works and lyrics (p10).
+(non-core) **© symbol:** not needed, and it does not create copyright, which exists only if the legal conditions are met. A notice such as "© 2022 [owner]" shows the year the content was published and who claims copyright, sometimes with the terms of use (e.g. "All Rights Reserved"). It still helps: it shows that ownership was asserted when the content was published, and a name on the work as author or publisher makes those facts easier to establish in court (presumptions in ss 166–167 CA).
 
-*Source note: Copyright 101 Infopack pp 6–7, 10, 12 (optional guide, LP p6); CA s 121(b).*
+Sound recording owners have a right to equitable remuneration for public performance of their recordings (s 121(b) CA), so a shop or restaurant playing recorded music may need a licence for the sound recordings as well as for the underlying musical works and lyrics. To be fully licensed, a user of a recorded song needs a licence from the owner of each layer: the lyrics, the melody and the sound recording.
+
+*Source note: Copyright 101 Infopack pp 5–7, 10, 12 (optional guide, LP p6); CA ss 121(b), 166–167.*
+
+### ccp-2-0-62 — Copyright offences: commercial and non-commercial (non-core)
+*Keywords: criminal offences, copyright offence, criminal liability, pirated copies, knows or ought reasonably to know, infringing copy, s 444 commercial dealing in infringing copies, make for sale or hire, import, possess for commercial dealing, s 445 infringement for commercial advantage, s 150 devices, s 446 article for making infringing copies, s 447 punishment, $100,000, $10,000 per article, 5 years, $200,000 company, s 448 distribution not for trade, s 449 wilful and significant infringement, volume, value, prejudicial impact, s 450 public performance for private profit, s 451 advertisement for supply of infringing copies, s 452 punishment, $20,000, $2,000 per article, 2 years, $40,000, s 453 five or more infringing copies presumption, corporate offenders twice the fine*
+
+**End point:** Besides civil liability ([0-58](#ccp-2-0-58)), infringement can be a crime. Most offences need proof that the accused knew, or ought reasonably to have known, that the copies infringe. Offences with a commercial element carry heavier penalties, and a company faces twice an individual's maximum fine.
+
+| Offence | What it covers | Maximum penalty |
+|---|---|---|
+| **With a commercial element** | | |
+| Commercial dealings in infringing copies (s 444) | Making for sale or hire, dealing commercially in, or importing or possessing for commercial dealing, an article known (or that ought reasonably to be known) to be an infringing copy of a work or performance | Individual: fine of the higher of $100,000 or $10,000 per article, jail up to 5 years, or both; others: fine of the higher of $200,000 or $20,000 per article (s 447(1)) |
+| Infringement for commercial advantage (s 445) | Wilful rights infringement for commercial advantage; or s 150 infringement by access devices or services ([0-42](#ccp-2-0-42)) | Individual: $100,000, 5 years, or both; others: $200,000 (s 447(2)) |
+| Making or possessing an article to make infringing copies (s 446) | An article specifically designed or adapted to make infringing copies, known to be for making them for commercial dealing | As s 445 (s 447(2)) |
+| **Without a commercial element** | | |
+| Distribution of infringing copies (s 448) | Distributing, or importing or possessing to distribute, infringing copies other than for trade, to an extent that prejudices the owner | Individual: fine of the higher of $20,000 or $2,000 per article, jail up to 2 years, or both; others: fine of the higher of $40,000 or $4,000 per article (s 452(1)) |
+| Wilful and significant infringement (s 449) | Significance weighs the volume and value of the infringing copies and whether the infringement substantially prejudices the owner | Individual: $20,000, 2 years, or both; others: $40,000 (s 452(2)) |
+| Performance in public for private profit (s 450) | Causing a literary, dramatic or musical work to be performed, or a film to be seen or heard, in public for private profit (other than by receiving a broadcast or cable programme), knowing it infringes; similarly for protected performances and their recordings | As s 449 (s 452(2)) |
+| Advertising infringing copies (s 451) | Publishing an advertisement in Singapore for the supply of an infringing copy; defence: good faith and no reasonable grounds to believe it would lead to infringement | As s 449 (s 452(2)) |
+
+**Presumption:** unless the contrary is proved, a person holding 5 or more infringing copies holds them other than for private and domestic use, or for sale (s 453; not for ss 445(a) and 449).
+
+*Source note: CA ss 444–453; Copyright 101 Infopack pp 21–22 (optional guide, LP p6). The Infopack's offence table starts on p21, the last listed page, and ends on p22; both halves are set out so the list is complete. The Infopack gives the maxima loosely ("up to $200,000"; "up to $40,000"); the Act's figures are followed.*
 
 ## 0.XI Remedies; defence and counterclaim
 
 - **Hard to prove loss — statutory damages? Copyright caps; TM only for counterfeits ($100k per type, $1m aggregate)** → [0-44](#ccp-2-0-44)
+  - (non-core) What is a counterfeit trade mark? s 3(6) TMA → [0-44](#ccp-2-0-44)
 - **Flagrant infringement — additional damages (copyright); account of profits; deducting costs, apportionment** → [0-45](#ccp-2-0-45)
 - **Can the claimant get damages AND statutory damages / account of profits? Different remedies against different defendants?** → [0-46](#ccp-2-0-46)
 - **Sued for infringement — attack the registration/patent by counterclaim** → [0-47](#ccp-2-0-47)
 - **Injunction, delivery up, destruction, declaration; innocent infringer of copyright (no damages, s 306)** → [0-58](#ccp-2-0-58)
 
 ### ccp-2-0-44 — Statutory damages
-*Keywords: statutory damages, difficulty proving actual loss, PH Hydraulics v Intrepid Offshore, copyright s 308, $10,000 per work, $200,000 aggregate, actual loss exceeds $200,000, s 308(5) factors, trade marks s 31(5), counterfeit trade mark only, $100,000 for each type of goods or service, $1 million aggregate, s 31(6) factors, flagrancy, deterrence, Busy Bees*
+*Keywords: statutory damages, difficulty proving actual loss, PH Hydraulics v Intrepid Offshore, copyright s 308, $10,000 per work, $200,000 aggregate, actual loss exceeds $200,000, s 308(5) factors, trade marks s 31(5), counterfeit trade mark only, $100,000 for each type of goods or service, $1 million aggregate, s 31(6) factors, flagrancy, deterrence, Busy Bees, counterfeit trade mark definition, s 3(6) TMA, calculated to deceive, falsely represent genuine goods, counterfeit goods s 3(5), actual damages v statutory damages*
 
 **End point:** Statutory damages **help an owner who cannot easily prove actual loss** (*PH Hydraulics* [2012] SGHC 133 at [81]).
 
@@ -1102,12 +1300,14 @@ Sound recording owners have a right to equitable remuneration for public perform
 
 The factors differ under each Act.
 
+(non-core) **Counterfeit trade mark:** a sign that is identical with, or so nearly resembles, the registered mark as to be calculated to deceive, and is applied to goods or services without the proprietor's express or implied consent to falsely represent them as the genuine goods or actual services of the proprietor or a licensee (s 3(6) TMA). Infringing goods that bear one, on themselves or their packaging, are counterfeit goods (s 3(5)).
+
 > **Factors**
 > - Copyright s 308(5): nature and purpose of the act (commercial or not); flagrancy; bad faith; loss to claimant; benefit to defendant; conduct before and during proceedings; need to deter.
 > - TM s 31(6): flagrancy; loss to claimant; benefit to defendant; need to deter; all other relevant matters.
 > - *PH Hydraulics* (old CA s 119(5)): commercial purpose, flagrant, concealed copying (name changes, flipped drawings), no regret, saved time and expense, poor conduct of proceedings, need to deter.
 
-*Source note: IP2 s4–7; CA s 308; TMA s 31(5)–(6); Cyril-IP §4.1. Conflict: Cyril-IP §4.1.1 puts the copyright caps in s 308(5); in the Act the caps are s 308(2)–(3) and the factors s 308(5). Cyril-IP §4.1.2 calls PH Hydraulics a trade mark example; the slides use it for copyright statutory damages.*
+*Source note: IP2 s4–7; CA s 308; TMA s 31(5)–(6); Cyril-IP §4.1. Conflict: Cyril-IP §4.1.1 puts the copyright caps in s 308(5); in the Act the caps are s 308(2)–(3) and the factors s 308(5). Cyril-IP §4.1.2 calls PH Hydraulics a trade mark example; the slides use it for copyright statutory damages. Counterfeit mark: TMA s 3(5)–(6); TM Infopack pp 19–20 (optional guide, LP p6). Copyright 101 Infopack p20 gives the same caps and factors.*
 
 ### ccp-2-0-45 — Additional damages and account of profits
 *Keywords: additional damages, copyright only, s 305(1)(b), s 307, flagrancy, benefit gained, punitive, New Line Productions v Aglow Video, deplorable conduct, anti-piracy stickers, account of profits, s 305(1)(c) CA, s 31(2)(c) TMA, s 67(1)(d) PA, Bosch v Wiedson, deduct costs, apportionment, chain of activities*
@@ -1170,6 +1370,9 @@ The s 305(1) CA remedies are: (a) injunction; (b) damages (including additional 
   - What did I-Admin decide (burden, quality of confidence, wrongful loss, equitable damages)? → [0-49](#ccp-2-0-49)
 - **What damages? Licence fee, lost profits, Wrotham Park; mental distress** → [0-50](#ccp-2-0-50)
 - (non-core) **What is a trade secret; Computer Misuse Act; factors for confidentiality; ex-employees; public interest; remedies (injunction, account, delivery up)** → [0-59](#ccp-2-0-59)
+  - (non-core) Distributor uses customer reports for another purpose (Adinop v Rovithai); carpark system, manuals, leaked emails: confidential? → [0-59](#ccp-2-0-59)
+- (non-core) **Managing trade secrets: identify, record, secure, train staff; exit interviews; what to put in an NDA** → [0-61](#ccp-2-0-61)
+  - (non-core) Licensing a trade secret (exclusive, sole, non-exclusive; audit rights; survival clause; access not disclosure); selling it; sharing it in a joint venture → [0-61](#ccp-2-0-61)
 
 ### ccp-2-0-48 — Protecting confidential information
 *Keywords: confidential information, trade secrets, two-thirds of IP value, non-disclosure agreement, NDA, confidentiality clause, technical protection measures, encryption, data room, authorised persons, marking documents confidential, records, on-boarding, off-boarding, employees, return of documents, compelled disclosure, group companies, affiliates, litigation detrimental, arbitration, need-to-know basis, train employees, documents left unattended, protect it as a patent, 2023 Q12, transfer of confidential information, not property*
@@ -1242,22 +1445,72 @@ SQ p26 Q8: the employer must still prove the information was confidential — on
 
 *Source note: IP7 s14–15; Cyril-IP §5.3.*
 
-### ccp-2-0-59 — Trade secrets: qualities, confidentiality factors, employees, public interest, remedies (Trade Secrets Guide) (non-core)
-*Keywords: trade secret, secret, valuable because secret, reasonable steps, no registration, no expiry, reverse engineering, Computer Misuse Act s 3(1), unauthorised access to computer, factors confidential in nature, type of information, extent of disclosure, NDA, marked confidential, password, employee duties during employment, after employment, nature of employment, information isolated, public interest exception, police, Lion Laboratories v Evans, remedies for breach of confidence, injunction, damages, account of profits, delivery up or destruction, Adinop v Rovithai*
+### ccp-2-0-59 — Trade secrets: qualities, confidentiality factors, employees, public interest, remedies (non-core)
+*Keywords: trade secret, secret, valuable because secret, reasonable steps, no registration, no expiry, reverse engineering, Computer Misuse Act s 3(1), unauthorised access to computer, factors confidential in nature, type of information, extent of disclosure, NDA, marked confidential, password, employee duties during employment, after employment, nature of employment, information isolated, public interest exception, police, Lion Laboratories v Evans, remedies for breach of confidence, injunction, damages, account of profits, delivery up or destruction, Adinop v Rovithai, examples of trade secrets, recipes, manufacturing processes, customer lists, complements patents copyright trade marks, oral recipe, personal information, ticketless carpark, operating manuals, Wikileaks emails, equity, patent pending marking, legal privilege, moonlighting, customer information used for another purpose, taken but not used, conscience*
 
-**End point:** A trade secret is information that is (1) **secret**, (2) **valuable because it is secret**, and (3) **protected by reasonable steps**; it needs no registration and lasts as long as it stays secret and is not independently discovered or reverse engineered (Guide p2).
+**End point:** A trade secret is information that is (1) **secret** (not known to the public and not readily accessible even to the company's employees), (2) **valuable because it is secret**, and (3) **protected by reasonable steps** (restricting access to a few employees, stressing its secrecy, keeping it apart from information employees may freely use). It needs no registration and lasts indefinitely, as long as it stays secret and is not independently discovered or reverse engineered.
 
-**Other protection:** besides the law of confidence, contract and employment law, the Computer Misuse Act 1993 s 3(1) makes unauthorised access to computer data an offence (e.g. an ex-employee logging into the server) (p3).
+**Examples:** secret manufacturing processes, recipes, technical systems, commercially sensitive information, management procedures, trading practices, company accounts and customer lists.
 
-**Is it confidential?** Look at the type of information, how far it was disclosed (online, to whom, under an NDA), and the steps taken (marking, passwords, restricted access) (p4).
+**Alongside other IP:** an idea can be kept as a trade secret until it is patented and disclosed; a customer-data spreadsheet may also be protected by copyright; an app's brand is a trade mark, its interface a registered design or copyright, its software possibly patentable, and the customer data it collects a trade secret.
 
-**Employees:** while employed they may not use or disclose confidential information except in their duties; afterwards they must not use or disclose trade secrets. Factors: the nature of the job, the nature of the information, whether confidentiality was impressed on staff, and whether it can be isolated from other information (p5).
+**Other protection:** trade secrets are protected mainly by the law of confidence, which covers all confidential information, personal information included, and gives highly secret, valuable commercial information enhanced protection; the information can be simple (drawings, spreadsheets) and need not be written down (an oral recipe). IP, employment and contract law can also apply. The Computer Misuse Act 1993 s 3(1) makes it an offence to knowingly cause a computer to perform a function to gain unauthorised access to a program or data (e.g. an ex-employee logging into the server); offenders can be fined or jailed and ordered to compensate the business for damage to its computer, program or data.
 
-**Public interest** can justify disclosure, e.g. reporting reasonable suspicion of crime to the police, or publishing that breath analysers gave false readings (*Lion Laboratories v Evans* [1985] QB 526) (p7).
+**Is it confidential?** The test is whether the extent of any disclosure makes it fair still to treat the information as confidential. Look at:
 
-**Remedies:** injunction; damages or an account of profits; delivery up or destruction of copies (p7).
+- the type of information: is it already known or easily accessible? (a "ticketless" carpark system that anyone visiting can see is not confidential; sensitive information known only to a few senior employees probably is);
+- any disclosure to third parties: how, why and how widely, and under an NDA? (drawings in a company's operating manuals stayed confidential, given only to customers for their limited use);
+- information online: was it actually accessed by the public, and can only experts understand it? (company emails leaked to Wikileaks stayed confidential, as a small part of a large upload that the public was unlikely to read);
+- the steps taken: marking documents confidential, passwords, access limited by seniority.
 
-*Source note: Trade Secrets Enterprise Guide printed pp 2–7 (PDF pp 4–9) (optional guide, LP p6). Damages bases: `ccp-2-0-50`.*
+**Obligation of confidence:** arises in contract (express or implied terms, e.g. an employment contract or NDA, giving a contract claim too) or in equity, where the recipient knows or ought to know that the information is confidential (e.g. it was password-protected, marked "confidential", "patent pending" or "legal privilege", or taken by illegal means).
+
+**Employees:** most cases arise here. Even with no express clause, while employed they may not use or disclose confidential information except in their duties (e.g. not to moonlight for a competitor); afterwards they must not use or disclose trade secrets. Whether information is a trade secret depends, taken together, on the nature of the job, the nature of the information, whether confidentiality was impressed on staff, and whether it can be isolated from other information.
+
+**Breach:** using, disclosing or taking the information. A distributor's quarterly customer reports given to its supplier to develop the market were misused when the supplier used them, after the relationship ended, to tell the customers the distributor no longer represented it (*Adinop v Rovithai* [2019] SGCA 67). Where information is taken but not used, breach is presumed unless the taker shows his conscience was unaffected (*I-Admin*, [0-49](#ccp-2-0-49)).
+
+**Public interest** can justify disclosure, e.g. reporting reasonable suspicion of crime to the police ([2009] SGHC 142), or publishing that breath analysers used by the police gave false readings (*Lion Laboratories v Evans* [1985] QB 526).
+
+**Remedies:** injunction against further disclosure, dissemination or use; damages or an account of profits; delivery up or destruction of copies ([0-50](#ccp-2-0-50) for the damages bases).
+
+*Source note: Trade Secrets Enterprise Guide printed pp 2–7 (PDF pp 4–9) (optional guide, LP p6), including the case studies it cites (Adinop v Rovithai [2019] SGCA 67; I-Admin [2020] SGCA 32; [2009] SGHC 142, which the Guide cites without naming the parties). Damages bases: `ccp-2-0-50`.*
+
+### ccp-2-0-61 — Managing, licensing and assigning trade secrets; NDA checklist (non-core)
+*Keywords: trade secret management, four steps, identify trade secrets, record and review, secure trade secrets, employee training, HIGHLY CONFIDENTIAL marking, encryption, password, anti-virus, firewall, key-cards, logbook, no cameras or storage devices, non-disclosure agreement, employment contract, trade secret policy, non-compete agreement, IP vests in company, phishing, metadata, personal email, exit interview, return confidential information, clearance before talks papers demonstrations, NDA checklist, parties, definition of trade secret, derivative information, purpose, non-disclosure obligations, return or destruction, ownership, no licence or assignment, three years after termination, trade secret licence, exclusive licence, sole licence, non-exclusive licence, royalties, payment terms, audit rights, survival clause, access rather than disclosure, franchise, spice mix, assignment of trade secrets, assignor, assignee, joint venture, collaboration*
+
+**End point:** **Four steps to manage trade secrets:**
+
+1. **Identify** them: is the information kept secret, commercially valuable (does the business profit from it; would others pay for it), hard to reverse engineer or re-create, and is there a process to identify new ones?
+2. **Record and review** them: keep a record of every trade secret owned or used (by category and value, and including those disclosed to or licensed from third parties), with what it covers, how it is used, who developed it and when; review the record monthly, quarterly or yearly.
+3. **Secure** them: mark documents "HIGHLY CONFIDENTIAL" or "SECRET"; cybersecurity (passwords, encryption, anti-virus, firewalls); physical controls (key-card access, no cameras, storage or recording devices near them, a sign-in logbook); and NDAs or employment contracts with confidentiality terms before anyone gets access.
+4. **Train employees:** on recognising trade secrets and a written trade secret policy; written confidentiality and non-compete agreements, and agreement that IP they develop at work belongs to the company; physical habits (lock areas, destroy spare copies, keep documents out of view); cybersecurity (spot phishing, clear metadata before sending documents out, no personal email for work); exit interviews reminding leavers that the duty continues, to return all confidential information, and that the company may sue them or a new employer for misuse; and clearance before workshops, talks, technical papers or demonstrations to third parties.
+
+**NDA or confidentiality clause checklist:**
+
+| Issue | Points to cover |
+|---|---|
+| Parties | Identify them precisely, and to whom the recipient may pass the information (employees, subsidiaries, professional advisers) |
+| Definition of "trade secret" | Define it clearly; consider extending it to information derived from using the trade secret |
+| Purpose | Limit how the recipient may use the information |
+| Non-disclosure obligations | A duty to safeguard it; consider specific duties such as security measures and notice of security breaches |
+| Return or destruction | Return or destroy the information when the purpose ends, and at any time on request |
+| Ownership | The discloser keeps all rights in it; the NDA grants no assignment or licence |
+
+A short-form clause may bind the recipient for a period (e.g. three years) after the agreement ends and bar use for any other purpose.
+
+**Licensing a trade secret:** the licensor keeps ownership and earns royalties; franchise agreements often include trade secret licences.
+
+| Point | What to agree |
+|---|---|
+| Exclusivity | **Exclusive:** the licensee alone may exploit it, the licensor included, unless carved out. **Sole:** exclusive, but the licensor may also exploit it and may not license anyone else. **Non-exclusive:** the licensor may use it and license any number of others |
+| Payment | How often and how fixed: a percentage of the licensee's profits, a fixed fee or a lump sum |
+| Keeping it secret | The licensee must maintain secrecy: audit rights to inspect its records and measures; survival clauses keeping secrecy duties alive after the licence ends (e.g. for three years); and giving access rather than disclosure (a restaurant lets franchisees use its spice mixes and sauces without telling them the recipe) |
+
+**Assignment:** the trade secret can be sold like any asset; ownership passes from the assignor to the assignee, and the seller will usually be bound by strict duties not to disclose it, or it could destroy the value it was paid for.
+
+**Joint ventures and collaborations:** use a well-drafted NDA that identifies each party's trade secrets before the venture starts, defines the purpose for which they may be used, and says which individuals in each party may access them and how they may be shared.
+
+*Source note: Trade Secrets Enterprise Guide printed pp 8–14 (PDF pp 10–16) (optional guide, LP p6). The Learning Plan's "pp 4 to 14" fits either the PDF or the printed page numbers, so both ranges (PDF pp 4–16) are covered here and in `ccp-2-0-59`.*
 
 ## 0.XIII IP in business
 
@@ -1304,11 +1557,11 @@ SQ p26 Q9: D is correct — demand in a foreign country with strong IP protectio
 | **Sole** | One licensee | Yes |
 | **Non-exclusive** | The owner is free to license others | Yes |
 
-(Sole and non-exclusive follow general usage: the course lists the three types without defining them.)
+The sole and non-exclusive definitions match those given for trade secret licences in [0-61](#ccp-2-0-61), which also sets out what to agree on payment and secrecy.
 
 **Exam pattern — 2023 CCP 2 Q15:** B is right (license an unused patent to others willing to pay). A describes a sole licence, not an exclusive one. C is wrong: returns may be a fully paid-up fee, a running royalty or both. D is wrong: cross-licensing is the exchange of mutual licences.
 
-*Source note: IP8 s14–28; Cyril-IP §6.2; CA s 103(1) (exclusive licence); Cyril-IP §3.2.3 (exclusive licence excludes others).*
+*Source note: IP8 s14–28; Cyril-IP §6.2; CA s 103(1) (exclusive licence); Cyril-IP §3.2.3 (exclusive licence excludes others); Trade Secrets Enterprise Guide printed p13 (exclusive, sole and non-exclusive licences defined; optional guide, LP p6). IP8 lists the three types without defining them.*
 
 ### ccp-2-0-53 — Issues in IP deals and due diligence
 *Keywords: IP due diligence, identification, investigation, evaluation, Volkswagen, Rolls Royce, Bentley, BMW owned trade mark, patent sale agreement, no warranties and indemnities, seller name does not match register, governing law foreign country, existing licence recorded, expiry date, territory China, who what when where why how, licence negotiation, merger or acquisition, joint venture*

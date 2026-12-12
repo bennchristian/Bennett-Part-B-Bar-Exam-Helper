@@ -155,7 +155,7 @@ D. Copyright in a literary work lasts 20 years from publication.
 **Answer: B.** A patent is in force from grant until 20 years from filing, subject to renewal fees (s 36 PA); a trade mark is registered for 10 years from the (deemed) registration date, the filing date, renewable for further 10-year periods (ss 15(2), 18 TMA); copyright is automatic (CA). A is wrong: patents and registered marks need registration. C is wrong: registration is not needed to use a mark, only to sue for infringement (otherwise passing off). D is wrong: authorial works last life plus 70 years.
 *Cite: IP1 s5–10; TMA ss 15(2), 18; PA s 36; CA s 114; `ccp-2-0-54`*
 
-### 0.I.8 — Certification and collective marks; who may file; no time limit; marks common to the trade, immoral or deceptive (TM Infopack)
+### 0.I.8 — Certification and collective marks; who may file; no time limit; marks common to the trade, immoral or deceptive; government agency logos (r 13)
 
 **Q0-45** · `0.I.8` · own question · `ccp-2-0-55` · non-core
 
@@ -634,7 +634,7 @@ D. Neither assignment is effective until the patent expires.
 **Answer: C.** A patent is personal property that may be assigned, mortgaged or licensed (s 41(1)–(4) PA). An assignment is void unless in writing and signed by or on behalf of the assignor (s 41(6)). A person claiming under a later transaction also takes priority over an earlier unregistered one if he did not know of it (s 43(1)). Had Psi delayed registration beyond 6 months, it would have lost damages for infringements before registration (s 75). A, B and D are wrong.
 *Cite: PA ss 41, 43, 75; `ccp-2-0-31`*
 
-### 0.VII.6 — First to file; foreign-filing authorisation (s 34); application contents; "patent pending"
+### 0.VII.6 — First to file; who may apply; foreign-filing authorisation (s 34); application contents; "patent pending" and false claims (ss 99–100); groundless threats (s 77)
 
 **Q0-46** · `0.VII.6` · own question · `ccp-2-0-56` · non-core
 
@@ -1080,7 +1080,7 @@ D. The defendant must pay the claimant's lost profits and a licence fee cumulati
 **Answer: A.** *Wrotham Park* damages are an alternative to an injunction. Once they are paid, the defendant is regarded as having made an outright purchase of the information (*Clearlab* at [335]). C confuses them with the damages for hurt feelings and mental distress that only private individuals can claim. D is wrong: lost profits apply if the claimant would not have licensed the information, and licence fees if it would have; they are alternatives.
 *Cite: IP7 s14–15; `ccp-2-0-50`*
 
-### 0.XII.4 — Trade secrets: qualities, Computer Misuse Act, confidentiality factors, employees, public interest, remedies
+### 0.XII.4 — Trade secrets: qualities, Computer Misuse Act, confidentiality factors, employees, public interest, remedies; managing, licensing and assigning trade secrets; NDA checklist
 
 **Q0-49** · `0.XII.4` · own question · `ccp-2-0-59` · non-core
 
