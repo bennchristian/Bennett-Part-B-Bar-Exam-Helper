@@ -22,7 +22,7 @@ Self-study only. Don't use these with any live quiz or assessment (Handbook §7.
 | Set | When | Qs | Score | Missed | Notes |
 |---|---|---|---|---|---|
 | SampleQs DPCR (official, SampleQs p89–92) | Wed 4 Nov | 10 | 8/10 | Q3, Q6 | Q3: no "specific correction order" (it is *targeted*), fixed in clk-m-0-65. Q6: misread (ISO 27001 is not mandatory, clk-m-0-40); no pack change |
-| Drill 1 DPCR | Wed 4 Nov | 16 | 11/16 | DP3, DP5, DP8, DP14, DP15 | All five were lookup failures; see `weak-spots.md` W1–W6. Searched-for terms now hit: "data intermediary"/"DI obligations" (0-6), "legitimate interests"/"outweigh" (0-17), "s48O"/"emotional distress" (0-33, 0-34), "cybersecurity code of practice" (0-49), "general correction order"/"serious harm" (0-66), "computer" (0-72) |
+| Drill 1 DPCR | Wed 4 Nov | 16 | 11/16 | DP3, DP5, DP8, DP14, DP15 | All five were lookup failures; see `archive/2026-S2/weak-spots/clk-m-weak-spots.md` W1–W6. Searched-for terms now hit: "data intermediary"/"DI obligations" (0-6), "legitimate interests"/"outweigh" (0-17), "s48O"/"emotional distress" (0-33, 0-34), "cybersecurity code of practice" (0-49), "general correction order"/"serious harm" (0-66), "computer" (0-72) |
 | SampleQs Law & Tech (official, SampleQs p93–96) | Wed 4 Nov | 10 | 9/10 | Q5 | "Regulations don't count as law?" They do: regulations sit inside law, so "Regulations" is not a fifth modality. Answered in clk-m-1-8 |
 | Drill 2 Law & Tech (Bennett's "LT Drill 1") | Wed 4 Nov | 16 | 16/16 | — | Asked on LT1: "what's the difference between code and law?" Answered in clk-m-1-3 |
 | Drill 3 Comparative | Thu 5 Nov | 12 | — | — | not yet sat |
@@ -621,7 +621,7 @@ questions, using the 2023 split [PYP-CLK p1].
   - Conflicts Q5's stem is mis-pasted from another question. Answer from the options: it asks
     when a Singapore court has jurisdiction over a company.
 
-  See `weak-spots.md`.
+  See `archive/2026-S2/weak-spots/clk-m-weak-spots.md`.
 
 ### Part B
 

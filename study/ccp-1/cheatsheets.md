@@ -23,7 +23,7 @@ Topic headings read `<subject>.<Topic>`.
 - **Shares or a loan — which gives what? Dividends, repayment, insolvency, profit from success** → shareholders paid last, dividends only from profits at directors' discretion (SQ p6 Q1 key A; SQ p9 Q6 key A) → [0-3](#ccp-1-0-3)
 
 ### ccp-1-0-56 — Banking and fundraising terms in English (glossary)
-*Keywords: glossary, banking terms, fundraising terms, meaning, acronym, bilateral loan, syndicated loan, term loan, revolving credit facility, RCF, overdraft, swingline, committed facility, uncommitted facility, availability period, commitment fee, drawdown, conditions precedent, CPs, representations, material adverse change, MAC, covenants, negative pledge, quasi-security, pari passu, event of default, cross-default, acceleration, margin, SORA, default interest, prepayment fee, boilerplate, arranger, mandated lead arranger, bookrunner, information memorandum, IM, underwritten, best efforts, market flex, facility agent, security trustee, mortgage, equity of redemption, charge, fixed charge, floating charge, crystallisation, debenture, charge-back, financial assistance, whitewash, corporate benefit, receiver, foreclosure, bond, coupon, bullet, Eurobond, MTN, EMTN, standalone issue, base prospectus, pricing supplement, pricing statement, wholesale bonds, retail bonds, bearer bond, registered bond, global bond, definitive bond, clearing system, CDP, Euroclear, Clearstream, lead manager, paying agent, trustee, fiscal agent, deed of covenant, trust deed, subscription agreement, comfort letter, rating agency, ICMA, prescribed capital markets product, prospectus, product highlights sheet, PHS, OPERA, offer information statement, OIS, institutional investor, accredited investor, AI, small offer, private placement, Bond Seasoning Framework, Exempt Bond Issuer Framework, venture capital, VC, angel investor, preference shares, liquidation preference, anti-dilution, pre-emption rights, right of first refusal, ROFR, co-sale, tag-along, drag-along, lock-up, reserved matters, SSA, SHA, CARE, SAFE, variable capital company, VCC, IPO, SGX-ST, MAS, ACRA, Mainboard, Catalist, sponsor, Listing Admissions Pack, cornerstone investor, pre-IPO placement, roadshow, public float, general mandate*
+*Keywords: glossary, banking terms, fundraising terms, meaning, acronym, bilateral loan, syndicated loan, term loan, revolving credit facility, RCF, overdraft, swingline, committed facility, uncommitted facility, availability period, commitment fee, drawdown, conditions precedent, CPs, representations, material adverse change, MAC, covenants, negative pledge, quasi-security, pari passu, event of default, cross-default, acceleration, margin, SORA, default interest, prepayment fee, boilerplate, arranger, mandated lead arranger, bookrunner, information memorandum, IM, underwritten, best efforts, market flex, facility agent, security trustee, mortgage, equity of redemption, charge, fixed charge, floating charge, crystallisation, debenture, charge-back, obligor, counterparty, notice of assignment, financial assistance, whitewash, corporate benefit, receiver, foreclosure, bond, coupon, bullet, Eurobond, MTN, EMTN, standalone issue, base prospectus, pricing supplement, pricing statement, wholesale bonds, retail bonds, bearer bond, registered bond, global bond, definitive bond, clearing system, CDP, Euroclear, Clearstream, lead manager, paying agent, trustee, fiscal agent, deed of covenant, trust deed, subscription agreement, agreement among managers, offering document, offering circular, fiscal agency agreement, paying agency agreement, legal opinion, process agent, coupons, talons, receipts, comfort letter, rating agency, ICMA, prescribed capital markets product, prospectus, product highlights sheet, PHS, OPERA, offer information statement, OIS, institutional investor, accredited investor, AI, small offer, private placement, Bond Seasoning Framework, Exempt Bond Issuer Framework, venture capital, VC, angel investor, preference shares, liquidation preference, anti-dilution, pre-emption rights, right of first refusal, ROFR, co-sale, tag-along, drag-along, lock-up, reserved matters, SSA, SHA, CARE, SAFE, variable capital company, VCC, IPO, SGX-ST, MAS, ACRA, Mainboard, Catalist, sponsor, Listing Admissions Pack, cornerstone investor, pre-IPO placement, roadshow, public float, general mandate, quasi-loan, credit transaction, limited partnership, general partner, limited partner, VIMA, VCFM, issue manager, eligibility-to-list letter, statement in lieu of prospectus*
 
 **End point:** **What each term means, and where the pack deals with it.**
 
@@ -77,8 +77,10 @@ Topic headings read `<subject>.<Topic>`.
 | Crystallisation | On default or insolvency a floating charge becomes fixed and dealing stops | [0-20](#ccp-1-0-20) |
 | Debenture | A single document that can combine fixed and floating charges over all present and future assets | [0-20](#ccp-1-0-20) |
 | Charge-back | A charge over a deposit in favour of the bank that holds the account | [0-24](#ccp-1-0-24) |
+| Obligor | The party who owes the obligation under a contract (the counterparty), e.g. the debtor on a receivable or contract assigned as security. Notice of the assignment to the obligor is not needed for the security to be valid against the assignor's liquidator or creditors, but is desirable so the obligor pays the secured creditor, to fix priority (often the first to give notice) and to limit further set-offs and variations; it is necessary if the obligor is to pay the creditor direct. An assignment the contract prohibits does not bind the obligor. In a facility agreement, a change in the ownership of the obligors is a customary event of default | [0-24](#ccp-1-0-24), [0-16](#ccp-1-0-16) |
 | Receiver; foreclosure | Receiver: may be appointed by the creditor without a court order if the deed allows; foreclosure: needs a court order and is unusual | [0-25](#ccp-1-0-25) |
 | Corporate benefit | A company giving a guarantee or security must benefit from it | [0-26](#ccp-1-0-26) |
+| Quasi-loan; credit transaction | Quasi-loan: paying a sum for someone, or reimbursing their spending, on terms that they repay it; credit transaction: supplying goods, property or services on hire purchase, conditional sale, lease or deferred payment. Both are caught by the rules on loans to directors and their companies (ss 162–163 CA) | [0-26](#ccp-1-0-26) |
 | Financial assistance; whitewash | Help to buy the company's own (or holding company's) shares; whitewash: the procedure that allows it (s 76 CA) | [0-26](#ccp-1-0-26) |
 
 **Bonds**
@@ -98,10 +100,17 @@ Topic headings read `<subject>.<Topic>`.
 | Lead manager; managers | Investment banks that advise the issuer, market the bonds and may underwrite them | [0-32](#ccp-1-0-32) |
 | Paying agent | Pays interest and principal to bondholders | [0-32](#ccp-1-0-32) |
 | Rating agency | Assesses the issuer's creditworthiness and rates the issue | [0-32](#ccp-1-0-32) |
-| Comfort letter | Auditors' letter to the managers at signing and closing | [0-32](#ccp-1-0-32) |
+| Comfort letter | Auditors' letter to the managers at signing and closing confirming the financial information in the offering document is accurate and not misleading | [0-32](#ccp-1-0-32), [0-35](#ccp-1-0-35) |
 | Trustee / fiscal agent | Trustee: represents and enforces for all bondholders; fiscal agent: the issuer's agent, no bondholder representative | [0-33](#ccp-1-0-33) |
-| Deed of covenant; trust deed | Deed of covenant: direct enforcement rights for holders without a trustee; trust deed: constitutes the bonds and appoints the trustee | [0-35](#ccp-1-0-35) |
-| Subscription agreement | The issuer agrees to issue and the managers agree to subscribe | [0-35](#ccp-1-0-35) |
+| Offering document (prospectus, offering circular, offering memorandum) | The issuer's legal and regulatory disclosure document for investors, not a marketing document; the preliminary ("red") has no pricing, the final ("black") does | [0-35](#ccp-1-0-35), [0-37](#ccp-1-0-37) |
+| Deed of covenant | A deed by the issuer giving bondholders direct rights to enforce against it, because they are not party to any contract with the issuer; used only where there is no trustee | [0-35](#ccp-1-0-35) |
+| Trust deed | The deed that constitutes the bonds and under which the trustee holds the issuer's covenants on trust for the bondholders | [0-35](#ccp-1-0-35) |
+| Subscription agreement | Issuer (and guarantor) and managers: the issuer agrees to issue and the managers agree, jointly and severally, to subscribe; reps, warranties, indemnity, conditions precedent | [0-35](#ccp-1-0-35) |
+| Agreement among managers | The managers' agreement among themselves on their shares and liabilities; authorises the lead manager to act for them | [0-35](#ccp-1-0-35) |
+| Fiscal agency agreement; paying agency agreement | The issuer's agreements with its agents setting the payment mechanics: with the fiscal agent (fiscal agent structure) or with the paying agents and trustee (trustee structure) | [0-35](#ccp-1-0-35) |
+| Legal opinion | Lawyers' opinion to the managers that the bonds and documents are valid, binding and enforceable; a condition precedent to closing | [0-35](#ccp-1-0-35) |
+| Process agent | An agent a foreign issuer appoints to receive service of legal proceedings for it | [0-32](#ccp-1-0-32), [0-35](#ccp-1-0-35) |
+| Coupons; talons; receipts | Attached to definitive bearer bonds: coupons are presented for interest, talons to collect further coupons, receipts for instalments of principal | [0-35](#ccp-1-0-35) |
 | ICMA | The trade association for investment banks and securities firms; not a regulator | [0-37](#ccp-1-0-37) |
 
 **Offers and exemptions (SFA)**
@@ -131,18 +140,24 @@ Topic headings read `<subject>.<Topic>`.
 | Reserved matters | Decisions needing the investor's consent | [0-48](#ccp-1-0-48) |
 | SSA; SHA | Share subscription agreement (terms of the investment, warranties); shareholders' agreement (governance, protections, exits) | [0-47](#ccp-1-0-47) |
 | CARE | The Singapore template modelled on the US SAFE | [0-48](#ccp-1-0-48) |
-| Variable capital company (VCC) | With the limited partnership, a usual structure for a VC fund | [0-48](#ccp-1-0-48) |
+| Variable capital company (VCC) | With the limited partnership, a usual structure for a VC fund; can be a standalone or umbrella fund, open-ended or closed-end | [0-48](#ccp-1-0-48) |
+| Limited partnership (LP); general partner; limited partner | The usual VC fund vehicle: the general partner runs it with unlimited liability; limited partners are liable only up to their contribution if they stay out of management | [0-48](#ccp-1-0-48) |
+| VIMA | The Venture Capital Investment Model Agreements (SAL and SVCA, 2018): standard Singapore seed and early-stage documents (lexicon, NDA, term sheet, SSA, SHA, CARE) | [0-48](#ccp-1-0-48) |
+| VCFM regime | A lighter-touch MAS licensing regime for managers of qualifying VC funds offered only to accredited or institutional investors | [0-48](#ccp-1-0-48) |
 | IPO | Initial public offer: a company offers its shares to the public and lists | [0-43](#ccp-1-0-43), [0-51](#ccp-1-0-51) |
 | SGX-ST; MAS; ACRA | The exchange (listing regulator); the securities regulator (registers prospectuses); the companies registry (registers charges) | [0-37](#ccp-1-0-37), [0-22](#ccp-1-0-22) |
 | Mainboard / Catalist | SGX-ST's two boards: established companies / smaller, fast-growing ones | [0-49](#ccp-1-0-49) |
 | Sponsor | On Catalist, the approved sponsor assesses suitability instead of SGX entry criteria | [0-49](#ccp-1-0-49) |
+| Issue manager | On the Mainboard, the adviser that leads due diligence, prepares the listing application with the issuer and confirms to SGX-ST that the issuer meets the admission requirements (Rule 246(4)) | [0-59](#ccp-1-0-59) |
+| Eligibility-to-list letter | SGX-ST's letter, with or without conditions, that a Mainboard applicant meets the listing requirements; the lodged prospectus should not differ materially from the one it was based on | [0-59](#ccp-1-0-59) |
+| Statement in lieu of prospectus | A document formerly lodged when a private company converted to a public company (s 31(2)(b) CA, Sixth Schedule); no longer required from 20 Oct 2026 | [0-58](#ccp-1-0-58) |
 | Listing Admissions Pack | The listing application to SGX-ST, sent with the draft prospectus | [0-51](#ccp-1-0-51) |
 | Cornerstone investor | Takes shares at the IPO price, placed alongside but separately from the IPO, giving certainty | [0-53](#ccp-1-0-53) |
 | Roadshow | Marketing to institutional and accredited investors after lodgement | [0-53](#ccp-1-0-53) |
 | Public float | The shares held by the public (12–25% for the Mainboard, depending on size) | [0-50](#ccp-1-0-50) |
 | General mandate | Shareholders' advance approval to issue shares (Mainboard: up to 50%, 20% non pro rata) | [0-54](#ccp-1-0-54) |
 
-*Source note: compiled from the blocks linked in the See column. Pre-emption, ROFR and co-sale wording: RL-VC p16–17 (Q19–20), Cyril-BF §3.2; liquidation preference: RL-VC p21 (Q26). Drag-along appears as a heading only in RL-VC p16 (Q19), with no definition in the 2026 materials or Cyril-BF.*
+*Source note: compiled from the blocks linked in the See column. Pre-emption, ROFR and co-sale wording: RL-VC p16–17 (Q19–20), Cyril-BF §3.2; liquidation preference: RL-VC p21 (Q26). Drag-along appears as a heading only in RL-VC p16 (Q19), with no definition in the 2026 materials or Cyril-BF. Obligor: RL-Sec p4 (§2.2.2, notice to the "third party obligor on the contract (counterparty)") and §3.6 (contracts); BF1 s19 lists "Ownership of the Obligors" as an event of default without defining the term.*
 
 ### ccp-1-0-1 — Why companies raise finance; factors in the choice
 *Keywords: why raise finance, working capital, capital expenditure, capex, investments, acquisitions, credit quality, industry, tax, available sources, market conditions, flexibility, pricing, choice of finance*
@@ -531,7 +546,7 @@ Exam pattern (2023 Q6, D): a company granting security over Singapore real estat
 *Source note: BF1 s24; RL-Sec p4–5, p15–19; Cyril-BF §1.4.2; CA s 131(1) (SSO, current at 11 Nov 2026).*
 
 ### ccp-1-0-24 — Security over particular assets
-*Keywords: shares, share mortgage, share charge, blank transfer, share certificates, CDP scripless shares, receivables, book debts, assignment, notice to debtor, bank account, charge-back, flawed asset, set-off, equipment, movables, non-possessory charge, inventory, insurances*
+*Keywords: shares, share mortgage, share charge, blank transfer, share certificates, CDP scripless shares, receivables, book debts, assignment, notice to debtor, bank account, charge-back, flawed asset, set-off, equipment, movables, non-possessory charge, inventory, insurances, rights under contracts, obligor, counterparty, prohibition on assignment*
 
 **End point:**
 
@@ -543,6 +558,7 @@ Exam pattern (2023 Q6, D): a company granting security over Singapore real estat
 | Equipment | A non-possessory fixed charge registered at ACRA |
 | Inventory | A floating charge |
 | Insurances | Assigned with notice to insurers |
+| Rights under contracts | A charge (fixed over key contracts) or security assignment of the rights; notice to the contract obligor (the counterparty) is not needed for validity against creditors, but is desirable for priority, to exclude further set-offs and to control variations, and is necessary if the obligor is to pay the creditor direct; a ban on assignment in the contract binds the creditor |
 
 *Source note: RL-Sec p4, p16–20.*
 
@@ -576,20 +592,31 @@ Enforcement is restrained in JM, not generally in liquidation; the directors' vi
 *Source note: RL-Sec p6–7; Cyril-BF §1.4.2 ("Enforcement via", from the readings). Detail of the moratoria is in Subject 2 (Insolvency).*
 
 ### ccp-1-0-26 — Guarantees and security for others; financial assistance
-*Keywords: guarantee, upstream guarantee, cross-stream, corporate benefit, shareholders' resolution, s 162 CA loans to directors, s 163 CA director-related companies 20%, financial assistance, s 76 CA, public company, acquisition of own shares, holding company shares, whitewash, s 76(9A), s 76(9B), s 76(10), void, voidable*
+*Keywords: guarantee, upstream guarantee, cross-stream, corporate benefit, shareholders' resolution, s 162 CA loans to directors, restricted transaction, quasi-loan, credit transaction, director's spouse and children, home loan, expenses exception, s 163 CA director-related companies 20%, prior approval in general meeting, interested directors abstain, exempt private company, s 163A defence costs loan, financial assistance, s 76 CA, public company, acquisition of own shares, holding company shares, whitewash, s 76(9A), s 76(9B), s 76(10), void, voidable*
 
 **End point:**
 
 **Guarantee or security for another's debt:** the company must have power under its constitution and must benefit (corporate benefit is judged company by company, so upstream and cross-stream guarantees are the concern); lenders commonly ask for a shareholders' resolution of the guarantor.
 
-**Directors:** loans, guarantees or security for a director (s 162 CA) or for a company in which directors hold 20% or more of the votes (s 163 CA) are restricted.
+**Directors:** loans, guarantees or security for a director (s 162 CA) or for a company in which directors hold 20% or more of the votes (s 163 CA) are restricted. Neither section applies to an exempt private company.
+
+| | s 162 CA: for a director | s 163 CA: for a director's company |
+|---|---|---|
+| Who benefits | A director of the company or of a related company (including the director's spouse and children) | Another company, LLP or VCC in which the company's director or directors (with their families) together hold 20% or more of the voting power (or, for a company without share capital, control) |
+| What is caught | A loan or quasi-loan to the director; a guarantee or security for a loan or quasi-loan made to him by someone else; a credit transaction for his benefit, or a guarantee or security for one; and arrangements or assignments that achieve the same | The same four kinds of transaction for the connected entity, and arrangements or assignments that achieve the same |
+| Rule | The company must not make the transaction, subject to exceptions | Unlawful without the prior approval of the company in general meeting, at which the interested directors and their families abstain |
+| Exceptions | Expenses for the company's purposes or to perform his duties, and a home loan for a full-time employee director (each only with prior general-meeting approval, or repaid within 6 months after the next AGM if approval is not given); an employees' scheme approved in general meeting; the ordinary course of a regulated lender's business | The connected entity is the company's subsidiary, holding company or fellow subsidiary; the ordinary course of a regulated lender's business |
+
+**Under both:** a loan to fund a director's defence of proceedings for negligence, default or breach of duty or trust is allowed on terms that it is repaid if he loses (s 163A). A director who authorises a contravention commits an offence. The loan or guarantee can still be recovered or enforced (ss 162(7), 163(6)), though a party who knew of the breach may not be able to rely on that.
+
+"Quasi-loan": a party pays a sum for another, or reimburses its expenditure, on terms that the other will repay it. "Credit transaction": supplying goods or property on hire purchase or conditional sale, leasing or hiring for periodic payments, or supplying property or services on deferred payment terms.
 
 **Financial assistance:** a public company, or a company whose holding company is public, **must not give financial assistance** (loan, guarantee, security) for the acquisition of its own or its holding company's shares (s 76(1) CA), unless a whitewash procedure is followed, e.g.:
 - s 76(9A) directors' resolution for up to 10% of capital and reserves;
 - s 76(9B) unanimous members' resolution with solvency statements;
 - s 76(10) special resolution.
 
-*Source note: RL-Sec p9–14.*
+*Source note: RL-Sec p9–14 (s 163 in detail; s 162 "similar" with extra exceptions). Section 162 and 163 details: CA ss 162(1)–(4), (7)–(8), (11), 163(1)–(6), 163A(1)–(2) (SSO, in force from 20 Oct 2026).*
 
 ## 0.V Bonds and bond markets
 
@@ -665,7 +692,7 @@ In Singapore, an offer under a debenture issuance programme uses a base prospect
 - **Who are the parties and what does each do? Functions of a manager (advise issuer, market bonds, underwrite); trustee acts for bondholders; paying agent pays interest; registrar, rating agency** → [0-32](#ccp-1-0-32)
 - **Trustee or fiscal agent? Role of the trustee; who acts for the bondholders? Who can enforce?** → [0-33](#ccp-1-0-33)
 - **Stages of a bond issue: pre-launch, launch / roadshow, signing, closing** → [0-34](#ccp-1-0-34)
-- **Which documents? Prospectus / offering circular, subscription agreement, agency agreement, deed of covenant, trust deed, global bond, terms and conditions** → [0-35](#ccp-1-0-35)
+- **Which documents, and why is each made, who signs it, what does it do? Prospectus / offering circular, subscription agreement, agency agreement, deed of covenant, trust deed, global bond, terms and conditions; legal opinions, comfort letters, process agent letter** → [0-35](#ccp-1-0-35)
 - **Must the issuer classify the bond as a prescribed capital markets product?** s 309B SFA → [0-36](#ccp-1-0-36)
 
 ### ccp-1-0-32 — Key participants
@@ -726,20 +753,72 @@ Exam pattern (2023 Q10, A): the trustee represents the **bondholders** in their 
 *Source note: Cyril-BF §2.2.3; RL-BondSteps p1–8.*
 
 ### ccp-1-0-35 — Key documents
-*Keywords: bond documents, prospectus, offering circular, subscription agreement, agency agreement, deed of covenant, trust deed, global bond, definitive bonds, terms and conditions, legal opinions, comfort letter, fiscal agency agreement, paying agency agreement*
+*Keywords: bond documents, why is each document made, who signs, purpose, prospectus, offering circular, offering document, offering memorandum, information memorandum, preliminary red, final black, not a marketing document, misled, subscription agreement, managers subscribe jointly and severally, representations and warranties, indemnity, conditions precedent, selling restrictions, stabilisation, agreement among managers, agency agreement, fiscal agency agreement, paying agency agreement, principal paying agent, deed of covenant, direct enforcement rights, bondholders not party to contract, deed gives rights to non-party, CDP account holders, trust deed, constitutes the bonds, trust property, issuer's covenants, trustee's powers, accelerate, payment direct to trustee, issuer's liquidator, trustee protection, global note, global bond, definitive bonds, coupons, talons, receipts, terms and conditions, legal opinions, defence of reasonable care, comfort letter, signing and closing, process agent letter, corporate authorisations, board minutes, director's certificates, invitation document, term sheet, CDP application form, signing date, closing date*
 
-**End point:** The course lists seven key documents:
-1. prospectus or offering circular;
-2. subscription agreement (issuer agrees to issue, managers agree to subscribe);
-3. agency agreement (appointing the paying agents);
-4. deed of covenant (direct enforcement rights for holders, used without a trustee);
-5. trust deed (constitutes the bonds and appoints the trustee);
-6. forms of global and definitive bonds;
-7. terms and conditions of the bonds.
+**End point:** The lead manager's lawyers prepare the issue documents. An issue uses **either** a trust deed and a paying agency agreement (trustee structure) **or** a fiscal agency agreement and a deed of covenant (fiscal agent structure), never both ([0-33](#ccp-1-0-33)). The course's seven key documents:
 
-Also legal opinions and auditors' comfort letters.
+**1. Prospectus or offering circular (the offering document)**
+- *What:* the issuer's disclosure document, also called the offering memorandum or information memorandum; principally a legal and regulatory disclosure document, not a marketing one.
+- *Why:* to stop investors later claiming they were not given all material information or were misled; an offer of bonds to the public needs a prospectus unless an exemption applies ([0-37](#ccp-1-0-37)).
+- *Who:* issued by the issuer (and any guarantor) to investors.
+- *What it does:* describes the bonds, the material risks, the terms and conditions, the selling restrictions and tax; and the issuer's (and guarantor's) business, industry and audited financial statements.
+- *When:* the preliminary ("red") has everything except pricing (maturity, coupon, amount) and is used to market the issue; the final ("black") adds the pricing and is usually dated the signing date. If the bonds are listed it is filed with the exchange.
 
-*Source note: BF2 s14; Cyril-BF §2.3; RL-BondDocs p1–7. Conflict: Cyril-BF §2.3 first describes the subscription agreement as between issuer and investor; the readings make it between issuer and managers, which is followed.*
+**2. Subscription agreement**
+- *What:* the contract for the issue itself.
+- *Why:* binds the issuer to issue the bonds and the managers to subscribe (underwrite) them, or procure subscribers.
+- *Who:* the issuer (and any guarantor) and the managers; dated the signing date.
+- *What it does:* the managers subscribe jointly and severally (if one does not take its share, the others must); the issuer (and guarantor) give representations and warranties (e.g. that the prospectus is accurate) and an indemnity to the managers; it sets the conditions precedent to closing, payment and delivery at closing and the selling restrictions; it authorises the lead manager to stabilise and to apply for listing.
+
+**3. Agency agreement**
+- *What:* the issuer's agreement appointing its agents (e.g. paying agents) and setting their duties.
+- *Why:* sets out the mechanics for paying principal and interest to the bondholders.
+- *Who and what it does:*
+  - **fiscal agency agreement** (fiscal agent structure): the issuer (and guarantor) and the fiscal agent (and the registrar and transfer agent for registered bonds). The fiscal agent is the principal paying agent: the issuer pays it and it instructs the other paying agents to pay the bondholders, then reimburses them. It also keeps payment records, replaces lost or destroyed bonds, calls bondholders' meetings and sends notices. The issuer indemnifies it;
+  - **paying agency agreement** (trustee structure): the issuer (and guarantor), the trustee and the paying agents. The paying agents receive payments from the issuer, pay the bondholders and keep records; the issuer indemnifies them.
+- *When:* dated the closing date.
+
+**4. Deed of covenant**
+- *What:* a deed by the issuer (and any guarantor) giving the bondholders direct rights to enforce against the issuer if it fails to pay, or fails to deliver definitive bonds when the clearing systems close.
+- *Why:* the bondholders are not party to any contract with the issuer, and a deed can give rights to someone who is not a party.
+- *Who:* signed by the issuer (and guarantor) in favour of the bondholders; where CDP holds a global security, in favour of the CDP account holders.
+- *When:* only where there is no trustee (fiscal agent structure); dated the closing date.
+
+**5. Trust deed**
+- *What:* the deed that constitutes the bonds and creates a trust: the trustee holds the trust property (the benefit of the issuer's and guarantor's covenants, and any money it receives for the bonds) on trust for the bondholders.
+- *Why:* gives the bondholders one representative who enforces for all of them ([0-33](#ccp-1-0-33)).
+- *Who:* the issuer (and guarantor) and the trustee; dated the closing date.
+- *What it does:*
+  - the issuer covenants to perform the terms and conditions, pay, and notify the trustee of any (potential) event of default;
+  - the trustee may enforce against the issuer and guarantors, accelerate the bonds after an event of default, invest trust money, delegate, agree minor modifications and call bondholders' meetings;
+  - after declaring an event of default, the trustee can require the issuer to pay it directly instead of the paying agents; this keeps the money out of the paying agents' hands, where the issuer's liquidator could otherwise claim it back;
+  - it protects the trustee from liability unless negligent (e.g. for its delegates, for relying on experts, or for a fall in value of investments) and sets the bondholder meeting procedures.
+- In Singapore the trustee owes the bondholders a duty of care, and further statutory duties of due diligence and vigilance if a prospectus has been lodged with MAS (s 266(1) SFA).
+
+**6. Forms of the global and definitive bonds**
+- *What:* the documents that represent the bonds; their forms are set out in schedules to the fiscal agency agreement or trust deed.
+- *Who:* the global note is signed by the issuer, produced at closing and held for the clearing systems ([0-31](#ccp-1-0-31)).
+- *What it does:* the global note contains the terms and conditions, a description of the issue and the parties, and payment provisions. It can be exchanged for definitive bonds only in very limited cases (e.g. the clearing system closes), so the terms and conditions are drafted as if the bonds were definitive.
+- Definitive bearer bonds carry **coupons** (presented for each interest payment), **talons** (to collect further coupons on long bonds) and **receipts** (for instalments of principal).
+
+**7. Terms and conditions of the bonds**
+- *What:* the terms of the bonds, setting the rights and obligations of the issuer and the bondholders.
+- *Where:* attached to the bonds and included in the offering document.
+- *What they cover:* form and title (bearer or registered); interest calculation; denomination; status (secured, guaranteed or subordinated); redemption at maturity and early (event of default, tax, issuer call, noteholder put); tax; investor protections (negative pledge, events of default); a summary of the bondholder meeting provisions; governing law and jurisdiction.
+
+**Other documents:**
+
+| Document | What it is and why | Between / for | When |
+|---|---|---|---|
+| Agreement among managers | Sets the managers' liabilities and obligations to each other and each one's share of the issue; authorises the lead manager to act for them (ICMA standard forms) | The managers | Signing date |
+| Legal opinions | Comfort to the managers that the bonds and documents are valid, binding and enforceable; if investors sue the managers for negligence, the opinions help show they took reasonable care. ICMA recommends them as conditions precedent to closing | From the issuer's (and guarantor's) lawyers in its country of incorporation and lawyers of the governing law, to the managers; in Singapore commonly the lead manager's lawyers on enforceability | Closing |
+| Comfort letters | Confirm to the managers that the financial information in the offering document is accurate and not misleading; the first lets the managers check it before they agree to subscribe, the second confirms it is still true when they pay | From the issuer's (and guarantor's) auditors to the managers | Signing and closing (in Singapore, pricing and closing) |
+| Corporate authorisations | Board resolutions authorising the issue, approving the documents and empowering signatories (guarantors pass similar ones); board minutes are usually a condition precedent | The issuer (and guarantor) | Produced at closing |
+| Process agent letter | A foreign issuer appoints an agent to receive service of legal proceedings on its behalf | The issuer (and guarantor) and the process agent | Signing |
+| Invitation document; term sheet | The invitation formally invites prospective managers to join the syndicate (proposed terms, selling restrictions, fees); a term sheet sets out the principal terms and may replace it where the managers already know the issuer | Lead manager to prospective managers | Launch |
+| CDP application form | Standard, non-negotiable documents needed if CDP is to act as depository | The issuer appointing CDP | — |
+
+*Source note: BF2 s14 (the seven key documents); Cyril-BF §2.3 (purpose of each); RL-BondDocs p1–9 (contents, parties and dates of each document, English law); RL-DCM p16–17 (Singapore: main documents, CDP deed of covenant and application form, trustee's duty of care and s 266(1) SFA, legal opinions and comfort letters on pricing and closing). Conflict: Cyril-BF §2.3 first describes the subscription agreement as between issuer and investor; the readings make it between issuer and managers, which is followed.*
 
 ### ccp-1-0-36 — Prescribed capital markets products (s 309B SFA)
 *Keywords: s 309B SFA, prescribed capital markets product, non-prescribed, plain vanilla bonds, classification, notify exchange, relevant person, CMS licence holder, customer account review, customer knowledge assessment*
@@ -919,7 +998,7 @@ Exam pattern (2023 Q15, D): the documents in a VC deal without a public offering
 *Source note: BF3 s10; Cyril-BF §3.2; RL-VC p14–17; SQ p9 Q5 and p114 (key B); BF3 s13 (underwriting agreement as an IPO document).*
 
 ### ccp-1-0-48 — Venture capital terms and fund structures
-*Keywords: venture capital, VC v private equity, minority stake, preference shares, liquidation preference, participating, non-participating, anti-dilution, pre-emption rights, right of first refusal, ROFR, ROFO, tag-along, co-sale, drag-along, lock-up, board seat, observer, reserved matters, convertible loan, CARE, VIMA, term sheet, ESOP vesting, qualifying IPO, redemption, limited partnership, VCC, VCFM regime, accredited investors*
+*Keywords: venture capital, VC v private equity, minority stake, preference shares, liquidation preference, participating, non-participating, anti-dilution, pre-emption rights, right of first refusal, ROFR, ROFO, tag-along, co-sale, drag-along, lock-up, board seat, observer, reserved matters, convertible loan, CARE, VIMA, term sheet, ESOP vesting, qualifying IPO, redemption, limited partnership, VCC, VCFM regime, accredited investors, VIMA, Venture Capital Investment Model Agreements, Singapore Academy of Law, SVCA, lexicon, non-disclosure agreement, term sheet, CARE convertible agreement regarding equity, SAFE, limited partnership, general partner unlimited liability, limited partner, limited partnership agreement, VCC umbrella fund sub-funds, open-ended, closed-end, VCFM regime, CMS licence, 80% unlisted businesses 10 years*
 
 **End point:** **VC takes minority stakes in early-stage, high-growth companies over successive rounds**, usually by preference shares (priority on liquidation, preferential dividends, conversion, sometimes redemption) or convertible instruments.
 
@@ -927,11 +1006,20 @@ Exam pattern (2023 Q15, D): the documents in a VC deal without a public offering
 
 **Exits:** trade sale (co-sale), qualifying IPO, redemption, liquidation preference on a "liquidation event".
 
-**Templates:** standard Singapore templates are the SVCA/SAL VIMA documents (term sheet, SSA, SHA, and CARE, modelled on the US SAFE).
+**Templates (VIMA):** the Venture Capital Investment Model Agreements, launched in October 2018 by the Singapore Academy of Law (SAL) and the Singapore Venture Capital & Private Equity Association (SVCA), are standard-form documents for seed and early-stage rounds. They aim to reflect industry norms, balance the interests of the incoming investors, the company and its founders, and cut transaction costs and time; they use Singapore law and Singapore as the dispute forum. They comprise:
+- a **lexicon** explaining VC terms to first-time founders and investors;
+- a **non-disclosure agreement**;
+- a **term sheet** setting out the key terms of the investors' subscription and the parties' rights and obligations;
+- a **share subscription agreement (SSA)** and a **shareholders' agreement (SHA)** ([0-47](#ccp-1-0-47));
+- a **convertible agreement regarding equity (CARE)**: the investor pays cash now in exchange for shares (or cash) when certain trigger events occur; modelled on the US simple agreement for future equity (SAFE).
 
-**Fund structures:** VC funds are usually limited partnerships or variable capital companies; managers are licensed by MAS, with a lighter regime for VC fund managers offering only to accredited/institutional investors.
+**Fund structures:**
+- **limited partnership (LP)**, the usual structure (Limited Partnerships Act): at least one general partner and one limited partner; no separate legal personality, so it acts through the general partner, which runs the business and has unlimited liability; a limited partner is liable only up to its agreed contribution, provided it does not take part in management. The partners' relationship is governed by the limited partnership agreement;
+- **variable capital company (VCC)** (Variable Capital Companies Act 2018): introduced to encourage fund managers to domicile funds in Singapore; can be a standalone fund or an umbrella fund with sub-funds holding separate assets and liabilities, and can be open-ended (investors may redeem at will) or closed-end.
 
-*Source note: RL-VC p2–22 (law at 1 Aug 2020); BF3 s10.*
+**Fund managers:** fund management is regulated, and a VC fund manager needs a CMS licence from MAS. The **Venture Capital Fund Manager (VCFM) regime** is a lighter-touch regime for managers whose funds invest at least 80% of committed capital in unlisted businesses incorporated for no more than 10 years (up to 20% in older unlisted businesses or secondary purchases), are not continuously open for subscription or redeemable at the investor's discretion, and are offered only to accredited or institutional investors; individuals doing the fund management are notified to MAS as appointed representatives.
+
+*Source note: RL-VC p2–22 (law at 1 Aug 2020; VIMA Q3, fund structures Q4, VCFM regime Q8, VCC Q29); BF3 s10.*
 
 ## 0.IX Public offer of shares (IPO)
 
@@ -964,7 +1052,7 @@ Exam pattern (2023 Q15, D): the documents in a VC deal without a public offering
 
 **Review Group measures (21 Feb 2025):**
 - **Supply** (attract quality listings): a 20% corporate income tax rebate for new primary listings and 10% for new secondary listings with share issuance (Singapore tax-resident companies and business trusts); an enhanced 5% concessionary tax rate for new fund manager listings; Budget 2025 support for local enterprises as a listing pipeline.
-- **Demand** (deepen liquidity): the Equity Market Development Programme (EQDP); tax incentives for fund managers investing substantially in Singapore-listed equities; limiting the Global Investor Programme's qualifying investments to equities on approved Singapore exchanges; expanding the GEMS grant to research on pre-IPO, mid-cap and small-cap companies.
+- **Demand** (deepen liquidity): the Equity Market Development Programme (EQDP), to strengthen local fund management capabilities and attract fund manager listings; tax incentives for fund managers investing substantially in Singapore-listed equities; limiting the Global Investor Programme's qualifying investments to equities on approved Singapore exchanges; expanding the Grant for Equity Market Singapore (GEMS) scheme to cover research on pre-IPO companies and focus more on mid-cap and small-cap companies. The course materials do not explain what the Global Investor Programme itself is.
 - **Regulatory:** consolidate listing-suitability and prospectus review in SGX RegCo; reduce merit-based judgment by streamlining the qualitative admission criteria; streamline prospectus requirements and listing processes; take a more targeted approach to queries, alerts and suspensions (removing the "Watchlist").
 
 **SGX RegCo's proposals (15 May 2025):**
@@ -1050,7 +1138,7 @@ Catalist has no quantitative distribution requirement, but the distribution shou
 1. pre-IPO restructuring if needed;
 2. due diligence;
 3. drafting the prospectus;
-4. submitting the listing application (Listing Admissions Pack) to SGX-ST;
+4. submitting the listing application (Listing Admissions Pack) to SGX-ST (its contents: Rules 245–246, [0-59](#ccp-1-0-59));
 5. submitting the draft prospectus to MAS;
 6. SGX-ST and MAS review and queries;
 7. negotiating the legal documents (e.g. underwriting agreement);
@@ -1134,18 +1222,19 @@ Exam pattern (2023 Q17, D): the draft prospectus goes to **SGX-ST** with the Lis
 *Source note: BF-CS2 s33–36 (s36 cites Rule 1204(19); the Mainboard rule in the Reading List is Rule 1207(19)); BF3 s16; Cyril-BF §3.3.4; RL-ECM p13, p27–28; SGX Rulebook Mainboard Rule 806(2) (current at 11 Nov 2026). Corporate Governance blocks [1-8](#ccp-1-1-8), [1-17](#ccp-1-1-17), [1-26](#ccp-1-1-26), [1-34](#ccp-1-1-34).*
 
 ### ccp-1-0-58 — Pre-IPO restructuring; converting to a public company; Take-over Code
-*Keywords: pre-IPO restructuring, conversion from private to public company, s 18 Companies Act, private company restrictions, transfer restrictions, 50 members, no invitation to the public, s 31(2) Companies Act, special resolution, change of name, statement in lieu of prospectus, Sixth Schedule, s 61(2)(b) declaration, ACRA lodgement, share split, share swap, group restructuring, single corporation, parent with subsidiaries, non-core assets taken out, tax, dividend flow, Singapore Code on Take-overs and Mergers, s 321 SFA, non-statutory, fair and equal treatment, unlisted public company more than 50 shareholders, NTA S$5 million, Securities Industry Council waiver*
+*Keywords: pre-IPO restructuring, conversion from private to public company, s 18 Companies Act, private company restrictions, transfer restrictions, 50 members, no invitation to the public, s 31(2) Companies Act, special resolution, change of name, statement in lieu of prospectus deleted 20 Oct 2026, Sixth Schedule deleted, s 61(2)(b) declaration directors paid for their shares, restrictions on commencement of business s 61, list of shareholders 14 days, ACRA lodgement, share split, share swap, group restructuring, single corporation, parent with subsidiaries, non-core assets taken out, tax, dividend flow, Singapore Code on Take-overs and Mergers, s 321 SFA, non-statutory, fair and equal treatment, unlisted public company more than 50 shareholders, NTA S$5 million, Securities Industry Council waiver*
 
 **End point:** **Before an IPO the company usually restructures: it converts from private to public, may split or swap shares, and reorganises the group so that the business sits in one company or a parent with subsidiaries.** Activities, assets and liabilities outside the core business are taken out of the listing group. Tax on a cross-border structure and the flow of dividends should be considered.
 
 **Why convert:** a private company's constitution must restrict share transfers, limit its members to 50, and prohibit any invitation to the public to subscribe for its shares or debentures (s 18 CA). It cannot offer shares to the public.
 
-**How to convert (s 31(2) CA):** lodge with ACRA:
-- (a) the special resolution to convert, with a suitable change to its name;
-- (b) a statement in lieu of prospectus (in the form in the Sixth Schedule); and
-- (c) a declaration that s 61(2)(b) has been complied with.
+**How to convert (s 31(2) CA):** subject to its constitution, the company lodges with ACRA:
+- (a) a copy of the special resolution to convert, specifying a suitable change to its name; and
+- (c) a declaration in the prescribed form verifying that s 61(2)(b) has been complied with: every director has paid the company, on each share he has taken or agreed to take and must pay for in cash, the same proportion as is payable on application and allotment on the shares payable in cash. This matters because a public company that has not issued a prospectus must not start business or use its borrowing powers until that payment is made and the declaration lodged (s 61(2)).
 
-On conversion, the s 18(1) restrictions cease to form part of the constitution.
+On conversion, the s 18(1) restrictions cease to form part of the constitution. Within 14 days after the new notice of incorporation is issued, the company lodges a list of its shareholders (s 31(3A)). The conversion does not change the company's identity, rights or obligations, or affect legal proceedings by or against it (s 31(4)).
+
+**Statement in lieu of prospectus — no longer required:** the 2026 contact-session slides also list (b) a statement in lieu of prospectus in the form prescribed by the Sixth Schedule. Section 31(2)(b) and the Sixth Schedule were deleted with effect from 20 Oct 2026 (Act 24 of 2025), so the statement is no longer lodged. The course materials name it but do not describe its contents.
 
 **Singapore Code on Take-overs and Mergers:**
 - issued by MAS under s 321 SFA; it is non-statutory, with no force of law;
@@ -1154,10 +1243,10 @@ On conversion, the s 18(1) restrictions cease to form part of the constitution.
 - **also applies to unlisted public companies (and unlisted registered business trusts) with more than 50 shareholders (or unitholders) and net tangible assets of S$5m or more;**
 - the Securities Industry Council may waive its application, considering e.g. the number of Singapore shareholders, the extent of trading in Singapore, and protection under any foreign take-over law.
 
-*Source note: BF-CS2 s17–19 (2026 contact-session slides; SILE has said they are examinable in full); CA ss 18, 31(2) as stated in the slides. The slides say "Securities Industries Council"; the body is the Securities Industry Council.*
+*Source note: BF-CS2 s17–19 (2026 contact-session slides; SILE has said they are examinable in full); CA ss 18, 31(2)–(4), 61(2) (SSO, in force from 20 Oct 2026). Conflict: BF-CS2 s18 lists a statement in lieu of prospectus (s 31(2)(b), Sixth Schedule); both were deleted by Act 24 of 2025 with effect from 20 Oct 2026, and the current Act is followed. The slides say "Securities Industries Council"; the body is the Securities Industry Council.*
 
 ### ccp-1-0-59 — Due diligence and the listing application
-*Keywords: due diligence, Rule 112B Listing Manual, Association of Banks in Singapore, ABS Listings Due Diligence Guidelines, issue manager, sponsor, reasonably extensive process of checking and verifying, no false or misleading statement, no omission of material information, scope of due diligence, type of issuer, nature of securities, industry, jurisdiction, listing application, Rules 245 and 246, eligibility-to-list letter, conditions, lodged prospectus not materially different, Catalist pre-admission notification, sponsor primary responsibility, absolute discretion, MAS Notice SFA 04-N21 corporate finance advisers, key parties, issue manager, underwriter, reporting accountants, auditors, valuers, industry consultants, tax consultants, lawyers for issuer, lawyers for issue manager*
+*Keywords: due diligence, Rule 112B Listing Manual, Association of Banks in Singapore, ABS Listings Due Diligence Guidelines, issue manager, sponsor, reasonably extensive process of checking and verifying, no false or misleading statement, no omission of material information, scope of due diligence, type of issuer, nature of securities, industry, jurisdiction, listing application, Rules 245 and 246, eligibility-to-list letter, conditions, lodged prospectus not materially different, Catalist pre-admission notification, sponsor primary responsibility, absolute discretion, MAS Notice SFA 04-N21 corporate finance advisers, key parties, issue manager, underwriter, reporting accountants, auditors, valuers, industry consultants, tax consultants, lawyers for issuer, lawyers for issue manager, Rule 245 purpose of listing application, Rule 246 contents of listing application, Appendix 2.1 particulars, issue manager confirmation due care diligence and skill, directors declarations, auditors report on internal controls, listing fee, previous listing application, escrow agreement SPAC*
 
 **End point:** **SGX-ST has regard to the Association of Banks in Singapore (ABS) due diligence guidelines when assessing whether due diligence was adequate (Rule 112B).**
 
@@ -1175,9 +1264,27 @@ On conversion, the s 18(1) restrictions cease to form part of the constitution.
 | SGX-ST decides whether the listing requirements are met and whether to issue an **eligibility-to-list letter**, with or without conditions | The sponsor has primary responsibility for assessing suitability; SGX may require it to do more due diligence |
 | The prospectus is lodged with MAS and a copy given to SGX-ST; it should not differ materially from the one the eligibility-to-list letter was based on | SGX normally admits the applicant on receiving conforming documents from the sponsor, but may in its absolute discretion impose conditions, or delay or refuse admission |
 
+**What the Mainboard listing application is for (Rule 245):** it puts before SGX-ST the information it needs to decide whether the applicant is suitable for admission to the Official List and its securities for public trading. The applicant, its issue manager and every professional preparing it must make all information material to that decision available to SGX-ST promptly.
+
+> **What it must include (Rule 246)**
+> - (1) particulars in Appendix 2.1, with a checklist of compliance with the admission requirements;
+> - (2) the prospectus, offering memorandum or introductory document, with a checklist of compliance with the SFA offer regulations;
+> - (3) for a primary listing, the draft constitution complying with Appendix 2.2, confirmed by the issuer's lawyers; for a secondary listing, the constitution filed with the home exchange;
+> - (4) the issue manager's confirmation that, having exercised due care, diligence and skill, the issuer meets the admission requirements; all required documents have been or will be supplied; other relevant matters it knows of are disclosed; it will tell SGX-ST of further information before listing; the directors have been told their obligations; and any profit forecast was made after due and careful enquiry;
+> - (5) declarations by each director, executive officer and controlling shareholder (and relatives of theirs in managerial positions); not for a secondary listing;
+> - (6) resumes and particulars of those persons;
+> - (8) profit and cash flow projections for the current and next year, if SGX-ST asks;
+> - (9) the auditors' report to management on internal controls and accounting systems; material weaknesses must be disclosed in the prospectus with the steps to address them;
+> - (10) for a property company, valuation reports on each principal revalued asset;
+> - (11) the listing fee;
+> - (12) the issuer's confirmation that it has all approvals and complies with the laws that materially affect its business;
+> - (13) the directors' statement on any earlier listing application in Singapore or elsewhere and its outcome;
+> - (14) confirmation that the appointment of auditors complies with Rules 712 and 715 or 716;
+> - (15) for a SPAC, the escrow agreement.
+
 **Regulatory regime:** the SFA and the Securities and Futures (Offers of Investments) (Securities and Securities-based Derivatives Contracts) Regulations 2018; the Listing Manual (with practice notes and guidance); the Code of Corporate Governance 2018 (comply or explain); the ABS guidelines; and MAS Notice SFA 04-N21 on business conduct of corporate finance advisers.
 
-*Source note: BF-CS2 s3, s15, s22–23.*
+*Source note: BF-CS2 s3, s15, s22–23. Purpose and contents of the listing application: SGX Mainboard Rules 245, 246 (SGX RuleBook, current at 3 Dec 2026); the slides name the Rules without setting them out.*
 
 ### ccp-1-0-60 — Directors and management at listing
 *Keywords: directors at listing, board composition, non-executive majority, independent majority if Chairman not independent, at least 2 independent directors, free of material business or financial connection, foreign issuer, resident in Singapore, 2 Mainboard, 1 Catalist, Audit Committee, Nominating Committee, Remuneration Committee, independence tests, three financial years, immediate family, nine years, experience and expertise, character and integrity, controlling shareholders, substantially same management, CFO six months before listing application*
@@ -2403,7 +2510,7 @@ Dealing on inside information is a separate offence under SFA s 218 (see [1-49](
 - **When is the winding up deemed to commence? Application date or order date? Voluntary: resolution date** → [2-2](#ccp-1-2-2)
 
 ### ccp-1-2-76 — Insolvency and restructuring terms in English (glossary)
-*Keywords: glossary, insolvency terms, restructuring terms, meaning, acronym, IRDA, liquidation, winding up, compulsory winding up, MVL, members' voluntary winding up, CVL, creditors' voluntary winding up, declaration of solvency, statutory declaration, provisional liquidator, liquidator, Official Receiver, OR, licensed insolvency practitioner, committee of inspection, contributory, contingent creditor, prospective creditor, statutory demand, cash-flow insolvency, functus officio, void disposition, proof of debt, provable debt, insolvency set-off, mutuality, pari passu, preferential debts, subordinated creditors, estate costs rule, dissolution, bankruptcy, bankrupt, Official Assignee, OA, private trustee, discharge, annulment, target contribution, IVA, individual voluntary arrangement, DRS, debt repayment scheme, JM, judicial management, judicial manager, IJM, interim judicial manager, moratorium, unfair preference, desire to prefer, transaction at an undervalue, relevant time, connected person, associate, floating charge for no value, fraudulent trading, wrongful trading, scheme of arrangement, debtor in possession, classes, dissimilarity principle, statutory majority, cram-down, pre-pack, sanction, rescue financing, super priority, ipso facto clause, simplified debt restructuring programme, Model Law, UNCITRAL, COMI, centre of main interests, foreign main proceeding, foreign non-main proceeding, recognition, substantial connection, ring-fencing, relevant companies*
+*Keywords: glossary, insolvency terms, restructuring terms, meaning, acronym, IRDA, liquidation, winding up, compulsory winding up, MVL, members' voluntary winding up, CVL, creditors' voluntary winding up, declaration of solvency, statutory declaration, provisional liquidator, liquidator, Official Receiver, OR, licensed insolvency practitioner, committee of inspection, contributory, contingent creditor, prospective creditor, statutory demand, cash-flow insolvency, functus officio, void disposition, proof of debt, provable debt, insolvency set-off, mutuality, pari passu, preferential debts, subordinated creditors, estate costs rule, dissolution, bankruptcy, bankrupt, Official Assignee, OA, private trustee, discharge, annulment, target contribution, IVA, individual voluntary arrangement, DRS, debt repayment scheme, JM, judicial management, judicial manager, IJM, interim judicial manager, moratorium, unfair preference, desire to prefer, transaction at an undervalue, relevant time, connected person, associate, floating charge for no value, fraudulent trading, wrongful trading, scheme of arrangement, debtor in possession, classes, dissimilarity principle, statutory majority, cram-down, pre-pack, sanction, rescue financing, super priority, ipso facto clause, simplified debt restructuring programme, Model Law, UNCITRAL, COMI, centre of main interests, foreign main proceeding, foreign non-main proceeding, recognition, substantial connection, ring-fencing, relevant companies, committee of inspection, statement of affairs, release of liquidator, First Schedule powers, statement of proposals, committee of creditors, relevant company*
 
 **End point:** **What each term means, and where the pack deals with it.**
 
@@ -2421,7 +2528,9 @@ Dealing on inside information is a separate offence under SFA s 218 (see [1-49](
 | Liquidator | An officer of the Court who realises the assets, adjudicates proofs and distributes (non-core) | [2-17](#ccp-1-2-17) |
 | Official Receiver (OR) | The public officer who may act as liquidator | [2-17](#ccp-1-2-17) |
 | Licensed insolvency practitioner | The private professional who may be liquidator, judicial manager or trustee | [2-17](#ccp-1-2-17), [2-71](#ccp-1-2-71) |
-| Committee of inspection | A creditors' committee that the creditors' meeting may nominate in a CVL | [2-12](#ccp-1-2-12) |
+| Committee of inspection | A committee that oversees the liquidator: its authorisation lets him use the s 144(1) powers, it may give him directions (s 145) and it agrees his remuneration (s 139(3)); in a CVL the creditors' meeting may nominate one | [2-12](#ccp-1-2-12), [2-17](#ccp-1-2-17) |
+| Statement of affairs | A verified statement of the company's assets, debts and liabilities, creditors and their securities at the date of the winding-up order, made by its directors and secretary for the liquidator (s 141) | [2-17](#ccp-1-2-17) |
+| Release (of the liquidator) | A court order discharging the liquidator from liability for his acts as liquidator, after a final meeting and account (ss 147–149) (non-core) | [2-19](#ccp-1-2-19) |
 | Contributory | A person liable to contribute to the company's assets in a winding up, including a holder of fully paid shares (CA s 4(1), applied by IRDA s 2; from the Act); may apply to wind up | [2-3](#ccp-1-2-3) |
 | Contingent or prospective creditor | One to whom the company may or will owe money on a future event or date, under an existing obligation | [2-3](#ccp-1-2-3) |
 | Statutory demand | A creditor's written demand; unpaid for 3 weeks (company, over S$15,000) or 21 days (individual), it presumes inability to pay | [2-6](#ccp-1-2-6), [2-27](#ccp-1-2-27) |
@@ -2454,6 +2563,8 @@ Dealing on inside information is a separate offence under SFA s 218 (see [1-49](
 | Term | In English | See |
 |---|---|---|
 | JM; judicial manager | A rescue process in which an independent judicial manager replaces the directors | [2-38](#ccp-1-2-38) |
+| First Schedule powers | The list of the judicial manager's powers in the First Schedule to the IRDA (e.g. sell property, borrow, carry on the business, employ and dismiss staff) (non-core) | [2-44](#ccp-1-2-44) |
+| Statement of proposals; committee of creditors | The judicial manager's proposals to creditors within 90 days (s 107); the committee the creditors' meeting may set up to oversee him (s 109) (non-core) | [2-44](#ccp-1-2-44) |
 | IJM | Interim judicial manager: appointed pending the JM hearing, or by the company before a creditors' JM | [2-40](#ccp-1-2-40), [2-42](#ccp-1-2-42) |
 | Moratorium | A statutory freeze on proceedings and enforcement against the company | [2-43](#ccp-1-2-43), [2-55](#ccp-1-2-55) |
 | The three purposes | Survival as a going concern; a scheme; or a better realisation than in a winding up (s 89(1)) | [2-39](#ccp-1-2-39) |
@@ -2494,6 +2605,7 @@ Dealing on inside information is a separate offence under SFA s 218 (see [1-49](
 | Foreign main / non-main proceeding | Main: in the COMI, automatic relief on recognition; non-main: relief at the Court's discretion | [2-65](#ccp-1-2-65) |
 | Substantial connection | The link with Singapore a foreign company needs to be wound up, or use a scheme or JM, here (s 246) | [2-66](#ccp-1-2-66), [2-68](#ccp-1-2-68) |
 | Ring-fencing | Paying local creditors from Singapore assets first; generally not allowed, except for "relevant companies" | [2-67](#ccp-1-2-67) |
+| Relevant company | A foreign bank, merchant bank, finance company, insurer, capital markets or payment services licensee or similar regulated entity listed in s 250(7); its Singapore liquidator pays Singapore debts before sending assets abroad | [2-67](#ccp-1-2-67) |
 
 *Source note: compiled from the blocks linked in the See column. Contributory: Companies Act s 4(1) (SSO, in force from 20 Oct 2026, in the authorities folder), applied by IRDA s 2.*
 
@@ -2531,13 +2643,30 @@ Dealing on inside information is a separate offence under SFA s 218 (see [1-49](
 - **Non-core (blue) liquidation cases: Eurosail balance-sheet test; Seah Chee Wan; Lim Siew Soo estate costs** → [2-72](#ccp-1-2-72)
 
 ### ccp-1-2-3 — Who may apply; contingent and prospective creditors
-*Keywords: locus standi, s 124(1) IRDA, creditor, contingent creditor, prospective creditor, company, director, contributory, liquidator, judicial manager, Minister, MAS, Re People's Parkway Development, existing obligation*
+*Keywords: locus standi, s 124(1) IRDA, creditor, contingent creditor, prospective creditor, company, director, contributory, liquidator, judicial manager, Minister, MAS, Re People's Parkway Development, existing obligation, s 124(1) list of applicants, director needs permission and prima facie case, contributory 6 months in 18 months, security for costs, Minister, MAS banking, voluntary winding up already, s 124(2)*
 
-**End point:** A company, whether or not in voluntary liquidation, may be wound up on the application of, among others, the company, a creditor (including a contingent or prospective creditor), a contributory, a liquidator, a judicial manager, the Minister or MAS (s 124(1)); the creditor route is s 124(1)(c).
+**End point:** A company, whether or not in voluntary liquidation, may be wound up on the application of any of the persons in s 124(1); the creditor route is s 124(1)(c).
+
+> **Who may apply (s 124(1))**
+> - (a) the company;
+> - (b) any director;
+> - (c) any creditor, including a contingent or prospective creditor;
+> - (d) a contributory, the personal representative of a deceased contributory, or the Official Assignee of a bankrupt contributory's estate;
+> - (e) the company's liquidator;
+> - (f) the Minister under s 241 of the Companies Act 1967;
+> - (g) the Minister, on the grounds in s 125(1)(d) (no member), (l) (illegal multi-level marketing or pyramid selling), (m) (breach of a foreign entity's registration conditions) or (n) (unlawful purpose, or against public order or national security);
+> - (h) the company's judicial manager;
+> - (i) MAS, for a company that carries on or has carried on banking business.
+
+**Limits (s 124(2)):**
+- a **director** must establish a prima facie case for winding up and get the Court's permission to apply;
+- a **contributory** cannot apply on the grounds in s 125(1)(a) (special resolution for winding up by the Court), (c) (no business within a year of incorporation, or suspended for a year), (e) (unable to pay debts) or (i) (just and equitable) unless the company has no member, or some of his shares were allotted to him, held and registered in his name for at least 6 of the 18 months before the application, or passed to him on the death or bankruptcy of a former holder;
+- a **contingent or prospective creditor**'s application is not heard until he gives the security for costs the Court thinks reasonable and establishes a prima facie case;
+- if the company is already in **voluntary winding up**, the Court makes an order only if satisfied that the voluntary winding up cannot continue with due regard to the creditors' or contributories' interests.
 
 (non-core) A contingent or prospective creditor is a person towards whom, under an existing obligation, the company may or will become subject to a present liability to pay money on a future event or date (*Re People's Parkway Development Pte Ltd* [1991] 2 SLR(R) 567).
 
-*Source note: INS1 s7–8; INS-CS1 p11; INS-SYL p1; Cyril-INS §1.2.1. INS1 s8 cites People's Parkway at 576 and INS-SYL at 567; the citation here follows the Syllabus.*
+*Source note: INS1 s7–8; INS-CS1 p11; INS-SYL p1; Cyril-INS §1.2.1. Applicants and limits: IRDA ss 124(1)–(2), 125(1) (SSO, in force from 20 Oct 2026). INS1 s8 cites People's Parkway at 576 and INS-SYL at 567; the citation here follows the Syllabus.*
 
 ### ccp-1-2-4 — Procedure for a winding-up application
 *Keywords: winding up procedure, originating application, affidavit, advertisement, Gazette, newspaper, deposit Official Receiver, $10,000, service on company, notice of intention to appear, list of persons intending to appear, Corporate Insolvency and Restructuring Rules 2020*
@@ -2726,20 +2855,65 @@ Admiralty actions in rem against a ship are a separate matter (see Subject 3).
 
 ## 2.V The liquidator and the end of the liquidation (non-core)
 
-- **Who runs the company in liquidation? Duties of the liquidator; can the court sanction his acts retrospectively?** → [2-17](#ccp-1-2-17)
+- **Who runs the company in liquidation? Duties of the liquidator; which powers need sanction and which don't (s 144); voluntary liquidator's powers (s 177); can the court sanction his acts retrospectively?** → [2-17](#ccp-1-2-17)
 - **Liquidator sues on the company's behalf and loses — who bears the adverse costs?** Estate costs rule → [2-18](#ccp-1-2-18)
 - **Company dissolved — can the dissolution be undone?** Within 2 years → [2-19](#ccp-1-2-19)
 
 ### ccp-1-2-17 — Liquidator / Official Receiver: status, duties, powers (non-core)
-*Keywords: liquidator, Official Receiver, nominate private liquidator, s 135 nomination and consent, reasonable steps unable to obtain consent, carry on business beneficial winding up, liquidator v judicial manager powers, appointed by court, officer of the court, fiduciary duties, independent, act fairly, remuneration, licensed insolvency practitioner, consent, s 144 IRDA powers, sanction, Re Kirkham no retrospective authorisation, statement of affairs s 141, examination s 244, close business, realise assets, adjudicate proofs, distribute, dissolve*
+*Keywords: liquidator, Official Receiver, nominate private liquidator, s 135 nomination and consent, reasonable steps unable to obtain consent, carry on business beneficial winding up, first 4 weeks after winding-up order, liquidator v judicial manager powers, appointed by court, officer of the court, fiduciary duties, independent, act fairly, remuneration s 139, committee of inspection agrees remuneration, 75% in value 50% in number, removal, resignation, defects in appointment, custody and vesting of property s 140, licensed insolvency practitioner, consent, s 144 IRDA powers, powers needing sanction, powers without sanction, authorisation by Court or committee of inspection, pay class of creditors in full, compromise with creditors, compromise calls and debts, bring or defend actions, appoint solicitor, assign proceeds of actions, sell property, public auction, public tender, private contract, raise money on security, bills of exchange, letters of administration, appoint agent, prescribed amount, s 144(3) court control, s 145 directions of creditors and contributories, 10% in value request meeting, s 177 voluntary winding up powers, members' voluntary winding up special resolution, creditors' voluntary winding up approval, settle list of contributories, make calls, Re Kirkham no retrospective authorisation, statement of affairs s 141, examination s 244, close business, realise assets, adjudicate proofs, distribute, dissolve*
 
-**End point:** On a winding-up order the Official Receiver (with consent) or a private liquidator (a licensed insolvency practitioner who consents) takes over.
+**End point:** On a winding-up order the Official Receiver (with consent) or a private liquidator (a licensed insolvency practitioner who consents) takes over. Some of the liquidator's powers need the authorisation of the Court or the committee of inspection (s 144(1)); the rest need no sanction (s 144(2)). Where sanction is required, the Court will not authorise acts retrospectively (*Re Kirkham* [2023] 5 SLR 635).
 
 **Status (ss 139, 144):** the liquidator is appointed by and is an officer of the Court, owes fiduciary duties to the company and its creditors, must be independent and act fairly, and is entitled to remuneration.
 
 **Tasks:** close the business, collect and realise the assets, adjudicate proofs of debt, distribute by priority (s 203) and dissolve the company. He relies on the statement of affairs (s 141) and may apply to examine persons with knowledge of the company's affairs (s 244).
 
-**Powers:** in s 144 (s 177 in voluntary winding up); where sanction is required, the Court will not authorise acts retrospectively (*Re Kirkham* [2023] 5 SLR 635).
+**Custody of property (s 140):** the liquidator must take into his custody or control all property and things in action the company is or appears to be entitled to. On his application the Court may order the property to vest in him; he may then bring or defend proceedings about that property.
+
+**Powers in a winding up by the Court (s 144):**
+
+> **With the authorisation of the Court or the committee of inspection (s 144(1))**
+> - (a) carry on the company's business so far as necessary for its beneficial winding up; no authorisation is needed during the 4 weeks after the winding-up order;
+> - (b) pay any class of creditors in full, subject to the priorities in s 203;
+> - (c) make any compromise or arrangement with creditors, persons claiming to be creditors, or anyone with a claim (present or future, certain or contingent) against the company;
+> - (d) compromise calls, debts, liabilities and claims between the company and a contributory or other debtor, take security for them and give a complete discharge;
+> - (e) bring or defend any action or legal proceeding in the company's name;
+> - (f) appoint a solicitor to assist him, or to bring or defend proceedings for the company;
+> - (g) assign the proceeds of an action under s 224 (undervalue), s 225 (preference), s 228 (extortionate credit), s 238 (fraudulent trading), s 239 (wrongful trading) or s 240 (delinquent officers).
+
+> **Without sanction (s 144(2))**
+> - (a) compromise a debt due to the company, except calls and a debt above the prescribed amount;
+> - (b) sell the company's property by public auction, public tender or private contract, as a whole or in parcels;
+> - (c) do all acts and sign deeds, receipts and other documents in the company's name, using its seal where needed;
+> - (d) prove, rank and claim in the bankruptcy of a contributory or debtor and receive dividends;
+> - (e) draw, accept, make and indorse bills of exchange and promissory notes for the company;
+> - (f) raise money on the security of the company's assets;
+> - (g) take out letters of administration of a deceased contributory's or debtor's estate, and do any other act needed to recover money from a contributory or debtor;
+> - (h) appoint an agent to do business he cannot do himself;
+> - (i) do all other things necessary to wind up the company's affairs and distribute its assets.
+
+**Court control (s 144(3)):** the liquidator's use of these powers is subject to the control of the Court, and any creditor or contributory may apply to the Court about it.
+
+**Directions (s 145):**
+- he must have regard to directions given by resolution of the creditors or contributories at a general meeting, or by the committee of inspection; where they conflict, the general meeting's directions prevail;
+- he may call meetings of creditors or contributories to find out their wishes, and must call one when they direct by resolution or when creditors or contributories holding at least 10% in value ask in writing;
+- he may apply to the Court for directions on any matter; otherwise he uses his own discretion.
+
+**Remuneration and removal (s 139):**
+- remuneration (other than the Official Receiver's) is fixed by agreement with the committee of inspection; failing that, by a creditors' resolution passed by at least 75% in value and 50% in number of those present and voting; failing that, by the Court (s 139(3));
+- members holding at least 10% of the issued capital may ask the Court to confirm or vary remuneration agreed with the committee or the creditors (s 139(5)–(6));
+- the Court may remove a liquidator it appointed on cause shown, and he may resign (s 139(1));
+- his acts are valid even if a defect in his appointment or qualification is found later (s 139(9)).
+
+**Voluntary winding up (s 177):**
+
+| Power | Members' voluntary winding up | Creditors' voluntary winding up |
+|---|---|---|
+| The s 144(1)(b)–(g) powers (pay a class in full, compromises, actions, solicitor, assigning proceeds) | With a special resolution of the company | With the approval of the Court or the committee of inspection |
+| Any other power the Act gives a liquidator in a winding up by the Court | Yes (s 177(1)(b)) | Yes (s 177(1)(b)) |
+| Settle the list of contributories (prima facie evidence of their liability); make calls; call general meetings to get a special resolution | Yes (s 177(1)(c)–(e)) | Yes (s 177(1)(c)–(e)) |
+
+The voluntary liquidator must also pay the company's debts and adjust the contributories' rights among themselves (s 177(2)).
 
 **Nominating the liquidator (s 135; from the Act, the course slides do not set it out):**
 - the applicant for a winding-up order **must** nominate in writing a licensed insolvency practitioner and file his written consent before the hearing (s 135(1)–(2));
@@ -2749,7 +2923,7 @@ So an applicant cannot simply leave the OR to be appointed by default.
 
 Liquidator v judicial manager (2021 INS Q30: A): a judicial manager has power to carry on the company's business (First Schedule, para (o)); a liquidator may carry on the business only so far as necessary for the beneficial winding up (s 144(1)(a)). Both can apply to set aside undervalues and preferences (ss 224(1), 225(1): "the judicial manager or liquidator").
 
-*Source note: INS1 s21–25; INS-CS1 p7, p62; INS-SYL p3 (ss 139, 140, 144, 177); Cyril-INS §1.5. Nomination and powers comparison: IRDA ss 135(1)–(3), 144(1)(a), 224(1), First Schedule para (o) (SSO, in force from 20 Oct 2026); not covered in the course slides.*
+*Source note: INS1 s21–25; INS-CS1 p7, p62; INS-SYL p3 §1(f) (ss 139, 140, 144, 177); Cyril-INS §1.5. Custody, the s 144 lists, Court control, directions, remuneration and removal, and voluntary winding up: IRDA ss 139, 140, 144, 145, 177 (SSO, in force from 20 Oct 2026); the syllabus cites these sections, the slides do not set them out. The "prescribed amount" in s 144(2)(a) is fixed by regulations that are not in the course materials, so no figure is given. Nomination and powers comparison: IRDA ss 135(1)–(3), 144(1)(a), 224(1), First Schedule para (o) (SSO, in force from 20 Oct 2026); not covered in the course slides.*
 
 ### ccp-1-2-18 — Estate costs rule (non-core)
 *Keywords: estate costs rule, liquidator sues on behalf of company, adverse costs order, priority over liquidation expenses and unsecured creditors, liquidator personally liable, Ho Wing On Christopher v ECRC Land, Lim Siew Soo v Sembawang Engineers*
@@ -2759,11 +2933,25 @@ Liquidator v judicial manager (2021 INS Q30: A): a judicial manager has power to
 *Source note: INS1 s35; INS-SYL p3 (Lim Siew Soo v Sembawang Engineers [2021] SGCA 16 also listed, not summarised in the materials).*
 
 ### ccp-1-2-19 — Dissolution and release; dissolution declared void (non-core)
-*Keywords: dissolution, release of liquidator, ss 147 149 IRDA, s 208 IRDA, court may declare dissolution void, within 2 years*
+*Keywords: dissolution, release of liquidator, ss 147 148 149 IRDA, final meeting, final account, Gazette, 30 days, quorum 2 members 2 creditors, return to Registrar and Official Receiver, objections to release, release withheld, release discharges liability, revoked for fraud or concealment, release operates as removal, s 208 IRDA, court may declare dissolution void, within 2 years, liquidator or any interested person*
 
-**End point:** When the affairs are wound up, the liquidator may apply for the company's dissolution and his own release (ss 147–149). The Court may declare a dissolution void at any time within 2 years after the date of dissolution (s 208).
+**End point:** When the liquidator has realised the property (as far as he can without needlessly protracting the liquidation) and distributed it, or has resigned or been removed, he may apply to the Court for his release, or for his release and the company's dissolution (s 147). The Court may declare a dissolution void at any time within 2 years after the date of dissolution (s 208).
 
-*Source note: INS1 s36; INS-SYL p4–5 (ss 147–149, 208).*
+**Final meeting (s 148):**
+- before applying, he must call a meeting of the company and the creditors and lay before it an account of how the winding up was conducted and the property disposed of;
+- the meeting is advertised in the Gazette and at least one English local daily at least 30 days before it, with a copy to the Official Receiver within 7 days of publication;
+- within 7 days after the meeting he lodges a return of it, with the account, with the Registrar of Companies and the Official Receiver;
+- the quorum is 2 members and 2 creditors; if there is no quorum, he lodges a return saying the meeting was duly called and no quorum was present.
+
+**The Court's order (s 149):**
+- the Court may have the accounts of a liquidator (other than the Official Receiver) reported on by the Official Receiver or a public accountant, and must consider that report and any objection by the Official Receiver, the auditor, a creditor, a contributory or any other interested person before granting or withholding the release;
+- if the release is withheld, the Court may, on the application of a creditor, contributory or interested person, charge the liquidator with the consequences of any act or default contrary to his duty;
+- a release discharges the liquidator from all liability for his acts and defaults as liquidator, but can be revoked if obtained by fraud or by suppressing or concealing a material fact; it also operates as his removal from office;
+- where dissolution is ordered, the company is dissolved from the date of the order; the liquidator lodges the order with the Registrar and the Official Receiver within 14 days.
+
+**Dissolution declared void (s 208):** on the application of the liquidator or any other person who appears to the Court to be interested, made within 2 years after the dissolution, the Court may declare the dissolution void on such terms as it thinks fit; proceedings may then be taken as if the company had not been dissolved. The applicant lodges the order with the Registrar and the Official Receiver within 7 days.
+
+*Source note: INS1 s36; INS-SYL p4–5 (ss 147–149, 208); IRDA ss 147, 148, 149, 208 (SSO, in force from 20 Oct 2026); the slides name the sections without setting them out.*
 
 ## 2.VI Claims and distribution in liquidation
 
@@ -2920,13 +3108,30 @@ Form, service and setting aside are governed by the IRDA Personal Insolvency Rul
 *Source note: INS2 s9–10, s18, s20 (s20: private trustee mandatory under s 36(2) in all cases unless the OA consents in the public interest); INS-SYL p6 (ss 22–23, 36–39, 327); IRDA s 36(2) (SSO, in force from 20 Oct 2026) (as amended by Act 1 of 2023 wef 1 Nov 2023).*
 
 ### ccp-1-2-29 — Duties of the bankrupt
-*Keywords: duties of bankrupt, s 399 IRDA, assist Official Assignee, disclose property, deliver documents, attend creditors' meetings, statement of affairs s 332, accounts s 333*
+*Keywords: duties of bankrupt, s 399 IRDA, assist Official Assignee, disclose property, deliver documents, attend creditors' meetings, statement of affairs s 332, accounts s 333, s 399(1) list, deliver property and books, answer questions, disclose disposals, gifts within 5 years, attend creditors meeting s 330, false claim, keep address updated*
 
-**End point:** The bankrupt has a general duty to assist the Official Assignee in identifying and recovering the property of his estate (s 399), e.g. disclosing all property and proceedings, delivering documents and attending creditors' meetings.
+**End point:** The bankrupt has a general duty to assist the Official Assignee in identifying and recovering the property of his estate (s 399).
+
+> **Duties of the bankrupt (s 399(1))**
+> - (a) disclose and deliver to the OA all his property in his possession or control;
+> - (b) deliver to the OA all books, records and documents (e.g. title deeds, insurance policies, tax records) about his property, affairs and employment;
+> - (c) attend before the OA when required and answer questions about his affairs, dealings, property, employment and the causes of his bankruptcy;
+> - (d) help the OA make an inventory of his assets;
+> - (e) disclose property he disposed of before the bankruptcy (in the period the OA requires), and how, to whom and for what, except in the ordinary course of trade or for reasonable personal expenses;
+> - (f) disclose property given away or settled without adequate consideration in the 5 years before the bankruptcy;
+> - (g) attend the creditors' meeting the OA calls under s 330 (unless sick or with other sufficient cause) and be examined there;
+> - (h) attend any other creditors' meeting when required;
+> - (i) help the OA realise his property and distribute the proceeds;
+> - (j) sign powers of attorney, conveyances, deeds and instruments the OA requires;
+> - (k) check the proofs of claim filed, if the OA requires;
+> - (l) tell the OA at once if he knows of a false claim;
+> - (m) disclose any proceedings (including criminal) in which he is or may become a defendant or respondent;
+> - (n) do everything else reasonably required by the OA, the regulations or the Court about his property and its distribution;
+> - (o) until discharged, keep the OA informed of his address and contact details (a change reported under the National Registration Act 1965 counts).
 
 (non-core) He must file a statement of affairs (s 332(1)) and submit accounts when the OA directs (s 333).
 
-*Source note: INS2 s11; INS-SYL p7; Cyril-INS §2.2.*
+*Source note: INS2 s11; INS-SYL p7; Cyril-INS §2.2. List of duties: IRDA s 399(1)–(2) (SSO, in force from 20 Oct 2026).*
 
 ### ccp-1-2-30 — Restrictions on the bankrupt
 *Keywords: restrictions on bankrupt, s 400 trustee or personal representative, executor, s 401 legal proceedings, personal injury, matrimonial proceedings, leave Official Assignee, leave Singapore, s 412 obtain credit $1,000, business under another name, guarantee $1,000, s 148(1) Companies Act director, management of corporation, offence*
@@ -2944,11 +3149,20 @@ Form, service and setting aside are governed by the IRDA Personal Insolvency Rul
 *Source note: INS2 s12 (section list); INS-SYL p7; Cyril-INS §2.3.*
 
 ### ccp-1-2-31 — Distribution of dividends; trustee's remuneration (non-core)
-*Keywords: dividend distribution, s 385 IRDA, Official Assignee declares dividends, end administration, trustee's remuneration, Rule 47 factors, complexity, exceptional responsibility, effectiveness, value and nature of assets, ss 41 42*
+*Keywords: dividend distribution, s 385 IRDA, Official Assignee declares dividends, notice of dividend, provision for disputed proofs, no dividend under $50, s 386 late-proving creditor cannot disturb dividends, s 387 final dividend, final date, end administration, trustee's remuneration, s 41 creditors' committee, special resolution of creditors, deemed agreement, Rule 47 factors, complexity, exceptional responsibility, effectiveness, value and nature of assets, s 42 Official Assignee controls trustee in bankruptcy, complaint, removal of trustee*
 
-**End point:** The OA declares and distributes dividends whenever he has sufficient funds (s 385), and may end the administration once he has realised as much of the estate as he can without needlessly protracting the bankruptcy. A trustee's remuneration is fixed having regard to four factors (IRDA PI Rules r 47): the complexity of the case; any exceptional responsibility assumed; the effectiveness of the trustee's performance; and the value and nature of the estate's assets.
+**End point:** The OA declares and distributes dividends whenever he has sufficient funds (s 385), and may end the administration once he has realised as much of the estate as he can without needlessly protracting the bankruptcy (s 387). A trustee's remuneration is fixed having regard to four factors (IRDA PI Rules r 47): the complexity of the case; any exceptional responsibility assumed; the effectiveness of the trustee's performance; and the value and nature of the estate's assets.
 
-*Source note: INS2 s19, s21; INS-SYL p7 (ss 41–42, 385–387).*
+**Dividends (ss 385–387):**
+- **s 385:** keeping back enough for the expenses of the bankruptcy, the OA must declare and distribute dividends among the creditors who have proved whenever he has sufficient funds. He gives notice of his intention to declare a dividend, then of the dividend and how he will distribute it, and makes provision for claims not yet determined and for disputed proofs. No dividend under $50 is paid;
+- **s 386:** a creditor who proves late cannot disturb dividends already declared, but is paid the dividends he missed out of the money available before any further dividend is paid;
+- **s 387:** once the estate is realised as far as it can be without needlessly protracting the bankruptcy, the OA may give notice that he intends to declare a final dividend, requiring claims to be established by a final date (which the Court may postpone). After that date he pays the outstanding expenses and declares the final dividend without regard to debts not yet proved.
+
+**Trustee's remuneration (s 41):** fixed by agreement between the trustee in bankruptcy and the creditors' committee; failing that, or if there is no committee, by a special resolution of the creditors at a meeting (the notice attaches a statement of receipts and expenditure and the amount sought) or by agreement with all the creditors (a creditor who is notified and does not object in time is deemed to agree); failing that, by the Court.
+
+**Control of the trustee (s 42):** the OA oversees the trustee's conduct. He must inquire into any failure by the trustee to perform its duties and any complaint by a creditor or the bankrupt, may require the trustee to answer inquiries and have its books investigated, and may apply to the Court to remove the trustee. The trustee must give the OA the information, records and assistance it reasonably requires.
+
+*Source note: INS2 s19, s21; INS-SYL p7 (ss 41–42, 385–387); IRDA ss 41, 42, 385, 386, 387 (SSO, in force from 20 Oct 2026); the slides name the sections without setting them out.*
 
 ### ccp-1-2-69 — Bankruptcy hearing: stay, dismissal, adjournment, withdrawal (ss 315, 318, 323); disputed debt (Mohd Zain) (non-core)
 *Keywords: s 315 IRDA, stay bankruptcy proceedings, sufficient reason, just terms, dismiss bankruptcy application, s 315(2) contravention, s 318 debtor's own application, unable to pay debts, adjourn refer to Official Assignee, voluntary arrangement feasible, s 323 withdrawal, leave of court, deemed withdrawn no step one year, Mohd Zain bin Abdullah v Chimbusco, triable issue, disputed debt bankruptcy, shadowy case, conditional stay, bankruptcy not a debt collection tool, summary judgment standard*
@@ -3005,7 +3219,7 @@ Form, service and setting aside are governed by the IRDA Personal Insolvency Rul
 *Source note: INS2 s22–23; INS-SYL p7; Cyril-INS §2.4.*
 
 ### ccp-1-2-33 — Discharge by the Court (s 394)
-*Keywords: discharge by court, s 394 IRDA, application by OA bankrupt or interested person, refuse discharge, absolute discharge, conditional discharge, future income, after-acquired property, s 394(4) (5) circumstances, books of account, rash speculation, undue preference, assets less than 20% of unsecured liabilities*
+*Keywords: discharge by court, s 394 IRDA, application by OA bankrupt or interested person, refuse discharge, absolute discharge, conditional discharge, future income, after-acquired property, s 394(4) (5) circumstances, books of account, rash speculation, undue preference, assets less than 20% of unsecured liabilities, s 394(5) facts, no books of account 3 years, trading while insolvent, rash speculation, extravagance, frivolous defence, previous bankruptcy, fraud, assets less than 20% of unsecured liabilities, 25% dividend condition, s 394(4)*
 
 **End point:** **Who may apply:** the OA, the bankrupt or any interested person, at any time after the order (s 394(1)).
 
@@ -3014,9 +3228,25 @@ Form, service and setting aside are governed by the IRDA Personal Insolvency Rul
 - (b) discharge absolutely; or
 - (c) discharge on conditions, e.g. as to income later due or property acquired after discharge.
 
-**Must refuse or impose conditions (s 394(4)–(5))** where specified circumstances are proved, e.g. failure to keep books, trading while insolvent, rash speculation or extravagance, undue preferences, assets under 20% of unsecured liabilities.
+**Must refuse or discharge on conditions (s 394(4)):** where the bankrupt has committed a bankruptcy offence (Parts 13 to 21 IRDA, or Penal Code 1871 ss 421–424) or any fact in s 394(5) is proved, the Court must refuse discharge, or discharge him on conditions such as paying his creditors a dividend of at least 25% or paying over later income or property; if he cannot meet those, it may discharge him on other conditions.
 
-*Source note: INS2 s24; INS-SYL p7; Cyril-INS §2.4 (Method 3).*
+> **Facts that require refusal or conditions (s 394(5))**
+> - (a) he did not keep books of account sufficiently showing his business and financial position in the 3 years before the bankruptcy (or a shorter reasonable period);
+> - (b) he continued to trade after knowing or having reason to believe he was insolvent;
+> - (c) he contracted a provable debt with no reasonable ground to expect to pay it (he must prove he had one);
+> - (d) he brought on or contributed to the bankruptcy by rash speculation, extravagant living, recklessness or lack of reasonable care of his business;
+> - (e) he delayed creditors or put them to unnecessary expense by a frivolous or vexatious defence;
+> - (f) within 3 months before the bankruptcy order, when unable to pay his debts, he gave a creditor an undue preference;
+> - (g) he was previously adjudged bankrupt, or made a composition or arrangement with creditors, in Singapore or elsewhere;
+> - (h) he was guilty of fraud or fraudulent breach of trust;
+> - (i) within 3 months before the order he sent goods out of Singapore in circumstances suggesting the transaction was not a bona fide commercial one;
+> - (j) his assets are worth less than 20% of his unsecured liabilities, unless he shows he cannot be blamed for that;
+> - (k) he entered into a transaction at an undervalue (s 361);
+> - (l) he gave an unfair preference (s 362).
+
+**Procedure:** the application is served on every creditor who has proved and on the OA, and the Court must hear them before discharging (s 394(2)). It may rescind or vary the order before the discharge takes effect (s 394(6)).
+
+*Source note: INS2 s24; INS-SYL p7; Cyril-INS §2.4 (Method 3). Lists and procedure: IRDA s 394(2), (4)–(6) (SSO, in force from 20 Oct 2026).*
 
 ### ccp-1-2-34 — Discharge by certificate of the Official Assignee (s 395)
 *Keywords: discharge by certificate, s 395 IRDA, differentiated discharge framework, first-time bankrupt, repeat bankrupt, target contribution, 3 years, 5 years, 7 years, 9 years, administration date, creditors' objection, more than half in number or one quarter in value, s 396*
@@ -3177,9 +3407,55 @@ Assessing whether there are grounds to wind the company up is not a purpose (SQ 
 *Source note: INS3 s18–20; INS-CS1 p44–45; INS-SYL p8; RL-Sec p6–7; IRDA s 97(1) (SSO, in force from 20 Oct 2026).*
 
 ### ccp-1-2-44 — The judicial manager: powers, proposals, duration, discharge (non-core)
-*Keywords: judicial manager powers, statement of proposals approved majority in number and value, s 108, committee of creditors, oversight of judicial manager, s 109, s 99 IRDA, First Schedule, take possession of records, secure premises, cannot deal with trust property, no payment of pre-JM debts except s 99(6), s 107 statement of proposals 90 days, 180 days, extension by court, s 111(3) creditors' approval majority in number and value, s 112 discharge purpose achieved or cannot be achieved, s 115 unfairly prejudicial, one quarter in value, s 101 rescue financing*
+*Keywords: judicial manager powers, First Schedule powers list, directors' powers exercised by judicial manager, custody of property, directions, good faith dealing, s 100 charged property, floating charge property dealt with as if uncharged, court order to dispose of charged property, hire-purchase, chattels leasing, retention of title, 7 days' notice, net proceeds, shortfall, carry on business, borrow and grant security, employ and dismiss employees, refer to arbitration, statement of proposals approved majority in number and value, s 108, committee of creditors, oversight of judicial manager, s 109, s 99 IRDA, First Schedule, take possession of records, secure premises, cannot deal with trust property, no payment of pre-JM debts except s 99(6), s 107 statement of proposals 90 days, 180 days, extension by court, s 111(3) creditors' approval majority in number and value, s 112 discharge purpose achieved or cannot be achieved, s 115 unfairly prejudicial, one quarter in value, s 101 rescue financing*
 
-**End point:** **Powers:** the judicial manager has the powers in s 99 and the First Schedule; his immediate steps are to take possession of records, secure premises, review operations and meet key employees. He cannot deal with property held on trust, or pay debts incurred before JM except as allowed by s 99(6).
+**End point:** **The judicial manager takes over the directors' powers and has the powers needed to manage the company, including those in the First Schedule (s 99), but cannot pay pre-JM debts except as s 99(6) allows.** His immediate steps are to take possession of records, secure premises, review operations and meet key employees. He cannot deal with property held on trust.
+
+**Role (s 99):**
+- he must take into his custody or control all property the company is or appears to be entitled to (s 99(1));
+- all the directors' powers and duties under the Act, the Companies Act 1967 and the constitution are exercised by him, not the directors; he need not call company meetings (s 99(2));
+- he has the powers and must do the things necessary to manage the company's affairs, business and property, and must do anything else the Court sanctions (s 99(3)); these powers include the First Schedule (s 99(4));
+- he may apply to the Court for directions (s 99(5)), and may (or must, if the Court directs) call a creditors' meeting (s 99(7));
+- a person dealing with him in good faith and for value need not ask whether he is acting within his powers (s 99(10)).
+
+> **First Schedule powers**
+> - (a) take possession of, collect and get in the company's property, and take proceedings for that;
+> - (b) sell or dispose of the property by public auction or private contract;
+> - (c) borrow money and grant security over the property;
+> - (d) appoint a solicitor, accountant or other professional to assist him;
+> - (e) bring or defend actions in the company's name;
+> - (f) assign the proceeds of an action under s 224, 225, 228, 238, 239 or 240;
+> - (g) refer any question to arbitration;
+> - (h) insure the business and property;
+> - (i) use the company's seal;
+> - (j) do all acts and sign deeds, receipts and other documents for the company;
+> - (k) draw, accept, make and endorse bills of exchange and promissory notes;
+> - (l) appoint agents, and employ and dismiss employees;
+> - (m) do everything (including works) necessary to realise the property;
+> - (n) make any payment necessary or incidental to his functions;
+> - (o) carry on the company's business;
+> - (p) establish subsidiaries;
+> - (q) transfer all or part of the business and property to subsidiaries;
+> - (r) grant or accept surrender of leases and tenancies, and take leases;
+> - (s) make any arrangement or compromise for the company;
+> - (t) call up uncalled capital;
+> - (u) rank and claim in the bankruptcy, insolvency or liquidation of the company's debtors and receive dividends;
+> - (v) make or defend a winding-up application;
+> - (w) do all other things incidental to these powers.
+
+> **Paying pre-JM debts: only if (s 99(6))**
+> - (a) the Court sanctions the payment, or it is made under a compromise or arrangement the Court sanctioned;
+> - (b) it discharges sums secured by a security, or payable under a hire-purchase, chattels leasing or retention of title agreement, to which s 100(2), (5) and (6) apply;
+> - (c) it is necessary or incidental to his functions; or
+> - (d) it is necessary to help achieve a purpose of judicial management (s 89(1)).
+
+**Charged property and goods on hire purchase (s 100):**
+
+| Property | What the judicial manager may do |
+|---|---|
+| Subject to a security that was created as a **floating charge** | Deal with it as if it were not charged, without a court order; the chargeholder keeps the same priority over whatever represents the property disposed of (s 100(1), (3), (4)) |
+| Subject to **any other security**, or goods under a **hire-purchase, chattels leasing or retention of title agreement** | Dispose of it free of the security or the owner's rights only by court order, if the disposal is likely to promote a purpose of judicial management; he must give the holder or owner 7 days' notice, and they may oppose (s 100(2), (7)) |
+| Conditions of that order | The net proceeds go to the sums secured or payable (in order of priority); any shortfall can be proved in a winding up (s 100(5)–(6)); he lodges the order with the Registrar within 14 days (s 100(8)) |
 
 **Proposals:**
 - he must send creditors a statement of proposals for achieving the purposes within 90 days of the order (s 107);
@@ -3194,7 +3470,7 @@ Assessing whether there are grounds to wind the company up is not a purpose (SQ 
 
 **Rescue financing:** he may also apply for rescue financing priority (s 101, see [2-62](#ccp-1-2-62)).
 
-*Source note: INS3 s21–26; INS-CS1 p46–49; INS-SYL p8–9 (ss 99–118); IRDA ss 108(3), 109 (SSO, in force from 20 Oct 2026).*
+*Source note: INS3 s21–26; INS-CS1 p46–49; INS-SYL p8–9 (ss 99–118); IRDA ss 99, 100, 108(3), 109, First Schedule (SSO, in force from 20 Oct 2026); the slides name s 99 and the First Schedule without setting them out.*
 
 ### ccp-1-2-71 — Non-core JM: nominating the judicial manager (s 91(3)); interim JM (Re KS Energy); JM's remuneration and expenses (ss 102, 104, 113, 114); bona fides
 *Keywords: non-core, blue, s 91(3) IRDA, nominee licensed insolvency practitioner, not the company's auditor, statutory declaration no conflict, majority in number and value of creditors oppose nominee, floating charge holder nominee must be appointed, interim judicial manager, s 92, Re KS Energy, provisional liquidator analogy, assets at risk, super-majority creditor, s 102(1)(b) remuneration and expenses out of company property, s 104(3) charge on property priority, s 113 former JM apply for approval, expense of winding up, s 114 priority of JM expenses, rescue financing s 101(1)(b), Re Genesis Technologies, bona fide application, honourable motives*
@@ -3335,19 +3611,26 @@ The relevant time also includes the interval between the JM application and the 
 *Source note: INS4 s24–25; INS-CS1 p33–34; IRDA s 229(1)–(3) (SSO, current at 11 Nov 2026); RL-Sec p2.*
 
 ### ccp-1-2-51 — Orders the Court may make (s 227)
-*Keywords: s 227 IRDA, orders on undervalue or preference, restore position, vest property, release or discharge security, repayment, revive guarantee, third parties good faith*
+*Keywords: s 227 IRDA, orders on undervalue or preference, restore position, vest property, release or discharge security, repayment, revive guarantee, third parties good faith, s 227(1) list of orders, vest property, proceeds, release security, revive guarantee, good faith and for value, presumption of bad faith, notice of proceedings, connected person*
 
 **End point:** **On an application by the liquidator or judicial manager, the Court may make such order as it thinks fit to restore the position** to what it would have been had the company not entered into the transaction at an undervalue or given the preference (ss 224(2), 225(2)).
 
-**Examples (s 227):**
-- requiring property to be re-vested in the company;
-- releasing or discharging security;
-- ordering payment to the officeholder;
-- reviving guarantees;
+> **What the order may do (s 227(1))**
+> - (a) require property transferred under the transaction or preference to be vested in the company;
+> - (b) require property representing the proceeds of sale of that property or money to be vested in the company;
+> - (c) release or discharge (wholly or partly) any security the company gave;
+> - (d) require any person to pay the company, judicial manager or liquidator sums for benefits received from the company;
+> - (e) put a surety or guarantor whose obligations were released under the transaction or preference under new or revived obligations;
+> - (f) provide security for obligations under the order, with the same priority as a security released by the transaction or preference;
+> - (g) decide how far a person whose property is vested in the company, or who bears obligations under the order, may prove in the judicial management or winding up.
 
-while protecting third parties who acquired interests in good faith and for value.
+**Who is bound:** the order may affect the property of, or impose obligations on, any person, whether or not he was the party to the transaction or the person preferred (s 227(2)).
 
-*Source note: INS-SYL p9 ("Extent of orders that can be granted by Court: Section 227"); INS4 s2 (ss 224–227); RL-Sec p8 ("wide court orders"). The s 227 examples are summarised from IRDA-2018 s 227.*
+**Third parties protected (s 227(3)–(6)):** the order cannot prejudice an interest acquired from someone other than the company in good faith and for value, or make a person who received a benefit in good faith and for value pay, unless he was a party to the transaction or was the creditor preferred. A person is presumed not to be in good faith if, when he acquired the interest or benefit, he had notice of the undervalue or preference and of the insolvency proceedings, or was connected with the company or with the counterparty.
+
+These remedies are in addition to any other remedy (s 227(7)).
+
+*Source note: INS-SYL p9 ("Extent of orders that can be granted by Court: Section 227"); INS4 s2 (ss 224–227); RL-Sec p8 ("wide court orders"). The s 227 orders and third-party protection are taken from IRDA s 227 (SSO, in force from 20 Oct 2026).*
 
 ### ccp-1-2-52 — Fraudulent trading (s 238)
 *Keywords: fraudulent trading, s 238 IRDA, intent to defraud creditors, fraudulent purpose, knowingly party, personal liability, winding up and judicial management, Tang Yoke Kheng v Lek Benedict, actual dishonesty, real moral blame*
@@ -3359,16 +3642,22 @@ while protecting third parties who acquired interests in good faith and for valu
 *Source note: INS4 s4, s26–27; INS-SYL p10; Cyril-INS §4.3.*
 
 ### ccp-1-2-53 — Wrongful trading (s 239)
-*Keywords: wrongful trading, s 239 IRDA, bought materials on credit, sole director, dishonest or fraudulent not required, company insolvent incurs debts without reasonable prospect of meeting them in full, becomes insolvent, personal liability, party to trading, no criminal conviction needed, honesty defence s 239(2), who can apply s 239(5)*
+*Keywords: wrongful trading, s 239 IRDA, bought materials on credit, sole director, dishonest or fraudulent not required, company insolvent incurs debts without reasonable prospect of meeting them in full, becomes insolvent, personal liability, party to trading, no criminal conviction needed, honesty defence s 239(2), who can apply s 239(5), s 239(5) applicants, Official Receiver, creditor or contributory with permission, ought to have known as officer, unlimited personal liability, relief acted honestly ought fairly to be relieved*
 
 **End point:** **A company trades wrongfully if, when insolvent, it incurs debts or liabilities without reasonable prospect of meeting them in full, or incurs debts that result in its becoming insolvent.**
 
-**Liability (s 239):** in a winding up or JM, any person knowingly party to it may be declared personally liable for the company's debts, on an application by those listed in s 239(5) (e.g. the liquidator, judicial manager or a creditor).
+**Liability (s 239(1)):** in a winding up or JM (or any proceedings against the company), the Court may declare any person who was a party to the wrongful trading personally liable, without limit, for all or any of the company's debts and liabilities, if he **knew** the company was trading wrongfully, or, **as an officer, ought in all the circumstances to have known** it.
 - No criminal conviction is required, and dishonesty or fraud need not be proved (that is fraudulent trading, s 238, [2-52](#ccp-1-2-52)).
-- Liability turns on being knowingly party to the trading, not on still being a director when the company is wound up.
-- An officer may be relieved if he acted honestly (s 239(2)) (2021 INS Q12: A).
+- Liability turns on being a party to the trading with that knowledge, not on still being a director when the company is wound up.
+- The Court may relieve a person wholly or partly if he acted honestly **and** ought fairly to be relieved in all the circumstances (s 239(2)) (2021 INS Q12: A).
 
-*Source note: INS4 s4, s28–29; INS-SYL p10; Cyril-INS §4.4.*
+> **Who may apply (s 239(5))**
+> - (a) the judicial manager;
+> - (b) the liquidator;
+> - (c) the Official Receiver;
+> - (d) any creditor or contributory, with the permission of the judicial manager or liquidator, or of the Court.
+
+*Source note: INS4 s4, s28–29; INS-SYL p10; Cyril-INS §4.4. Liability test, relief and applicants: IRDA s 239(1), (2), (5) (SSO, in force from 20 Oct 2026).*
 
 ### ccp-1-2-73 — Non-core avoidance cases: creditor pressure; "significantly less" consideration
 *Keywords: non-core, blue, Rabobank v Jurong Technologies, creditor pressure, desire to prefer, commercial purpose sufficient not necessary, Parakou Investment Holdings v Parakou Shipping, significantly less, objective assessment, value of the asset*
@@ -3657,7 +3946,7 @@ Exam pattern (2021 INS Q13, C): foreign administrators may apply for recognition
 *Source note: INS6 s12–13; INS-SYL p12; IRDA s 246(1)(d), (3) (SSO, current at 11 Nov 2026; the factors are non-exhaustive); SQ p20 Q6 and p114 (key A).*
 
 ### ccp-1-2-67 — Liquidating a foreign company's Singapore assets; ring-fencing
-*Keywords: foreign company wound up in place of incorporation, Singapore liquidator, transmit assets to principal liquidation, relevant companies, pay Singapore debts first, ring-fencing, s 250(3)(c) IRDA*
+*Keywords: foreign company wound up in place of incorporation, Singapore liquidator, transmit assets to principal liquidation, relevant companies, pay Singapore debts first, ring-fencing, s 250(3)(c) IRDA, s 250 IRDA, Singapore liquidator of foreign company, advertise for claims, no preferring one creditor, relevant company list, banking corporation, merchant bank, finance company, insurer, capital markets services licence, payment services licence, Singapore creditors adequately protected*
 
 **End point:** Where a foreign company being wound up in its place of incorporation is also wound up in Singapore, the question is whether and how its Singapore assets go to the principal liquidation.
 
@@ -3665,7 +3954,26 @@ Exam pattern (2021 INS Q13, C): foreign administrators may apply for recognition
 
 **Exception:** certain types of foreign companies ("relevant companies"), whose Singapore liquidator must first pay debts incurred in Singapore before transmitting assets abroad (s 250(3)(c)).
 
-*Source note: INS6 s14.*
+**The Singapore liquidator (s 250):** where a foreign company that established a place of business or carried on business in Singapore goes into liquidation or is dissolved where it was incorporated, the Court may, on the application of its home liquidator or the Official Receiver, appoint a liquidator for Singapore (s 250(2)). That liquidator:
+- must first advertise for all creditors' claims in each country where the company carried on business and has no liquidator (s 250(3)(a));
+- must not, without a court order, pay any creditor to the exclusion of others (s 250(3)(b));
+- unless the Court orders otherwise, recovers and realises only the Singapore assets and pays the net amount to the home liquidator, after first paying Singapore debts and liabilities if it is a relevant company (s 250(3)(c)), applying the s 203 priorities (s 250(6));
+- must be satisfied that Singapore creditors' interests are adequately protected before paying the home liquidator (s 250(5)); if there is no home liquidator, he applies to the Court for directions (s 250(4)).
+
+> **Relevant companies (s 250(7)): a foreign company that is**
+> - (a) a banking corporation;
+> - (b) a merchant bank licensed under the Banking Act 1970;
+> - (c) a licensed finance company;
+> - (ca) a financial institution approved under the Financial Services and Markets Act 2022;
+> - (d) a licensed insurer;
+> - (e)–(h) a recognised market operator, licensed foreign trade repository, recognised clearing house or approved holding company under the SFA;
+> - (i) a capital markets services licence holder (other than one only providing credit rating services);
+> - (k) a licensed financial adviser;
+> - (l) a licensed trust company;
+> - (m) an operator of a designated payment system;
+> - (n) a payment services licensee providing cross-border or domestic money transfer, e-money issuance or merchant acquisition services.
+
+*Source note: INS6 s14. Singapore liquidator's duties and the list of relevant companies: IRDA s 250(2)–(7) (SSO, in force from 20 Oct 2026); the slides do not list them.*
 
 ### ccp-1-2-68 — Foreign companies using Singapore schemes and judicial management
 *Keywords: foreign company apply for judicial management in Singapore, chosen Singapore law to govern loan agreements, centre of main interests not required, Model Law does not restructure debts, foreign company scheme of arrangement Singapore, liable to be wound up, s 63(3) IRDA, s 210(11) CA, judicial management foreign company, s 88 definition company, Deutsche Bank v Asia Pulp & Paper, control of foreign subsidiaries*
@@ -3703,7 +4011,7 @@ Exam pattern (2021 INS Q13, C): foreign administrators may apply for recognition
 - **Which s 3(1) head? Crew wages (n); cargo lost / damaged / misdelivered (g); charterparty or time charter dispute (h); bunkers, supplies (l); repairs (m); mortgage (c); collision (d); master's or agent's disbursements (o)** (SQ p43 Q1 key C; p44 Q3 key D; p45 Q6 key C; p47 Q9 key B) → [3-2](#ccp-1-3-2)
 
 ### ccp-1-3-24 — Admiralty terms in English (glossary)
-*Keywords: glossary, admiralty terms, shipping terms, meaning, HCAJA, admiralty jurisdiction, action in rem, in personam, arrest, warrant of arrest, Sheriff, Duty Registrar, maritime lien, statutory lien, possessory lien, repairer's lien, salvage, bunkers, charterparty, demise charter, bareboat charter, demise charterer, time charter, time charterer, relevant person, beneficial owner, sister ship, one-ship company, Bunga Melati 5, caveat against arrest, caveat against release, solicitor's undertaking, full and frank disclosure, port limits, security, bank guarantee, letter of undertaking, LOU, P&I Club, bail bond, payment into court, security under protest, instrument of release, appraisement, judicial sale, wrongful arrest, mala fides, crassa negligentia, Mareva injunction*
+*Keywords: glossary, admiralty terms, shipping terms, meaning, HCAJA, admiralty jurisdiction, action in rem, in personam, arrest, warrant of arrest, Sheriff, Duty Registrar, maritime lien, statutory lien, possessory lien, repairer's lien, salvage, bunkers, charterparty, demise charter, bareboat charter, demise charterer, time charter, time charterer, relevant person, beneficial owner, sister ship, one-ship company, Bunga Melati 5, caveat against arrest, caveat against release, solicitor's undertaking, full and frank disclosure, port limits, security, bank guarantee, letter of undertaking, LOU, P&I Club, bail bond, payment into court, security under protest, instrument of release, appraisement, judicial sale, wrongful arrest, mala fides, crassa negligentia, Mareva injunction, affidavit leading to arrest, intervener*
 
 **End point:** **What each term means, and where the pack deals with it.**
 
@@ -3746,6 +4054,8 @@ Exam pattern (2021 INS Q13, C): foreign administrators may apply for recognition
 | Term | In English | See |
 |---|---|---|
 | Caveat against arrest | Owner's undertaking to give security, which makes a warrant unlikely | [3-15](#ccp-1-3-15) |
+| Affidavit leading to arrest | The claimant's affidavit for a warrant of arrest, giving the particulars in O 33 r 4(6)–(7) (applicant, claim, property, and for s 4(4) claims the relevant person's link to the ship) with full and frank disclosure | [3-16](#ccp-1-3-16) |
+| Intervener | A person with an interest in arrested property, or in its sale proceeds in court, who is not a defendant and joins the action with the Court's permission (O 33 r 17) | [3-21](#ccp-1-3-21) |
 | Solicitor's undertaking | The claimant's solicitors' promise to the Sheriff to pay the arrest expenses | [3-16](#ccp-1-3-16) |
 | Full and frank disclosure | The claimant's duty, on an ex parte arrest, to disclose all material facts, including adverse ones | [3-14](#ccp-1-3-14) |
 | Port limits | An arrest outside them (even within territorial waters) without authority is set aside | [3-17](#ccp-1-3-17) |
@@ -3763,7 +4073,7 @@ Exam pattern (2021 INS Q13, C): foreign administrators may apply for recognition
 | Appraisement and judicial sale | Court-ordered valuation and sale of the ship if no security is given | [3-21](#ccp-1-3-21) |
 | Wrongful arrest; mala fides; crassa negligentia | Damages only for bad faith or gross negligence implying malice | [3-23](#ccp-1-3-23) |
 
-*Source note: compiled from the blocks linked in the See column.*
+*Source note: compiled from the blocks linked in the See column. Intervener: ROC 2021 O 33 r 17 (SSO, in force from 1 Apr 2026); the course materials name interveners without defining them.*
 
 ### ccp-1-3-1 — Why use admiralty jurisdiction: action in rem, arrest for security
 *Keywords: admiralty jurisdiction, High Court (Admiralty Jurisdiction) Act, HCAJA, action in rem, action in personam, ship arrest, security before judgment, detain ship, s 4(1), General Division of the High Court*
@@ -3998,9 +4308,14 @@ The claimant must still issue an in rem claim within the time bar.
 
 **Foreign arbitration:** an arrest may be used to obtain security for a foreign arbitration (ss 6, 7, 12 IAA; *ICL Raja Mahendra*; *Vasiliy Golovnin*).
 
+> **International Arbitration Act 1994: the sections the course cites**
+> - s 6: if a party to an arbitration agreement sues in court on a matter the agreement covers, any other party may apply (after its notice of intention to contest or not contest, and before pleading or taking any other step) for a stay; the court must stay the proceedings unless the agreement is null and void, inoperative or incapable of being performed, and may make interim orders about property in dispute (s 6(3));
+> - s 7: when it stays proceedings under s 6 in which property was arrested, or bail or other security given, the court may order that the arrested property be kept as security for any award, or that the stay be conditional on equivalent security being given;
+> - s 12(1): the arbitral tribunal may itself order, among other things, the preservation, interim custody or sale of property in dispute, securing the amount in dispute, and measures to stop an award being rendered ineffectual by a party dissipating assets.
+
 **Alternatives:** a Mareva injunction or serving the in rem claim without arresting.
 
-*Source note: Cel-ADM (lecture 2: strategic considerations); ADM-Guide paras 4–10; Cyril-ADM §3A, §4.1.*
+*Source note: Cel-ADM (lecture 2: strategic considerations); ADM-Guide paras 4–10; Cyril-ADM §3A, §4.1. IAA ss 6, 7, 12(1) set out from the International Arbitration Act 1994 (SSO, in force from 9 Mar 2025; copy in the drp-m authorities folder).*
 
 ### ccp-1-3-14 — Duty of full and frank disclosure
 *Keywords: full and frank disclosure, ex parte application, material facts, knock-out blow, The Eagle Prestige, defences on the merits not generally required, abuse of process, The Vasiliy Golovnin prior arrest or action for same claim, The Xin Chang Shu agent or principal, The Ocean Winner restructuring orders, arbitration agreement, set aside warrant, damages*
@@ -4041,8 +4356,14 @@ The claimant must still issue an in rem claim within the time bar.
 
 **End point:** **The claimant issues an admiralty originating claim in rem and files, together (O 33 ROC 2021, formerly O 70):**
 - a request for a warrant of arrest;
-- an affidavit leading to arrest (with the particulars the Rules require and full and frank disclosure); and
+- an affidavit leading to arrest, made by the claimant or its agent, with full and frank disclosure and the particulars below (O 33 r 4(3)); and
 - its solicitors' undertaking to the Sheriff for the expenses of the arrest.
+
+> **What the affidavit leading to arrest must state (O 33 r 4(6)–(7))**
+> - every case: the applicant's name, address and occupation; the nature of the claim, that it is unsatisfied and, if it arises in connection with a ship, the ship's name; the nature of the property to be arrested and, for a ship, its name and port of registry;
+> - an action in rem under s 4(4) HCAJA also: the person who would be liable in personam (the relevant person); that when the cause of action arose he was the owner or charterer of, or in possession or control of, the ship concerned; that when the claim was issued he was the beneficial owner of all the shares in the ship to be arrested, or its demise charterer; and, for a possession or wages claim, the ship's nationality and that any notice to the consul has been sent.
+
+The Court may let the warrant issue even if the affidavit lacks some particulars (O 33 r 4(3)).
 
 **Duty Registrar:** it attends before the Duty Registrar, after a search of the caveat record made no more than 15 minutes before the hearing.
 
@@ -4050,7 +4371,7 @@ The claimant must still issue an in rem claim within the time bar.
 
 Arrests can be made after hours in urgent cases.
 
-*Source note: ADM-Guide paras 11–16; ADM2 s11; Cel-ADM (lecture 2: arrest procedure, O 70 now O 33); ADM-LP p1 (O 33).*
+*Source note: ADM-Guide paras 11–16; ADM2 s11; Cel-ADM (lecture 2: arrest procedure, O 70 now O 33); ADM-LP p1 (O 33). Affidavit particulars: ROC 2021 O 33 r 4(3), (6)–(7) (SSO, in force from 1 Apr 2026).*
 
 ### ccp-1-3-17 — Service of the arrest papers; port limits; after the arrest
 *Keywords: service of originating claim in rem and warrant of arrest, O 33 r 10, affixed to wheelhouse window, Sheriff, cargo landed, arrest outside port limits, within territorial waters, The Trade Resolve, MPA notification, report of arrest, Sheriff's expenses, security guard*
@@ -4099,12 +4420,12 @@ Arrests can be made after hours in urgent cases.
 | (1) Bank guarantee from a first-class Singapore bank | The best, always accepted |
 | (2) Letter of undertaking from a reputable P&I Club or hull and machinery underwriter | Whether the club is reputable may need its latest financial information and ratings; if it is in financial difficulty the claimant may ask for a bank guarantee instead. A P&I Club LOU is not inadequate as such |
 | (3) Payment into court | — |
-| (4) Bail bond | The only form in the Rules, now rare; one from a foreign club with no Singapore assets was rejected as unenforceable in *The Piya Bhum* |
+| (4) Bail bond | The only form in the Rules, now rare: a bond in Form 57 by sureties, entered into before a commissioner for oaths or the Registrar; each surety swears it can pay the sum (a corporate surety only if the other side asks), and notice of bail naming the sureties is served before the bond is filed (O 33 r 16). One from a foreign club with no Singapore assets was rejected as unenforceable in *The Piya Bhum* |
 | (5) Solicitors' letter of undertaking | Depends on the firm's standing (payment into court is preferred) |
 
 **Wording:** it must answer to a judgment of the competent court (e.g. Singapore), not merely a foreign court.
 
-*Source note: ADM1 s10–11; ADM2 s12, s20; Cyril-ADM §4.2; Cel-ADM (lecture 3); ADM1 s15, s21 (mock question on a club in financial difficulty; no answer given). ADM1 s10 cites O 33 r 16 for bail bonds; Cyril-ADM cites the old O 70 r 15.*
+*Source note: ADM1 s10–11; ADM2 s12, s20; Cyril-ADM §4.2; Cel-ADM (lecture 3); ADM1 s15, s21 (mock question on a club in financial difficulty; no answer given). ADM1 s10 cites O 33 r 16 for bail bonds; Cyril-ADM cites the old O 70 r 15. Bail bond procedure: ROC 2021 O 33 r 16 (SSO, in force from 1 Apr 2026).*
 
 ### ccp-1-3-20 — Disputes over security; security under protest
 *Keywords: disputes over security, quantum most common, wording, sufficiency of guarantor, court moderates quantum The Moschanthy, reasonableness of wording The Benja Bhum, court's jurisdiction to set amount, security under protest, wrongful continued detention, The Evmar, release*
@@ -4159,6 +4480,6 @@ Arrests can be made after hours in urgent cases.
 
 **Wrongful continuation:** damages may follow from unreasonably rejecting acceptable security (*The Evmar*), and an arrest to enforce a settlement is wrongful (*The Dilmun Fulmar*).
 
-An arbitration agreement in the underlying contract does not bar an arrest to obtain security (ss 6, 7, 12 International Arbitration Act 1994); failing to disclose it at the ex parte hearing may risk the warrant being set aside ([3-14](#ccp-1-3-14)), but without bad faith or gross negligence it does not make damages likely (ADM2 s22 sample Q7: d).
+An arbitration agreement in the underlying contract does not bar an arrest to obtain security (ss 6, 7, 12 International Arbitration Act 1994, set out in [3-13](#ccp-1-3-13)); failing to disclose it at the ex parte hearing may risk the warrant being set aside ([3-14](#ccp-1-3-14)), but without bad faith or gross negligence it does not make damages likely (sample question QADM-7: d).
 
 *Source note: ADM1 s12, s19; ADM2 s22 (sample question; no answer given — option d is the one matching the bad-faith test); ADM-LP p1 (damages for wrongful arrest and wrongful continuation); Cyril-ADM §5; Cel-ADM p5 (arrest for security for arbitration: IAA ss 6, 7, 12).*

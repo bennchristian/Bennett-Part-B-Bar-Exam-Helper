@@ -21,7 +21,7 @@ Past papers set before 2026 sometimes tested them; the Tested column still recor
 **Status (18 Nov 2026):** all 87 Subject 0 Sub-points have a Pre-write (84 blocks): the 79
 examinable ones in `drp-w-0-1` to `drp-w-0-75` and `drp-w-0-84` (0.XII.8, State Courts
 appeals, added 18 Nov 2026 after the audit), and the 8 background-only ones in
-`drp-w-0-76` to `drp-w-0-83`. No `TODO: verify` is open. All 14 Topics have a Cheatsheet. Every Sub-point a past
+`drp-w-0-76` to `drp-w-0-83`. No verification flag is open. All 14 Topics have a Cheatsheet. Every Sub-point a past
 paper or the 2026 sample tested has a Pre-write. Three Sub-points come from past papers and lectures rather than
 syllabus paragraphs (0.XII.6, 0.XII.7, 0.XIV.6), and one is added because every deadline
 answer needs it (0.I.5).
@@ -43,7 +43,7 @@ list covers Civil Litigation only.
 | 0.I.1 | Supreme Court structure; the General Division's original civil jurisdiction (SCJA ss 3, 16–17A) [1]–[3] | QB-17, QB-32 | drp-w-0-1 |
 | 0.I.2 | Which court to sue in: State Courts limits (District Court, Magistrate's Court), the District Court's specific jurisdiction (State Courts Act ss 3, 25–29, 54) and Small Claims Tribunals [4]–[6], [17] | — | drp-w-0-1 |
 | 0.I.3 | Powers of the General Division (SCJA ss 17B–17C, 18, First Schedule) and the Court's general powers (O 3 r 2); inherent jurisdiction [3(a)(ii)], [7] | — | drp-w-0-2 |
-| 0.I.4 | Sources of civil procedure; when ROC 2021 applies (O 1 r 2(3)); the Ideals (O 3 r 1) [8]–[12] | — | drp-w-0-3 |
+| 0.I.4 | Sources of civil procedure; when ROC 2021 applies (O 1 r 2(3)); the Ideals (O 3 r 1) [8]–[12] | — | drp-w-0-3, drp-w-0-85 |
 | 0.I.5 | Calculating, extending and shortening time (O 3 rr 3–4) — not a syllabus paragraph, but every deadline answer needs it | — | drp-w-0-4 |
 | 0.I.6 | Appellate jurisdiction of the General Division (SCJA ss 20–22); the SICC [3(b)–(c)] | — | drp-w-0-76 (non-core) for [3(c)] SICC; [3(b)] SCJA ss 20–22 in drp-w-0-84 (row 0.XII.8) |
 

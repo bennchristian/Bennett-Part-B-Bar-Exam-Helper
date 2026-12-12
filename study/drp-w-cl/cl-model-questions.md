@@ -24,7 +24,7 @@ Self-study only — never use this file with a live quiz, the Mock Exam or anoth
 
 ### 0.I Courts, jurisdiction and sources
 
-Sub-points 0.I.1–0.I.5. Only 0.I.1 has been tested, inside a service-out question: Q2023-1-1 (under 0.IV.5). Drills 1–4 cover 0.I.2–0.I.5.
+Sub-points 0.I.1–0.I.6 (0.I.6 is non-core). Only 0.I.1 has been tested, inside a service-out question: Q2023-1-1 (under 0.IV.5). Drills 1–4 cover 0.I.2–0.I.5; Drill 26 covers 0.I.6.
 
 ### 0.I.1 — Supreme Court structure; the General Division's original civil jurisdiction
 
@@ -94,9 +94,27 @@ Service at 6.15pm on 5 October is deemed made on 6 October. The 14 days begin on
 
 Therefore Golf must file its notice by 20 October and its defence by 27 October 2026, and may extend the defence deadline once by written consent for up to 14 days, or otherwise by application under O 3 r 4.
 
+### 0.I.6 — Appellate jurisdiction of the General Division; the SICC (non-core)
+
+See Qdrill-25 under 0.XII.8 for the General Division's appellate jurisdiction over District Court and Magistrate's Court decisions (ss 20–22 SCJA).
+
+**Qdrill-26** · `0.I.6` · drill-26 · `drp-w-0-76` · non-core
+
+Delta GmbH, a German company, agreed to supply turbines to Echo Pte Ltd, a Singapore company, for a power plant Echo is building in Vietnam. The contract is governed by English law and provides that "the Singapore International Commercial Court shall have jurisdiction over any dispute". After a dispute over late delivery, Echo filed an originating claim against Delta in the General Division of the High Court. Advise Delta whether the dispute can be heard in the SICC and what the clause means for it.
+
+**Answer.**
+
+The issues are whether the SICC can hear the dispute and how Delta can get the case there. The SICC has jurisdiction because the action is international and commercial in nature and is one the General Division could hear in its original civil jurisdiction (s 18D(1) SCJA); the clause is taken to submit both parties to the SICC exclusively (s 18F), so Delta should ask for the case to be transferred from the General Division to the SICC (s 18J).
+
+The SICC is a division of the General Division (s 18A SCJA). It may hear any action that is international and commercial in nature, that the General Division may hear in its original civil jurisdiction, and that satisfies any conditions the Rules of Court prescribe (s 18D(1)). Parties who agree to submit to the SICC are taken, unless they expressly agree otherwise, to submit to its exclusive jurisdiction, to carry out its judgments without undue delay and to waive recourse to foreign courts against them (s 18F). A case may be transferred between the General Division and the SICC (s 18J). The Rules of Court 2021 do not apply to SICC proceedings begun on or after 1 April 2022 unless the Court otherwise directs (O 1 r 2(10)).
+
+The action is international: the parties are German and Singaporean, performance is in Vietnam and the contract is governed by English law. It is commercial: it is a contract for the supply of goods. The General Division could hear Echo's claim in its original civil jurisdiction once Delta is served or submits (s 16(1) SCJA). The clause is an agreement to submit to the SICC and does not say the submission is non-exclusive, so both parties are taken to have submitted to the SICC's exclusive jurisdiction, to carry out its judgment without undue delay and to have waived recourse to foreign courts against it (s 18F). Delta should therefore apply for Echo's action to be transferred to the SICC (s 18J). Once there, the case runs under the SICC's own procedural rules, not ROC 2021 (O 1 r 2(10)).
+
+Therefore the SICC may hear the dispute under s 18D(1) SCJA, the clause is exclusive under s 18F, and Delta should seek a transfer of Echo's action to the SICC under s 18J.
+
 ### 0.II Pre-action considerations
 
-Sub-points 0.II.1–0.II.5. Tested: 0.II.2, 0.II.3, 0.II.4, 0.II.5. Drill 5 covers 0.II.1.
+Sub-points 0.II.1–0.II.6 (0.II.6 is non-core). Tested: 0.II.2, 0.II.3, 0.II.4, 0.II.5. Drill 5 covers 0.II.1; Drill 27 covers 0.II.6.
 
 ### 0.II.1 — Managing the client relationship
 
@@ -178,9 +196,25 @@ The issue is whether P can obtain documents or information from D1 and D2 to dec
 
 Therefore P could apply under O 11 r 11 for specific documents bearing on D1's intention and ability to pay, but the application is unlikely to succeed on a bare theory when she can already sue on cl 2, and she would probably bear the costs. She should proceed with the Clause 2 Claim and use production within that action.
 
+### 0.II.6 — Pre-action protocols; special status of a party (non-core)
+
+**Qdrill-27** · `0.II.6` · drill-27 · `drp-w-0-77` · non-core
+
+(a) Mdm Foxtrot, aged 78, has advanced dementia and lacks capacity under the Mental Capacity Act. Her son believes a private hospital misdiagnosed her stroke and wants to sue the hospital in the General Division for medical negligence on her behalf. (b) Mr Golf, an undischarged bankrupt, wants to sue a contractor over defective renovation work. He asks whether he can file now and get the Official Assignee's approval later. Advise each of them on what must be done before the action is commenced.
+
+**Answer.**
+
+The issues are (a) whether a pre-action protocol applies to Mdm Foxtrot's claim and who must bring it, and (b) whether Mr Golf can sue without the Official Assignee's sanction. (a) The medical negligence protocol in Appendix H of the Supreme Court Practice Directions must be followed before suing (PD 163), and the claim must be brought through a litigation representative acting by a solicitor (O 4 r 2(1)). (b) Mr Golf must obtain the Official Assignee's sanction before he files: without it he has no standing to sue, and sanction cannot be given afterwards (s 401(1) IRDA).
+
+In medical negligence claims in the General Division the parties must comply with the protocol in Appendix H, and non-compliance that causes unnecessary costs may be visited with costs orders, including indemnity costs (PD 163). A person who lacks capacity under the Mental Capacity Act must be represented by a litigation representative, who must act by a solicitor (O 4 r 2(1); O 44 r 3). A bankrupt who sues without the Official Assignee's prior sanction lacks locus standi, and the sanction cannot be given retrospectively (s 401(1) IRDA; *Aathar Ah Kong Andrew v OUE Lippo Healthcare Ltd* [2021] SGCA 48 at [27]–[34]).
+
+(a) Mdm Foxtrot's claim is for medical negligence in the General Division, so the Appendix H protocol applies. Her son should follow it before filing, because a breach that causes unnecessary costs risks adverse costs orders, including indemnity costs. Because she lacks capacity, she cannot conduct the action herself: her son, or another suitable person, must act as her litigation representative, and must act by a solicitor. (b) Mr Golf is an undischarged bankrupt. If he files first, he has no standing to sue, and the Official Assignee cannot cure that by sanctioning the action later (*Aathar Ah Kong Andrew*). He must apply for and obtain the sanction before he commences.
+
+Therefore (a) Mdm Foxtrot's claim must follow the Appendix H protocol and be brought by a litigation representative acting by a solicitor, and (b) Mr Golf must obtain the Official Assignee's sanction before he files.
+
 ### 0.III Commencing the action
 
-Sub-points 0.III.1–0.III.4. Tested: 0.III.3. Drills 6–8 cover 0.III.1, 0.III.2 and 0.III.4.
+Sub-points 0.III.1–0.III.5 (0.III.5 is non-core). Tested: 0.III.3. Drills 6–8 cover 0.III.1, 0.III.2 and 0.III.4; Drill 28 covers 0.III.5.
 
 ### 0.III.1 — Choosing the mode: originating claim or originating application
 
@@ -247,6 +281,22 @@ An originating application "must be in Form 15 or Form 16, whichever is appropri
 A construction question on agreed facts belongs in an originating application (O 6 r 1(3)(c)). It must be served on the trustees, so Form 15. The plan to "add the evidence later" fails: Lima's affidavit must now exhibit the trust deed, the facts relevant to construing the clause (for example the circumstances when the deed was made, so far as admissible), and any correspondence showing the dispute. A second affidavit will be allowed only if the trustees' affidavits raise new matters Lima could not reasonably have anticipated.
 
 Therefore Lima should file a Form 15 originating application with a supporting affidavit containing all her evidence, and take reasonable steps to serve both on the trustees within 14 days of issue.
+
+### 0.III.5 — Converting an originating application into an originating claim (non-core)
+
+**Qdrill-28** · `0.III.5` · drill-28 · `drp-w-0-78` · non-core
+
+Hotel Pte Ltd started an originating application against India Pte Ltd for a declaration that the $200,000 Hotel paid India in 2025 was a loan repayable on demand. India's affidavit says the money was Hotel's capital contribution to a joint venture, agreed orally at a meeting in March 2025. Hotel's director swears that no such meeting took place. Advise Hotel on what the Court may do.
+
+**Answer.**
+
+The issue is what the Court may do where the affidavits in Hotel's originating application conflict on a material fact. The Court may order further affidavits or cross-examination, or convert the originating application into an originating claim with the necessary directions (O 15 r 7(6)); since the conflict decides the whole claim, conversion is the likely order.
+
+Originating applications are decided on affidavit evidence and submissions, without oral evidence or cross-examination, unless written law or the Court directs otherwise (O 15 r 7(5)). Where the Court considers that there are disputes of fact in the affidavits, it may order further affidavits, cross-examination of the makers of the affidavits, conversion of the originating application into an originating claim with the necessary directions, or any other appropriate order (O 15 r 7(6)). An originating claim is the mode where material facts are in dispute (O 6 r 1(2)).
+
+Whether the $200,000 was a loan or a capital contribution turns on whether the March 2025 meeting happened and what was agreed there. That is a direct conflict of evidence that cannot be resolved on paper. If the conflict were narrow, cross-examination of the two deponents might be enough (O 15 r 7(6)(b)); here it goes to the heart of the case, so Hotel should expect, and may itself ask for, conversion into an originating claim with directions for pleadings (O 15 r 7(6)(c)). Choosing the right mode at the start avoids this: a claim with disputed material facts should be begun by originating claim (O 6 r 1(2)).
+
+Therefore the Court may convert Hotel's originating application into an originating claim under O 15 r 7(6)(c), with directions for pleadings.
 
 ### 0.IV Service
 
@@ -606,7 +656,7 @@ Therefore Uniform should object to AB4D, or at least seek production of Victor's
 
 ### 0.VII The SAPT and pre-trial applications
 
-Sub-points 0.VII.1–0.VII.8. Tested: 0.VII.1–0.VII.7. Questions sit under 0.VII.2 (Q2022-3), 0.VII.3 (Q2023-1-5), 0.VII.5 (Q2021-4), 0.VII.6 (Q2021-3, Q2023-2-3, Q2025-2-3) and 0.VII.7 (Q2023-2-2, Q2025-2-2); Q2022-2 sits under 0.VIII.1. Drill 13 covers 0.VII.8.
+Sub-points 0.VII.1–0.VII.9 (0.VII.9 is non-core). Tested: 0.VII.1–0.VII.7. Questions sit under 0.VII.2 (Q2022-3), 0.VII.3 (Q2023-1-5), 0.VII.5 (Q2021-4), 0.VII.6 (Q2021-3, Q2023-2-3, Q2025-2-3) and 0.VII.7 (Q2023-2-2, Q2025-2-2); Q2022-2 sits under 0.VIII.1. Drill 13 covers 0.VII.8; Drill 29 covers 0.VII.9.
 
 ### 0.VII.1 — Single application pending trial: when, what, timelines
 
@@ -794,9 +844,25 @@ O 9 r 14(4) provides that where permission to amend is sought after the relevant
 
 Therefore the Court may allow amendments (a) under O 9 r 14(4)(a) and (b) under r 14(4)(c), but should refuse (c).
 
+### 0.VII.9 — Adding and removing parties; consolidation, joint and consecutive trials, stays (non-core)
+
+**Qdrill-29** · `0.VII.9` · drill-29 · `drp-w-0-79` · non-core
+
+A canopy at Juliet Mall collapsed, damaging several shops. Kilo Pte Ltd, a tenant, sued the mall owner, Lima Pte Ltd, in originating claim OC 1. Another tenant, Mike Pte Ltd, sued Lima and Lima's structural engineer, November LLP, in OC 2. At the first case conference in OC 1, Kilo learns from Lima's defence that November's design may have caused the collapse. Advise Kilo (a) whether it can add November as a defendant in OC 1, and (b) whether anything can be done about the two actions running separately.
+
+**Answer.**
+
+The issues are (a) whether November can be added as a defendant in OC 1, and (b) whether OC 1 and OC 2 can be brought together. (a) The Court may add November under O 9 r 10(1), but November is sued only from the date of the amendment (O 9 r 10(3)), and the application belongs in Kilo's SAPT (O 9 r 9(4)). (b) The Court may consolidate the actions, try them together or one after the other, or stay one pending the other, because the claims arise out of the same factual situation (O 9 r 11).
+
+The Court may add or remove claimants or defendants, permit a third party notice under Order 10, or direct that the originating process be served on anyone who may have an interest in the action (O 9 r 10(1)). A person who wishes to be added may attend, or ask by letter for, a case conference (O 9 r 10(2)). An added defendant is sued from the date the action is amended (O 9 r 10(3)). The Court may consolidate actions, try them together or one immediately after another, or stay one pending the other, if there is a common question of law, the reliefs claimed concern or arise out of the same factual situation, or it is appropriate (O 9 r 11). Both are matters for the single application pending trial (O 9 r 9(4)); outside it, the applicant must first ask the Court's approval by letter (O 9 r 9(8)).
+
+(a) Kilo should raise the point at the case conference and include the application to add November in its SAPT. Because the action against November runs only from the amendment, Kilo must check that its claim against November is not time-barred at that date; if limitation is close, it should ask for approval by letter to apply at once rather than wait for the SAPT. (b) Both actions arise out of the same collapse and will turn on the same question of why the canopy failed. A joint trial or consolidation saves costs and avoids inconsistent findings on that question. Kilo should seek it in its SAPT, or with approval by letter if the SAPT has passed.
+
+Therefore Kilo should seek, in its SAPT, an order adding November as a defendant under O 9 r 10 and an order consolidating OC 1 and OC 2, or for a joint trial, under O 9 r 11.
+
 ### 0.VIII Striking out, summary judgment, questions of law
 
-Sub-points 0.VIII.1–0.VIII.5. Tested: 0.VIII.1–0.VIII.4. Questions sit under 0.VIII.1 (Q2022-2), 0.VIII.3 (Q2023-3-1) and 0.VIII.4 (Q2025-3-1); Q2021-4 sits under 0.VII.5. Drill 14 covers 0.VIII.5.
+Sub-points 0.VIII.1–0.VIII.6 (0.VIII.6 is non-core). Tested: 0.VIII.1–0.VIII.4. Questions sit under 0.VIII.1 (Q2022-2), 0.VIII.3 (Q2023-3-1) and 0.VIII.4 (Q2025-3-1); Q2021-4 sits under 0.VII.5. Drill 14 covers 0.VIII.5; Drill 30 covers 0.VIII.6.
 
 ### 0.VIII.1 — Striking out: when permission is needed; no reasonable cause of action
 
@@ -890,6 +956,22 @@ O 9 r 19(1) provides that, "upon a party's application or on the Court's own acc
 The meaning of cl 14 is a question of construction; the material facts are agreed; and if cl 14 excludes liability for negligence, Yankee's claim fails, while if it does not, the exclusion defence falls away and only quantum may remain. Either way the determination saves the cost of a trial on the clause. If Zulu relied on disputed background (for example, negotiations about insurance), the question would become unsuitable. Procedure: determination of questions of law or construction is a SAPT matter (O 9 r 9(4)(j)), or the Court may raise it of its own accord at a case conference.
 
 Therefore either party may apply in its SAPT for the Court to construe cl 14 under O 9 r 19, and if the answer disposes of the claim the Court may give judgment or dismiss the action under r 19(2).
+
+### 0.VIII.6 — Judgment on admissions; third party proceedings (non-core)
+
+**Qdrill-30** · `0.VIII.6` · drill-30 · `drp-w-0-80` · non-core
+
+(a) Papa Pte Ltd has sued its main contractor, Oscar Pte Ltd, by originating claim for a leaking roof. Oscar has filed its notice of intention to contest but has not yet served its defence. It says the roof was waterproofed by its subcontractor, Quebec Pte Ltd. (b) In a separate action, Romeo Pte Ltd sues Sierra Pte Ltd for $80,000 on an unpaid invoice. Sierra's defence admits the contract, the delivery of the goods and that the invoice is unpaid, and pleads only a set-off for an unconnected loan it says Romeo owes it. Advise Oscar on bringing Quebec into Papa's action, and Romeo on whether it can get judgment without a trial.
+
+**Answer.**
+
+The issues are (a) whether Oscar can bring Quebec into Papa's action, and (b) whether Romeo can obtain judgment on Sierra's admissions. (a) Oscar may issue a third party notice against Quebec claiming indemnity or contribution, without permission, because the action began by originating claim and Oscar has not yet served its defence (O 10 r 1(1)(a), (2)). (b) Romeo may apply for judgment on the admissions in Sierra's defence, because they clearly admit every fact needed to make out the claim (O 9 r 18(2)).
+
+Where a party admits facts in its pleadings or other documents, the Court may, on oral or written application, give judgment on those admissions (O 9 r 18(2)). The admission must clearly admit all the facts needed to make out the cause of action, so that no findings of fact are needed; qualified or inconsistent statements are not enough (*Mycitydeal Ltd v Villas International Property Pte Ltd* [2014] 4 SLR 1077 at [66]–[69], decided under ROC 2014). A defendant who claims contribution or indemnity from a non-party may issue a third party notice in Form 20 or 21 after filing any required notice of intention to contest (O 10 r 1(1)). Permission is needed unless the action began by originating claim and the notice is issued before the defence is served (O 10 r 1(2)). Once served, the third party is a party to the action (O 10 r 1(3)), and the defendant must apply by summons in Form 23 for directions (O 10 r 4(1)). Third party proceedings let all issues on the subject-matter be decided in one set of proceedings, avoiding delay, duplicated costs and inconsistent decisions (*Chancery Law Corp v Management Corporation Strata Title Plan No 1024* [2015] SGHC 66 at [47], decided under ROC 2014).
+
+(a) Oscar, sued for a defective roof, says Quebec did the work, so it claims indemnity or contribution from Quebec. It has filed its notice of intention and has not served its defence in an action begun by originating claim, so it may issue the notice now without permission; once it serves its defence, it will need permission. It should serve the notice on Quebec with the originating claim and pleadings, then take out the Form 23 summons for directions once Quebec files its notice of intention. (b) Sierra admits the contract, delivery and non-payment, which are all the facts Romeo needs; the unconnected set-off does not qualify those admissions. No findings of fact are needed, so Romeo should apply, in its SAPT, for judgment on the admitted $80,000.
+
+Therefore (a) Oscar should issue a third party notice against Quebec under O 10 r 1 now, before serving its defence, and seek directions under O 10 r 4, and (b) Romeo should apply for judgment on admissions under O 9 r 18(2).
 
 ### 0.IX Production of documents
 
@@ -999,7 +1081,7 @@ Therefore the response was not correct: C must produce the Adverse Documents wit
 
 ### 0.X Witnesses and evidence at trial
 
-Sub-points 0.X.1–0.X.5. Tested: 0.X.1–0.X.4 (0.X.1 only inside Q2025-3-3). Questions sit under 0.X.2 (Q2022-5, Q2023-3-3) and 0.X.3 (Q2025-3-3). Drill 18 covers 0.X.5; Drill 17 gives 0.X.1 a question of its own.
+Sub-points 0.X.1–0.X.6 (0.X.6 is non-core). Tested: 0.X.1–0.X.4 (0.X.1 only inside Q2025-3-3). Questions sit under 0.X.2 (Q2022-5, Q2023-3-3) and 0.X.3 (Q2025-3-3). Drill 18 covers 0.X.5; Drill 17 gives 0.X.1 a question of its own; Drill 31 covers 0.X.6.
 
 ### 0.X.1 — Fact witnesses: evidence by AEIC; oral evidence only in a special case
 
@@ -1099,6 +1181,22 @@ Echo was entitled to ask the Judge to proceed on its evidence, and the judgment 
 
 Therefore the Court may give judgment against the absent Foxtrot under O 15 r 8(4), and Foxtrot's only remedy is a prompt application under O 3 r 2(8)(a), on terms as to costs.
 
+### 0.X.6 — AEIC content, form and objections; expert reports and duties; independent witnesses and counsel (non-core)
+
+**Qdrill-31** · `0.X.6` · drill-31 · `drp-w-0-81` · non-core
+
+Today is Monday 11 January 2027. The trial of Tango Pte Ltd's claim against Uniform Pte Ltd starts on Monday 8 March 2027, and AEICs and expert reports have been exchanged. The AEIC of Uniform's manager, Victor, sets out what a supplier told him about Tango's finances and calls Tango's director "a known cheat". Uniform's expert, Whiskey, says in his report that Tango's accounts were manipulated, which is not one of the issues the Court approved for expert evidence, and does not disclose that he advised Uniform's parent company until last year. Advise Tango.
+
+**Answer.**
+
+The issues are whether Victor's AEIC and Whiskey's report comply with the Rules, and how Tango should object. Neither does: the AEIC contains inadmissible hearsay and insulting matter (O 15 r 16(5), r 25), and the report strays beyond the approved issues and omits Whiskey's tie to Uniform's group (O 12 rr 4–5). Tango should file a notice of objections at least 28 days before the first hearing date (O 15 r 16(6); PD 84) and challenge the report under O 12 rr 4–5.
+
+An AEIC must contain all material facts and only evidence admissible in law (O 15 r 16(4)–(5)); it must contain only relevant facts and nothing vulgar, insulting or intended to belittle (O 15 r 25). A party objecting to the contents of AEICs must give notice in the form the Practice Directions prescribe at least 28 days before the first hearing date (O 15 r 16(6); PD 84), and the objections are ruled on at trial (PD 84(3)). An expert's duty to assist the Court overrides any duty to the client (O 12 r 1(2)–(3)); expert evidence is confined to the issues the Court approved and a common set of agreed or assumed facts (O 12 r 4), and is given in a signed report containing the matters listed in O 12 r 5. Experts must promptly disclose any significant relationship with an interested party (*HSBC Institutional Trust Services (Singapore) Ltd v Toshin Development Singapore Pte Ltd* [2012] 4 SLR 738 at [71], decided under ROC 2014), and solicitors must not ask an expert to opine beyond the expert's proper role (*CES v International Air Transport Association* [2020] 4 SLR 44 at [102]–[106]).
+
+Victor's account of what a supplier told him about Tango's finances is hearsay, not evidence admissible in law, and calling Tango's director "a known cheat" is insulting and irrelevant; Tango should list both passages, with its grounds, in its notice of objections. Whiskey's opinion on manipulated accounts goes beyond the approved issues, so Tango should object under O 12 r 4(2). His past advice to Uniform's parent company is a significant relationship he should have disclosed (*HSBC v Toshin*); Tango should check the report against each O 12 r 5 item and raise the omission. Tango has time, but the notice must be filed at least 28 days before 8 March 2027, so it should file now rather than near the deadline.
+
+Therefore Tango should file a notice of objections to Victor's AEIC under O 15 r 16(6) and PD 84, and challenge Whiskey's report under O 12 rr 4–5.
+
 ### 0.XI Interim relief before trial
 
 Sub-points 0.XI.1–0.XI.6. Tested: 0.XI.2, 0.XI.3, 0.XI.4, 0.XI.6. Questions sit under 0.XI.2 (Q2025-3-4) and 0.XI.4 (Q2021-5a); Q2021-5b (preserving the tapes) sits under 0.IX.3. Drills 19–20 cover 0.XI.1 and 0.XI.5.
@@ -1194,7 +1292,7 @@ See Q2021-5b under 0.IX.3 (preserving the surveillance footage under O 13 r 2).
 
 ### 0.XII Further arguments and appeals
 
-Sub-points 0.XII.1–0.XII.8 (0.XII.5 is non-core: background only). Tested: 0.XII.2, 0.XII.3, 0.XII.4, 0.XII.6, 0.XII.7. Questions sit under 0.XII.2 (Q2022-6b, Q2022-6c, Q2025-4-1), 0.XII.3 (Q2022-6d, Q2023-4-1, Q2025-4-2), 0.XII.4 (Q2021-6, Q2022-6a, Q2023-4-2, Q2025-3-2), 0.XII.6 (Q2022-6e) and 0.XII.7 (Q2021-8). Drills 21 and 25 cover 0.XII.1 and 0.XII.8 (added 18 Nov 2026).
+Sub-points 0.XII.1–0.XII.8 (0.XII.5 is non-core). Tested: 0.XII.2, 0.XII.3, 0.XII.4, 0.XII.6, 0.XII.7. Questions sit under 0.XII.2 (Q2022-6b, Q2022-6c, Q2025-4-1), 0.XII.3 (Q2022-6d, Q2023-4-1, Q2025-4-2), 0.XII.4 (Q2021-6, Q2022-6a, Q2023-4-2, Q2025-3-2), 0.XII.6 (Q2022-6e) and 0.XII.7 (Q2021-8). Drills 21 and 25 cover 0.XII.1 and 0.XII.8 (added 18 Nov 2026); Drill 32 covers 0.XII.5.
 
 ### 0.XII.1 — Further arguments
 
@@ -1380,6 +1478,22 @@ Section 29 SCJA bars appeals only where written law makes a decision final or th
 
 Therefore the decision is appealable, but because it is unsettled whether a dismissal over $250,000 needs permission, P should seek permission within 14 days (O 18 r 29(1)).
 
+### 0.XII.5 — Procedure for seeking permission to appeal (non-core)
+
+**Qdrill-32** · `0.XII.5` · drill-32 · `drp-w-0-82` · non-core
+
+On Monday 2 November 2026 a Judge of the General Division gave Yankee Pte Ltd unconditional permission to defend on Xray Pte Ltd's summary judgment application for $1.2m. Xray has not asked for further arguments. Advise Xray on whether it needs permission to appeal and, if so, how and by when to apply, and what happens if permission is granted.
+
+**Answer.**
+
+The issues are whether Xray needs permission to appeal and how it must apply. It does: an order giving unconditional permission to defend needs permission (s 29A(1) SCJA; Fifth Schedule para 3(a)). Xray must file and serve its application, with its written submissions, on Yankee within 14 days after the decision, that is by Monday 16 November 2026 (O 18 r 29(1), (7)), in the form PD 126 requires; if permission is granted, it must file its notice of appeal within 14 days after the grant (O 18 r 29(17)).
+
+Orders giving unconditional permission to defend need permission because they send the case along the ordinary route to trial, whereas an order granting summary judgment is appealable as of right (*Purwadi v MBF Northern Securities Sdn Bhd* [2025] SGHC(A) 25 at [24]–[25]). Where permission is required, the party applies to the appellate Court and files and serves the application, with its written submissions and any bundle of authorities (and, optionally, a bundle of documents from the proceedings below), on all parties interested in the appeal within 14 days after the lower Court's decision (O 18 r 29(1), (7)). If further arguments are requested under s 29B SCJA, the application waits for the Judge's decision on them and is filed within 14 days after it (O 18 r 29(2)–(4)). The respondent files and serves its submissions within 14 days after service (r 29(8)). Submissions are limited to 15 pages and the bundle of documents to 25 pages unless the Court allows more in special circumstances (r 29(10)–(14)); no affidavit is filed without the appellate Court's permission, and there are no oral arguments unless it orders otherwise (r 29(15)–(16)). If permission is granted, the notice of appeal in Form 35 must be filed and served within 14 days after the decision granting it (r 29(17)); the appellate Court may extend time (r 29(18)). The application is made in Form B24 or B25 (PD 126).
+
+The decision was made on Monday 2 November 2026. Counting from the next day (O 3 r 3(3)), the 14 days end on Monday 16 November 2026, a court day. Xray has not asked for further arguments, so time is not postponed; if it now wants them, it must ask before the earliest of extraction of the order, the 15th day after the decision, or the filing of its permission application (r 29(2)). The case involves no Sixth Schedule subject, so the appellate Court is the Appellate Division (s 29C SCJA). Xray should file its application there in Form B24 or B25, with submissions of no more than 15 pages, a bundle of no more than 25 pages and no affidavit; Yankee then has 14 days to reply. If permission is granted, Xray files its Form 35 notice of appeal within 14 days of the grant and provides security of $15,000 for Yankee's costs, with its Form 36 certificate (O 18 r 30). If it misses 16 November, it must ask the appellate Court for an extension under r 29(18).
+
+Therefore Xray needs permission, must apply to the Appellate Division under O 18 r 29 and PD 126 by 16 November 2026, and, if permission is granted, must file its notice of appeal within 14 days of the grant.
+
 ### 0.XII.6 — Security for the costs of an appeal; the appeal papers
 
 **PYP 2022 Q6 facts.** See Q2022-6b under 0.XII.2 (C v D; judgment after trial for US$5.5 million).
@@ -1557,7 +1671,7 @@ Therefore Doctor T's understanding is incorrect: an appeal does not stay enforce
 
 ### 0.XIV Costs
 
-Sub-points 0.XIV.1–0.XIV.4 and 0.XIV.6. Tested: 0.XIV.2, 0.XIV.3 and 0.XIV.6 (every 2021 question asked about costs; 0.XIV.3 only inside Q2021-7). Q2021-7 sits under 0.XIV.6. Drills 22 and 24 cover 0.XIV.1 and 0.XIV.4; Drill 23 gives 0.XIV.3 a question of its own.
+Sub-points 0.XIV.1–0.XIV.6 (0.XIV.5 is non-core). Tested: 0.XIV.2, 0.XIV.3 and 0.XIV.6 (every 2021 question asked about costs; 0.XIV.3 only inside Q2021-7). Q2021-7 sits under 0.XIV.6. Drills 22 and 24 cover 0.XIV.1 and 0.XIV.4; Drill 23 gives 0.XIV.3 a question of its own; Drill 33 covers 0.XIV.5.
 
 ### 0.XIV.1 — Costs of contentious business; solicitor-and-client and party-and-party costs
 
@@ -1612,6 +1726,22 @@ The issue is whether Quebec's solicitors may be ordered to pay Papa's wasted cos
 Citing non-existent cases generated by an AI tool without checking them is unreasonable conduct for which the solicitor is responsible, personally and through the associate. It caused Papa a day of wasted counsel time. The solicitor on record cannot shift the blame to the associate, since the duty to verify is non-delegable. Papa should ask the Court for an order under r 6(1)(c) that Quebec's solicitor (and, following *Tan Hai Peng Micheal*, the drafting lawyer) indemnify Papa for the wasted costs; the Court must first hear them. Disciplinary consequences are a separate matter for the Ethics paper.
 
 Therefore the Court may order Quebec's solicitors personally to pay Papa's wasted costs under O 21 r 6(1)(c), after hearing them.
+
+### 0.XIV.5 — Costs under legislation or contract; non-party costs; Bullock and Sanderson orders; basis and assessment (non-core)
+
+**Qdrill-33** · `0.XIV.5` · drill-33 · `drp-w-0-83` · non-core
+
+Zulu Pte Ltd's warehouse was flooded. Not knowing whether the water came through the roof or the drains, Zulu reasonably sued both Alfa Pte Ltd, which had repaired the roof, and Bravo Pte Ltd, which had laid the drains. After trial, Zulu's claim against Alfa was dismissed and its claim against Bravo succeeded. Zulu's contract with Bravo provides that Bravo will pay Zulu's legal costs of any dispute "on a full indemnity basis", and Zulu pleaded that clause. Advise Zulu on costs.
+
+**Answer.**
+
+The issues are (a) who should bear Alfa's costs, given that Zulu reasonably sued both defendants and failed against Alfa, and (b) on what basis Zulu's own costs against Bravo should be assessed. (a) The Court may make a Bullock or Sanderson order so that Alfa's costs fall on Bravo (O 21 r 2(5); *Grains and Industrial Products Trading Pte Ltd v Bank of India* [2016] 3 SLR 1308 at [144]–[149]). (b) Costs are assessed on the standard basis unless the Court orders the indemnity basis (O 21 r 22(1), (4)); because Zulu pleaded its indemnity costs clause, it can ask for the indemnity basis.
+
+The Court must order costs in favour of a successful party unless in the circumstances some other order should be made (O 21 r 3(2)). Costs are recoverable without a court order only where legislation or a contract provides (O 21 r 3(1)). The Court may set off parties' costs against each other (O 21 r 2(5)). Where a claimant reasonably sued two defendants and won against one, it may make a Bullock order (the claimant pays the winning defendant's costs and recovers them from the losing defendant) or a Sanderson order (the losing defendant pays the winning defendant's costs directly); these orders protect a claimant who reasonably did not know whom to pursue (*Grains and Industrial Products* at [144]–[149]). Costs are fixed by the Court unless it directs assessment (O 21 r 2(3)), and assessment is on the standard basis unless the Court orders the indemnity basis (O 21 r 22(1), (4)). An indemnity costs clause should generally be specifically pleaded (*Abani Trading Pte Ltd v BNP Paribas* [2014] 3 SLR 909 at [62]–[69]). Costs carry interest at 5.33% a year (O 21 r 29).
+
+(a) Alfa succeeded against Zulu, so without a special order Zulu would pay Alfa's costs (O 21 r 3(2)). But Zulu did not know whether the roof or the drains let the water in, so suing both was reasonable. Zulu should ask for a Bullock order (it pays Alfa's costs and recovers them from Bravo) or a Sanderson order (Bravo pays Alfa's costs directly, so Zulu does not have to pay first and recover later). (b) The contract entitles Zulu to its costs on a full indemnity basis, and Zulu pleaded the clause, so it should ask the Court to order Bravo to pay its costs on the indemnity basis; without the clause, the standard basis would apply. Unless the Court fixes the costs, they will be assessed, and they carry interest at 5.33% a year.
+
+Therefore Zulu should seek a Bullock or Sanderson order so that Bravo bears Alfa's costs, and an order that Bravo pay Zulu's costs on the indemnity basis under the pleaded clause.
 
 ### 0.XIV.6 — Offers to settle and their costs consequences
 

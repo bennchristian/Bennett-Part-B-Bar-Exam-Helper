@@ -22,7 +22,7 @@ Mainboard profit test, now S$10m; no extra 7 days to register a charge created a
 amendment), the block follows the current law and records a `Conflict:` in its Source note. No points remain
 flagged for checking.
 
-**Audit fill (18–19 Nov 2026):** after the 18 Nov audit (`audits/ccp-1-audit.md`), 16 Sub-points were added: 0.III.9 (cross-border loans), 1.IX.3–5 and 1.XII.3 (Code Principles 1, 5, 6–7, 11–13), Topic 1.XIV (Listing Manual Chapter 12, read from the scanned reading-list copy), 2.VII.8 (bankruptcy hearing, *Mohd Zain*), and seven Sub-points holding the non-core (blue, "will NOT be tested") Insolvency items that a source explains: 2.II.8, 2.VII.9, 2.IX.8, 2.X.10, 2.XI.9, 2.XIV.5. Blue cases with no source holding are named in those blocks' Source notes and not stated.
+**Audit fill (18–19 Nov 2026):** after the 18 Nov audit (`archive/2026-S2/audits/ccp-1-audit.md`), 16 Sub-points were added: 0.III.9 (cross-border loans), 1.IX.3–5 and 1.XII.3 (Code Principles 1, 5, 6–7, 11–13), Topic 1.XIV (Listing Manual Chapter 12, read from the scanned reading-list copy), 2.VII.8 (bankruptcy hearing, *Mohd Zain*), and seven Sub-points holding the non-core (blue, "will NOT be tested") Insolvency items that a source explains: 2.II.8, 2.VII.9, 2.IX.8, 2.X.10, 2.XI.9, 2.XIV.5. Blue cases with no source holding are named in those blocks' Source notes and not stated.
 
 | Subject | Topics | Rows | Covered by an ID | none | open |
 |---|---|---|---|---|---|

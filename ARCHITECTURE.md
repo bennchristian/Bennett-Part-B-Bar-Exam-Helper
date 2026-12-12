@@ -15,6 +15,12 @@ companions: []
 
 # Architecture Spine — Part B Bar Exam Helper
 
+> **2026 record, still current for the build.** The `study/` file formats, block IDs, the
+> builder and write ownership below still apply. Since 12 Dec 2026 every PDF is built by
+> `tools/build_final.py <pack>` (pack, Topic packs, Model Q&A, Practice Pack, Key Concepts,
+> all named `-final`); `build_pack.py` stays the one builder it calls. Tracker writes (AD-8's
+> tracker half), the backup and the 2026 phase gating are history (`archive/2026-S2/`).
+
 Approved by Bennett on 2 Nov 2026. Authored in the BMAD run `_bmad-output/planning-artifacts/architecture/architecture-Bennett-Part-B-Bar-Exam-Helper-2026-11-02/` (decision log `.memlog.md`, reviews in `reviews/`).
 
 ## Design Paradigm

@@ -1,6 +1,6 @@
 # CCP-1: the harder concepts, explained simply
 
-8 Dec 2026. Drawn from the ccp-1 Reference Pack. Block numbers (e.g. 2-48) point to `ccp1-reference-pack-v13.pdf`, so Ctrl-F them there. "Side chat" boxes are follow-up questions answered on the day.
+8 Dec 2026. Drawn from the ccp-1 Reference Pack. Block numbers (e.g. 2-48) point to `ccp1-reference-pack-final.pdf`, so Ctrl-F them there. "Side chat" boxes are follow-up questions answered on the day.
 
 **Contents**
 

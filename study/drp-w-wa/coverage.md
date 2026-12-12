@@ -17,7 +17,7 @@ The paper prints the rule and the facts. It is marked on substance: "whether you
 contains all the necessary facts in support of the Application" (PYP25 p8 ¶10). Submissions
 and a Defence have not yet been set.
 
-**Audit, 18 Nov 2026.** `audits/drp-w-audit.md` checked 132 Written Advocacy items against the
+**Audit, 18 Nov 2026.** `archive/2026-S2/audits/drp-w-audit.md` checked 132 Written Advocacy items against the
 Learning Plan, SN1–SN5 and the Worked Examples. Every real thin or missing item is now filled
 (drp-w-1-2, 1-3, 1-4, 1-5, 1-9, 1-10, 1-18, 1-19, 1-22, 1-24, 1-26, 1-27, 1-28 and the new
 1-29 and 1-30, with Sub-point 1.I.4 added for the client opinion). Left out: the Learning
@@ -67,10 +67,10 @@ Every cite is `ALIAS pN` (PDF page) or `ALIAS ¶N` (paragraph). Paths are under 
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 1.I.1 | Reading the drafting task; mapping limbs and elements to facts; the 36-minute plan (LP-WA objective 2) | QB-1, QB-2, QB-3 | drp-w-1-1 |
-| 1.I.2 | Principles of good and legal writing: logos/ethos/pathos, audience, aim, case analysis, good/bad/neutral facts, DOTER, case theory, rules governing the document, composition and style; punctuation, grammar and British spelling (SN1, SN2 ¶1–8, ¶16–37) | — | drp-w-1-2, drp-w-1-29 |
-| 1.I.3 | Logic and reasoning: SN5's 17 fallacies, to avoid in writing and to expose in the other side's argument (SN5) | — | drp-w-1-3 |
-| 1.I.4 | Opinion or advice to a client; research memorandum for a partner: no legalese, documents relied on, facts and issues first, executive summary, firm's format (SN2 ¶9–15) | — | drp-w-1-30 |
+| 1.I.1 | Reading the drafting task; mapping limbs and elements to facts; the 36-minute plan | QB-1, QB-2, QB-3 | drp-w-1-1 |
+| 1.I.2 | Principles of good and legal writing: logos/ethos/pathos, audience, aim, case analysis, good/bad/neutral facts, DOTER, case theory, rules governing the document, composition and style; punctuation, grammar and British spelling | — | drp-w-1-2, drp-w-1-29, drp-w-1-32 |
+| 1.I.3 | Logic and reasoning: the 17 fallacies, to avoid in writing and to expose in the other side's argument | — | drp-w-1-3 |
+| 1.I.4 | Opinion or advice to a client; research memorandum for a partner: no legalese, documents relied on, facts and issues first, executive summary, firm's format | — | drp-w-1-30 |
 
 ### 1.II Correspondence
 
@@ -87,7 +87,7 @@ Every cite is `ALIAS pN` (PDF page) or `ALIAS ¶N` (paragraph). Paths are under 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
 | 1.III.1 | Affidavit form: Form 31, O 15 r 19, SCPD 78 / StCPD 60, maker block, jurat, exhibits | QB-3 | drp-w-1-9 |
-| 1.III.2 | Affidavit content: relevant facts only, no argument, deponent's own words (O 15 r 25; PCR r 9(2)(h); Cyril-Aff) | QB-3 | drp-w-1-10 |
+| 1.III.2 | Affidavit content: relevant facts only, no argument, deponent's own words (O 15 r 25; PCR r 9(2)(h)) | QB-3 | drp-w-1-10 |
 | 1.III.3 | Affidavit for substituted service (O 7 r 7; SCPD 65 / StCPD 28) | QB-3 | drp-w-1-11 |
 | 1.III.4 | Affidavit to set aside a default judgment | — | drp-w-1-12 |
 | 1.III.5 | Affidavit for summary judgment (O 9 r 17(2)) | — | drp-w-1-13 |
@@ -112,7 +112,7 @@ Every cite is `ALIAS pN` (PDF page) or `ALIAS ¶N` (paragraph). Paths are under 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
 | 1.V.1 | Written submissions: structure | — | drp-w-1-24 |
-| 1.V.2 | Persuasion and ethics in submissions: openings, signposting, citing authorities (SN2, SN4; PCR r 9(2)(b), (f)) | — | drp-w-1-25 |
+| 1.V.2 | Persuasion and ethics in submissions: openings, signposting, citing authorities (PCR r 9(2)(b), (f)) | — | drp-w-1-25 |
 | 1.V.3 | Law frame: summary judgment (O 9 r 17) | — | drp-w-1-26 |
 | 1.V.4 | Law frame: stay for arbitration (O 9 r 7(2)) | — | drp-w-1-27 |
 | 1.V.5 | Law frame: setting aside a default judgment | — | drp-w-1-28 |

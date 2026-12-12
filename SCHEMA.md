@@ -1,5 +1,9 @@
 # SCHEMA — Part B Bar Exam Helper
 
+> **2026 record.** The paper IDs, Subjects and `study/` layout below still hold. The tracker
+> artifact and its document were Bennett's 2026 progress record and are history
+> (`archive/2026-S2/study-plan.md`); nothing in the repo reads or writes them now.
+
 No database in this repo. The one structured store is the **Part B tracker** artifact's
 per-user document, plus files on disk. Both are described below as they exist on 2 Nov 2026.
 

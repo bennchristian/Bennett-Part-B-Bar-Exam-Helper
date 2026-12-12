@@ -2,7 +2,7 @@
 
 Paper `ccp-1`, CCP Paper 1 (MCQ), Wed 9 Dec 2026, 2:30–4:30pm, open book. Subjects: 0 Banking & Fundraising · 1 Corporate Governance · 2 Insolvency & Corporate Restructuring · 3 Admiralty. Written 15 Nov 2026 as Markdown only, on Bennett's instruction of 14 Nov; no PDF is built until Phase 2 (`python3 tools/build_pack.py ccp-1 --questions`).
 
-**How the file runs.** *Part 1* holds the questions by Subject → Topic → Sub-point, in `coverage.md` order. Each real question sits under the Sub-point it mainly tests; any other Sub-point it tests is named in its tag line and carries a "See also" line. Where no real question reaches a Sub-point, an own question fills the gap. Every one of the 212 Sub-points has at least one question whose tag line names it. *Part 2* holds the Drills: timed sets built from Part 1 questions, by Topic or mixed, each with a time limit and an answer key.
+**How the file runs.** *Part 1* holds the questions by Subject → Topic → Sub-point, in `coverage.md` order. Each real question sits under the Sub-point it mainly tests; any other Sub-point it tests is named in its tag line and carries a "See also" line. Where no real question reaches a Sub-point, an own question fills the gap. Every one of the 219 Sub-points has at least one question whose tag line names it. *Part 2* holds the Drills: timed sets built from Part 1 questions, by Topic or mixed, each with a time limit and an answer key.
 
 **How to read a question.** The tag line gives the question ID · the Sub-point Keys it raises (`coverage.md`) · the source · the end-point block(s) in `cheatsheets.md` that hold the rule. The answer follows the options: why the right option is right, why each other option is wrong, then the cite. Cites use the source aliases in `coverage.md` → "Source key" and statute sections (IRDA-2018 = Nic's copy of the Act as gazetted). Cover the answer, answer it, then check; log every miss in `weak-spots.md` under its Key.
 
@@ -24,11 +24,11 @@ Self-study only: never use this file with a live quiz, the Mock Exam or another 
 
 | Subject | Real questions | Own questions | Total |
 |---|---|---|---|
-| 0 Banking & Fundraising | 28 (SQ 10; 2023 18) | 47 | 75 |
+| 0 Banking & Fundraising | 28 (SQ 10; 2023 18) | 50 | 78 |
 | 1 Corporate Governance | 27 (SQ 10; 2023 17) | 43 | 70 |
 | 2 Insolvency & Corporate Restructuring | 57 (SQ 10; 2023 14; 2021 INS 33) | 46 | 103 |
 | 3 Admiralty | 28 (SQ 10; 2023 2; ADM2 8; ADM1 8) | 10 | 38 |
-| **Total** | **140** (SQ 40; 2023 51; 2021 INS 33; ADM2 8; ADM1 8) | **146** | **286** |
+| **Total** | **140** (SQ 40; 2023 51; 2021 INS 33; ADM2 8; ADM1 8) | **149** | **289** |
 
 Part 2 has 14 Drills.
 
@@ -1127,12 +1127,26 @@ D. SGX RegCo will in future issue more public trading queries.
 A private company preparing for an IPO converts to a public company. It is not yet listed and will have 60 shareholders and net tangible assets of S$8 million. Which statement is CORRECT?
 
 A. It converts by board resolution alone, and the Take-over Code cannot apply until it lists.
-B. It converts by lodging with ACRA a special resolution (with a suitable change of name), a statement in lieu of prospectus and a s 61(2)(b) declaration; and as an unlisted public company with more than 50 shareholders and NTA of S$5 million or more, the Take-over Code applies to it.
+B. It converts by lodging with ACRA a special resolution (with a suitable change of name) and a declaration that s 61(2)(b) has been complied with; and as an unlisted public company with more than 50 shareholders and NTA of S$5 million or more, the Take-over Code applies to it.
 C. It must first list on Catalist before converting.
 D. The Take-over Code has the force of law and applies to every company.
 
-**Answer: B.** Section 31(2) CA sets out what is lodged, and the Take-over Code extends to unlisted public companies with more than 50 shareholders and NTA of at least S$5m. A: a special resolution is needed. C: a company must be public before it can offer shares to the public. D: the Code is non-statutory and has a defined scope.
-*Cite: BF-CS2 s18–19; `ccp-1-0-58`*
+**Answer: B.** Section 31(2) CA sets out what is lodged: the s 61(2)(b) declaration confirms each director has paid for his cash shares. A statement in lieu of prospectus is no longer lodged (s 31(2)(b) was deleted from 20 Oct 2026). The Take-over Code extends to unlisted public companies with more than 50 shareholders and NTA of at least S$5m. A: a special resolution is needed. C: a company must be public before it can offer shares to the public. D: the Code is non-statutory and has a defined scope.
+*Cite: BF-CS2 s18–19; CA ss 31(2), 61(2); `ccp-1-0-58`*
+
+### 0.IX.9 — Due diligence and the listing application
+
+**Q0-48** · `0.IX.9` · own question · `ccp-1-0-59`
+
+A company applies to list on the SGX Mainboard. Which statement about its listing application is CORRECT?
+
+A. The listing application is lodged with and registered by MAS.
+B. The application must include the issue manager's confirmation that, having exercised due care, diligence and skill, the issuer satisfies the admission requirements; and SGX-ST has regard to the ABS due diligence guidelines in judging whether due diligence was adequate.
+C. Due diligence is the auditors' sole responsibility and covers only financial matters.
+D. Once SGX-ST has issued an eligibility-to-list letter, the prospectus lodged with MAS may differ materially from the one the letter was based on.
+
+**Answer: B.** Rule 246(4) requires the issue manager's confirmation, and under Rule 112B SGX-ST has regard to the ABS guidelines. A: the listing application goes to SGX-ST; MAS registers the prospectus. C: the issue manager (or, on Catalist, the sponsor) leads due diligence with the other advisers, and it covers legal, financial, business, tax and management matters. D: the lodged prospectus should not differ materially.
+*Cite: BF-CS2 s22–23; Listing Manual (Mainboard) Rules 112B, 245, 246; `ccp-1-0-59`*
 
 ### 0.IX.10 — Directors and management at listing
 
@@ -1173,6 +1187,34 @@ D. No; promoters may never sell vendor shares on any board.
 
 **Answer: B.** The Catalist rule bars sales that would take the promoters below 50%. A is the Mainboard position. D: the Mainboard has no such restriction.
 *Cite: BF-CS2 s26; `ccp-1-0-61`*
+
+### 0.IX.12 — Conflicts of interest; general meetings; foreign issuers
+
+**Q0-49** · `0.IX.12` · own question · `ccp-1-0-62`
+
+A Cayman Islands company seeks a primary listing on the SGX Mainboard. Its controlling shareholder also owns a company selling similar products. Which statement is CORRECT?
+
+A. As a foreign company it need comply only with its home exchange's rules.
+B. The prospectus must disclose the other company and its business, the controlling shareholder's interest, the conflict, and any measures to resolve or mitigate it (or why there are none); and the issuer must hold its general meetings in Singapore unless the law of its place of incorporation prohibits it.
+C. A controlling shareholder's interest in a similar business is not a conflict of interest; only directors' interests count.
+D. It may hold its general meetings anywhere, with no arrangements for Singapore shareholders.
+
+**Answer: B.** A controlling shareholder is an interested person, so the conflict and any mitigating measures must be disclosed, and a primary-listed issuer meets in Singapore unless its home law forbids it. A: only a secondary listing (Mainboard only) may rely on undertakings instead of full compliance; a primary listing must comply with the listing rules in full. C: interested persons include directors, the CEO, controlling shareholders and their associates. D: if it must meet abroad, it should hold information meetings in Singapore and let Singapore-based shareholders follow the proceedings.
+*Cite: BF-CS2 s28–30; `ccp-1-0-62`*
+
+### 0.IX.13 — Other ways to list: introduction, reverse takeover, transfer of listing status, SPAC
+
+**Q0-50** · `0.IX.13` · own question · `ccp-1-0-63`
+
+A company already listed on a foreign exchange wants its shares quoted on SGX without offering any new or existing shares. Which route fits?
+
+A. A secondary listing by way of introduction: no offer of securities, but the shareholding spread requirements must still be met.
+B. A reverse takeover.
+C. A SPAC business combination.
+D. An IPO with a public offer, since every listing needs an offer of shares.
+
+**Answer: A.** A listing by way of introduction involves no offer of securities. B: a reverse takeover is an M&A transaction between a listed company and a target. C: a de-SPAC is a SPAC acquiring an operating business or assets. D: an introduction lists without an offer.
+*Cite: BF-CS2 s31; `ccp-1-0-63`*
 
 ## 1 · Corporate Governance
 

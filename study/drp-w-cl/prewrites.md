@@ -17,7 +17,7 @@ the square-bracket placeholders for the facts. The **Rule** part is short enough
 the **Rule in full** box under it quotes the rule's own words, limb by limb, for checking
 and for picking the limbs the facts engage. The **Application** part is a pattern (which
 facts trigger the rule and how to run it), not a worked answer. Cases are cited by name with
-the paragraph the syllabus gives.
+the pinpoint paragraph.
 
 The *Source note* under each Pre-write is for checking only and is never retyped. Source
 aliases (SYL, L1–L6, ROC, SCPD, SCJA, Cyril-Exam, PYP21–25 …) are defined in `outline.md`;
@@ -49,7 +49,7 @@ what supporting affidavit, and the costs risk.
 *Source note: SYL p1 (Learning Objectives and Competencies are in LP p1); model answers in
 PYP22-Xav Q1–Q6 follow the same rule → deadline → test → conclusion pattern; Cyril-Exam.*
 
-**Which rule?** Client wants to sue: which court 0-1, limitation 0-6, offer of amicable
+**Which rule?** What a term means (glossary) 0-85. Client wants to sue: which court 0-1, limitation 0-6, offer of amicable
 resolution 0-7, forum or arbitration clause 0-8, documents needed first 0-9, OC or OA 0-10.
 Starting: originating claim 0-11, validity and renewal 0-12, originating application 0-13.
 Serving: personal 0-14, substituted 0-15, ordinary or dispensed 0-16, deadline to serve
@@ -64,13 +64,13 @@ order to attend 0-53, absent witness or video link 0-54, absent party 0-55. Inte
 0-56 to 0-61 (Mareva 0-59, search order 0-60). After judgment: further arguments 0-62,
 appeal track and time 0-63, which appellate court 0-64, permission 0-65, security for the
 appeal 0-66, appeal from a District Court or Magistrate's Court 0-84, enforcement 0-67 to 0-69, stay 0-70. Costs: 0-71 to 0-75 (offers 0-75). Non-core
-(background only, not examinable, SYL p1; printed blue): SICC 0-76, pre-action protocols and party status (minor,
+(background only, not examinable; printed blue): SICC 0-76, pre-action protocols and party status (minor,
 bankrupt, estate, representative action) 0-77, converting an OA 0-78, adding parties and
 consolidation 0-79, judgment on admissions and third party notices 0-80, AEIC form and
 objections, expert reports, independent witnesses 0-81, permission-to-appeal procedure 0-82,
 non-party costs, Bullock and Sanderson orders, assessment of costs 0-83.
 
-Contents: 0.I Courts 1–4, 76 · 0.II Pre-action 5–9, 77 · 0.III Commencing 10–13, 78 ·
+Contents: 0.I Courts 85 (glossary), 1–4, 76 · 0.II Pre-action 5–9, 77 · 0.III Commencing 10–13, 78 ·
 0.IV Service 14–19 · 0.V Pleadings 20–27 · 0.VI Case conferences 28–31 · 0.VII SAPT and
 pre-trial applications 32–39, 79 · 0.VIII Striking out and summary judgment 40–44, 80 ·
 0.IX Documents 45–50 · 0.X Witnesses and trial 51–55, 81 · 0.XI Interim relief 56–61 ·
@@ -81,6 +81,7 @@ non-core: background only, not examinable).
 
 ## 0.I Courts, jurisdiction and sources
 
+- **What does this civil procedure term mean? (glossary: OC, OA, SOC, notice of intention, PCQ, RCC, SAPT, AB4D, AEIC, Mareva, search order, Riddick, Registrar's appeal, record of appeal, EER, Form 35…)** → [0-85](#drp-w-0-85)
 - **Which court do I sue in?**
   - Supreme Court: General Division (first instance), Appellate Division and Court of Appeal (appeals) → [0-1](#drp-w-0-1)
   - District Court's specific jurisdiction up to the limit: recovery of land (annual value or rent), trusts, mortgages, specific performance, partnerships, fraud or mistake, distress, interpleader (State Courts Act ss 25–29) → [0-1](#drp-w-0-1)
@@ -102,6 +103,129 @@ non-core: background only, not examinable).
   - Need more time: Court may extend before or after expiry; once by written consent for up to 14 days (O 3 r 4) → [0-4](#drp-w-0-4)
 - **(non-core) Is the SICC an option?**
   - (non-core) International and commercial action the General Division could hear; an SICC clause is exclusive unless it says otherwise; transfer between the General Division and the SICC; ROC 2021 does not apply (SCJA ss 18A–18M; O 1 r 2(10)) → [0-76](#drp-w-0-76)
+
+### drp-w-0-85 — Civil litigation terms in English (glossary)
+*Keywords: glossary, civil procedure terms, meaning, acronym, General Division, Appellate Division, Court of Appeal, State Courts, District Court, Magistrate's Court, SICC, Registrar, Assistant Registrar, Ideals, Rules of Court 2021, ROC, Practice Directions, PD, Digest, writ, originating claim, OC, statement of claim, SOC, originating application, OA, plaintiff, claimant, leave, permission, validity, renewal, personal service, substituted service, ordinary service, service out, memorandum of service, forum conveniens, natural forum, submission to jurisdiction, limitation, offer of amicable resolution, pre-action production, notice of intention to contest or not contest, defence, Defence (Jurisdiction), counterclaim, defence to counterclaim, reply, further pleadings, default judgment, Form 11, Form 14, further and better particulars, amendment, material facts, case conference, Registrar's case conference, RCC, Pre-Case Conference Questionnaire, PCQ, Form B6, SAPT, single application pending trial, carve-out list, Request, Form B9, summons, Form 1, Form 2, special case, AB4D, AEIC, security for costs, striking out, summary judgment, question of law, stay, initial production, known adverse documents, requested documents, private or internal correspondence, privilege, Riddick undertaking, collateral use, order to attend court, subpoena, expert, common expert, court expert, video link, interim injunction, interlocutory injunction, undertaking as to damages, fortification, Mareva injunction, freezing injunction, worldwide Mareva, search order, Anton Piller order, supervising solicitor, without notice, full and frank disclosure, further arguments, notice of appeal, Form 35, Order 18, Order 19, permission to appeal, Registrar's appeal, Form 36, Form 37, record of appeal, appellant's Case, core bundle, bundle of authorities, stay of enforcement, enforcement order, Form 38, enforcement applicant, enforcement respondent, Sheriff, seizure and sale, attachment of debt, objector, EER, Form 41, paper judgment, costs follow the event, party-and-party costs, solicitor-and-client costs, contentious business, standard basis, indemnity basis, personal costs order, Bullock order, Sanderson order, non-party costs*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Courts, rules and the people in them**
+
+| Term | In English | See |
+|---|---|---|
+| General Division | The division of the High Court where most claims in this paper are started; it also hears appeals from the State Courts | [0-1](#drp-w-0-1) |
+| Appellate Division; Court of Appeal | The two appellate courts above the General Division; the Appellate Division is the default, the Court of Appeal hears Sixth Schedule cases | [0-64](#drp-w-0-64) |
+| State Courts: District Court, Magistrate's Court | The lower civil courts, with their own monetary limits and appeals to the General Division | [0-1](#drp-w-0-1), [0-84](#drp-w-0-84) |
+| SICC | The Singapore International Commercial Court, a division of the General Division with its own rules (non-core) | [0-76](#drp-w-0-76) |
+| Registrar (Assistant Registrar) | The judicial officer who runs case conferences and hears many applications; a Judge hears appeals from the Registrar | [0-28](#drp-w-0-28), [0-63](#drp-w-0-63) |
+| Rules of Court 2021 (ROC); Practice Directions (PD) | The ROC set the procedure for proceedings begun on or after 1 April 2022; the PDs add the Courts' detailed practice and forms | [0-3](#drp-w-0-3) |
+| Ideals | The five aims every rule is read to achieve: fair access to justice, expeditious proceedings, cost-effective and proportionate work, efficient use of court resources, fair and practical results | [0-3](#drp-w-0-3) |
+| Old and new words | Writ is now originating claim; originating summons is now originating application; plaintiff is now claimant; leave is now permission | [0-3](#drp-w-0-3) |
+
+**Before and at the start of the action**
+
+| Term | In English | See |
+|---|---|---|
+| Offer of amicable resolution | A written offer to settle that a party is to make before suing, open for at least 14 days; ignoring the duty costs money | [0-7](#drp-w-0-7) |
+| Pre-action production | An order that a likely party or a non-party produce documents or information before the action starts | [0-9](#drp-w-0-9) |
+| Limitation | The deadline for suing (usually 6 years for contract and tort); after it the claim is time-barred | [0-6](#drp-w-0-6) |
+| Originating claim (OC) | The claimant's document that starts an action with disputed facts (Form 8); it is issued by the Court | [0-10](#drp-w-0-10), [0-11](#drp-w-0-11) |
+| Statement of claim (SOC) | The claimant's pleading of the material facts and relief, filed with or after the OC (Form 9) | [0-20](#drp-w-0-20) |
+| Originating application (OA) | The document that starts proceedings on law or construction, or where written law requires it, decided on affidavits (Form 15 or 16) | [0-10](#drp-w-0-10), [0-13](#drp-w-0-13) |
+| Validity; renewal | An OC or OA must be served within 3 months (6 months if served out); the Court may extend that for good reason | [0-12](#drp-w-0-12) |
+| Personal service | Leaving a copy with the defendant itself (for a company, with an officer, or at its registered office) | [0-14](#drp-w-0-14) |
+| Substituted service | Service by another method the Court orders (e.g. electronic means) when personal service is impractical | [0-15](#drp-w-0-15) |
+| Service out | Serving a defendant abroad, which needs the Court's approval unless the contract allows it | [0-18](#drp-w-0-18), [0-19](#drp-w-0-19) |
+| Memorandum of service | The claimant's filed record (Form 12) proving service, needed before default judgment | [0-14](#drp-w-0-14), [0-23](#drp-w-0-23) |
+| Forum conveniens | The natural forum: the court most closely connected with the dispute (*Spiliada*) | [0-18](#drp-w-0-18) |
+| Submission to jurisdiction | Conduct by a defendant accepting the Court's power to hear the case, e.g. defending on the merits; filing a notice of intention or a Defence (Jurisdiction) is not a submission | [0-21](#drp-w-0-21), [0-24](#drp-w-0-24) |
+
+**Pleadings**
+
+| Term | In English | See |
+|---|---|---|
+| Notice of intention to contest or not contest | The defendant's first filing (Form 10), saying whether it will fight the claim: 14 days after service of the SOC, 21 if served out | [0-21](#drp-w-0-21) |
+| Defence | The defendant's answer to each paragraph of the SOC (Form 13): 21 days after the SOC, 5 weeks if served out | [0-22](#drp-w-0-22) |
+| Defence (Jurisdiction) | A defence stating only the ground for challenging the Court's jurisdiction, filed instead of a defence on the merits | [0-24](#drp-w-0-24) |
+| Counterclaim; defence to counterclaim | The defendant's own claim against the claimant, filed with the defence; the claimant answers it within 14 days | [0-25](#drp-w-0-25) |
+| Reply; further pleadings | Any pleading after the defence or defence to counterclaim, allowed only with the Court's approval at a case conference | [0-26](#drp-w-0-26) |
+| Default judgment | Judgment entered because the defendant filed no notice of intention (Form 11) or no defence (Form 14) in time | [0-23](#drp-w-0-23) |
+| Further and better particulars | A Court order that a party give more detail of something it has pleaded | [0-36](#drp-w-0-36) |
+| Amendment | Changing a pleading, by agreement or with the Court's permission | [0-37](#drp-w-0-37), [0-38](#drp-w-0-38) |
+
+**Case management and applications**
+
+| Term | In English | See |
+|---|---|---|
+| Case conference; Registrar's case conference (RCC) | A Court-run meeting, the first 8 or 12 weeks after issue, where the Court takes control and sets timelines | [0-28](#drp-w-0-28) |
+| Pre-Case Conference Questionnaire (PCQ) | The form (Form B6) each party files about a week before the first RCC, stating its positions | [0-28](#drp-w-0-28) |
+| SAPT | Single application pending trial: one summons per party covering all its interlocutory applications, filed after directions at a case conference | [0-32](#drp-w-0-32) |
+| Carve-out list | The applications that need no prior approval and can be made outside the SAPT (O 9 r 9(7)), e.g. injunctions, default and summary judgment | [0-33](#drp-w-0-33) |
+| Request (Form B9) | A letter to the Court, filed electronically, e.g. asking approval to make an application outside the SAPT | [0-33](#drp-w-0-33) |
+| Summons (Form 1 or Form 2) | The document for an application within an action, supported by affidavit; Form 1 is served, Form 2 is not | [0-30](#drp-w-0-30) |
+| Without notice | An application heard without the other side being told; the applicant must make full and frank disclosure | [0-57](#drp-w-0-57) |
+| Special case | Circumstances that justify an exception to a default rule (e.g. further affidavits, more than one expert) | [0-27](#drp-w-0-27) |
+| AB4D | AEICs before documents: an order that witness statements be exchanged before documents are produced | [0-31](#drp-w-0-31) |
+| Security for costs | An order that a claimant (e.g. one abroad, or an impecunious company) put up money for the defendant's costs, with the action stayed until it does | [0-34](#drp-w-0-34), [0-35](#drp-w-0-35) |
+| Striking out | Removing all or part of a pleading for no reasonable cause of action or defence, abuse of process or the interests of justice | [0-40](#drp-w-0-40), [0-41](#drp-w-0-41) |
+| Summary judgment | Judgment without trial because the defendant has no real defence to the claim | [0-42](#drp-w-0-42), [0-43](#drp-w-0-43) |
+| Question of law (O 9 r 19) | The Court decides a point of law or construction without a trial on the facts | [0-44](#drp-w-0-44) |
+| Stay | A pause in the proceedings (e.g. until security is given, or for arbitration) or in enforcement | [0-8](#drp-w-0-8), [0-70](#drp-w-0-70) |
+
+**Documents and witnesses**
+
+| Term | In English | See |
+|---|---|---|
+| Initial production | Each side's exchange of the documents it relies on and its known adverse documents, within 14 days of the order | [0-46](#drp-w-0-46) |
+| Known adverse documents | Documents a party knows, or ought reasonably to know, hurt its own case or help the other side's | [0-46](#drp-w-0-46) |
+| Requested documents | Specific documents or classes the other side asks for and shows are material | [0-47](#drp-w-0-47) |
+| Private or internal correspondence | A party's internal emails and messages; not ordered unless known adverse or a special case | [0-49](#drp-w-0-49) |
+| Privilege | Protection that stops a document being ordered or used (e.g. lawyer-client advice); it survives accidental disclosure | [0-49](#drp-w-0-49) |
+| Riddick undertaking (collateral use) | Documents obtained under compulsion may be used only in these proceedings | [0-50](#drp-w-0-50) |
+| AEIC | Affidavit of evidence-in-chief: a witness's written evidence, which stands as its evidence at trial | [0-51](#drp-w-0-51) |
+| Order to attend court (subpoena) | An order (Form 29) compelling a witness to testify or produce documents | [0-53](#drp-w-0-53) |
+| Expert; common expert; court expert | A witness with specialised knowledge whose duty is to the Court; one agreed by both sides; one the Court appoints | [0-52](#drp-w-0-52) |
+| Video link | Evidence given from abroad by live link with the Court's permission | [0-54](#drp-w-0-54) |
+
+**Interim relief**
+
+| Term | In English | See |
+|---|---|---|
+| Interim / interlocutory injunction | An order to do or not do something until trial or a further order | [0-56](#drp-w-0-56), [0-58](#drp-w-0-58) |
+| Undertaking as to damages; fortification | The applicant's promise to pay the respondent's loss if the injunction was wrongly granted; security (e.g. a bank guarantee) backing that promise | [0-58](#drp-w-0-58) |
+| Mareva (freezing) injunction | An order stopping a party disposing of its assets so that a judgment is not rendered useless; local (Form 24) or worldwide (Form 25) | [0-59](#drp-w-0-59), [0-69](#drp-w-0-69) |
+| Search order (Anton Piller) | An order letting the applicant enter premises to search for and preserve evidence, under an independent supervising solicitor | [0-60](#drp-w-0-60) |
+| Full and frank disclosure | The without-notice applicant's duty to tell the Court every material fact, including those against it | [0-57](#drp-w-0-57) |
+
+**Appeals**
+
+| Term | In English | See |
+|---|---|---|
+| Further arguments | Asking the same Judge to reconsider before appealing | [0-62](#drp-w-0-62) |
+| Notice of appeal (Form 35) | The filing that starts an appeal: 14 days (Order 18) or 28 days (Order 19) | [0-63](#drp-w-0-63) |
+| Order 18; Order 19 | Order 18 governs appeals from decisions on applications; Order 19 governs appeals from judgments after trial | [0-63](#drp-w-0-63) |
+| Registrar's appeal | An appeal from a Supreme Court Registrar's decision to a Judge in Chambers, Form 35 within 14 days | [0-63](#drp-w-0-63) |
+| Permission to appeal | The appellate court's permission, needed where written law requires it or the amount is $250,000 or less | [0-65](#drp-w-0-65), [0-82](#drp-w-0-82) |
+| Security for costs of the appeal (Form 36, Form 37) | The appellant's security for the respondent's appeal costs ($15,000 or $20,000); Form 36 certifies it, Form 37 is the solicitor's undertaking | [0-66](#drp-w-0-66) |
+| Record of appeal; appellant's Case; core bundle | The appeal papers: the documents from below; the written argument; the key documents in one volume | [0-66](#drp-w-0-66) |
+
+**Enforcement and costs**
+
+| Term | In English | See |
+|---|---|---|
+| Paper judgment | A judgment that cannot be turned into money because the debtor cannot or will not pay | [0-67](#drp-w-0-67) |
+| Enforcement order (Form 38) | The order authorising the Sheriff to seize and sell property, deliver possession, or attach a debt (e.g. a bank account) | [0-67](#drp-w-0-67) |
+| Enforcement applicant; enforcement respondent | The party enforcing the judgment; the party it is enforced against | [0-67](#drp-w-0-67) |
+| Sheriff | The court officer who carries out the enforcement order | [0-67](#drp-w-0-67) |
+| EER (Form 41) | Examination of the enforcement respondent: questioning the debtor in court, or by affidavit, about its assets | [0-68](#drp-w-0-68) |
+| Stay of enforcement | An order pausing enforcement, e.g. pending appeal, in a special case | [0-70](#drp-w-0-70) |
+| Contentious business | Work done in or for court or arbitration proceedings, including pre-action work | [0-71](#drp-w-0-71) |
+| Party-and-party; solicitor-and-client costs | Costs one party is ordered to pay the other; costs a client pays its own solicitor | [0-71](#drp-w-0-71) |
+| Costs follow the event | The successful party usually gets its costs | [0-72](#drp-w-0-72) |
+| Personal costs order | An order that a solicitor personally bear costs incurred unreasonably | [0-74](#drp-w-0-74) |
+| (non-core) Standard and indemnity basis; Bullock and Sanderson orders | Standard: reasonable costs, doubts for the payer; indemnity: all but unreasonable costs, doubts for the receiver. Bullock and Sanderson: where a claimant beats one of two defendants, the loser ends up paying the winner's costs | [0-83](#drp-w-0-83) |
+
+*Source note: compiled from the blocks linked in each row, which carry their own sources; Digest 1 paras 6–7 (old and new terms); SYL p1–2 [9]. No new law: each "In English" line restates the linked block.*
 
 ### drp-w-0-1 — Which court to sue in; jurisdiction of the General Division
 *Keywords: which court, State Courts, State Courts Act s 3, recovery of immovable property, s 25, equity jurisdiction, trust, mortgage, specific performance, partnership, s 26, distress for rent, s 28, interpleader, s 29, General Division, High Court, District Court, Magistrate's Court, District Court limit, Magistrate's Court limit, $250,000, $60,000, Small Claims Tribunal, jurisdiction in personam, submission to jurisdiction, SCJA s 16, SCJA s 17, SCJA s 3, Appellate Division, Court of Appeal*
@@ -213,10 +337,10 @@ non-core: background only, not examinable).
 >   - (e) fair and practical results suited to the needs of the parties.
 > - O 3 r 1(3): the Court must seek to achieve the Ideals in all its orders or directions.
 > - O 3 r 1(4): all parties have the duty to assist the Court and to conduct their cases in a manner which will help to achieve the Ideals.
-> - Digest 1 (the Courts' overview of ROC 2021, SYL [9(d)]): ROC 2021 applies to proceedings, including appeals, commenced on or after 1 April 2022, with SICC proceedings excepted (paras 2–4); new terms: writ → originating claim, originating summons → originating application, plaintiff → claimant, leave → permission (paras 6–7).
+> - Digest 1 (the Courts' overview of ROC 2021, judiciary.gov.sg): ROC 2021 applies to proceedings, including appeals, commenced on or after 1 April 2022, with SICC proceedings excepted (paras 2–4); new terms: writ → originating claim, originating summons → originating application, plaintiff → claimant, leave → permission (paras 6–7).
 > - Sources of civil procedure: the SCJA and the State Courts Act; the ROC 2021 (Order 2 gives an overview of the process); case law; the Supreme Court Practice Directions 2021 (the Forms are in Appendix A); circulars from the Courts and the Law Society.
 
-**P** Cases decided under ROC 2014 remain relevant where the underlying principle has not changed; the syllabus flags each such case (e.g. *Iskandar bin Rahmat v Attorney-General* [2022] 2 SLR 1018 at [17]–[19] on striking out; *Gillingham James Ian v Fearless Legends Pte Ltd* [2024] 6 SLR 697 at [14] on pre-action production).
+**P** Cases decided under ROC 2014 remain relevant where the underlying principle has not changed (e.g. *Iskandar bin Rahmat v Attorney-General* [2022] 2 SLR 1018 at [17]–[19] on striking out; *Gillingham James Ian v Fearless Legends Pte Ltd* [2024] 6 SLR 697 at [14] on pre-action production).
 
 **A** Check the date the originating claim or originating application was filed. On or after 1 April 2022, the ROC 2021 apply, and old-regime labels in the question (writ, summons for directions, discovery, garnishee order) should be translated into the new terms (originating claim, case conference and SAPT, production of documents, attachment of debt). Before that date, the ROC 2014 govern as a legacy case. Then use the Ideals as the touchstone for every discretionary argument: for example, an application brought late or outside the SAPT runs against expeditious proceedings and efficient use of court resources, while a disproportionate document request runs against cost-effective work (O 3 r 1(2)(b)–(d)). **C** Therefore the Rules of Court 2021 govern, and the Court will exercise its discretion in the light of the Ideals.
 
@@ -243,7 +367,7 @@ non-core: background only, not examinable).
 > - O 3 r 4(2): unless the Rules otherwise provide, the Court may extend the period whether the application is made before or after it expires.
 > - O 3 r 4(3): the period within which a person is required by the Rules, or by any order, to serve, file or amend any pleading or other document may be extended once by consent in writing for a maximum period of 14 days without an order of the Court.
 
-**P** No case is cited in the syllabus; the calculation follows the text of O 3 r 3. Model answers state the deadline as a date (e.g. an originating claim issued on [date] for service in Singapore is valid for service for 3 months beginning with that date: O 6 r 3(1)(b)).
+**P** No case is set; the calculation follows the text of O 3 r 3. Model answers state the deadline as a date (e.g. an originating claim issued on [date] for service in Singapore is valid for service for 3 months beginning with that date: O 6 r 3(1)(b)).
 
 **A — Scenario 1 (calculating the deadline).** Take the trigger date in the facts ([the statement of claim was served on Monday 2 November]). Day 1 is the next day, so "21 days after service" ends on [Monday 23 November]; if that is a Saturday, Sunday or public holiday, the defence is in time if filed on the next court day (O 3 r 3(3), (7)). For short periods of 6 days or less (e.g. "3 days after service" before applying for an enforcement order, O 22 r 2(3)), skip non-court days (O 3 r 3(6)). **C** Therefore [Party] must [act] by [date].
 
@@ -274,7 +398,7 @@ non-core: background only, not examinable).
 > - s 18K–18L: the SICC may disapply Singapore rules of evidence and decide foreign law on submissions instead of proof, in cases the Rules prescribe; s 18M: registered foreign lawyers may appear.
 > - O 1 r 2(10): unless the Court otherwise directs, ROC 2021 does not apply to SICC proceedings commenced on or after 1 April 2022, to General Division cases transferred to the SICC, or to applications to transfer them.
 
-**P** No case is set for the SICC in the syllabus; it is listed for background only (SYL [3(c)]).
+**P** No case is set for the SICC; it is background only.
 
 **A** Ask whether the claim is international (foreign parties, foreign performance, foreign law) and commercial, and whether the contract has an SICC jurisdiction clause; if so, [Client] may file in the SICC, and the clause is exclusive unless it says otherwise (s 18F). If the case is already in the General Division, consider a transfer (s 18J). Note that the SICC has its own procedural rules, not ROC 2021. **C** Therefore [Client] [may commence in / may seek a transfer to] the SICC under s 18D(1) [and s 18J] SCJA.
 
@@ -309,17 +433,17 @@ non-core: background only, not examinable).
 *Keywords: engagement letter, terms of engagement, conflict check, conflict of interest, anti-money laundering, AML, customer due diligence, instructions, attendance note, documenting instructions, pre-action checklist*
 
 **I** The issue is what [Firm] must do before acting for [Client] in the intended proceedings. **C** Before commencing proceedings, [Firm] should document the terms of engagement, run a conflict check and anti-money laundering checks, and take and record [Client]'s instructions.
-**R** The course identifies four steps in managing the relationship with a client before starting proceedings: documenting the terms of engagement; ensuring there are no conflicts of interest (proper conflict checks must be done before engagement); running anti-money laundering checks; and taking and documenting the client's instructions.
+**R** Managing the relationship with a client before starting proceedings takes four steps: documenting the terms of engagement; ensuring there are no conflicts of interest (proper conflict checks must be done before engagement); running anti-money laundering checks; and taking and documenting the client's instructions.
 
 > **Rule in full**
-> - Managing the relationship with the client (SYL [16(a)]):
+> - Managing the relationship with the client:
 >   - (i) documenting the terms of engagement;
->   - (ii) ensuring there are no conflicts of interest — for this module, the candidate should know that proper conflict checks must be done pre-engagement; the substantive conflict rules are beyond the module;
->   - (iii) running anti-money laundering checks — the candidate should know that AML checks must be done; how they are done is beyond the module;
+>   - (ii) ensuring there are no conflicts of interest: proper conflict checks must be done before engagement (the substantive conflict rules belong to the Ethics paper);
+>   - (iii) running anti-money laundering checks: they must be done before acting (how they are done belongs to the Ethics paper);
 >   - (iv) taking and documenting the client's instructions.
 > - Then ask: is there a cause of action (0-6)? Is the limitation period current (0-6)? Has amicable resolution been tried (0-7)? Which court (0-1)? Is there a dispute resolution clause (0-8)?
 
-**P** No case is set for this point in the syllabus; the conflict and AML rules themselves belong to the Ethics paper, not this one.
+**P** No case is set for this point; the conflict and AML rules themselves belong to the Ethics paper, not this one.
 
 **A** Where the facts show a new client who wants to sue at once, list the steps briefly and move on to the substantive procedure: [Firm] should issue an engagement letter setting out scope and fees, check its records for any conflict with [D] and other parties before accepting instructions, carry out the required customer due diligence on [Client], and take written instructions on [the claim, the relief sought and settlement authority]. Flag anything in the facts that calls for more care (e.g. [Client] is introduced by a third party who will fund the claim, which also matters for security for costs under O 9 r 12(2)(b): see drp-w-0-34). **C** Once these steps are done, [Firm] can advise on the merits, limitation and the pre-action offer of amicable resolution.
 
@@ -379,7 +503,7 @@ non-core: background only, not examinable).
 >   - (5) the Court may suggest solutions at any time.
 > - Costs sanction: the Court may disallow or reduce a successful party's costs, or order it to pay costs, if it has not discharged its duty to consider amicable resolution or to make an offer in accordance with Order 5 (O 21 r 4(c)); solicitors should advise clients on ADR and on adverse costs orders for unreasonable refusal (PD 53).
 
-**P** No case is set on Order 5 in the syllabus. The sanction is in costs: a successful party who ignored Order 5 may have its costs disallowed or reduced, or be ordered to pay costs (O 21 r 4(c)).
+**P** No case is set on Order 5. The sanction is in costs: a successful party who ignored Order 5 may have its costs disallowed or reduced, or be ordered to pay costs (O 21 r 4(c)).
 
 **A** On the facts, [Client] has [only sent chasers / not made any offer]. Before filing, [Client] should send [D] a written offer of amicable resolution, for example [an offer to settle at $X, or to mediate at the Singapore Mediation Centre], open for at least 14 days (O 5 r 2(1)–(2)). Consider whether [Client] has reasonable grounds not to make an offer under O 5 r 1(2): [the limitation period expires in days, so there is no time; or [D] is dissipating assets and must not be tipped off before an urgent Mareva application]. If so, record the grounds, because they may be tested on costs. If [D] rejects the offer, the rejection must be in writing and [D] needs reasonable grounds (O 5 r 1(4)). The offer's terms stay confidential until costs (O 5 r 2(3)). **C** Therefore [Client] should make a written offer of amicable resolution open for at least 14 days before commencing proceedings, failing which it risks an adverse costs order under O 21 r 4(c).
 
@@ -392,17 +516,20 @@ non-core: background only, not examinable).
 **R** Before suing, check whether the contract contains a dispute resolution clause, such as an exclusive or non-exclusive jurisdiction clause or an arbitration clause, and whether it applies to the dispute. A Singapore jurisdiction clause supports the Court's jurisdiction and is a factor for service out; an arbitration clause will usually lead to the action being stayed in favour of arbitration; and the absence of a clause does not stop the Court from approving service out if Singapore is the appropriate forum.
 
 > **Rule in full**
-> - The syllabus asks only: "Are there any dispute resolution clauses (such as exclusive/non-exclusive jurisdiction clauses, arbitration clauses) that are applicable?" (SYL [18]).
+> - Check for any dispute resolution clause before suing: an exclusive or non-exclusive jurisdiction clause, or an arbitration clause.
+> - Arbitration clause, international arbitration (IAA): if a party sues on a matter within the arbitration agreement, any party to the agreement may apply to stay the court proceedings, after filing and serving a notice of intention to contest or not contest and before delivering any pleading (other than one contesting jurisdiction) or taking any other step (IAA s 6(1)); the Court "is to" stay the proceedings so far as they relate to that matter, on such terms as it thinks fit, unless the agreement is null and void, inoperative or incapable of being performed (IAA s 6(2)). The stay is mandatory.
+> - Arbitration clause, domestic arbitration (AA): the Court "may" stay if satisfied there is no sufficient reason why the matter should not be referred to arbitration and the applicant was and remains ready and willing to arbitrate (AA s 6(2)). The stay is discretionary.
+> - In the Singapore action the defendant raises the arbitration agreement as a challenge to jurisdiction, in a defence stating that ground (O 6 r 7(4); drp-w-0-24).
 > - Where the defendant is abroad, the clause feeds into service out of Singapore: the claimant must show the Court has jurisdiction or is the appropriate court (O 8 r 1(1)), and among the PD 63(3) nexus factors is a claim on a contract that is governed by Singapore law or contains a term that the Court will have jurisdiction to hear and determine any action in respect of the contract (PD 63(3)(d)(iii)–(iv); see drp-w-0-18).
 > - Service out under a contract may be effected in the manner contractually agreed (O 8 r 2(2)(a); see drp-w-0-19).
 > - Approval to serve out does not require a jurisdiction clause; the governing law being Singapore law is relevant to nexus (SQ p117–118 rubric).
 > - A defendant who wants another forum or arbitration challenges jurisdiction, or asks the Court not to exercise it, in its defence (O 6 r 7(4)–(5); drp-w-0-24).
 
-**P** The 2023-S rubric credits the points that approval to serve out "may be granted in the absence of a jurisdiction clause" and that Singapore governing law is relevant to nexus (SQ p117–118). No case on jurisdiction or arbitration clauses is set in the syllabus; the stay-for-arbitration rule belongs to the Arbitration paper (`drp-m`).
+**P** The 2023-S rubric credits the points that approval to serve out "may be granted in the absence of a jurisdiction clause" and that Singapore governing law is relevant to nexus (SQ p117–118). No case on jurisdiction or arbitration clauses is set in this paper; the cases on the stay (e.g. *CSY v CSZ* [2022] SGCA 43 for the AA discretion) belong to the Arbitration paper.
 
-**A** Read the clause. (1) Exclusive Singapore jurisdiction [cl 3 in PYP21]: sue in Singapore; [D] has agreed to the forum, which makes a challenge on forum non conveniens grounds very hard; rely on it in the O 8 r 1 affidavit if [D] is abroad. (2) Non-exclusive Singapore jurisdiction [PYP25 Q1]: Singapore is available but not mandatory; [D] may still argue another forum is clearly more appropriate, so build the PD 63 nexus and forum conveniens case (drp-w-0-18). (3) No clause [PYP23 Q1, SQ 2023-S]: approval to serve out may still be granted; rely on Singapore governing law, the place the contract was made or performed, and the location of witnesses and documents. (4) Arbitration clause: litigation risks a stay; advise [Client] to commence arbitration instead. **C** Therefore [Client] [should commence proceedings in the General Division and rely on cl [x] / should arbitrate under cl [x]].
+**A** Read the clause. (1) Exclusive Singapore jurisdiction [cl 3 in PYP21]: sue in Singapore; [D] has agreed to the forum, which makes a challenge on forum non conveniens grounds very hard; rely on it in the O 8 r 1 affidavit if [D] is abroad. (2) Non-exclusive Singapore jurisdiction [PYP25 Q1]: Singapore is available but not mandatory; [D] may still argue another forum is clearly more appropriate, so build the PD 63 nexus and forum conveniens case (drp-w-0-18). (3) No clause [PYP23 Q1, SQ 2023-S]: approval to serve out may still be granted; rely on Singapore governing law, the place the contract was made or performed, and the location of witnesses and documents. (4) Arbitration clause: if [Client] sues, [D] will apply for a stay, which is mandatory for an international arbitration (IAA s 6(2)) and discretionary for a domestic one (AA s 6(2)); advise [Client] to commence arbitration instead. If [Client] is the defendant, it should apply for the stay after its notice of intention and before any step in the action. **C** Therefore [Client] [should commence proceedings in the General Division and rely on cl [x] / should arbitrate under cl [x]].
 
-*Source note: SYL p3 [18]; L1 s11; O 8 r 1(1), r 2 ROC; SQ p48 Q1.2, p117–118 (rubric); tested PYP23 Q1.1, PYP25 Q1.1, SQ 2023-S Q1.2. PD 63(3)(d) SCPD p73.*
+*Source note: SYL p3 [18]; L1 s11; O 8 r 1(1), r 2 ROC; SQ p48 Q1.2, p117–118 (rubric); tested PYP23 Q1.1, PYP25 Q1.1, SQ 2023-S Q1.2. PD 63(3)(d) SCPD p73. Stay for arbitration: IAA s 6(1)–(2) and AA s 6(2) as set out in the drp-m Reference Pack (drp-m-0-14, 0-46, 0-47), from the 2026 Arbitration module study notes (ARB-SN p24–25 paras 77–81); CSY v CSZ [2022] SGCA 43 cited there.*
 
 ### drp-w-0-9 — Pre-action production and production against a non-party (O 11 r 11)
 *Keywords: pre-action production, pre-action discovery, pre-action interrogatories, production against non-party, non-party discovery, O 11 r 11, identify possible parties, trace property, any other lawful purpose, interests of justice, cannot be compelled in law, non-party costs, relevant and necessary, viable claim, Ching Mun Fong v Standard Chartered Bank, ED&F Man Capital Markets v Straits (Singapore), Dorsey James Michael v World Sport Group, Gillingham James Ian v Fearless Legends, Norwich Pharmacal*
@@ -487,10 +614,10 @@ non-core: background only, not examinable).
 >   - (a) these Rules or any written law require it;
 >   - (b) the proceedings concern an application made to the Court under any written law; or
 >   - (c) the proceedings concern solely or primarily the construction of any written law, instrument or document or some question of law and the material facts are not in dispute.
-> - The course's order of questions (L1 s14): (1) does written law or the ROC require an OA, or is it an application under written law? If yes, OA. (2) If not, are material facts in dispute? If yes, OC. (3) If not, is the sole or primary issue construction or a question of law? If yes, OA.
+> - The order of questions under O 6 r 1: (1) does written law or the ROC require an OA, or is it an application under written law? If yes, OA. (2) If not, are material facts in dispute? If yes, OC. (3) If not, is the sole or primary issue construction or a question of law? If yes, OA.
 > - (non-core) An OA wrongly begun where facts are disputed may be converted to an OC (O 15 r 7(6)(c)).
 
-**P** No case is set on the choice of mode; apply the text of O 6 r 1 in the order the course gives (L1 s14).
+**P** No case is set on the choice of mode; apply the text of O 6 r 1 in the order above.
 
 **A** Ask the three questions in order. (1) Does a statute or the Rules require an originating application, or is [Client] applying under a statute (e.g. [an application under the Companies Act / for pre-action production under O 11 r 11])? If yes, use an OA (Form 15 or 16). (2) Are the material facts in dispute? [D denies liability and says the goods were not of the contract description / D alleges a variation of the delivery clause], so facts are disputed and an OC is required. (3) If the facts are agreed and the only question is [what clause x means], an OA is required. For a debt claim, even where [Client] thinks [D] has no defence, use an OC (with a Form 9 statement of claim), then apply for summary judgment once the defence is in (drp-w-0-42). **C** Therefore [Client] must commence by [originating claim in Form 8 endorsed with a statement of claim / originating application in Form 15 supported by affidavit].
 
@@ -535,11 +662,11 @@ non-core: background only, not examinable).
 > - O 6 r 3(6): r 3(1) and (4) do not apply to Admiralty originating claims.
 > - Service out: the O 8 r 1 affidavit must state whether the validity of the originating process needs to be extended (O 8 r 1(2)(c)), and the extension may be sought in the same summons as the approval to serve out (PD 63(4); drp-w-0-18).
 
-**P** The power to extend the validity of a writ (now an originating process) should only be exercised for good reason, and whether there is good reason depends on all the circumstances; difficulty in effecting service is one possible reason, and the balance of hardship between the parties is relevant (*Lim Hong Kan v Mohd Sainudin bin Ahmad* [1992] SGCA 8 at [17]). Saving costs can be a good reason where the burden of those costs on the party is real, as for a menial labourer already facing an adverse costs order; it is "not the mere fact of a saving in costs that is relevant but their burden on the party concerned" (*Lim Hong Kan* at [26]). In *Kleinwort Benson Ltd v Barbrak Ltd* [1987] AC 597 (HL) a bank issued one writ against 164 defendants to stop time running, then deferred service to save costs while a test action decided the principle, hoping the rest would pay without being sued; the House of Lords allowed the bank's appeals and restored both extensions, so saving costs without prejudice to the defendants can be good reason. These cases were decided under the old Rules, but the White Book at [6/3/3]–[6/3/4] suggests they remain applicable under ROC 2021.
+**P** The power to extend the validity of a writ (now an originating process) should only be exercised for good reason, and whether there is good reason depends on all the circumstances; difficulty in effecting service is one possible reason, and the balance of hardship between the parties is relevant (*Lim Hong Kan v Mohd Sainudin bin Ahmad* [1992] SGCA 8 at [17]). Saving costs can be a good reason where the burden of those costs on the party is real, as for a menial labourer already facing an adverse costs order; it is "not the mere fact of a saving in costs that is relevant but their burden on the party concerned" (*Lim Hong Kan* at [26]). In *Kleinwort Benson Ltd v Barbrak Ltd* [1987] AC 597 (HL) a bank issued one writ against 164 defendants to stop time running, then deferred service to save costs while a test action decided the principle, hoping the rest would pay without being sued; the House of Lords allowed the bank's appeals and restored both extensions, so saving costs without prejudice to the defendants can be good reason. These cases were decided under the old Rules; the same good-reason test applies to renewal under O 6 r 3 ROC 2021.
 
 **A** First ask where the defendant is to be served. For service in Singapore, count 3 months: issued [1 July], so valid until [30 September] ("beginning with" the date of issue includes the issue date). For service out of Singapore, count 6 months under the current O 6 r 3(1)(a). (PYP23 Q1.3 was set in 2023, when the period was 3 months for every case: issued 23 July, valid until 22 October, so on 21 October the claimant had to apply at once. Under the current rule an originating claim served in Australia with approval is valid until 22 January, so a week's delay needs no extension; say so, and note the older answer.) Apply by summons, ideally before expiry; the rule permits an application after expiry, but the explanation must then be stronger. Show good reason: [the defendant is abroad and service through the foreign process agent takes time / two reasonable attempts at personal service failed and substituted service is being sought], and that [D] suffers no prejudice. Note that "settlement talks" alone, as in PYP22 Q1, are a weak reason, and that the colleague's "6 months" there is wrong because the defendant is in Singapore: 6 months applies only to process served out of Singapore (O 6 r 3(1)(a)). If this is already the third extension, [Client] must show a special case. Once renewed, endorse the originating process with the renewal words before service. **C** Therefore [Client] should apply under O 6 r 3(2) before [date] to extend the validity of the originating claim by up to 3 months, explaining [the good reason]; if serving out, it may ask for the extension in the same summons as the approval to serve out (PD 63(4)).
 
-*Source note: O 6 rr 2–3 ROC p69; SYL p5 [25]–[26], [30]–[31]; L1 s16; Lim Hong Kan and Kleinwort Benson SYL p5 [26(d)]; Lim Hong Kan [1992] SGCA 8 at [17], [26]–[28] read on eLitigation (8 Nov 2026; the SLR citation could not be matched online); Kleinwort Benson: facts from the judgment at [2]–[4], [11]–[12] and outcome at [1] (Lord Keith: "would allow these appeals", the Court of Appeal having set both extensions aside), read on vLex 9 Nov 2026, which cuts off before Lord Brandon's reasoning; the "saving costs at no prejudice to the defendants" ratio is from case summaries, not the speech itself; Cyril-Notes' account (164 defendants, saving costs) matches; tested PYP22 Q1, PYP23 Q1.3, PYP21 Q2.*
+*Source note: O 6 rr 2–3 ROC p69; SYL p5 [25]–[26], [30]–[31]; L1 s16; Lim Hong Kan and Kleinwort Benson SYL p5 [26(d)]; Lim Hong Kan [1992] SGCA 8 at [17], [26]–[28] read on eLitigation (8 Nov 2026; the SLR citation could not be matched online); Kleinwort Benson: facts from the judgment at [2]–[4], [11]–[12] and outcome at [1] (Lord Keith: "would allow these appeals", the Court of Appeal having set both extensions aside), read on vLex 9 Nov 2026, which cuts off before Lord Brandon's reasoning; the "saving costs at no prejudice to the defendants" ratio is from case summaries, not the speech itself; Cyril-Notes' account (164 defendants, saving costs) matches; tested PYP22 Q1, PYP23 Q1.3, PYP21 Q2. White Book [6/3/3]–[6/3/4] (textbook) is the basis for applying the old-Rules cases under ROC 2021.*
 
 ### drp-w-0-13 — The originating application: forms and supporting affidavit (O 6 rr 11, 13)
 *Keywords: originating application, Form 15, Form 16, need not be served, supporting affidavit, all the evidence necessary or material, O 6 r 11, O 6 r 13, reasonable steps to serve, 14 days, 28 days*
@@ -577,7 +704,7 @@ non-core: background only, not examinable).
 >   - (d) any other appropriate order.
 > - PD 137(1)(a): costs schedules are filed for trials of originating claims, including those converted from originating applications.
 
-**P** No case is set in the syllabus for this point (SYL [32]).
+**P** No case is set for this point.
 
 **A** If [D]'s affidavit squarely contradicts [Client]'s on [whether the loan was repaid], the dispute cannot be resolved on paper: ask the Court for cross-examination if the dispute is narrow (r 7(6)(b)), or for conversion into an originating claim if it goes to the heart of the case (r 7(6)(c)), with directions for pleadings. Choosing the right mode at the start avoids this (O 6 r 1; drp-w-0-10). **C** Therefore the Court may convert the originating application into an originating claim under O 15 r 7(6)(c).
 
@@ -634,7 +761,7 @@ non-core: background only, not examinable).
 > - Companies Act s 387: a document may be served on a company by leaving it at or sending it by registered post to the registered office of the company.
 > - After service, file a memorandum of service (Form 12), which is needed before default judgment (O 6 r 6(6); drp-w-0-23).
 
-**P** No case is set on the mechanics; the syllabus and lecture point to the text of O 6 r 4, O 7 r 2 and s 387 (SYL [33]–[35], [40]; L1 s19).
+**P** No case is set on the mechanics; they follow the text of O 6 r 4, O 7 r 2 and s 387 of the Companies Act 1967.
 
 **A** Identify the defendant. If [D] is an individual living [at his home in Singapore], a solicitor's clerk should hand him a copy (O 7 r 2(1)(a)); leaving it in the letterbox is not personal service. If [D] is a company, either leave it with a director or the company secretary (O 7 r 2(1)(b)) or leave it at or post it by registered post to the registered office shown in its ACRA search (s 387). If [D] avoids service after reasonable attempts, apply for substituted service (drp-w-0-15). Then file the memorandum of service. **C** Therefore [Client] should serve the originating claim personally on [D] by [method], acting through [its solicitor's employee], within the time in O 6 r 5(6) (drp-w-0-17).
 
@@ -750,6 +877,8 @@ non-core: background only, not examinable).
 > - PD 63(2): to show the Court is the appropriate court, include relevant information showing that
 >   - (a) there is a good arguable case that there is sufficient nexus to Singapore;
 >   - (b) Singapore is the forum conveniens; and
+>     - forum conveniens means the natural forum: the court with which the dispute has its most real and substantial connection, weighing the parties' connections (domicile, residence, business), where the witnesses and documents are and whether they can be compelled, the law governing the main issues, and any related proceedings elsewhere; this is not a mechanical count (*Spiliada Maritime Corp v Cansulex Ltd* [1987] 1 AC 460 at 474–478; *Lakshmi Anil Salgaocar v Jhaveri Darsan Jitendra* [2019] 2 SLR 372 at [53]–[58]);
+>     - on service out the claimant must show Singapore is the natural forum (*Spiliada* at 478–482); a defendant served in Singapore who seeks a stay must show another forum is clearly more appropriate, and the claimant may still keep the case here by showing a real and material risk of injustice in that forum, such as a very short limitation period, severe delay or a breakdown of law and order (*Spiliada* at 474–478, 482–484; *Lakshmi* at [71]–[78]);
 >   - (c) there is a serious question to be tried on the merits of the claim.
 > - PD 63(3), non-exhaustive nexus factors, including:
 >   - (a) relief is sought against a person domiciled, ordinarily resident or carrying on business in Singapore, or who has property in Singapore;
@@ -769,7 +898,7 @@ non-core: background only, not examinable).
 
 **A** First, check O 8 r 1(3): if the contract provides for service out (e.g. [an agreed address for service abroad]), no approval is needed. Otherwise apply by summons without notice (Form 2; no prior approval needed, O 9 r 9(7)(c)) with an affidavit covering O 8 r 1(2)(a)–(c). On nexus, map facts to PD 63(3): [the contract was concluded at a trade fair in Singapore] (63(3)(d)(i)); [it is governed by Singapore law] (63(3)(d)(iii)); [it has a non-exclusive Singapore jurisdiction clause] (63(3)(d)(iv)); [payment was due to a Singapore bank account, so the breach occurred in Singapore] (63(3)(e)). On forum conveniens, point to the governing law, where the contract was made and performed, and where witnesses and documents are. On the merits, show a serious question to be tried: [D accepted the goods and has not paid $X]. Disclose matters adverse to [Client], such as [D's complaint that the containers were not food grade under Australian standards]; failure risks the approval being set aside. State whether validity needs extending (O 8 r 1(2)(c)); if service abroad will take more than 6 months, ask for the extension in the same summons (PD 63(4); drp-w-0-12). Then serve in a manner O 8 r 2 permits (drp-w-0-19). **C** Therefore [Client] should apply by summons without notice under O 8 r 1(2), and approval is likely because there is a good arguable case of nexus under PD 63(3)(d), Singapore is the natural forum, and there is a serious question to be tried.
 
-*Source note: O 8 r 1 ROC p78–79; PD 63(1)–(3) SCPD p72–75; O 9 r 9(7)(c) ROC p87; SYL p6–7 [42]; L1 s21–s22 (Form 2); Manharlal and CZD v CZE SYL p7 [42(e)]; SQ p48 Q1.2 and rubric p117–118; PD 63(4) and O 6 r 3(1)(a): current SCPD (epd2021-supremecourt.judiciary.gov.sg, last updated 15 Jul 2026) and SSO ROC (as at 1 Apr 2026); Cyril-QS's "SCPD 63(4)" is correct for the current PD (the 1 Apr 2022 library copy predates it); tested PYP23 Q1.1, PYP25 Q1.2, SQ 2023-S Q1.2, PYP21 Q2.*
+*Source note: O 8 r 1 ROC p78–79; PD 63(1)–(3) SCPD p72–75; O 9 r 9(7)(c) ROC p87; SYL p6–7 [42]; L1 s21–s22 (Form 2); Manharlal and CZD v CZE SYL p7 [42(e)]; SQ p48 Q1.2 and rubric p117–118; PD 63(4) and O 6 r 3(1)(a): current SCPD (epd2021-supremecourt.judiciary.gov.sg, last updated 15 Jul 2026) and SSO ROC (as at 1 Apr 2026); Cyril-QS's "SCPD 63(4)" is correct for the current PD (the 1 Apr 2022 library copy predates it); tested PYP23 Q1.1, PYP25 Q1.2, SQ 2023-S Q1.2, PYP21 Q2. Forum conveniens limbs: Spiliada and Lakshmi as listed in the 2026 Conflict of Laws Learning Plan (B26S2) p5 and slides 3 (Jurisdiction), "Service in: exercise of jurisdiction" and the service-out slide; see clk-m-3-18 to 3-20.*
 
 ### drp-w-0-19 — How to serve out of Singapore (O 8 rr 2–4, 6)
 *Keywords: method of service out, O 8 r 2, manner contractually agreed, Civil Procedure Convention, Third Schedule, foreign government, judicial authority, consular authority, law of the foreign country, contrary to the laws of the foreign country, translation, certified translation, Malaysia, Brunei, O 8 r 3, State Courts process, O 8 r 4, foreign State, O 8 r 6, State Immunity Act, Ministry of Foreign Affairs, left at front door, registered office abroad, Australian law*
@@ -1021,6 +1150,8 @@ non-core: background only, not examinable).
 
 ## 0.VI Case conferences, jurisdiction challenges and AEICs before documents
 
+- **What happens between service and the first case conference? (whole timeline, with the consequence of each missed step)**
+  - Notice of intention 14 / 21 days, defence 21 days / 5 weeks after the statement of claim, defence to counterclaim 14 days, PCQ 1 week before, first case conference 8 / 12 weeks after issue; default judgment (Form 11, Form 14) at each missed step (O 6 rr 6–10; O 9 rr 1, 4–6) → [0-28](#drp-w-0-28)
 - **When is the first case conference, and what is it for?**
   - 8 weeks after issue (served in Singapore) or 12 weeks (served out); earlier or later on request or the Court's own accord; as many as needed (O 9 r 1) → [0-28](#drp-w-0-28)
   - The Court takes control, sets timelines, gives directions (O 9 r 2); "confidential" or "without prejudice" communications not disclosed to the trial court (O 9 r 3) → [0-28](#drp-w-0-28)
@@ -1036,9 +1167,11 @@ non-core: background only, not examinable).
   - After pleadings, before exchange of documents, the Court may order witness lists and AEICs (O 9 r 8(1)); in practice AB4D is the default unless the key documents are only with the other side (Digest 4 para 12); then no requested-document production except in a special case (O 11 r 3(3)) → [0-31](#drp-w-0-31)
 
 ### drp-w-0-28 — Case conferences: timing, purpose, non-disclosure, Pre-Case Conference Questionnaire
-*Keywords: case conference, first case conference, Registrar's case conference, RCC, O 9 r 1, 8 weeks, 12 weeks, O 9 r 2, take control, timelines, directions, O 9 r 3, without prejudice, confidential, non-disclosure to trial judge, Pre-Case Conference Questionnaire, PCQ, Form B6, Form 6 of Appendix B, PD 56, list of issues, expert witness template, Form B7, O 9 r 21, intend to rely on expert evidence*
+*Keywords: case conference, first case conference, Registrar's case conference, RCC, timeline after service, steps before the first case conference, consequences of non-compliance, missed deadline, notice of intention 14 days 21 days, defence 21 days 5 weeks, defence to counterclaim 14 days, default judgment Form 11 Form 14, O 9 r 4, O 9 r 6, O 9 r 1, 8 weeks, 12 weeks, O 9 r 2, take control, timelines, directions, O 9 r 3, without prejudice, confidential, non-disclosure to trial judge, Pre-Case Conference Questionnaire, PCQ, Form B6, Form 6 of Appendix B, PD 56, list of issues, expert witness template, Form B7, O 9 r 21, intend to rely on expert evidence*
 
-**I** The issue is when the first case conference will be held and what [Client] must do for it. **C** The first case conference will be held [8 / 12] weeks after the originating claim was issued (O 9 r 1(1)), around [date]; [Client] must file the Pre-Case Conference Questionnaire in Form B6 about a week before it (PD 56(2)), and should raise there any intended expert evidence (O 9 r 21(1)).
+**Scenario 1 — when the first case conference is and what to file for it.** **I** The issue is when the first case conference will be held and what [Client] must do for it. **C** The first case conference will be held [8 / 12] weeks after the originating claim was issued (O 9 r 1(1)), around [date]; [Client] must file the Pre-Case Conference Questionnaire in Form B6 about a week before it (PD 56(2)), and should raise there any intended expert evidence (O 9 r 21(1)).
+
+**Scenario 2 — every step from service to the first case conference, and what happens if one is missed.** **I** The issue is what [Client] can expect between service of the originating claim on [D] and the first case conference, and the consequence of any missed step. **C** [D] must file and serve a notice of intention to contest or not contest within [14 / 21] days and a defence within [21 days / 5 weeks] after service of the statement of claim (O 6 r 6(1)–(2), r 7(1)–(2)); [Client] must defend any counterclaim within 14 days (O 6 r 9(1)); the first case conference follows [8 / 12] weeks after issue (O 9 r 1(1)); and a missed step lets the other side apply for judgment in default, at any time or at the case conference itself (O 6 r 6(5), r 7(7), r 9(3); O 9 rr 4, 6).
 **R** A case conference is held 8 weeks after the originating process is issued where the defendant is served in Singapore, or 12 weeks where it is served out, though the Court may hold it earlier or later and hold as many as it thinks appropriate (O 9 r 1). At a case conference the Court takes control of the proceedings, sets timelines and gives directions (O 9 r 2). Communications stated or marked "confidential" or "without prejudice" are not disclosed to the trial court (O 9 r 3). Each party must file a Pre-Case Conference Questionnaire, to the extent possible, 1 week before the first Registrar's case conference (PD 56(2)).
 
 > **Rule in full**
@@ -1056,12 +1189,21 @@ non-core: background only, not examinable).
 > - PD 56(5)–(6): the Court may direct a List of Issues, a neutral tool to define the scope of production and of factual and expert evidence.
 > - PD 56(8): before the RCC where expert evidence is discussed, parties fill in the Expert Witness Template (Form B7 of Appendix B).
 > - PD 56(10)–(11): parties may have to say at the RCC whether they object to an order for AEICs before documents under O 9 r 8(1) (PCQ question 5a).
+> - Timeline from service to the first case conference (Scenario 2), with the consequence of missing each step:
+>   - notice of intention to contest or not contest (Form 10): 14 days after service of the statement of claim in Singapore, 21 days if served out (O 6 r 6(1)–(3)); not a submission to jurisdiction (O 6 r 6(4)); if none, or it says the claim is not contested, the claimant may apply for judgment in Form 11, filing a memorandum of service in Form 12 (O 6 r 6(5)–(6); drp-w-0-23);
+>   - defence, or a defence stating a jurisdiction challenge (Form 13): 21 days after service of the statement of claim in Singapore, 5 weeks if served out (O 6 r 7(1)–(4)); if none, judgment in default of defence in Form 14 (O 6 r 7(7)); interest at 5.33% a year from the originating process may be directed on either judgment (O 6 r 6(7), r 7(8));
+>   - counterclaim: with the defence (O 6 r 8(1)); defence to counterclaim within 14 days after service of the defence and counterclaim, failing which the defendant may apply for judgment in Form 14 (O 6 r 9(1)–(3)); no further pleading (such as a reply) unless the Court approves it at the case conference (O 6 r 10);
+>   - extensions: once by written consent for up to 14 days; otherwise by application, before or after expiry (O 3 r 4(1)–(3));
+>   - Pre-Case Conference Questionnaire (Form B6): 1 week before the first case conference (PD 56(2)); first case conference 8 weeks (served in Singapore) or 12 weeks (served out) after issue (O 9 r 1(1));
+>   - at the case conference: if no defence has been served and time has expired, the Court may enter judgment in default of defence (O 9 r 6(1)); if the defendant is absent, judgment for the claimant on proof of service (O 9 r 4(2)); if the claimant is absent, the action may be dismissed (O 9 r 4(1)); if the claimant has not served, dismissal or a second case conference with 14 days to serve (O 9 r 5); a judgment or dismissal so made may be set aside or varied (O 9 r 4(3), r 6(2)).
 
-**P** The case conference is the "command centre" that sets the timelines and tone of the proceedings (Civil Justice Commission Report, quoted at L1 s41). No case is set on these rules.
+**P** The case conference is the "command centre" that sets the timelines and tone of the proceedings (Civil Justice Commission Report). No case is set on these rules.
 
-**A** Compute the date: [originating claim issued 23 July, served out in Australia] → first case conference about 12 weeks later, [15 October] (O 9 r 1(1)(b)); note it may be fixed earlier or later. Before it: confer with the other side and file the PCQ (Form B6) a week before, stating [Client]'s position on matters such as AEICs before documents (Q5a), expert evidence and timelines. At the conference, raise any intended expert evidence (O 9 r 21(1)); a party that stays silent and then announces an expert shortly before trial (PYP22 Q5) risks having the Court refuse approval (drp-w-0-52). Settlement discussions with the Registrar marked "without prejudice" stay away from the trial judge (O 9 r 3). **C** Therefore [Client] should prepare for a first case conference on about [date], file the PCQ a week before, and use the conference to secure the directions it needs.
+**A — Scenario 1 (date and PCQ).** Compute the date: [originating claim issued 23 July, served out in Australia] → first case conference about 12 weeks later, [15 October] (O 9 r 1(1)(b)); note it may be fixed earlier or later. Before it: confer with the other side and file the PCQ (Form B6) a week before, stating [Client]'s position on matters such as AEICs before documents (Q5a), expert evidence and timelines. At the conference, raise any intended expert evidence (O 9 r 21(1)); a party that stays silent and then announces an expert shortly before trial (PYP22 Q5) risks having the Court refuse approval (drp-w-0-52). Settlement discussions with the Registrar marked "without prejudice" stay away from the trial judge (O 9 r 3). **C** Therefore [Client] should prepare for a first case conference on about [date], file the PCQ a week before, and use the conference to secure the directions it needs.
 
-*Source note: O 9 rr 1–3 ROC p83–84; O 9 r 21 ROC p95; PD 56(1)–(11) SCPD p56–58; SYL p10 [64]–[66], [68], [72]; L1 s41–s43; SQ p118 rubric ("CC about 12 weeks after issue, possibly earlier or later"); tested PYP25 Q1.4, SQ 2023-S Q1.3, PYP22 Q5 (expert not raised at case conference).*
+**A — Scenario 2 (the whole timeline).** Set the steps out as a dated list from the facts. [The originating claim and statement of claim were served together on A in Australia on [date]] (PYP25 Q1.4), so: [A]'s notice of intention is due 21 days later and its defence 5 weeks later (out-of-Singapore periods); if [A] files neither, [Client] may apply for judgment in Form 11, then Form 14, without needing the Court's approval to apply (O 9 r 9(7)); if [A] challenges jurisdiction, its Form 13 defence states only that ground and the case conference deals with jurisdiction first (O 9 r 7; drp-w-0-24); if [A] counterclaims, [Client]'s defence to counterclaim is due 14 days after service, or [A] may take judgment on the counterclaim. Count each date under O 3 r 3 (drp-w-0-4). Next, the first case conference about 12 weeks after issue, with the PCQ a week before; at it, a defendant still without a defence risks judgment under O 9 r 6(1), and a party that does not attend risks judgment or dismissal (O 9 r 4). Finish with the safety valves: an extension by consent once for 14 days, and setting aside a default judgment for good reason (O 9 r 4(3), r 6(2); drp-w-0-23). **C** Therefore [Client] should diarise [date] for the notice of intention, [date] for the defence, 14 days after any counterclaim for its own defence to it, and about [date] for the first case conference, applying for default judgment at any missed step.
+
+*Source note: O 9 rr 1–3 ROC p83–84; O 9 r 21 ROC p95; PD 56(1)–(11) SCPD p56–58; SYL p10 [64]–[66], [68], [72]; L1 s41–s43; SQ p118 rubric ("CC about 12 weeks after issue, possibly earlier or later"); tested PYP25 Q1.4, SQ 2023-S Q1.3, PYP22 Q5 (expert not raised at case conference). Scenario 2 timeline from O 6 rr 6–10 ROC p70–73 and O 9 rr 4–6 ROC p84–85, added for PYP25 Q1.4 (9 marks), which needed the whole sequence in one place.*
 
 ### drp-w-0-29 — Absence of parties at a case conference; no defence by the first case conference
 *Keywords: absence of parties, O 9 r 4, claimant absent, no party attends, dismiss the action, defendant absent, judgment upon proof of service, set aside dismissal, valid reasons, O 9 r 6, no defence by first case conference, judgment in default of defence, extend time special case*
@@ -1084,7 +1226,7 @@ non-core: background only, not examinable).
 > - O 9 r 6(3): the Court may, in a special case, extend time for the defence after the first case conference, failing which the defendant is deemed not to have served a defence and the claimant is entitled to judgment.
 > - O 9 r 6(4): this applies with modifications to a claimant's default on a defence to counterclaim.
 
-**P** No case is set. Appearance at a hearing may be in person or by counsel (*Lam Hwa Engineering & Trading Pte Ltd v Yang Qiang* [2013] 2 SLR 524 at [19], cited in the course for absence at trial).
+**P** No case is set. Appearance at a hearing may be in person or by counsel (*Lam Hwa Engineering & Trading Pte Ltd v Yang Qiang* [2013] 2 SLR 524 at [19], on a party's absence at trial).
 
 **A — Scenario 1 (D absent).** [D] did not attend although served (proof: the memorandum of service), so [Client] can ask for judgment under O 9 r 4(2). Warn [Client] that [D] may apply to set it aside by showing valid reasons for its absence (O 9 r 4(3)). **C** Therefore the Court may give judgment for [Client].
 
@@ -1106,7 +1248,10 @@ non-core: background only, not examinable).
 >   - (a) direct the defendant to file and serve the necessary application with supporting affidavit within 14 days after the date of the case conference;
 >   - (b) direct the claimant to file and serve any affidavit in reply within 14 days thereafter, with no further affidavits to be filed without the Court's approval; and
 >   - (c) unless the Court otherwise orders, fix the hearing of the application on a date no later than 14 days after all affidavits have been filed and served.
-> - The application is a summons under O 3 r 5 (Form 1), supported by affidavit.
+> - The application is a summons under O 3 r 5, supported by affidavit:
+>   - O 3 r 5(1)–(3): every application in an action is by summons in Form 1 (to be served) or Form 2 (not served, only where the Rules allow), supported by affidavit;
+>   - O 3 r 5(4)–(5): the applicant serves the summons and affidavit at least 14 days before the hearing; a party contesting it files and serves its affidavit within 14 days after service;
+>   - O 3 r 5(6)–(8): no further affidavits except in a special case; each affidavit must contain all the evidence needed, and may state information or belief with its sources; the application is served on all other parties unless they cannot or need not be served.
 > - The challenge is raised first in the defence or defendant's affidavit (O 6 r 7(4), r 12(3); drp-w-0-24); AEICs before documents and the SAPT come only after it is dealt with (O 9 r 8(1)).
 
 **P** The 2023-S rubric awards a mark each for: the direction to file the application and affidavit within 14 days of the case conference, the reply affidavit 14 days later, and the hearing no later than 14 days after affidavits close (SQ p118). The same four-step procedure (defence stating the ground, case conference, the O 9 r 7(2) timetable, then a defence on the merits if the challenge fails) is set out in *Beltran, Julian Moreno v Terraform Labs Pte Ltd* [2023] SGHC 340 at [51].
@@ -1118,7 +1263,7 @@ non-core: background only, not examinable).
 ### drp-w-0-31 — AEICs before documents (AB4D) (O 9 r 8)
 *Keywords: AEICs before documents, AB4D, affidavits of evidence-in-chief before production, O 9 r 8(1), list of witnesses, simultaneous or sequential, Digest 4, default, Pre-Case Conference Questionnaire question 5a, Registrar's Circular No 1 of 2025, O 11 r 3(3), special case, witnesses tailoring evidence*
 
-**I** The issue is whether the Court will order the parties to exchange AEICs before producing documents, and what that means for [Client]. **C** The Court may order the parties to file their lists of witnesses and AEICs before any exchange of documents (O 9 r 8(1)); the Courts' Digest 4 says such an order "will be the default", and and once made, requested documents may be ordered only in a special case (O 11 r 3(3)).
+**I** The issue is whether the Court will order the parties to exchange AEICs before producing documents, and what that means for [Client]. **C** The Court may order the parties to file their lists of witnesses and AEICs before any exchange of documents (O 9 r 8(1)); the Courts' Digest 4 says such an order "will be the default", and once made, requested documents may be ordered only in a special case (O 11 r 3(3)).
 **R** Once any jurisdictional challenge is dealt with, or if there is none, after pleadings are filed and served but before any exchange of documents, the Court may order the parties to file and serve their lists of witnesses and the AEICs of all or some witnesses, simultaneously or in any sequence (O 9 r 8(1)). If it does not, it proceeds to the SAPT (O 9 r 8(2)). The rationale is to stop witnesses adjusting their evidence to match disclosure, to crystallise the key issues and to narrow the scope of production.
 
 > **Rule in full**
@@ -1126,9 +1271,9 @@ non-core: background only, not examinable).
 > - O 9 r 8(2): where the Court does not exercise this power, it will proceed to consider the matters in r 9 (the SAPT).
 > - O 11 r 3(3): where the Court has ordered AEICs to be filed and served before production, production of requested documents may not be ordered except in a special case.
 > - PD 56(10)–(11) and Form B6 question 5a: parties must indicate whether their case is appropriate for AEICs before production of documents.
-> - Digest 4 (Rules of Court 2021, judiciary.gov.sg) para 12: "an order for AB4D will be the default and is not confined only to exceptional circumstances"; it may not be appropriate (a) where highly relevant documents necessary for a party to prepare its evidence are in the possession or control of the other party only; or (b) where a party's evidence is incomplete because of the other party's default. The syllabus also points to Registrar's Circular No 1 of 2025 on drafting AEICs.
+> - Digest 4 (Rules of Court 2021, judiciary.gov.sg) para 12: "an order for AB4D will be the default and is not confined only to exceptional circumstances"; it may not be appropriate (a) where highly relevant documents necessary for a party to prepare its evidence are in the possession or control of the other party only; or (b) where a party's evidence is incomplete because of the other party's default. See also Registrar's Circular No 1 of 2025 on drafting AEICs.
 
-**P** No case is set. The rationale, per Digest 4 paras 11–12 and SYL [71]: avoiding witnesses adjusting their evidence to match disclosed documents, crystallising the key issues and streamlining the SAPT, and reducing the scope of disclosure, potentially obviating expert evidence.
+**P** No case is set. The rationale, per Digest 4 paras 11–12: avoiding witnesses adjusting their evidence to match disclosed documents, crystallising the key issues and streamlining the SAPT, and reducing the scope of disclosure, potentially obviating expert evidence.
 
 **A** At the case conference, take a position on PCQ Q5a. Argue for AB4D where [the dispute turns on what was said at meetings, and the witnesses' independent recollection matters], or where it would narrow an otherwise sprawling production exercise. Argue against where [Client] cannot prepare its witnesses' evidence without documents held only by [D] (e.g. [D's internal records of the variation]); if AB4D is ordered anyway, [Client] must later show a special case to get requested documents (O 11 r 3(3)), so ask now for the specific documents it needs. **C** Therefore [the Court is likely to order AB4D; [Client] should prepare its witness list and AEICs early and seek, before the order, any documents essential to its witnesses' evidence].
 
@@ -1174,7 +1319,7 @@ non-core: background only, not examinable).
 > - PD 56(14): the respondent files the completed checklist at least 1 week before that RCC.
 > - PD 56(16): the Court then issues directions on the sequence of matters to be heard.
 
-**P** No case is set on the SAPT itself; its purpose is that the Court considers all matters needed to bring the proceedings to a conclusion in accordance with the Ideals (O 9 r 9(1); L2 s2).
+**P** No case is set on the SAPT itself; its purpose is that the Court considers all matters needed to bring the proceedings to a conclusion in accordance with the Ideals (O 9 r 9(1)).
 
 **A** Place the case in the timeline: [pleadings closed; no AB4D order; the next RCC on [date] will deal with the SAPT]. List everything [Client] needs before trial ([security for costs, particulars of the alleged variation, amendment to add contractual interest, production of [documents]]) and put all of it into one SAPT, in the sequence proposed in the Form B8 checklist. Then diarise: checklist served and completed (respondent files it at least 1 week before the RCC); SAPT and affidavit within 21 days after that RCC; reply 21 days later. Applications on the carve-out list (e.g. summary judgment) need not wait for the SAPT (drp-w-0-33). **C** Therefore [Client] should include [application] in its SAPT, to be filed with a supporting affidavit within 21 days after the relevant case conference.
 
@@ -1316,7 +1461,7 @@ non-core: background only, not examinable).
 >   - Step 3 ([18]): "whether it is nonetheless just to allow the amendments", focusing on the opposing party: (a) prejudice that cannot be compensated in costs; and (b) whether the applicant is effectively asking for a second bite at the cherry (*Review Publishing* at [113]).
 > - After summary judgment, amendments are allowed sparingly (*Wang Piao* at [41]).
 > - At step 2 the striking-out standards inform the inquiry: an amendment that is plainly or obviously unsustainable does not raise a real issue (*Maag* at [49], citing *Iskandar* at [19]).
-> - Considerations from the ROC 2014 cases (still cited by the syllabus):
+> - Considerations from the ROC 2014 cases (carried into the third step of *Wang Piao*):
 >   - will the amendment enable the real issues in controversy to be determined (substantive justice)?
 >   - is it fair to the other party: is there prejudice that costs cannot compensate?
 >   - delay alone is not decisive, but a late amendment (especially at or after trial) is more likely to prejudice the other side;
@@ -1367,7 +1512,7 @@ non-core: background only, not examinable).
 > - O 9 r 9(4)(a)–(b): addition or removal of parties and consolidation are SAPT matters.
 > - O 9 r 12(3)–(4): security from a funding or assignee non-party is covered in drp-w-0-34.
 
-**P** No case is set in the syllabus for these points (SYL [79]–[82]).
+**P** No case is set for these points.
 
 **A — Scenario 1 (parties).** First, raise the point at the case conference and include it in the SAPT (O 9 r 9(4)); outside the SAPT, ask for approval by letter (O 9 r 9(8); drp-w-0-33). Second, because the action runs against [X] only from the amendment (r 10(3)), check limitation against [X] at that date (drp-w-0-6). **C** Therefore [Client] should seek, in its SAPT, an order adding [X] under O 9 r 10.
 
@@ -1427,7 +1572,7 @@ non-core: background only, not examinable).
 > - O 9 r 16(1)(c): it is in the interests of justice to strike it out.
 > - O 9 r 16(4): any affidavit or document filed in Court may be struck out or redacted where (a) the party had no right to file it; (b) it is an abuse of process; or (c) it is in the interests of justice.
 > - Unlike (1)(a), evidence is admissible on (b) and (c).
-> - Categories of abuse (*Chee Siok Chin* at [34], as summarised in the seniors' notes):
+> - Categories of abuse (*Chee Siok Chin* at [34]):
 >   - proceedings that are manifestly groundless or without foundation, or serve no useful purpose;
 >   - proceedings brought for a collateral or improper purpose;
 >   - deception or a sham;
@@ -1480,7 +1625,7 @@ non-core: background only, not examinable).
 > - O 9 r 17(8): after summary judgment on part, the claimant may proceed with the rest of the claim or against other defendants.
 > - O 9 r 17(9): the Court may order a stay of enforcement of any summary judgment against a defendant until after the trial of the defendant's counterclaim (and likewise against a claimant on a counterclaim: r 17(11)–(12)).
 > - O 9 r 17(10): the Court may set aside or vary a summary judgment against a defendant absent at the hearing.
-> - Principles (*M2B* at [17]–[19]; L2 s23):
+> - Principles (*M2B* at [17]–[19]):
 >   - the applicant must show a prima facie case for summary judgment, failing which the application is dismissed;
 >   - if it does, the burden shifts: the respondent must show a triable issue or question, or that there should be a trial for some other reason;
 >   - mere assertions, or assertions that are equivocal, imprecise or inherently improbable, will not raise a triable issue.
@@ -1501,7 +1646,7 @@ non-core: background only, not examinable).
 > - O 9 r 19(1): upon a party's application or on the Court's own accord, the Court may decide any question of law or the construction of any document arising in any action without a trial or hearing on the facts, whether or not such decision will fully determine the action.
 > - O 9 r 19(2): where the Court's decision fully determines (subject only to any appeal) the entire matter or any claim or issue therein, the Court may give judgment or dismiss the action or make any order that is appropriate.
 > - Determination of questions of law or construction is a SAPT matter (O 9 r 9(4)(j)).
-> - Suitability factors (from *UOB v Lippo Marina* at [12]–[18], as summarised in the seniors' notes):
+> - Suitability factors (from *UOB v Lippo Marina* at [12]–[18]):
 >   - the question must be suitable for determination without a full trial (no fact-finding needed);
 >   - the parties must have had an opportunity to be heard on it;
 >   - the determination should fully determine the matter, or at least save time and costs;
@@ -1735,7 +1880,7 @@ non-core: background only, not examinable).
 > - O 15 r 16(4): an AEIC must contain all material facts, which may not be departed from or supplemented by new facts in oral evidence unless the new facts occurred after the AEIC was made.
 > - O 15 r 16(5): an AEIC must contain only evidence that is admissible in law.
 > - (non-core) O 15 r 16(6): a party objecting to the contents of an AEIC must give notice in the prescribed form at least 28 days before the first hearing date.
-> - Purpose of the AEIC scheme: a fair and expeditious disposal, saving costs and eliminating surprise (SYL [143(a)]).
+> - Purpose of the AEIC scheme: a fair and expeditious disposal, saving costs and eliminating surprise.
 
 **P** Where a party opposes another party's application to call a witness to give oral evidence without an AEIC, the objection must be taken at that application; it cannot be raised collaterally at trial (*Basil Anthony Herman v Premier Security Cooperative Ltd* [2010] 3 SLR 110 at [78], decided under ROC 2014).
 
@@ -1763,6 +1908,7 @@ non-core: background only, not examinable).
 > - O 12 r 3(2): except in a special case and with approval, a party may not rely on more than one expert for any issue.
 > - O 12 r 3(3): in a special case, the Court may appoint a court expert in addition to or in place of the parties' experts; (4) the Court gives directions on appointment, questioning and remuneration; (5) different rules for simplified trials in the State Courts.
 > - O 12 r 7: where there is more than one expert, the Court may order them to testify as a panel, comment on each other's views, and be cross-examined in any sequence.
+> - O 12 r 5: the expert's evidence is a signed report exhibited in the expert's affidavit, stating qualifications, the overriding duty to the Court, the issues, facts and materials relied on, who did any tests, any range of opinion, and reasons; the full list is in drp-w-0-81.
 > - O 9 r 21(1)–(2): parties are to inform the Court during the case conference if they intend to rely on expert evidence, and the Court then considers Order 12.
 > - PD 56(8): Expert Witness Template (Form B7 of Appendix B) before the RCC where expert evidence is discussed.
 
@@ -1770,7 +1916,7 @@ non-core: background only, not examinable).
 
 **A — Scenario 1 (crypto expert).** First, [D's solicitors never raised expert evidence at any case conference, as O 9 r 21(1) required, and announce it two weeks before trial claiming an "absolute right"] (PYP22 Q5). There is no such right (O 12 r 2(1)). Second, [the state of the cryptocurrency market when the settlement was signed] does not bear on [whether the debt is due or whether there was duress], so it will not contribute materially to any issue (O 12 r 2(3)). **C** Therefore the Court is unlikely to approve [D]'s expert, and [Client] should object.
 
-**A — Scenario 2 (handwriting expert).** First, [an alleged forged signature on the addendum] (PYP23 Q3.3) needs handwriting comparison, which requires specialised knowledge and cannot be resolved by agreed facts, so approval is likely. Second, raise it at the case conference (O 9 r 21(1)) and fill in the expert witness template. Third, try to agree a common expert with [R] (O 12 r 3(1)), and ensure [Professor XY] is qualified and impartial (O 12 r 2(4)), with a report setting out the agreed issues and facts. **C** Therefore the Court is likely to approve a handwriting expert, preferably a common one.
+**A — Scenario 2 (handwriting expert).** First, [an alleged forged signature on the addendum] (PYP23 Q3.3) needs handwriting comparison, which requires specialised knowledge and cannot be resolved by agreed facts, so approval is likely. Second, raise it at the case conference (O 9 r 21(1)) and fill in the expert witness template. Third, try to agree a common expert with [R] (O 12 r 3(1)), and ensure [Professor XY] is qualified and impartial (O 12 r 2(4)), with a report that meets O 12 r 5 (drp-w-0-81). **C** Therefore the Court is likely to approve a handwriting expert, preferably a common one.
 
 *Source note: O 12 rr 1–3, 7 ROC p112–117; O 9 r 21 ROC p95; PD 56(8) SCPD p57; SYL p19–20 [144(a)–(c)]; L3 s7–s9; Sanum SYL p19 [144(a)] with proposition from Cyril-Exam ("Expert witnesses") (secondary); Pacific Recreation SYL p20 [144(e)] and L3 s9; tested PYP22 Q5 (model: PYP22-Xav Q5), PYP23 Q3.3.*
 
@@ -1790,7 +1936,7 @@ non-core: background only, not examinable).
 > - O 15 r 4(8): a witness ordered only to produce documents need not attend personally if all the documents are produced as ordered.
 > - O 15 r 4(9): a complying witness may claim reasonable compensation for time and expenses from the requesting party.
 > - O 15 r 4(10)–(12): prison witnesses (Prisons Act s 38).
-> - ROC 2021, like ROC 2014, does not permit service of such orders out of Singapore (SYL [146(b)]).
+> - ROC 2021, like ROC 2014, does not permit service of such orders out of Singapore: they must be served personally in Singapore (O 15 r 4(3)).
 > - Documents obtained under compulsion are subject to the implied undertaking in *Riddick v Thames Board Mills Ltd* [1977] QB 881.
 
 **P** Issuing the order is a ministerial act of the Registry (*The Lao People's Democratic Republic v Sanum Investments Ltd* [2013] 4 SLR 947 at [17]). An order to produce documents is not a substitute for discovery: the documents must be relevant, material and necessary (*Lao PDR v Sanum* at [24]). An order may be set aside where it is used frivolously or to embarrass (*Ong Jane Rebecca v Lim Lie Hoa* [2003] 1 SLR(R) 457), where the witness is not shown to be needed (*Basil Anthony Herman v Premier Security Cooperative Ltd* [2010] 3 SLR 110 at [50]–[51]), or where the documents sought are clearly irrelevant, or the order is an abuse of process or issued for a collateral purpose, as where it is used to re-open an arbitrated dispute (*BVU v BVX* [2019] SGHC 69 at [103]–[107]). These cases were decided under ROC 2014.
@@ -1964,7 +2110,7 @@ non-core: background only, not examinable).
 >   - (a) would damages adequately compensate the claimant if the injunction is refused? If yes and the defendant can pay, no injunction; if no or in doubt, go to (b);
 >   - (b) would damages (under the claimant's undertaking) adequately compensate the defendant if the injunction is wrongly granted? If yes and the claimant can pay, grant; if no or in doubt, go to (c);
 >   - (c) the balance of convenience proper: (i) any difference in the extent to which damages are inadequate for each side; (ii) the relative strength of the parties' cases; and (iii) as a last resort, where all else is balanced, preserving the status quo.
-> - Undertaking as to damages: the applicant undertakes to pay the respondent's losses if the injunction turns out to have been wrongly granted; the Court may order fortification (e.g. a bank guarantee) (White Book at [13/1/28]–[13/1/33]; PD 73(1)(f)).
+> - Undertaking as to damages: the applicant undertakes to pay the respondent's losses if the injunction turns out to have been wrongly granted; the Court may order fortification (e.g. a bank guarantee) (PD 73(1)(f)).
 > - Costs: in *Group Lease* at [194] the parties agreed that costs of the application be costs in the cause, which the Court accepted as sensible (though not an immutable rule) because the injunction holds the ring pending trial; reserving costs to the trial judge may also be reasonable.
 
 **P** The two-stage test of a serious question to be tried and the balance of convenience applies to interlocutory injunctions generally (*Group Lease Holdings Pte Ltd v Group Lease Public Co Ltd* [2024] SGHC 302 at [39]–[46], applying *American Cyanamid Co v Ethicon Ltd* [1975] AC 396, also reported at [1975] 1 All ER 504).
@@ -2037,14 +2183,14 @@ non-core: background only, not examinable).
 > - O 13 r 2(4): where there is a dispute as to the right of any party to a specific fund, the Court may order the fund to be paid into Court or otherwise secured.
 > - O 13 r 3(1): if any property is the subject matter of or may give rise to issues in an action, the Court may order (a) any sample of the property to be taken; and (b) any experiment or examination to be conducted on the sample.
 > - O 13 r 3(2): the Court may authorise entry onto a party's immovable property to effect the order.
-> - Procedure: summons supported by affidavit (L3 s26); an interim relief matter for the SAPT (O 9 r 9(4)(l)) unless urgent.
+> - Procedure: summons supported by affidavit (O 3 r 5(1)); an interim relief matter for the SAPT (O 9 r 9(4)(l)) unless urgent.
 > - Power: SCJA First Schedule para 5(a)–(b) (drp-w-0-2).
 
 **P** Under the ROC 2014 predecessors: the sampling power covers physical property connected with the case, not a process or method of working (nor asking a person to reproduce handwriting), and it does not reach non-parties (*UMCI Ltd v Tokio Marine & Fire Insurance Co (Singapore) Pte Ltd* [2006] SGHC 142, reported [2006] 4 SLR(R) 95, at [20]–[44]); the detention and preservation power covers only property that is the subject-matter of the action or about which a question may arise, and not choses in action such as money in a bank account (*Sang Cheol Woo v Charles Choi Spackman* [2021] SGHC 42 at [102]–[109]).
 
 **A** Identify the property and its link to the issues: [the allegedly non-food-grade containers held in D's warehouse] go to whether the goods met the contract, so [Client] may ask for their preservation and for samples to be tested by an agreed laboratory (O 13 r 3). [The restaurants' CCTV recordings] may be overwritten on a routine cycle, so seek an order preserving them pending production (O 13 r 2(1)), though if held by non-parties, consider production under O 11 rr 4, 11 (drp-w-0-48). [A disputed sale fund held by an agent] can be paid into court (O 13 r 2(4)). Apply by summons with affidavit; if destruction is imminent and secrecy matters, consider a search order instead (drp-w-0-60). **C** Therefore the Court is likely to order [preservation / inspection / sampling] of [the property] under O 13 r [2 / 3].
 
-*Source note: O 13 rr 2–3 ROC p118; SCJA First Schedule para 5 SCJA p92; SYL p25 [152]; L3 s26; UMCI and Sang Cheol Woo SYL p25 [152], both read on eLitigation ([2006] SGHC 142; [2021] SGHC 42) (18 Nov 2026, extraction subagent); Conflict: SYL [152] says Sang Cheol Woo [102]–[109] concern the predecessor of O 13 r 1(1) (O 29 r 1(1)), but those paragraphs concern O 29 r 2 (detention and preservation, now O 13 r 2); O 29 r 1 is at [97]–[101]; followed the judgment; "physical property only" from Cyril-Exam ("Detention and preservation") (secondary); tested PYP21 Q5 (tapes, as context).*
+*Source note: O 13 rr 2–3 ROC p118; SCJA First Schedule para 5 SCJA p92; SYL p25 [152]; L3 s26; UMCI and Sang Cheol Woo SYL p25 [152], both read on eLitigation ([2006] SGHC 142; [2021] SGHC 42) (18 Nov 2026, extraction subagent); Conflict: SYL [152] says Sang Cheol Woo [102]–[109] concern the predecessor of O 13 r 1(1) (O 29 r 1(1)), but those paragraphs concern O 29 r 2 (detention and preservation, now O 13 r 2); O 29 r 1 is at [97]–[101]; followed the judgment; "physical property only" from Cyril-Exam ("Detention and preservation") (secondary); tested PYP21 Q5 (tapes, as context). O 3 r 5(1) ROC p56 (summons and affidavit; L3 s26 says the same).*
 
 ## 0.XII Further arguments and appeals
 
@@ -2054,6 +2200,7 @@ non-core: background only, not examinable).
 - **Which appeal rules: Order 18 or Order 19?**
   - Order 18: decisions on applications in an action; Order 19: judgments after trial, assessment, committal, prerogative orders (O 18 r 1; O 19 rr 1, 3) → [0-63](#drp-w-0-63)
   - Notice of appeal (Form 35): 14 days (O 18 r 27) or 28 days (O 19 r 25) → [0-63](#drp-w-0-63)
+  - Appealing a Supreme Court Registrar's decision to a Judge (Registrar's appeal): Form 35 within 14 days; rehearing on the documents, 35-page submissions (O 18 rr 24–25) → [0-63](#drp-w-0-63)
   - Time runs only after all matters, including costs, are decided; costs count as decided once entitlement is decided, or costs are ordered assessed or reserved, or no order is made; if costs are not decided within 30 days, time runs anyway (O 18 r 3; O 19 r 4) → [0-63](#drp-w-0-63)
   - An appeal does not stay enforcement unless ordered (O 18 r 6; O 19 r 6; SCJA ss 45(1), 60C) → [0-63](#drp-w-0-63), [0-70](#drp-w-0-70)
 - **Appellate Division or Court of Appeal?**
@@ -2098,7 +2245,7 @@ non-core: background only, not examinable).
 *Source note: SCJA p40–41 (s 29B); O 18 r 28 ROC p173; O 18 r 29(2) ROC p174; O 18 r 38 ROC p185–186; PD 112 SCPD p137; SYL p26 [153]–[156]; L4 s4–s7; TG Master and ARW SYL p26 [154], [156]; State Courts PD 81 read on epd2021-statecourts.judiciary.gov.sg (last updated 15 Jul 2026); O 18 r 28 current text (SSO, as at 1 Apr 2026) differs only in citing "Supreme Court of Judicature Act 1969".*
 
 ### drp-w-0-63 — The appeal track (O 18 or O 19); when time runs; no automatic stay
-*Keywords: Order 18, Order 19, appeals structure, applications in an action, judgments after trial, O 18 r 1, O 19 r 1, O 19 r 3 definition of judgment and trial, notice of appeal, Form 35, 14 days, O 18 r 27, 28 days, O 19 r 25, time for appeal starts to run, all matters including costs, costs to be assessed, costs reserved, 30 days, costs submissions, bifurcated trial, O 18 r 3, O 19 r 4, appeal not a stay of enforcement, O 18 r 6, O 19 r 6, Division 5, Division 3, extension of time*
+*Keywords: Order 18, Order 19, appeals structure, Order 18 Divisions, Registrar's appeal, appeal from the Registrar to a Judge, O 18 r 24, O 18 r 25, applications in an action, judgments after trial, O 18 r 1, O 19 r 1, O 19 r 3 definition of judgment and trial, notice of appeal, Form 35, 14 days, O 18 r 27, 28 days, O 19 r 25, time for appeal starts to run, all matters including costs, costs to be assessed, costs reserved, 30 days, costs submissions, bifurcated trial, O 18 r 3, O 19 r 4, appeal not a stay of enforcement, O 18 r 6, O 19 r 6, Division 5, Division 3, extension of time*
 
 **I** The issue is which rules govern [D]'s appeal against [the judgment / the order], and when time to appeal starts to run. **C** The appeal is governed by [Order 19 (Division 3), because it is against a judgment of the General Division after trial / Order 18 (Division 5), because it is against a decision on an application in the action]; time runs only once the Court has determined all matters including costs, and costs count as determined once the Court decides entitlement, orders costs assessed or reserved, or makes no order; if costs are not determined within 30 days, time runs anyway (O [19 r 4 / 18 r 3]).
 **R** Order 18 applies to appeals from decisions on applications in an action, and Order 19 to appeals against judgments of the General Division (other than the Registrar's), where "judgment" means a judgment given in a trial, after assessment of damages or taking accounts, in a committal application or prerogative order application (O 18 r 1; O 19 rr 1, 3). For appeals to the Appellate Division or Court of Appeal, the notice of appeal (Form 35) is due within 14 days under Order 18 or 28 days under Order 19 (O 18 r 27; O 19 r 25). Time for appealing or seeking permission does not run until the lower Court has determined all matters, including costs; costs are deemed determined once the Court has decided entitlement (even if the amount is not fixed), ordered assessment, reserved costs, or made no order as to costs; and if costs are not determined within 30 days after all other matters, time starts to run when the 30 days expire, even if costs submissions were directed (O 18 r 3(1)–(2); O 19 r 4(1)–(2), as amended by S 37/2024 from 1 Feb 2024). An appeal does not stay enforcement unless the lower or appellate Court directs (O 18 r 6; O 19 r 6).
@@ -2109,6 +2256,8 @@ non-core: background only, not examinable).
 > - O 19 r 1(b): Order 19 applies to an appeal against any judgment of the General Division (except a judgment of the Registrar).
 > - O 19 r 3: "judgment" means a judgment given by the lower Court (a) in a trial (including where judgment is given or the action dismissed at trial because parties are absent); (b) after damages are assessed or accounts taken; (c) in a committal application; (d) in a prerogative order application; or (e) on appeal against such a judgment; "trial" means the hearing on the merits of an originating claim or originating application, including applications on that day or until judgment.
 > - O 18 r 26 / O 19 r 24: Order 18 Division 5 and Order 19 Division 3 govern appeals from the General Division to the Appellate Division or Court of Appeal.
+> - Order 18 is in five Divisions: (1) general provisions for every tier; (2) State Courts Registrar to a District Judge; (3) District Judge or Magistrate to the General Division (drp-w-0-84); (4) Supreme Court Registrar to a Judge; (5) General Division to the Appellate Division or Court of Appeal.
+> - Registrar's appeal (O 18 Division 4): a party who wants a Judge in Chambers to review a decision of the Registrar of the Supreme Court files and serves a notice of appeal in Form 35 on all interested parties within 14 days after the Registrar's decision (O 18 r 24). The Registrar certifies within 14 days whether written grounds have issued or will issue; the appeal is a rehearing before the Judge on the documents filed before the Registrar; each party files written submissions (with any bundle of authorities) of up to 35 pages, ending with submissions on costs (O 18 r 25(2), (4)–(6)). A Judge may summarily dismiss a hopeless appeal from the Registrar (SCJA s 17C; drp-w-0-2).
 > - O 18 r 27(1): notice of appeal in Form 35 within 14 days after the lower Court's decision (or after the s 29B(4)(b) date if further arguments were requested).
 > - O 19 r 25(1): notice of appeal in Form 35 within 28 days after the judgment (or after the s 29B(4)(b) date).
 > - O 18 r 27(2) / O 19 r 25(2): the appellate Court may extend time on application at any time; the lower Court only if asked before time expires.
@@ -2122,11 +2271,11 @@ non-core: background only, not examinable).
 > - SCJA ss 45(1), 60C(1): an appeal to the Appellate Division or Court of Appeal does not operate as a stay unless ordered.
 > - O 20 r 1: Order 20 governs appeals from tribunals and cases stated to the General Division where written law provides for them, not appeals from a State Court. Appeals from the State Courts to the General Division: drp-w-0-84.
 
-**P** The course sums up the divide as: Order 18 for applications, Order 19 for judgments (L4 s11; Cyril-Exam).
+**P** The Courts' Digest 6A sums up the divide: Order 18 for applications, Order 19 for judgments after trial.
 
 **A** Classify the decision: [judgment for C for US$5.5m after trial] is a "judgment" given in a trial, so Order 19 Division 3 applies (PYP22 Q6(b)); [the Judge's dismissal of P's summary judgment application] is a decision on an application in an action, so Order 18 Division 5 applies. Time: [the judgment was given on 1 November with costs "to be assessed"]; an order that costs be assessed is deemed a determination of costs, so time has already started to run from 1 November and the notice of appeal is due within 28 days (O 19 rr 4(2)(a)(ii), 25) (PYP22 Q6(c), PYP25 Q4.1); [D] need not wait for the assessment. If instead the Judge [called for costs submissions] and has not decided costs within 30 days, time starts to run when the 30 days end (O 19 r 4(1A)). Stay: filing an appeal does not stop enforcement; [D] must apply for a stay (drp-w-0-70) (PYP25 Q4.3). **C** Therefore the appeal falls under Order [19], the notice of appeal must be filed by [date], and it will not stay enforcement unless the Court so orders.
 
-*Source note: O 18 rr 1, 3, 6, 26–27 ROC p153–157, p172–173; O 19 rr 1, 3, 4, 6, 24–25 ROC p189–192, p205–206; O 20 r 1 ROC p227; SCJA p52 (s 45(1)), p62 (s 60C(1)); SYL p26–27 [157]–[159(a)]; Digest 6A (judiciary.gov.sg, last updated 14 Dec 2021, read 18 Nov 2026: Order 18 for applications, Order 19 for judgments after trial; 14- and 28-day notices; permission within 14 days), consistent with the rules above; L4 s11–s15, s24–s25; tested PYP22 Q6(b)–(c), PYP25 Q4.1, Q4.3, PYP21 Q8.*
+*Source note: O 18 rr 1, 3, 6, 26–27 ROC p153–157, p172–173; O 19 rr 1, 3, 4, 6, 24–25 ROC p189–192, p205–206; O 20 r 1 ROC p227; SCJA p52 (s 45(1)), p62 (s 60C(1)); SYL p26–27 [157]–[159(a)]; Digest 6A (judiciary.gov.sg, last updated 14 Dec 2021, read 18 Nov 2026: Order 18 for applications, Order 19 for judgments after trial; 14- and 28-day notices; permission within 14 days), consistent with the rules above; L4 s11–s15, s24–s25; tested PYP22 Q6(b)–(c), PYP25 Q4.1, Q4.3, PYP21 Q8. Registrar's appeal: O 18 rr 24–25 ROC p170–171; Order 18 Divisions SYL p26 [157(c)].*
 
 ### drp-w-0-64 — Which appellate court: Appellate Division or Court of Appeal; transfer of a wrongly filed appeal
 *Keywords: Appellate Division, Court of Appeal, allocation of appeals, SCJA s 29C, Sixth Schedule, constitutional or administrative law, contempt, arbitration, insolvency restructuring dissolution, patents, admiralty, shipping, SICC, case relating to, Noor Azlin binte Abdul Rahman v Changi General Hospital, Seow Fook Sen Aloysius v Rajah & Tann, reasonable relationship, wrong court, transfer, SCJA s 29D, s 29E, O 18 r 40, O 18 r 41, O 19 r 39, O 19 r 40, 14 days after service of notice of appeal, more appropriate, medical negligence, negligence judgment*
@@ -2152,7 +2301,7 @@ non-core: background only, not examinable).
 > - s 29D(1)–(2): the Court of Appeal may transfer to itself an appeal made to the Appellate Division, on its own motion, on a reference by the Appellate Division, or on a party's application (i) on the ground that the appeal was not made in accordance with s 29C, or (ii) on grounds in the Rules (O 18 r 40(1): it is more appropriate for the Court of Appeal to hear it).
 > - O 18 r 40(3): an application on the wrong-court ground must be filed within 14 days after service of the notice of appeal; (4) on the "more appropriate" ground, within 14 days after written submissions are due; (5) factors for "more appropriate": national or public importance, point of law of public importance, complexity and novelty, a relevant Court of Appeal decision, conflicting decisions, significance of the result.
 > - s 29E and O 18 r 41: the Court of Appeal may transfer to the Appellate Division an appeal made to it, on its own motion (where the appeal was not made under s 29C, no issue engages the Sixth Schedule, or all Sixth Schedule issues are settled law) or on a party's application on the wrong-court ground, within 14 days after service of the notice of appeal.
-> - O 19 rr 39–40 contain the equivalent provisions for Order 19 appeals (ROC p222–224).
+> - O 19 rr 39–40 contain the equivalent provisions for Order 19 appeals.
 
 **P** The Sixth Schedule looks to the type of case from which the appeal arises, not merely the issues raised on appeal (*Noor Azlin binte Abdul Rahman v Changi General Hospital Pte Ltd* [2021] SGCA 59 at [22]–[38]); a case "relates to" a Sixth Schedule subject where there is a reasonable relationship between the case and that subject, through its legal issues or the application of law to its facts (*Seow Fook Sen Aloysius v Rajah & Tann Singapore LLP* [2022] SGCA 40 at [7]–[16]).
 
@@ -2214,13 +2363,18 @@ non-core: background only, not examinable).
 > - O 19 r 27(6)–(7): any party may apply to vary or waive the amount; the appellate Court may order further security.
 > - O 18 r 30(1)–(7): the same for Order 18 Division 5 appeals, with the amount $15,000.
 > - State Courts appeals to the General Division: $3,000 (Magistrate's Court action) or $5,000 (District Court action) (O 18 r 20(5) for decisions; O 19 r 16(5) for judgments).
-> - Order 19 papers (L4 s26): record of appeal, appellant's case (55 pages), core bundle, bundle of authorities, within 8 weeks after the record of proceedings is available; respondent's case within 28 days of service; reply within 14 days. Order 18 appeals: 35-page written submissions and bundles (L4 s24).
+> - Order 19 appeals to the Appellate Division or Court of Appeal: within 8 weeks after the Registry says the record of proceedings is available, the appellant files and serves (a) the record of appeal, (b) the appellant's Case, (c) the appellant's core bundle of documents and (d) the appellant's bundle of authorities (O 19 r 30(4)); if the record of appeal, core bundle or Case is late, the appeal is deemed withdrawn unless the Court orders otherwise (O 19 r 30(6)). The respondent files its Case, core bundle (if necessary) and bundle of authorities within 28 days after service (O 19 r 30(9)); if its Case is late it may not make submissions at the hearing (O 19 r 30(10)). The appellant's Reply, second core bundle and second bundle of authorities follow within 14 days (O 19 r 30(11)).
+>   - Record of appeal: the order granting permission to appeal (if any), the notice of appeal, the certificate for security for costs, the record of proceedings (the lower Court's judgment or grounds, its extracted order and the certified transcript), the AEICs and the relevant documents filed below (O 19 r 3).
+>   - Appellant's Case: the appellant's written argument: a succinct summary of the facts, the decision below, its contentions and the orders sought; detailed submissions with authorities, highlighting new points; page references to the record in the margin; and submissions on costs (O 19 r 31(1)). The respondent's Case answers it (O 19 r 31(2)).
+>   - Core bundle of documents: the lower Court's judgment or grounds and extracted order, the documents essential to the appeal, and an index cross-referencing each to the record of appeal (O 19 r 3). Bundle of authorities: the cases, statutes and articles relied on (O 19 r 3).
+>   - Page limits: each Case 55 pages, Reply 25; appellant's core bundle 55 pages, respondent's 35, second core bundle 25 (O 19 r 32).
+> - Order 18 appeals to the appellate Court: no Cases; the appeal is a rehearing on the documents filed below, and each party files written submissions (with any bundle of authorities), usually within 14 days after the Registry notifies the lower Court's certification of its grounds, or 28 days after the notice of appeal if no further grounds will issue; 35 pages, ending with submissions on costs (O 18 r 33(4)–(6)). If the appellant's submissions are late, the appeal is deemed withdrawn (O 18 r 33(12)).
 
-**P** Neither the syllabus nor the lectures cite a case; the amounts are fixed by the Rules (L4 s24–s25).
+**P** No case is set; the amounts and papers are fixed by the Rules (O 18 rr 30, 33; O 19 rr 27, 30–32).
 
 **A** Classify the appeal (drp-w-0-63). [D's appeal against the trial judgment for US$5.5m] is an Order 19 appeal, so [D] must provide $20,000 security for C's costs, by a Form 37 solicitor's undertaking or a deposit, and file the Form 36 certificate with the Form 35 notice of appeal within 28 days of the judgment (PYP22 Q6(e)). If there are two respondents separately represented, it is $20,000 for each. An appeal against an interlocutory decision under Order 18 requires $15,000. If [D] considers the amount disproportionate, it may apply to vary or waive it; [Client] may ask for further security if its costs of the appeal will be much higher. **C** Therefore [D] must provide security of [$20,000] and file a Form 36 certificate when it files its notice of appeal.
 
-*Source note: O 18 r 30 ROC p177–178; O 19 r 27 ROC p209–210; L4 s17, s24–s26; not a syllabus paragraph (the syllabus focuses on allocation and permission, SYL p26 note to [157]); added because PYP22 Q6(e) tested it; PYP22-Xav Q6(e) gives the same $20,000 and Form 36; State Courts amounts O 18 r 20(5), O 19 r 16(5) ROC and L4 s17; tested PYP22 Q6(e).*
+*Source note: O 18 r 30 ROC p177–178; O 19 r 27 ROC p209–210; L4 s17, s24–s26; not a syllabus paragraph (the syllabus focuses on allocation and permission, SYL p26 note to [157]); added because PYP22 Q6(e) tested it; PYP22-Xav Q6(e) gives the same $20,000 and Form 36; State Courts amounts O 18 r 20(5), O 19 r 16(5) ROC and L4 s17; tested PYP22 Q6(e). appeal papers O 19 r 3 ROC p190–191, rr 30–32 ROC p211–217, O 18 r 33 ROC p179–181 (library copy).*
 
 ### drp-w-0-84 — Appeals from the State Courts to the General Division (SCJA ss 20–22; O 18 Div 3; O 19 Div 2); the appeals map (O 18 r 1, O 19 r 1, O 20 r 1)
 *Keywords: appellate civil jurisdiction of the General Division, SCJA s 20, s 21, s 22, appeal from District Court, appeal from Magistrate's Court, $60,000, permission to appeal, Third Schedule, permission to defend, setting aside default judgment, permission decision final, s 21(2A), rehearing, further evidence special grounds, s 22, O 18 r 15, Registrar to District Judge, O 18 r 17, O 18 r 18, O 18 r 19, O 18 r 20, $3,000, $5,000, O 19 r 13, O 19 r 14, O 19 r 15, O 19 r 16, Form 35, Form 36, Form 37, 14 days, Order 20, tribunal appeals, case stated, O 20 r 1, Digest 6A, Digest 6B, appeals structure*
@@ -2272,7 +2426,7 @@ non-core: background only, not examinable).
 > - r 29(17): if permission is granted, file and serve the notice of appeal in Form 35 within 14 days after the decision granting permission. r 29(18): the appellate Court may extend time.
 > - PD 126(1)–(4): the application is in Form 24 or 25 of Appendix B (now B24, B25) (Forms 26–27 for SCJA s 47(1) applications to the Court of Appeal); formatting per PD 120; if no submissions are filed in time, the Court may decide on the papers.
 
-**P** No case is set in the syllabus for the procedure; whether permission is needed is in drp-w-0-65 (*Telecom Credit*, *Zhu Su*).
+**P** No case is set for the procedure; whether permission is needed is in drp-w-0-65 (*Telecom Credit*, *Zhu Su*).
 
 **A** Count 14 days from the decision (O 3 r 3; drp-w-0-4), or from the Judge's decision on further arguments if [Client] asked for them (drp-w-0-62). File the application in Form B24 or B25 with submissions of no more than 15 pages and a bundle of no more than 25 pages; do not file an affidavit. If out of time, apply to the appellate Court for an extension (r 29(18)). On permission being granted, file the Form 35 notice of appeal within 14 days and provide security (drp-w-0-66). **C** Therefore [Client] must apply for permission by [date] under O 18 r 29 [O 19 r 26], following PD 126.
 
@@ -2281,7 +2435,7 @@ non-core: background only, not examinable).
 ## 0.XIII Enforcement of court orders
 
 - **Before and during the case**
-  - Watch the defendant's ability to pay, so judgment is not a "paper judgment" (SYL [160]) → [0-67](#drp-w-0-67)
+  - Watch the defendant's ability to pay, so judgment is not a "paper judgment" → [0-67](#drp-w-0-67)
 - **Judgment unpaid: how do I enforce it?**
   - One enforcement order for one or more modes: seizure and sale (land, goods, shares), delivery or possession, attachment of a debt (including bank deposits) (O 22 r 2(1)–(2)) → [0-67](#drp-w-0-67)
   - Summons without notice, Form 38, not earlier than 3 days after the order is served; affidavit (r 2(4)) with solicitors' undertaking to the Sheriff (O 22 r 2(3)–(4)) → [0-67](#drp-w-0-67)
@@ -2313,13 +2467,15 @@ non-core: background only, not examinable).
 > - O 22 r 2(5)–(8): valid for 12 months from issue; extendable for 12 months at a time on application before expiry; priority dates from original issue; ceases on written notice to the Sheriff or an order recording satisfaction.
 > - O 22 r 6: the Sheriff carries out the order in the sequence indicated; seizure of land by notice to the SLA and registration within 14 days; attachment of a bank deposit by serving a notice of attachment (Form 40) on the bank; copy to the respondent within 7 days; the non-party must within 14 days tell the Sheriff the amount available and must not deal with it for 21 days (or until an objection is decided), then pay over within 7 days; it may claim $100 costs.
 > - O 22 r 10: an objector must within 14 days after service of the notice of seizure or attachment file a notice of objection with the Sheriff, serve it and state its grounds and evidence; if the applicant does not consent within 14 days, the Sheriff may direct the objector to apply to Court within 7 days.
-> - PD 140 (requests for the Sheriff's attendance), PD 141 (service of the notice of seizure or attachment on the Sheriff's directions), PD 142 (claims and objections to seizure or attachment) (SCPD p180–181; contents not summarised here).
+> - PD 140: to have the Sheriff or bailiffs attend again, sell seized property or release it, the enforcement applicant files a Request for Attendance of the Sheriff (PD Form 35); the ROC Fourth Schedule fees are payable.
+> - PD 141: the Sheriff may engage, or direct the enforcement applicant to engage, its solicitors or another service provider to file the notice of seizure and serve the notice of seizure or attachment.
+> - PD 142: an objector to a seizure or attachment (O 22 r 10(1)) files and serves a Notice of Objection (PD Form 36) within 14 days after service of the notice of seizure or attachment; within 14 days the enforcement applicant files a Consent to Release (Form 37) or a Notice of Dispute (Form 38); on a dispute the Sheriff may direct the applicant to apply to Court within 7 days by summons (Form 39); if the applicant does neither, the Sheriff may direct the objector to apply for release within 7 days (Form 40).
 
 **P** An order for attachment of a debt (formerly a garnishee order) was refused in respect of a joint account (*One Investment and Consultancy Ltd v Cham Poh Meng* [2016] 5 SLR 923), but *Timing Ltd v Tay Toh Hin* [2020] 5 SLR 974 at [16]–[33] declined to follow it and allowed attachment where there was strong prima facie evidence that all the money in the joint account belonged to the judgment debtor; both were decided under ROC 2014.
 
 **A** Before trial, keep checking whether [D] can pay, to avoid a paper judgment. After judgment: serve the judgment on [D]; wait at least 3 days; file the Form 38 summons without notice with an O 22 r 2(4) affidavit identifying [D's DBS account (evidence: the tranche paid into it)], [D's condominium (SLA title search)], and [the Kallang warehouse equipment (evidence that D owns it)], stating the amount due and daily interest, and exhibiting the solicitors' undertaking to the Sheriff. Ask for the modes in a sequence ([attach the deposits first, then seize and sell the condominium]). For land, register the order within 14 days after the notice of seizure. If [the account is joint with D's spouse], show strong prima facie evidence that the money is all [D]'s (*Timing*). If [the DBS account may be closed] (PYP21 Q9), add other assets or first examine [D] on his assets (drp-w-0-68). [D] can object within 14 days after service of the notice (O 22 r 10), e.g. [that the funds belong to a third party]. **C** Therefore [Client] should apply for an enforcement order in Form 38 for [attachment and seizure and sale], not earlier than 3 days after serving the judgment, and [D] has 14 days after service of the notices to object.
 
-*Source note: O 22 rr 1–2 ROC p252–256; O 22 r 6 ROC p257–260; O 22 r 10 ROC p263–264; SYL p28 [160]–[162]; L5 s5–s6; One Investment and Timing SYL p28 [162(e)]; Conflict: L5 s6 cites "O 22 r 9" for the non-party's duty to inform the Sheriff within 14 days and not to deal with the attached amount; in the ROC those duties are in O 22 r 6(9)–(10) and r 9 concerns the Sheriff's accounts and commission. The pack follows the ROC; tested PYP21 Q9, PYP22 Q7, PYP23 Q4.4.*
+*Source note: O 22 rr 1–2 ROC p252–256; O 22 r 6 ROC p257–260; O 22 r 10 ROC p263–264; SYL p28 [160]–[162]; L5 s5–s6; One Investment and Timing SYL p28 [162(e)]; Conflict: L5 s6 cites "O 22 r 9" for the non-party's duty to inform the Sheriff within 14 days and not to deal with the attached amount; in the ROC those duties are in O 22 r 6(9)–(10) and r 9 concerns the Sheriff's accounts and commission. The pack follows the ROC; tested PYP21 Q9, PYP22 Q7, PYP23 Q4.4. PD 140–142 SCPD p180–181 (summarised from the library copy).*
 
 ### drp-w-0-68 — Examination of the enforcement respondent (O 22 r 11; PD 145)
 *Keywords: examination of enforcement respondent, EER, examination of judgment debtor, EJD, O 22 r 11, orally examined in court, affidavit of assets, produce documents, officer of entity, director, Form 41, questionnaire, PD 145, personal service, summons without notice, deemed enforcement, within terms of stay, O 22 r 11(4), PT Bakrie Investindo v Global Distressed Alpha Fund, Burgundy Global Exploration v Transocean, serve officer abroad, full and frank disclosure, Vasiliy Golovnin*
@@ -2333,7 +2489,7 @@ non-core: background only, not examinable).
 > - O 22 r 11(3): where the enforcement respondent is an entity, the order must state the appointment of the officer or officers to be examined.
 > - O 22 r 11(4): an application under this Rule is deemed to be enforcement of a Court order and is within the terms of any written law or any order staying enforcement of that Court order.
 > - O 22 r 11(5): the order must be in Form 41 and must be served personally on the enforcement respondent and, for an entity, on any officer ordered to attend.
-> - Application: summons without notice supported by affidavit (O 22 r 2(3)–(4); L5 s3), with full and frank disclosure.
+> - Application: by summons supported by affidavit (O 3 r 5(1)), made without notice, so with full and frank disclosure (*Vasiliy Golovnin*).
 > - PD 145(1): a questionnaire in Form B41 or B42 of Appendix B must be annexed to the order when served; the applicant may modify the questions; (2) a respondent who thinks a question unreasonable should raise it with the applicant before the hearing.
 > - PD 145(4) (current version): the enforcement respondent need not attend the hearing if (a) it gives its answers to the questionnaire to the enforcement applicant by affidavit or statutory declaration before the hearing; and (b) the applicant agrees to apply for a discharge of the order at the hearing.
 
@@ -2341,18 +2497,18 @@ non-core: background only, not examinable).
 
 **A** [BB Ltd knows only of Mr G's DBS account] (PYP23 Q4.3): apply by summons without notice for an order that Mr G attend court to be examined on his assets and file an affidavit of assets, producing [bank statements, property and share records for the last [x] years]. Use Form 41, annex the PD 145 questionnaire (tailored to the facts), and serve personally. If [Mr G] answers the questionnaire fully by affidavit before the hearing, the order may be discharged by agreement without his attendance (PD 145(4)). If [D] is a company (e.g. [D1, with its sole director D2 in Australia]: PYP21 Q9), name D2 as the officer to be examined, and seek permission to serve him abroad (*Burgundy*). If [D] has obtained a stay pending appeal, the examination is stayed too (O 22 r 11(4)); so Doctor T's belief that appealing alone keeps his asset information safe is wrong unless a stay is actually ordered (PYP25 Q4.3). **C** Therefore [Client] should apply under O 22 r 11 for [D] [and its officer] to be examined and to file an affidavit of assets, by a Form 41 order served personally with the PD 145 questionnaire.
 
-*Source note: O 22 r 11 ROC p264–265; PD 145 SCPD p183, read with the current text (epd2021, 15 Jul 2026: Forms B41/B42 and new PD 145(4)); SYL p29 [163]; L5 s3–s4; Burgundy and PT Bakrie L5 s4 and SYL p29 [163]; Vasiliy Golovnin SYL p29 [163(a)(i)]; tested PYP21 Q9, PYP22 Q7, PYP23 Q4.3, PYP25 Q4.3.*
+*Source note: O 22 r 11 ROC p264–265; PD 145 SCPD p183, read with the current text (epd2021, 15 Jul 2026: Forms B41/B42 and new PD 145(4)); SYL p29 [163]; L5 s3–s4; Burgundy and PT Bakrie L5 s4 and SYL p29 [163]; Vasiliy Golovnin SYL p29 [163(a)(i)]; tested PYP21 Q9, PYP22 Q7, PYP23 Q4.3, PYP25 Q4.3. Without notice: L5 s3 (the box earlier cited O 22 r 2(3)–(4), which is the enforcement-order summons, not the EER).*
 
 ### drp-w-0-69 — Mareva injunction after judgment, in aid of execution
 *Keywords: post-judgment Mareva, Mareva in aid of execution, freezing order after judgment, JTrust Asia v Group Lease Holdings, real risk of dissipation, frustrate enforcement, aid execution not oppress, interests of justice, judgment creditor*
 
 **I** The issue is whether [Client], as judgment creditor, can freeze [D]'s assets to stop [D] from putting them beyond reach before enforcement. **C** Yes. The Court may grant a Mareva injunction after judgment in aid of execution, where there is a real risk that [D] will dissipate assets to frustrate enforcement (*JTrust Asia Pte Ltd v Group Lease Holdings Pte Ltd* [2021] SGCA 26 at [21]–[24]).
-**R** A Mareva injunction may be obtained after judgment as an aid to execution (SYL [150(d)], [164]). Because the claimant already has judgment, the merits limb is satisfied; the Court looks at whether there is a real risk of dissipation that would frustrate enforcement of the judgment, whether the injunction would aid execution rather than oppress the debtor, and whether it is in the interests of justice (*JTrust* at [21]–[24]). The procedure is the same as for a pre-judgment Mareva (O 13 r 1; PD 71–73; drp-w-0-59).
+**R** A Mareva injunction may be obtained after judgment as an aid to execution, since the Court may provide for the preservation of assets for the satisfaction of any judgment which has been or may be made (SCJA First Schedule para 5(c)). Because the claimant already has judgment, the merits limb is satisfied; the Court looks at whether there is a real risk of dissipation that would frustrate enforcement of the judgment, whether the injunction would aid execution rather than oppress the debtor, and whether it is in the interests of justice (*JTrust* at [21]–[24]). The procedure is the same as for a pre-judgment Mareva (O 13 r 1; PD 71–73; drp-w-0-59).
 
 > **Rule in full**
 > - Power: SCJA First Schedule para 5(c) (preservation of assets for satisfaction of a judgment "which has been or may be made"); CLA s 4(10).
 > - Procedure: O 13 r 1(1)–(7), Forms 24/25, heard by a Judge if contested (PD 72(1)), PD 73 affidavit, full and frank disclosure (drp-w-0-57, 0-59).
-> - Principles (*JTrust* at [21]–[24], as summarised in the seniors' notes):
+> - Principles (*JTrust* at [21]–[24]):
 >   - a real risk that the judgment debtor will dissipate assets so as to deprive the creditor of the fruits of the judgment;
 >   - the order must aid execution, not oppress the debtor;
 >   - it must be in the interests of justice.
@@ -2421,7 +2577,7 @@ non-core: background only, not examinable).
 > - P&P costs: payable by one party to another party to the proceedings.
 > - LPA s 112(2): the client is not entitled to recover from any other person, under any order for payment of costs which are the subject of a costs agreement, more than the amount payable by the client to its own solicitor (or law corporation or LLP) under the agreement.
 
-**P** "Contentious business" includes work done before the writ was filed, such as drafting and pre-action negotiations, and post-writ mediation (*Legis Point LLC v Tay Choon Ai* [2018] 3 SLR 1269 at [79]–[84]). Full recovery of one's own costs from the other side is the exception, not the rule (*Maryani Sadeli v Arjun Permanand Samtani* [2015] 1 SLR 496 at [34], cited in the costs lecture).
+**P** "Contentious business" includes work done before the writ was filed, such as drafting and pre-action negotiations, and post-writ mediation (*Legis Point LLC v Tay Choon Ai* [2018] 3 SLR 1269 at [79]–[84]). Full recovery of one's own costs from the other side is the exception, not the rule (*Maryani Sadeli v Arjun Permanand Samtani* [2015] 1 SLR 496 at [34]).
 
 **A** Tell [Client] at the outset (and in the engagement letter: drp-w-0-5) that even if it wins it will usually recover only part of its legal spend as P&P costs, fixed by the Court (drp-w-0-72); its pre-action work [letters of demand, the Order 5 offer] is contentious business and can form part of the costs claimed; and it cannot recover from [D] more than it owes its own firm under any fee agreement (s 112(2)). **C** Therefore [Client]'s recoverable costs are party-and-party costs under a court order, capped by what it owes its own solicitors.
 
@@ -2453,7 +2609,7 @@ non-core: background only, not examinable).
 > - (non-core) O 21 r 3(3): the costs of and occasioned by an amendment made without permission are borne by the amending party unless the Court otherwise orders.
 > - (non-core) O 21 r 3(4): the costs of an application to extend time are borne by the applicant unless the Court otherwise orders.
 
-**P** The "successful party" is identified in substance and reality, by asking who has won; in money claims this usually turns on the net result, and in other claims on whether the claimant obtained something it could not have had without the litigation (*Comfort Management Pte Ltd v OGSP Engineering Pte Ltd* [2022] SGHC 77 at [28]–[39]). The "event" is construed pragmatically (*Alfro-Asia Shipping v Da Zhong Investment* [2004] 3 SLR(R) 274 at [20], cited in the costs lecture).
+**P** The "successful party" is identified in substance and reality, by asking who has won; in money claims this usually turns on the net result, and in other claims on whether the claimant obtained something it could not have had without the litigation (*Comfort Management Pte Ltd v OGSP Engineering Pte Ltd* [2022] SGHC 77 at [28]–[39]). The "event" is construed pragmatically (*Alfro-Asia Shipping v Da Zhong Investment* [2004] 3 SLR(R) 274 at [20]).
 
 **A** Identify the event: [Client obtained summary judgment for the full $350,000 / succeeded on the claim but lost on interest]. On the usual rule, [Client] gets costs (O 21 r 3(2)); if success is mixed, the Court may apportion (drp-w-0-73). Ask the Court that heard the matter to fix costs at the end of the hearing, citing the r 2(2) factors ([a simple debt claim resolved at an early stage, so moderate costs]; [D's conduct in raising a sham defence]). Note the special rules: [Client] bears the costs of its own amendment without permission and of any extension it sought (r 3(3)–(4)). If [D] does not pay costs ordered, ask the Court to stay or dismiss [D]'s further applications or appeal (r 2(6)). **C** Therefore [Client], as the successful party, should be awarded its costs of [the application / the action], fixed by the Court.
 
@@ -2520,7 +2676,7 @@ non-core: background only, not examinable).
 > - O 14 r 7: the payment into court must not be pleaded or disclosed to the trial court until liability and amount have been decided.
 > - The ROC 2021, as amended to 1 Apr 2026, contain no provision fixing costs consequences for beating or failing to beat an offer to settle: the only offers they regulate are offers of amicable resolution under Order 5, and payments into court under Order 14.
 
-**P** No case on offers under ROC 2021 is set in the syllabus. PYP21 Q7 (a ROC 2014 paper) turned on the Form 33 offer to settle under the old O 22A; under the 2026 syllabus the same facts are analysed through Order 5 and O 21 rr 2(2)(a) and 4.
+**P** No case on offers under ROC 2021 is set. PYP21 Q7 (a ROC 2014 paper) turned on the Form 33 offer to settle under the old O 22A; under ROC 2021 the same facts are analysed through Order 5 and O 21 rr 2(2)(a) and 4.
 
 **A** Compare the offer with the result: [D offered US$400,000 three months before trial; judgment was for US$350,000]. [Client] did worse at trial than the offer, so [D] will reveal the offer at the costs stage (O 5 r 2(3)) and argue that [Client] rejected it without reasonable grounds (O 5 r 1(4)), so that [Client], though the successful party, should have its post-offer costs disallowed or pay [D]'s post-offer costs (O 21 r 4(b)–(c)). [Client] will answer that [it had reasonable grounds: e.g. the offer excluded interest and costs, or was made before key documents were produced]. The Court has a discretion, not a fixed formula. If [D] had paid money into court instead, [Client] could have accepted within 14 days and stayed the action (O 14 r 3). **C** Therefore the offer does not automatically shift costs, but the Court is likely to reduce [Client]'s costs, or order it to pay [D]'s, for the period after the offer if the rejection was unreasonable.
 

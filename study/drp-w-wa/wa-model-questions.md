@@ -15,8 +15,8 @@ into timed 36-minute Drills.
 | Source | Questions |
 |---|---|
 | Past papers and the 2026 sample | Q1-3 (2024 sample: letter of demand and Order 5 offer); Q1-6 (2025 Q5: substituted service affidavit); Q1-15 (2023 Q5: statement of claim) |
-| Course exercises set by SILE | Q1-4 (SN3 letter of demand); Q1-5 (SN3 reply to opposing counsel); Q1-7 (SN3 setting-aside affidavit); Q1-11 (SN4 stay affidavit); Q1-21 (SN4 Defence); Q1-25 (SN4 stay submissions) |
-| SILE Worked Examples (WE) | Q1-8 (summary judgment affidavit); Q1-16 (loan statement of claim); Q1-24 (summary judgment submissions) |
+| Course exercises set by SILE (Study Notes 3 and 4) | Q1-4 (letter of demand); Q1-5 (reply to opposing counsel); Q1-7 (setting-aside affidavit); Q1-11 (stay affidavit); Q1-21 (Defence); Q1-25 (stay submissions) |
+| SILE Worked Examples | Q1-8 (summary judgment affidavit); Q1-16 (loan statement of claim); Q1-24 (summary judgment submissions) |
 | New hypos on facts from the course materials, the past papers or the Civil Litigation half | Q1-1 (advice to client); Q1-2 (research memo for a partner); Q1-9 (serve-out affidavit); Q1-10 (freezing order affidavit); Q1-12 (jurisdiction challenge: Defence (Jurisdiction) and affidavit, on the 2023-S sample's facts); Q1-13 (the claimant's affidavit in reply to that challenge); Q1-14 (extension of time affidavit); Q1-17 (statement of claim: goods sold); Q1-18 (statement of claim: deposit); Q1-19 (statement of claim: misrepresentation); Q1-20 (statement of claim: negligence); Q1-22 (Defence and Counterclaim); Q1-23 (Reply and Defence to Counterclaim); Q1-26 (setting-aside submissions) |
 
 **Draft types and where they are:**
@@ -34,7 +34,7 @@ into timed 36-minute Drills.
 | Advice to a client; research memo for a partner | Q1-1; Q1-2 |
 
 Every type is core: the 2026 Learning Plan and the Written Advocacy Study Notes mark nothing
-optional or non-core (LP-WA p3–4; `audits/non-core-todos.md`), so nothing here is blue.
+optional or non-core (`archive/2026-S2/audits/non-core-todos.md`), so nothing here is blue.
 
 **How to read a question:** the tag line gives the question ID · the Sub-point Key(s) · the
 source · the marks or time · the Template blocks in the Reference Pack it uses. New hypos add
@@ -51,17 +51,17 @@ from the 2026 course materials and the pack built from them.
 3. **Marker's notes:** what earns the marks, the traps in the facts, what is deliberately left
    out, and the writing and ethics points the short exercises used to teach.
 
-A statement of claim is attached to the originating claim, which carries the court heading
-(SN4 Annex 1; WE [10]), so the statements of claim here start at their title. Every other
+A statement of claim is attached to the originating claim, which carries the court heading,
+so the statements of claim here start at their title. Every other
 court document carries its own heading unless the paper says it may be skipped (2025:
 PYP25 p8 ¶9.1).
 
 Model answers are this pack's own drafting. Only the 2024 sample has a SILE guide answer (SQ
-p119–121), and only the Worked Examples have SILE worked answers (WE). Where those exist, the
-notes say how this answer differs. A `TODO: verify` tag marks any point of law the sources do
-not settle; none is open. Q1-12's, on non-disclosure, was resolved from *Manharlal* [2014]
-SGHC 123 (read 30 Nov 2026); Q1-13's, on the Court's discretion to keep an approval, from *The
-"Vasiliy Golovnin"* [2008] SGCA 39 at [84]–[110] (read 1 Dec 2026).
+p119–121), and only the Worked Examples have SILE worked answers. Where those exist, the
+notes say how this answer differs. Every point of law is settled from the sources: Q1-12's
+point on non-disclosure from *Manharlal* [2014] SGHC 123 (read 30 Nov 2026), and Q1-13's on
+the Court's discretion to keep an approval from *The "Vasiliy Golovnin"* [2008] SGCA 39 at
+[84]–[110] (read 1 Dec 2026).
 
 **Practice Paper warning:** if you mean to sit a past paper unseen, don't read its Written
 Advocacy question first: 2025 is Q1-6 (in 1.III), 2023 is Q1-15 (in 1.IV) and the 2024 sample
@@ -78,7 +78,7 @@ Self-study only. Never use this file with a live quiz, the Mock Exam or another 
 
 *Sub-point 1.I.4: opinion or advice to a client.*
 
-**Facts (WE [2]–[7], Annex 1(1)–(2)):**
+**Facts:**
 
 - You are a second-year associate at Legal Excellence LLP, 2 Law Crescent, #10-11 Lex Towers,
   Singapore 777002. Your client is Mr Tang Lee Ming, a businessman, of 74B Hibiscus Lane,
@@ -105,15 +105,15 @@ before he decides whether to sue. Your partner wants a letter to Mr Tang, not a 
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
-| Executive summary at the start of a lengthy opinion: the key points and the conclusion | SN2 ¶14 | ¶1 |
-| Set out the information and documents reviewed and relied on, say they were relied on, and say the advice may change if further information or documents come to light | SN2 ¶11 | ¶2–3 |
-| At the outset, state succinctly the facts ascertained and the issues on which advice is sought | SN2 ¶12 | ¶4–6 |
-| Headings and sub-headings that guide the reader from topic to topic | SN2 ¶13 | A–F |
-| No legalese for a lay client: explain, don't show off | SN2 ¶9–10 | ¶7–11 |
-| Deal with the Bad Facts; an opinion that states only the strong points is worthless | SN2 ¶22–24; drp-w-1-2 | ¶8 |
-| A loan claim needs: the agreement (date, how made, amount, repayment date); the advance; the due date passed; non-payment; any acknowledgement; the demand | drp-w-1-21 (WE [10]–[11]) | ¶7 |
+| Executive summary at the start of a lengthy opinion: the key points and the conclusion | drp-w-1-30 | ¶1 |
+| Set out the information and documents reviewed and relied on, say they were relied on, and say the advice may change if further information or documents come to light | drp-w-1-30 | ¶2–3 |
+| At the outset, state succinctly the facts ascertained and the issues on which advice is sought | drp-w-1-30 | ¶4–6 |
+| Headings and sub-headings that guide the reader from topic to topic | drp-w-1-30 | A–F |
+| No legalese for a lay client: explain, don't show off | drp-w-1-30 | ¶7–11 |
+| Deal with the Bad Facts; an opinion that states only the strong points is worthless | drp-w-1-2 | ¶8 |
+| A loan claim needs: the agreement (date, how made, amount, repayment date); the advance; the due date passed; non-payment; any acknowledgement; the demand | drp-w-1-21 | ¶7 |
 | Interest: in proceedings for a debt, "the court may, if it thinks fit, include interest at such rate as it thinks fit" for the period from when the cause of action arose to judgment | CLA s 12(1) | ¶9 |
 | A party "is to make an offer of amicable resolution before commencing the action unless the party has reasonable grounds not to do so"; the offer must be in writing and open for at least 14 days | O 5 r 1(2), r 2(1)–(2) ROC p67 | ¶10 |
 | Summary judgment: after the defence is served, on the ground that the defendant has no defence | O 9 r 17(1)(a) ROC p92 | ¶11 |
@@ -213,33 +213,33 @@ Legal Excellence LLP
 
 Marker's notes:
 
-- **Executive summary first** (SN2 ¶14): the answer and the recommendation, in two sentences.
-- **Documents relied on, and the caveat** that the advice may change (SN2 ¶11).
-- **Facts and issues at the outset**, succinctly (SN2 ¶12); headings throughout (¶13).
-- **No legalese** (SN2 ¶9–10): "judgment without a full trial (summary judgment)", not "an
+- **Executive summary first**: the answer and the recommendation, in two sentences.
+- **Documents relied on, and the caveat** that the advice may change.
+- **Facts and issues at the outset**, succinctly; headings throughout (¶13).
+- **No legalese**: "judgment without a full trial (summary judgment)", not "an
   O 9 r 17 application for want of a bona fide defence"; no case names for a lay client. The
   Order 5 offer is explained ("which the court will not see until it deals with costs"), not
   named.
-- **The Bad Facts are met, not hidden** (SN2 ¶24): "maybe by end August", and the misspelt
+- **The Bad Facts are met, not hidden**: "maybe by end August", and the misspelt
   name on the bank record. Leave out any opinion or conjecture the client offers about the other
-  party's character or what he spent the money on: it is not evidence, and it costs credibility
-  (SN1 ¶93(a); SN2 ¶22(d), ¶35). This is the SN2 ¶22(d) sorting of fact, opinion, assumption,
-  conjecture and inference that most candidates skip.
-- **The instalments run to the end of September, as instructed** (WE Annex 1(1)). WE's own
-  schedule runs to 28 October 2025 (WE [9]), later than the instruction. Follow the client.
-- **Interest:** the court's discretion under CLA s 12(1); WE's submissions ask for 5.33%
-  (WE [17] ¶2). "Would ask for" promises nothing.
+  party's character or what he spent the money on: it is not evidence, and it costs credibility.
+  This is the case-analysis sorting of fact, opinion, assumption,
+  conjecture and inference that most candidates skip (drp-w-1-2).
+- **The instalments run to the end of September, as instructed.** The worked example's own
+  schedule runs to 28 October 2025, later than the instruction. Follow the client.
+- **Interest:** the court's discretion under CLA s 12(1); the worked example's submissions ask for 5.33%.
+  "Would ask for" promises nothing.
 - **The District Court**, because S$90,000 is above the Magistrate's Court limit of S$60,000
   and within the District Court limit of S$250,000 (drp-w-0-1).
 - **"Yours sincerely"** to a named individual addressed "Dear Mr Tang".
 
-*Cite: SN2 ¶9–15, ¶22–24, ¶35; SN1 ¶93; WE [2]–[9], Annex 1(1)–(2); O 5 rr 1–2 ROC p67; O 9 r 17 ROC p92; CLA p23 (s 12(1)); drp-w-1-30, drp-w-1-2, drp-w-1-6, drp-w-1-20, drp-w-1-21, drp-w-1-26.*
+*Cite: SN2 ¶9–15, ¶22–24, ¶35; SN1 ¶93; WE [2]–[9], Annex 1(1)–(2); O 5 rr 1–2 ROC p67; O 9 r 17 ROC p92; CLA p23 (s 12(1)); drp-w-1-30, drp-w-1-2, drp-w-1-6, drp-w-1-20, drp-w-1-21, drp-w-1-26; also WE [10]–[11]; WE Annex 1(1); WE [17] ¶2.*
 
 **Q1-2** · `1.I.4`, `1.V.3` · New (WE facts) · 36 minutes · `drp-w-1-30`, `drp-w-1-26`, `drp-w-1-13`
 
 *Sub-point 1.I.4: research memorandum for a partner.*
 
-**Facts (WE [5]–[16], Annex 1(1)–(2); dates of service added for this drill):**
+**Facts (dates of service added for this drill):**
 
 - Same client and loan as Q1-1. The firm sent a letter of demand and a separate Order 5 offer
   on 30 September 2025. Mr Chan ignored both.
@@ -257,9 +257,9 @@ Draft the memo.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
-| Research memo for a partner: follow the firm's or partner's format; technical language matters less than for a client; executive summary; documents relied on; facts and issues at the outset; headings | SN2 ¶11–15 | layout, ¶1–6 |
+| Research memo for a partner: follow the firm's or partner's format; technical language matters less than for a client; executive summary; documents relied on; facts and issues at the outset; headings | drp-w-1-30 | layout, ¶1–6 |
 | "The claimant may apply for summary judgment against any defendant after the defence has been filed and served in an originating claim on the ground that the defendant has no defence to (a) a claim" | O 9 r 17(1)(a) ROC p92 | ¶7 |
 | "Except where the Court otherwise permits, an application under this Rule may not be made after the expiry of 28 days after the date of service of the defence" | O 9 r 17(13) ROC p94 | ¶8 |
 | Time: where an act must be done within a period after a date, the period begins immediately after that date | O 3 r 3(3) ROC p55 | ¶8 |
@@ -395,15 +395,15 @@ F. RECOMMENDATIONS
 
 Marker's notes:
 
-- **Memo, not letter** (SN2 ¶15): To / From / Date / Re, with the firm's format. Case names and
+- **Memo, not letter**: To / From / Date / Re, with the firm's format. Case names and
   rule numbers are right for a partner; they would be wrong for a lay client (Q1-1).
 - **The deadline is worked out, not guessed:** O 9 r 17(13) plus O 3 r 3(3). 24 November plus
-  28 days is 22 December 2025. WE's application was filed on 9 December 2025 (WE [17] ¶2).
+  28 days is 22 December 2025. The worked example's application was filed on 9 December 2025.
 - **Every authority is pinpointed** and comes from the pack (drp-w-1-26, drp-w-0-42).
-- **The Bad Facts are dealt with** (SN2 ¶24): the loose due date and the misspelt name.
+- **The Bad Facts are dealt with**: the loose due date and the misspelt name.
 - **The O 5 offer** is mentioned only as not relied on, never for its terms (O 5 r 2(3)).
 
-*Cite: SN2 ¶11–15; WE [12]–[22]; O 3 r 3(3) ROC p55; O 9 r 9(7)(g), r 17(1)–(7), (13) ROC p87, p92–94; Horizon Capital [2023] SGHC 164 at [58]–[59]; Ritzland [2014] SGHC 62 at [43]–[45]; M2B [2015] 1 SLR 325 at [19]; CLA p23 (s 12(1)); drp-w-1-30, drp-w-1-26, drp-w-1-13, drp-w-0-42.*
+*Cite: SN2 ¶11–15; WE [12]–[22]; O 3 r 3(3) ROC p55; O 9 r 9(7)(g), r 17(1)–(7), (13) ROC p87, p92–94; Horizon Capital [2023] SGHC 164 at [58]–[59]; Ritzland [2014] SGHC 62 at [43]–[45]; M2B [2015] 1 SLR 325 at [19]; CLA p23 (s 12(1)); drp-w-1-30, drp-w-1-26, drp-w-1-13, drp-w-0-42; also WE [5]–[16], Annex 1(1)–(2); WE [17] ¶2; SN2 ¶24.*
 
 ### 1.II Correspondence
 
@@ -451,11 +451,11 @@ Practice Directions, and "properly and concisely set out YFK's claims".
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | The claim: the contract; the clause creating the obligation (deposit refundable within 14 days of the joint inspection); the triggering event (inspection and handover); non-payment by the due date | drp-w-1-21 (SQ p52–53, p119–120) | Letter ¶2–4 |
-| "When a legal practitioner issues a letter of demand, the legal practitioner must not demand in the letter anything that is not recoverable by due process of law" | PCR r 8(4); SN3 ¶5 | Letter ¶5 (S$70,000 only) |
-| Do not demand anything not properly recoverable by due process of law; "it is improper to demand costs when collecting a simple debt" | LSS-PD 1.8.1(a)–(b); SN3 ¶6 | No S$400; no inconvenience |
+| "When a legal practitioner issues a letter of demand, the legal practitioner must not demand in the letter anything that is not recoverable by due process of law" | PCR r 8(4) | Letter ¶5 (S$70,000 only) |
+| Do not demand anything not properly recoverable by due process of law; "it is improper to demand costs when collecting a simple debt" | LSS-PD 1.8.1(a)–(b) | No S$400; no inconvenience |
 | "Where any civil claim made against a person, by a client of a legal practitioner, remains unsatisfied, the legal practitioner must not threaten the institution of any criminal or disciplinary proceedings against the person" | PCR r 8(5); LSS-PD 9.1.2(a)–(e) | Letter ¶6 (proceedings only) |
 | Interest is at the Court's discretion in proceedings: the court "may, if it thinks fit, include interest at such rate as it thinks fit" | CLA s 12(1) | Letter ¶6 ("in proceedings") |
 | A party "is to make an offer of amicable resolution before commencing the action unless the party has reasonable grounds not to do so" | O 5 r 1(2) ROC p67 | Offer ¶2 |
@@ -602,7 +602,7 @@ Marker's notes:
 
 *Sub-point 1.II.1: letter of demand (debt for goods sold).*
 
-**Facts (SN3 ¶12–15, Annexes A1–A2):**
+**Facts:**
 
 - You are a first-year associate at Lawttery Chambers LLC, acting for Preenters Suppliers Pte
   Ltd (PSPL), which makes and sells printing supplies and inks.
@@ -627,14 +627,14 @@ Prepare the letter of demand to be issued on behalf of PSPL to PPPL.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | A debt for goods: the contract (date, how made, goods, price); delivery; the due date passed; non-payment | drp-w-1-21 | ¶2–3 |
-| Name the order as the contract; the invoice terms came afterwards and "cannot retrospectively impose terms" | Cyril-WAN ("Letter of demand"); drp-w-1-4 | ¶2(a), ¶3 |
+| Name the order as the contract; the invoice terms came afterwards and "cannot retrospectively impose terms" | drp-w-1-4 | ¶2(a), ¶3 |
 | Must not demand anything "not recoverable by due process of law" | PCR r 8(4); LSS-PD 1.8.1(a) | ¶4 |
 | "It is improper to demand costs when collecting a simple debt" | LSS-PD 1.8.1(b) | ¶4 (no costs) |
 | Must not threaten criminal proceedings while a civil claim remains unsatisfied, including saying the client may lodge a police report | PCR r 8(5); LSS-PD 9.1.2(a)–(e) | ¶5 (proceedings only) |
-| The demand: what, how much, a deadline, where to pay (once the letter is dated, write the deadline as a date: Cyril-WAN) | drp-w-1-4 [6] | ¶4 |
+| The demand: what, how much, a deadline, where to pay (once the letter is dated, write the deadline as a date) | drp-w-1-4 [6] | ¶4 |
 | The consequence, limited to legal proceedings | drp-w-1-4 [7] | ¶5 |
 
 ```text
@@ -684,24 +684,23 @@ Marker's notes:
 
 - **The client's wish list:** the invoice, yes; interest and legal costs, not demanded now
   (LSS-PD 1.8.1(b); PCR r 8(4)); the police report, never (PCR r 8(5); LSS-PD 9.1.2). "Might
-  have been cheated" is conjecture, not a fact the letter can assert (SN2 ¶22(d)).
+  have been cheated" is conjecture, not a fact the letter can assert.
 - **The order is the contract** (3 June, online form). Don't assert that the invoice terms bind
-  PPPL unless the order form incorporated them (Cyril-WAN). ¶3 states the due date as a fact the
+  PPPL unless the order form incorporated them. ¶3 states the due date as a fact the
   client gives; Q1-17 shows how to plead it once the form's terms are known.
-- **The reminders in one dated sentence** (¶3), as SILE's worked letter does (WE Annex 2(1A)
-  ¶4–5). Don't narrate each call or quote "still processing" (drp-w-1-4 [4]).
+- **The reminders in one dated sentence** (¶3), as SILE's worked letter does. Don't narrate each call or quote "still processing" (drp-w-1-4 [4]).
 - **No bank details are given in the facts**, so the demand says "to our client"; add them if
   the client supplies them.
 - **The Order 5 offer** is still needed before suing, in a separate letter (O 5 r 1(2);
   drp-w-1-6; see Q1-3 for the form).
 
-*Cite: SN3 ¶3–6, ¶12–15, Annexes A1–A2; WE Annex 2(1A); Cyril-WAN ("Letter of demand"); drp-w-1-4, drp-w-1-5, drp-w-1-8.*
+*Cite: SN3 ¶3–6, ¶12–15, Annexes A1–A2; WE Annex 2(1A); Cyril-WAN ("Letter of demand"); drp-w-1-4, drp-w-1-5, drp-w-1-8; also SN2 ¶22(d); WE Annex 2(1A) ¶4–5.*
 
 **Q1-5** · `1.II.4`, `1.I.3` · SN3 ¶29–33 (course exercise) · 36 minutes · `drp-w-1-7`, `drp-w-1-5`, `drp-w-1-3`
 
 *Sub-point 1.II.4: reply to opposing counsel.*
 
-**Facts (SN3 ¶16–33, Annexes B1 and C1):**
+**Facts:**
 
 - You are the senior associate at Lawdable LLC, 11 Law Lane #11-11, The Conundrum, Singapore
   222333 (ref BB/DD/L1845), acting for the Claimant, Kalming Presence Pte Ltd, in HC/OC
@@ -733,15 +732,15 @@ Draft a considered and appropriate response.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
-| Accord another legal practitioner "the proper respect due to a member of a noble and honourable profession"; deal with them "in good faith and in a dignified and courteous manner" | PCR r 7(1)(a)–(b); SN2 fn 4 | whole letter |
-| "A legal practitioner must treat other legal practitioners with courtesy and fairness" | PCR r 7(2); SN3 ¶4 | no reply to the insults |
+| Accord another legal practitioner "the proper respect due to a member of a noble and honourable profession"; deal with them "in good faith and in a dignified and courteous manner" | PCR r 7(1)(a)–(b) | whole letter |
+| "A legal practitioner must treat other legal practitioners with courtesy and fairness" | PCR r 7(2) | no reply to the insults |
 | Be "truthful and accurate in communications with any person involved in or associated with proceedings" | PCR r 9(1)(c) | ¶2 (service facts stated as they are) |
-| Answer every demand or query in their letter, in their order: yes or no, and why | drp-w-1-7 [3]; Cyril-WAN | ¶2–5 |
+| Answer every demand or query in their letter, in their order: yes or no, and why | drp-w-1-7 [3] | ¶2–5 |
 | A regular default judgment is not set aside as of right: "the question for the court is whether the defendant can establish a prima facie defence in the sense of showing that there are triable or arguable issues" | *Mercurine* [2008] SGCA 38 at [60]; drp-w-1-28 | ¶3 ("regularly entered") |
-| Do not refer to without prejudice correspondence in an open letter that may go before the Court | drp-w-1-7 (common mistakes); Cyril-WAN | omitted |
-| Expose the other side's fallacies by stating facts; don't answer an ad hominem with another | SN5 ¶2, ¶15–16; drp-w-1-3 | ¶2–3 |
+| Do not refer to without prejudice correspondence in an open letter that may go before the Court | drp-w-1-7 (common mistakes) | omitted |
+| Expose the other side's fallacies by stating facts; don't answer an ad hominem with another | drp-w-1-3 | ¶2–3 |
 
 ```text
 LAWDABLE LLC
@@ -788,11 +787,11 @@ Marker's notes:
 - **Answer each demand, in TKK's order:** consent (¶2), withdrawal (¶3), the threatened stay
   application and costs (¶4). The 6:00pm deadline is met by replying on 9 July.
 - **Rise above the tone** (PCR r 7(1)–(2)). Don't answer "sleeping at the wheel" or
-  "opportunistic", and don't threaten a Law Society complaint (Cyril-WAN). TKK's opening is an
+  "opportunistic", and don't threaten a Law Society complaint. TKK's opening is an
   ad hominem, and "crystal clear … so consent" assumes the conclusion it needs (circular
-  reasoning: SN5 ¶15–16, ¶19–20). The reply exposes both by stating the facts that matter
+  reasoning; drp-w-1-3). The reply exposes both by stating the facts that matter
   (regular service, regular judgment), not by naming the fallacies.
-- **Don't call their 24-hour deadline "unreasonable":** it hands them urgency (Cyril-WAN).
+- **Don't call their 24-hour deadline "unreasonable":** it hands them urgency.
 - **Don't volunteer what you won't do** on a step only they can take (a stay application).
   Say only that you will respond.
 - **Don't refer to the without prejudice mediation offer** of March 2024.
@@ -801,9 +800,9 @@ Marker's notes:
   depends on proper service at the registered office: confirm before asserting it (PCR
   r 9(1)(c); drp-w-0-14).
 - **No pleasantries,** no summary of their letter, and the firm's name as it appears on the
-  correspondence (SN3 ¶16 says "Lawdable LLP"; Annexes B1 and C1 say "Lawdable LLC").
+  correspondence (the exercise's narrative says "Lawdable LLP"; its annexed letters say "Lawdable LLC").
 
-*Cite: SN3 ¶4, ¶16–33, Annexes B1, C1; SN5 ¶2, ¶15–16, ¶19–20; PCR r 7(1)–(2), r 9(1)(c); Mercurine [2008] SGCA 38 at [60]; Cyril-WAN ("Response to Letter of Demand"); drp-w-1-7, drp-w-1-3, drp-w-1-28.*
+*Cite: SN3 ¶4, ¶16–33, Annexes B1, C1; SN5 ¶2, ¶15–16, ¶19–20; PCR r 7(1)–(2), r 9(1)(c); Mercurine [2008] SGCA 38 at [60]; Cyril-WAN ("Response to Letter of Demand"); drp-w-1-7, drp-w-1-3, drp-w-1-28; also SN2 fn 4; SN3 ¶16 ("Lawdable LLP").*
 
 ### 1.III Affidavits
 
@@ -853,7 +852,7 @@ Prepare the affidavit in support of the application.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | "If a document is required to be served personally and it is impractical to serve it personally, a party may apply to serve it by substituted service" | O 7 r 7(1) ROC p78 | ¶7 |
 | "The Court may order any method of substituted service that is effective in bringing the document to the notice of the person to be served, including the use of electronic means" | O 7 r 7(2) | ¶9 |
@@ -961,7 +960,7 @@ Marker's notes:
   second affidavit from Mr Tan would also do.
 - **"Affirmed"**, because Mr Chin is non-Christian. The memo flags this.
 - **Facts only** (O 15 r 25(1)): no "the Defendant is clearly evading service". "Clearly",
-  "deliberately" and "blatantly" carry opinion (SN1 ¶93(a), (f)); the facts in ¶5 and ¶7 do the
+  "deliberately" and "blatantly" carry opinion; the facts in ¶5 and ¶7 do the
   work.
 - **Leave out:** the merits of the possession claim; the sale completing on 9 February 2026
   (irrelevant to service); legal argument; any without prejudice correspondence.
@@ -973,13 +972,13 @@ Marker's notes:
   why it still works. Adding AR registered post as a second mode (StCPD 28(3)) is optional,
   since the summons prays only for posting.
 
-*Cite: PYP25 p6–10; O 7 r 7 ROC p78; StCPD 28 (as printed in PYP25 p6–7, and current); Form31; O 15 r 25 ROC p147; PCR r 9(2)(h); drp-w-1-9 to drp-w-1-11.*
+*Cite: PYP25 p6–10; O 7 r 7 ROC p78; StCPD 28 (as printed in PYP25 p6–7, and current); Form31; O 15 r 25 ROC p147; PCR r 9(2)(h); drp-w-1-9 to drp-w-1-11; also SN1 ¶93(a), (f).*
 
 **Q1-7** · `1.III.4`, `1.III.1`, `1.III.2` · SN3 ¶16–28 (course exercise) · 36 minutes · `drp-w-1-12`, `drp-w-1-9`, `drp-w-1-28`
 
 *Sub-point 1.III.4: affidavit to set aside a default judgment.*
 
-**Facts (SN3 ¶16–28, Annex B1):**
+**Facts:**
 
 - You are a senior associate at Tan Ku Ku LLP (TKK), acting for Aggressif Marketing Pte Ltd
   (AM; UEN 456000456A), 12 Hostile Drive #12-00 Pressure Point, Singapore 444554, the Defendant
@@ -1020,7 +1019,7 @@ Draft Mr Mun's affidavit.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | The Court may, "if it is in the interests of justice, revoke any judgment or order obtained or set aside anything which was done — (a) without notice to, or in the absence of, the party affected" | O 3 r 2(8)(a), as quoted in *Zhang Jinhua* [2024] SGHC 180 at [28] | ¶2, ¶17 |
 | Apply within 14 days of learning of the judgment | O 3 r 2(10); drp-w-0-23 | ¶8 |
@@ -1028,7 +1027,7 @@ Draft Mr Mun's affidavit.
 | Regular judgment: "whether the defendant can establish a prima facie defence in the sense of showing that there are triable or arguable issues"; "the first and foremost consideration"; an "evaluative assessment of the merits of the defence based on the evidence, albeit on a preliminary basis"; mere assertions are not enough | *Mercurine* at [60]; *U Myo Nyunt* [2021] SGCA 73 at [61], [64]; *Zhang Jinhua* at [27] | ¶9–16 |
 | "As a rule of thumb, the longer the delay, the more cogent the merits of the setting-aside application have to be" | *Mercurine* at [97] | ¶4–8 |
 | Facts to depose: service and who received the papers; why the deadline was missed; acted promptly; the defence as facts (clauses), with a draft defence | drp-w-1-12 | ¶4–16 |
-| Only relevant facts; no legal argument; no WP material | O 15 r 25(1); Cyril-Aff ¶6; drp-w-1-10 | throughout |
+| Only relevant facts; no legal argument; no WP material | O 15 r 25(1); drp-w-1-10 | throughout |
 | Form: summons number top left; top-right line (party; maker; ordinal; filing date); maker block; consecutively numbered paragraphs; figures for numbers; jurat | SCPD 78(1)(c), (3); Form 31 Notes 1–5 | heading, jurat |
 
 ```text
@@ -1141,24 +1140,24 @@ Marker's notes:
 - **Regular judgment.** Service at the registered office is not disputed, so the affidavit
   doesn't attack it. That points the submissions at *Mercurine* at [60] (Q1-26).
 - **Clauses, not argument.** Depose to the clauses and the facts. Whether cl 8.3 excludes
-  liability in negligence is for the submissions (Cyril-Aff ¶6; drp-w-1-10).
+  liability in negligence is for the submissions (drp-w-1-10).
 - **Never invent facts:** whether KP approved the campaign under cl 6.2 is not in the
   instructions, so ¶11 quotes the clause and goes no further. Take instructions before adding
   approval (PCR r 9(2)(h)(i)).
 - **Don't mention** the without prejudice mediation offer, and don't exhibit documents already
-  on the court file (the OC, SOC and Judgment: Cyril-WAN).
-- **Exhibit marks** follow SN3 ¶28 ("exhibit AM-1").
+  on the court file (the OC, SOC and Judgment).
+- **Exhibit marks** follow the exercise ("exhibit AM-1").
 - **Form** (Q1-6's shortcuts don't apply here): summons number top left; the top-right line
   (party; maker; ordinal; filing date); the court heading and parties; maker block with the
   office address, because Mr Mun makes it in his occupational capacity (Form 31); jurat.
 
-*Cite: SN3 ¶16–28, Annex B1; O 3 r 2(8), (10) (drp-w-0-23); Mercurine [2008] SGCA 38 at [43], [60], [74], [97]; U Myo Nyunt [2021] SGCA 73 at [61], [64]; Zhang Jinhua [2024] SGHC 180 at [27]–[28]; Form31; SCPD 78; O 15 r 25 ROC p147; drp-w-1-9, drp-w-1-10, drp-w-1-12, drp-w-1-28.*
+*Cite: SN3 ¶16–28, Annex B1; O 3 r 2(8), (10) (drp-w-0-23); Mercurine [2008] SGCA 38 at [43], [60], [74], [97]; U Myo Nyunt [2021] SGCA 73 at [61], [64]; Zhang Jinhua [2024] SGHC 180 at [27]–[28]; Form31; SCPD 78; O 15 r 25 ROC p147; drp-w-1-9, drp-w-1-10, drp-w-1-12, drp-w-1-28; also Cyril-Aff ¶6; Cyril-WAN ("Affidavit": don't exhibit what is on the court file); SN3 ¶28.*
 
 **Q1-8** · `1.III.5`, `1.III.1`, `1.III.2` · WE ¶12–14 (SILE worked example) · 36 minutes · `drp-w-1-13`, `drp-w-1-9`, `drp-w-1-10`
 
 *Sub-point 1.III.5: affidavit for summary judgment.*
 
-**Facts (WE [2]–[7], [12]–[14], Annex 1(1)–(2)):**
+**Facts:**
 
 - Same loan as Q1-1. Mr Tang Lee Ming (NRIC S2200113Q), businessman, of 74B Hibiscus Lane,
   Singapore 323074, sued Mr Chan Long Chueng (NRIC S2400045T), of Block 20 Kallang Bahru Lane
@@ -1183,13 +1182,13 @@ Draft Mr Tang's affidavit in support of summary judgment under O 9 r 17, in full
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | The claimant may apply after the defence is filed and served "on the ground that the defendant has no defence to (a) a claim" | O 9 r 17(1)(a) ROC p92 | ¶3 |
 | The claimant's affidavit "must contain all the evidence that is necessary or material to the claim"; no further affidavits without approval | O 9 r 17(2), (6) ROC p93 | ¶5–15 (every element) |
-| Prima facie case: the loan agreement (date, how made, amount, repayment date); the advance; the due date passed; non-payment; any acknowledgement; the demand | drp-w-1-13; drp-w-1-21 (WE [10]–[11]) | ¶5–13 |
+| Prima facie case: the loan agreement (date, how made, amount, repayment date); the advance; the due date passed; non-payment; any acknowledgement; the demand | drp-w-1-13; drp-w-1-21 | ¶5–13 |
 | No defence: the Defence only "does not admit" each paragraph; no facts or particulars | drp-w-1-13 | ¶14–15 |
-| Belief or advice on a conclusion: "I have been advised and verily believe that …", never instead of the facts | WE [11] Annex 2(3) ¶4, ¶15; drp-w-1-9 [4] | ¶4 |
+| Belief or advice on a conclusion: "I have been advised and verily believe that …", never instead of the facts | drp-w-1-9 [4] | ¶4 |
 | Form: summons number top left; top-right line (party; maker; ordinal; filing date); State Courts heading; maker block (name; residential address; occupation; description); numbered paragraphs; dates and sums in figures; jurat; exhibits marked | SCPD 78(1)(c), (3); StCPD 60(2)(d); Form 31 and Notes 1–5; O 15 r 19 ROC p145 | heading, ¶1–3, jurat |
 | No photograph: that is only for an AEIC in an originating claim | O 15 r 19(2) | maker block |
 | Only relevant facts; no law; no WP offer | O 15 r 25(1); drp-w-1-10 | throughout |
@@ -1291,22 +1290,22 @@ Marker's notes:
 - **O 9 r 17(2) is the test:** "all the evidence that is necessary or material". It is the
   claimant's one chance (r 17(6)), so every element of the loan has a paragraph and an exhibit.
 - **Quote the admissions**, with dates and times (¶8–11). They are the answer to any defence.
-- **Meet the Bad Facts** (SN2 ¶24): "maybe by end August?" is met by "Of course, my friend" and
+- **Meet the Bad Facts**: "maybe by end August?" is met by "Of course, my friend" and
   "Ya" (¶6, ¶9); the misspelt name on the transfer record is explained (¶7).
 - **No law:** no *M2B* or *Ritzland*. They belong in the submissions (Q1-24). ¶4 is a belief on
-  the conclusion, in SILE's own words (WE Annex 2(3) ¶4), and the facts follow it.
+  the conclusion, in SILE's own words, and the facts follow it.
 - **No WP offer.** The O 5 offer of 30 September 2025 is not mentioned; only the open letter of
   demand is exhibited (drp-w-1-10).
 - **Form** (drp-w-1-9): the summons number top left; the top-right line; the State Courts
   heading; the maker block; "AFFIRMED"; exhibits in the maker's initials.
-- **Differs from WE:**
-  - the exhibit initials are the maker's (TLM), where WE uses "CLM";
-  - the name is spelt consistently (WE's jurat and exhibit sheet say "Tan" and "Chua": WE
-    [15]–[16]);
+- **Differs from the worked example:**
+  - the exhibit initials are the maker's (TLM), where the worked example uses "CLM";
+  - the name is spelt consistently (the worked example's jurat and exhibit sheet say "Tan"
+    and "Chua");
   - the letter of demand's date is filled in, and the 31 August and September messages are
     quoted.
 
-*Cite: WE [2]–[7], [12]–[16], Annex 1(1)–(2); O 9 r 17 ROC p92–93; O 15 rr 19, 25 ROC p145, p147; SCPD 78; StCPD 60; Form31; drp-w-1-9, drp-w-1-10, drp-w-1-13.*
+*Cite: WE [2]–[7], [12]–[16], Annex 1(1)–(2); O 9 r 17 ROC p92–93; O 15 rr 19, 25 ROC p145, p147; SCPD 78; StCPD 60; Form31; drp-w-1-9, drp-w-1-10, drp-w-1-13; also WE [10]–[11]; WE [11] Annex 2(3) ¶4, ¶15; SN2 ¶24; WE Annex 2(3) ¶4; WE [15]–[16].*
 
 **Q1-9** · `1.III.6`, `1.III.1`, `1.III.2` · New (facts from PYP 2025 Q1, Civil Litigation) · 36 minutes · `drp-w-1-14`, `drp-w-1-9`
 
@@ -1342,7 +1341,7 @@ Draft Mr Lee's supporting affidavit, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | "An originating process or other court document may be served out of Singapore with the Court's approval if it can be shown that the Court has the jurisdiction or is the appropriate court to hear the action" | O 8 r 1(1) ROC p78 | ¶4–14 |
 | To obtain approval, apply by summons without notice supported by affidavit which must state "(a) why the Court has the jurisdiction or is the appropriate court to hear the action; (b) in which country or place the defendant is, or probably may be found; and (c) whether the validity of the originating process needs to be extended" | O 8 r 1(2) | (a) ¶4–14; (b) ¶15; (c) ¶16 |
@@ -1521,7 +1520,7 @@ Draft Mr Ong's supporting affidavit, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | The application may be by summons without notice "supported by an affidavit stating the urgency and explaining why the defendant should not be informed about the application, and the merits" | O 13 r 1(3) ROC p117 | ¶4–7, ¶8–13 |
 | "A party applying for an injunction … has the duty to disclose to the Court all material facts that it knows or reasonably ought to know, including any matter that may affect the merits of its case adversely" | O 13 r 1(5) | ¶15–16, ¶19 |
@@ -1683,7 +1682,7 @@ Marker's notes:
 
 *Sub-point 1.III.8: affidavit for a stay for arbitration.*
 
-**Facts (SN4 ¶23–24, Annex 3; dates of the procedural steps added for this drill):**
+**Facts (dates of the procedural steps added for this drill):**
 
 - DEF Investments Sdn Bhd (DEF; Malaysian Company Registration No. X12345Y), a Malaysian
   company, sues GHI Holdings Pte Ltd (GHI; UEN 698000754U) in HC/OC 678/2024 for breach of a
@@ -1714,7 +1713,7 @@ Draft Ms How's affidavit in full, for filing, keeping what is sound in her draft
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | If the defendant challenges jurisdiction, the Court must "direct the defendant to file and serve the necessary application with supporting affidavit within 14 days after the date of the case conference" | O 9 r 7(2)(a) ROC p85–86 | ¶4, ¶15 |
 | The defendant "need not file and serve a defence on the merits but must file and serve a defence stating the ground on which the defendant is challenging the jurisdiction"; that defence "is not treated as a submission to jurisdiction" | O 6 r 7(4), (6) ROC p71–72 | ¶13–14 |
@@ -1725,7 +1724,7 @@ Draft Ms How's affidavit in full, for filing, keeping what is sound in her draft
 | AA only: the applicant "was, at the time when the proceedings were commenced, and still remains, ready and willing to do all things necessary to the proper conduct of the arbitration" | AA s 6(2)(b) | ¶16 (included for safety) |
 | Facts to depose: the claim and procedural history; the clause in full; the dispute within it; international or domestic; no step; readiness to arbitrate | drp-w-1-16 | ¶4–16 |
 | A belief on a conclusion of law: "advised and verily believes", for the conclusion only, never instead of the facts; no argument on the law of stays | drp-w-1-9 [4]; drp-w-1-16 | ¶5, ¶18 |
-| Jurisdiction challenge: say nothing on the merits | SN4 Annex 3 ¶6; drp-w-1-9 | ¶6 |
+| Jurisdiction challenge: say nothing on the merits | drp-w-1-9 | ¶6 |
 
 ```text
 HC/SUM 2389/2024              Df; Annie How Du Tings; 1st; 2.9.2024
@@ -1857,16 +1856,16 @@ Marker's notes:
     law to the solicitors;
   - her description "Defendant" is corrected to "Operations Director of the Defendant" (Form 31:
     the description says who the maker is);
-  - her ¶6 (merits withheld to avoid submitting to jurisdiction) is kept, in SILE's words: it is
-    SN4 Annex 3 ¶6 and O 6 r 7(6).
+  - her ¶6 (merits withheld to avoid submitting to jurisdiction) is kept, in SILE's words: it
+    reflects O 6 r 7(6).
 - **Quote the clause in full** (¶8): the mandatory words "shall be referred to and finally
   resolved by arbitration" answer DEF's "optional" point before it is made (Q1-25).
 - **No law** on stays in the affidavit (drp-w-1-16): *Tomolugen* and *Carona* go in the
   submissions.
 
-*Cite: SN4 ¶23–24, Annex 3; O 6 r 7(4)–(6) ROC p71–72; O 9 r 7(2) ROC p85–86; IAA ss 5(2)(a), 6(1)–(2); AA s 6(2)(b); Tomolugen [2015] SGCA 57 at [27], [63]–[64]; Carona [2008] SGCA 34 at [55]; drp-w-1-9, drp-w-1-16, drp-w-1-27.*
+*Cite: SN4 ¶23–24, Annex 3; O 6 r 7(4)–(6) ROC p71–72; O 9 r 7(2) ROC p85–86; IAA ss 5(2)(a), 6(1)–(2); AA s 6(2)(b); Tomolugen [2015] SGCA 57 at [27], [63]–[64]; Carona [2008] SGCA 34 at [55]; drp-w-1-9, drp-w-1-16, drp-w-1-27; also SN4 Annex 3 ¶6.*
 
-**Q1-12** · `1.III.8`, `1.IV.5`, `1.III.1`, `1.III.2` · New (facts from SQ 2023-S Q1, Civil Litigation) · 36 minutes · `drp-w-1-31`, `drp-w-1-16`, `drp-w-1-22`, `drp-w-1-9`
+**Q1-12** · `1.III.8`, `1.IV.5`, `1.III.1`, `1.III.2` · New (facts from SQ 2023-S Q1, Civil Litigation) · 36 minutes · `drp-w-1-31`, `drp-w-1-22`, `drp-w-1-9`
 
 *Sub-point 1.III.8: a jurisdiction challenge that is not a stay for arbitration (the Defence
 stating the ground, and the supporting affidavit).*
@@ -1920,7 +1919,7 @@ You are Ms Teo. Draft in full, for filing:
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | A defendant "challenging the jurisdiction of the Court on the ground that the parties have agreed to refer their dispute to arbitration or on any other ground … need not file and serve a defence on the merits but must file and serve a defence stating the ground on which the defendant is challenging the jurisdiction" | O 6 r 7(4) ROC p71–72 (drp-w-0-24) | Defence ¶1–5 |
 | The challenge may be that "(a) the Court has no jurisdiction to hear the action; or (b) the Court should not exercise jurisdiction to hear the action" | O 6 r 7(5) | Defence ¶1–3 (a); ¶4 (b) |
@@ -1930,12 +1929,12 @@ You are Ms Teo. Draft in full, for filing:
 | The General Division has jurisdiction in personam where the defendant is served "outside Singapore in the circumstances authorised by and in the manner prescribed by Rules of Court" | SCJA s 16(1)(a)(ii) | Defence ¶1–3; Aff ¶24 |
 | Service out may be effected "(a) according to the manner contractually agreed between the parties"; (b) under a Civil Procedure Convention; (c) through the foreign government; (d) through its judicial authority; (e) through a Singapore consular authority; "(f) according to the manner provided by the law of that foreign country"; and nothing may be done "contrary to the laws of the foreign country" | O 8 r 2(1), (6) (drp-w-0-19) | Defence ¶2; Aff ¶11–15 |
 | Front-door service "will be proper service if (a) this was a method contractually agreed between A and Z, or (b) this is a method that is provided for by the relevant Australian laws" | SQ p117 (rubric, 2023-S Q1.4) | Aff ¶11–15 |
-| Approval to serve out needs it shown "that the Court has the jurisdiction or is the appropriate court to hear the action"; to show that, information showing "(a) there is a good arguable case that there is sufficient nexus to Singapore; (b) Singapore is the forum conveniens; and (c) there is a serious question to be tried on the merits of the claim" | O 8 r 1(1) ROC p78; SCPD 63(2) (drp-w-0-18; SYL [42(c)]) | Defence ¶3–4; Aff ¶16–23 |
-| On an application without notice "the applicant must disclose to the court all matters within his knowledge which might be material even if they are prejudicial to the applicant's claim" | SYL [42(e)]: *Manharlal* [2014] 3 SLR 1161 at [78]–[84]; *CZD v CZE* [2023] 5 SLR 806 at [46] | Defence ¶3; Aff ¶16–20 |
+| Approval to serve out needs it shown "that the Court has the jurisdiction or is the appropriate court to hear the action"; to show that, information showing "(a) there is a good arguable case that there is sufficient nexus to Singapore; (b) Singapore is the forum conveniens; and (c) there is a serious question to be tried on the merits of the claim" | O 8 r 1(1) ROC p78; SCPD 63(2) (drp-w-0-18) | Defence ¶3–4; Aff ¶16–23 |
+| On an application without notice "the applicant must disclose to the court all matters within his knowledge which might be material even if they are prejudicial to the applicant's claim" | *Manharlal* [2014] 3 SLR 1161 at [78]–[84]; *CZD v CZE* [2023] 5 SLR 806 at [46] | Defence ¶3; Aff ¶16–20 |
 | The application with supporting affidavit within 14 days after the case conference | O 9 r 7(2)(a) ROC p85–86 (drp-w-0-30) | Aff ¶3, ¶10 |
-| Facts to depose: the claim and procedural history; the ground and its facts (the service, what was not disclosed, the connections abroad); no step on the merits | drp-w-1-31, drp-w-1-16 | Aff ¶5–23 |
+| Facts to depose: the claim and procedural history; the ground and its facts (the service, what was not disclosed, the connections abroad); no step on the merits | drp-w-1-31 | Aff ¶5–23 |
 | The affidavit contains "only relevant facts"; facts not within the maker's knowledge give their source (information and belief) | O 15 r 25(1) ROC; Form 31 Notes 1–2 (drp-w-1-9, drp-w-1-10) | Aff ¶2, ¶14, ¶20, ¶24 |
-| Jurisdiction challenge: say nothing on the merits ("it respectfully chose not to do so … as we have been advised that it may amount to a submission to jurisdiction") | SN4 Annex 3 ¶6; drp-w-1-9 | Aff ¶4 |
+| Jurisdiction challenge: say nothing on the merits ("it respectfully chose not to do so … as we have been advised that it may amount to a submission to jurisdiction") | drp-w-1-9 | Aff ¶4 |
 
 **(a) The Defence (Jurisdiction)**
 
@@ -2240,18 +2239,18 @@ Marker's notes:
       service: agreed between the parties, or provided by Australian law. The facts that meet
       them are Aff ¶11–15;
     - **non-disclosure.** The applicant for approval without notice must disclose all material
-      matters, even if prejudicial (SYL [42(e)]). Mr Tan's "accepted without complaint" left
+      matters, even if prejudicial. Mr Tan's "accepted without complaint" left
       out a written rejection and an engineer's report that go both to "a serious question to
       be tried" and to where the dispute is centred (SCPD 63(2)(b)–(c)): Aff ¶16–20. The
       consequence: an order obtained without full and frank disclosure is "liable to be set
       aside", even if the non-disclosure was innocent, and this applies to leave to serve out
       as to injunctions (*Manharlal Trikamdas Mody v Sumikin Bussan International (HK) Ltd*
-      [2014] SGHC 123 at [78]–[79], [83], cited at SYL [42(e)]). A cannot answer that the
+      [2014] SGHC 123 at [78]–[79], [83]). A cannot answer that the
       Court would have granted approval anyway (at [91]); in *Manharlal* leave was set aside
       on this ground (at [92]). Mention of the documents in an exhibit alone is not enough:
       the facts must be fairly stated in the affidavit (at [82]). The Court keeps an
       overriding discretion whether to set aside, applying proportionality (*The "Vasiliy
-      Golovnin"* [2008] SGCA 39 at [84], [108]–[110]; SYL p23 [150(b)]), so Z's case is
+      Golovnin"* [2008] SGCA 39 at [84], [108]–[110]), so Z's case is
       stronger the more obvious the omission was: A had the letter for a year (Aff ¶20).
   - *Should not exercise jurisdiction* (O 6 r 7(5)(b)): Singapore is "not the appropriate
     court". The 2026 course materials state no test for this beyond the words of O 8 r 1(1),
@@ -2264,12 +2263,12 @@ Marker's notes:
   jurisdiction / not the appropriate court" is not stated in the 2026 course materials (the
   Detailed Syllabus, the Civil Litigation lecture 1 slides, the Written Advocacy Study Notes
   and the ROC were searched on 30 Nov 2026). If an exam asks for submissions on this ground,
-  use the drp-w-1-24 skeleton, set out O 6 r 7(5), O 8 r 1(1), SCPD 63(2)–(3) and SYL [42(e)],
-  and argue from the facts.
+  use the drp-w-1-24 skeleton, set out O 6 r 7(5), O 8 r 1(1), SCPD 63(2)–(3) and *Manharlal*
+  at [78]–[84], and argue from the facts.
 - **Nothing on the merits.** The Defence does not reproduce or answer the Statement of
   Claim's paragraphs (Form 13 ¶1, ¶5–8 are for a defence on the merits): a defendant
   challenging jurisdiction files only a Defence (Jurisdiction) (*Beltran* at [52]–[54]). The
-  affidavit says Z has a defence but keeps it back (SN4 Annex 3 ¶6). The facts about the
+  affidavit says Z has a defence but keeps it back. The facts about the
   defective units are deposed only because they are what A failed to disclose and where the
   evidence is (Aff ¶17–23); they are not argued as a defence.
 - **Don't counterclaim** for the defective units: invoking the Court's jurisdiction is a step
@@ -2289,7 +2288,7 @@ Marker's notes:
 - Everything beyond SQ 2023-S Q1 (names, dates, sums, the defects, the advice on NSW law, the
   non-disclosure) was added for this drill.
 
-*Cite: SQ p117–118 (2023-S Q1, rubric); O 6 r 6(2), (4), r 7(2), (4)–(6) ROC p70–72; O 6 r 12(4)(b) ROC p73–74; O 8 r 1(1) ROC p78; O 8 r 2(1), (6); O 9 r 7(2) ROC p85–86; O 15 r 25(1); SCPD 63(2)–(3); SCJA s 16(1)(a)(ii); Form 13 (Defence ¶2–4, certification); Form 31; SYL p6 [42(c)], [42(e)], p8 [54]; Beltran [2023] SGHC 340 at [51]–[54]; SN4 Annex 3 ¶6; drp-w-1-31, drp-w-1-16, drp-w-1-22, drp-w-1-9, drp-w-1-10; drp-w-0-18, drp-w-0-19, drp-w-0-24.*
+*Cite: SQ p117–118 (2023-S Q1, rubric); O 6 r 6(2), (4), r 7(2), (4)–(6) ROC p70–72; O 6 r 12(4)(b) ROC p73–74; O 8 r 1(1) ROC p78; O 8 r 2(1), (6); O 9 r 7(2) ROC p85–86; O 15 r 25(1); SCPD 63(2)–(3); SCJA s 16(1)(a)(ii); Form 13 (Defence ¶2–4, certification); Form 31; SYL p6 [42(c)], [42(e)], p8 [54]; Beltran [2023] SGHC 340 at [51]–[54]; SN4 Annex 3 ¶6; drp-w-1-31, drp-w-1-22, drp-w-1-9, drp-w-1-10; drp-w-0-18, drp-w-0-19, drp-w-0-24; also SYL [42(c)]; SYL [42(e)].*
 
 **Q1-13** · `1.III.8`, `1.III.1`, `1.III.2` · New (facts from SQ 2023-S Q1, Civil Litigation; follows Q1-12) · 36 minutes · `drp-w-1-31`, `drp-w-1-9`, `drp-w-1-10`
 
@@ -2342,15 +2341,15 @@ You are Mr Koh. Draft in full, for filing, Mr Tan's affidavit in reply in HC/SUM
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | The Court must "direct the claimant to file and serve any affidavit in reply within 14 days thereafter, with no further affidavits to be filed without the Court's approval" | O 9 r 7(2)(b) ROC p86; SQ p118 (rubric, 2023-S Q1.6) | Aff ¶3; filed by 18 December 2026; every point answered now |
 | Approval to serve out if "the Court has the jurisdiction or is the appropriate court to hear the action" | O 8 r 1(1) ROC p78 | Aff ¶20 |
-| Information showing "(a) there is a good arguable case that there is sufficient nexus to Singapore; (b) Singapore is the forum conveniens; and (c) there is a serious question to be tried on the merits of the claim" | SCPD 63(2) (drp-w-0-18; SYL [42(c)]) | Aff ¶5–9, ¶18–19 |
+| Information showing "(a) there is a good arguable case that there is sufficient nexus to Singapore; (b) Singapore is the forum conveniens; and (c) there is a serious question to be tried on the merits of the claim" | SCPD 63(2) (drp-w-0-18) | Aff ¶5–9, ¶18–19 |
 | Nexus factors: a contract "made in Singapore, or … made as a result of an essential step being taken in Singapore"; "by its terms, or by implication, governed by the law of Singapore"; "a breach committed in Singapore" | SCPD 63(3)(d)(i), (iii), (e); SQ p118 rubric (governing law "is a relevant factor") | Aff ¶5–6 |
 | With approval, service may be effected "(f) according to the manner provided by the law of that foreign country"; nothing "contrary to the laws of the foreign country" | O 8 r 2(1)(f), (6) (drp-w-0-19) | Aff ¶11–13 |
 | An originating claim to be served out of Singapore with the Court's approval is valid for service for 6 months beginning with the date of its issue (3 months for service in Singapore) | O 6 r 3(1)(a)–(b), current text in force from 1 Dec 2023 (drp-w-0-12) | Aff ¶12 |
-| On an application without notice "the applicant must disclose to the court all matters within his knowledge which might be material even if they are prejudicial to the applicant's claim"; an order obtained in breach is liable to be set aside even if the non-disclosure was innocent; the applicant cannot argue the Court would have decided the same way; the facts must be fairly stated in the affidavit, not left in exhibits; the Court keeps "an overriding discretion" whether to set aside, and "the nature and the reasons for the disclosure are crucial" | SYL [42(e)], p23 [150(b)]; *Manharlal* [2014] SGHC 123 at [78]–[79], [82]–[83], [91]–[92]; *The "Vasiliy Golovnin"* [2008] SGCA 39 at [84]–[87], [108]–[110] (drp-w-1-31) | Aff ¶15–17 |
+| On an application without notice "the applicant must disclose to the court all matters within his knowledge which might be material even if they are prejudicial to the applicant's claim"; an order obtained in breach is liable to be set aside even if the non-disclosure was innocent; the applicant cannot argue the Court would have decided the same way; the facts must be fairly stated in the affidavit, not left in exhibits; the Court keeps "an overriding discretion" whether to set aside, and "the nature and the reasons for the disclosure are crucial" | *Manharlal* [2014] SGHC 123 at [78]–[79], [82]–[83], [91]–[92]; *The "Vasiliy Golovnin"* [2008] SGCA 39 at [84]–[87], [108]–[110] (drp-w-1-31) | Aff ¶15–17 |
 | The affidavit contains "only relevant facts"; facts not within the maker's knowledge give their source | O 15 r 25(1); Form 31 Notes 1–2 (drp-w-1-9, drp-w-1-10) | Aff ¶2, ¶11, ¶20 |
 
 **The affidavit in reply**
@@ -2545,7 +2544,7 @@ Marker's notes:
     ("Where the Court's approval has been obtained", O 8 r 2(1)). If the approval is set aside,
     service under it goes too.
 - **Non-disclosure: correct it in full, in the affidavit itself.** The duty is to disclose all
-  matters that "might be material even if they are prejudicial" (SYL [42(e)]). *Manharlal* (as
+  matters that "might be material even if they are prejudicial". *Manharlal* (as
   summarised in drp-w-1-31) closes three escape routes:
   - innocence alone does not save the order (at [78]–[79]);
   - A cannot say the Court would have granted approval anyway (at [91]);
@@ -2558,7 +2557,7 @@ Marker's notes:
   - **The Court keeps a discretion.** Material non-disclosure is a ground to set the order
     aside, but "the courts always retain an overriding discretion whether or not to do so",
     applying proportionality to weigh the omission against its impact (*The "Vasiliy Golovnin"*
-    [2008] SGCA 39 at [84], cited at SYL p23 [150(b)] for all applications without notice;
+    [2008] SGCA 39 at [84], which applies to all applications without notice;
     *Manharlal* at [79]). "The nature and the reasons for the disclosure are crucial": deliberate
     suppression, unlike an innocent omission, needs a special case before the Court keeps the
     order (*Vasiliy Golovnin* at [108]–[109]). An obvious omission made with time to check
@@ -2582,13 +2581,13 @@ Marker's notes:
 - Everything beyond SQ 2023-S Q1 and Q1-12's facts (the invoices, the re-service, the NSW advice,
   names and dates) was added for this drill.
 
-*Cite: SQ p117–118 (2023-S Q1, rubric Q1.4–1.6); O 6 r 3(1)(a) (current text; drp-w-0-12); O 8 r 1(1)–(2) ROC p78–79; O 8 r 2(1)(f), (6); O 9 r 7(2)(b) ROC p86; O 15 r 25(1); SCPD 63(2)–(3); Form 31; SYL p6 [42(c)], [42(e)]; Manharlal [2014] SGHC 123 at [78]–[79], [82]–[83], [91]–[92]; The "Vasiliy Golovnin" [2008] SGCA 39 at [84]–[87], [108]–[110] (SYL p23 [150(b)]; read on eLitigation 1 Dec 2026); SCJA s 16(1)(a)(ii); O 6 r 6(4), r 7(6); O 9 r 7(1); drp-w-1-31, drp-w-1-9, drp-w-1-10; drp-w-0-18, drp-w-0-19.*
+*Cite: SQ p117–118 (2023-S Q1, rubric Q1.4–1.6); O 6 r 3(1)(a) (current text; drp-w-0-12); O 8 r 1(1)–(2) ROC p78–79; O 8 r 2(1)(f), (6); O 9 r 7(2)(b) ROC p86; O 15 r 25(1); SCPD 63(2)–(3); Form 31; SYL p6 [42(c)], [42(e)]; Manharlal [2014] SGHC 123 at [78]–[79], [82]–[83], [91]–[92]; The "Vasiliy Golovnin" [2008] SGCA 39 at [84]–[87], [108]–[110] (SYL p23 [150(b)]; read on eLitigation 1 Dec 2026); SCJA s 16(1)(a)(ii); O 6 r 6(4), r 7(6); O 9 r 7(1); drp-w-1-31, drp-w-1-9, drp-w-1-10; drp-w-0-18, drp-w-0-19; also SYL [42(c)]; SYL [42(e)], p23 [150(b)]; SYL [42(e)].*
 
 **Q1-14** · `1.III.9`, `1.III.1`, `1.III.2` · New (facts from SN4 ¶21 and Annex 2) · 36 minutes · `drp-w-1-17`, `drp-w-1-9`
 
 *Sub-point 1.III.9: affidavit for any other application (extension of time).*
 
-**Facts (SN4 ¶21–22, Annexes 1–2; particulars added for this drill):**
+**Facts (particulars added for this drill):**
 
 - You are at Lawst All Hope LLP, acting for XYZ Contractors Pte Ltd (XYZ; UEN 555000777D), the
   Defendant in HC/OC 3333/2024 brought by ABC Interior Design Pte Ltd (ABC; UEN 111000222A).
@@ -2620,7 +2619,7 @@ Draft Ms Lim's supporting affidavit, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | "The Court may extend or shorten the period within which a person is required by these Rules or by any judgment, order or direction to do any act in any proceedings" | O 3 r 4(1) ROC p55–56 | ¶3, ¶15 |
 | "Unless these Rules otherwise provide, the Court may extend the period whether the application is made before or after it expires" | O 3 r 4(2) | ¶6 (made before expiry) |
@@ -2749,7 +2748,7 @@ Marker's notes:
   belief, with the source named (¶2). The office address goes in the maker block because she
   makes it in her professional capacity (Form 31).
 - **No law**, and nothing about the client's wish to report ABC to the police (PCR r 8(5)).
-- Facts beyond SN4 (the dates of the letters, the travel dates, the summons number, the maker)
+- Facts beyond the course exercise (the dates of the letters, the travel dates, the summons number, the maker)
   were added for this drill.
 
 *Cite: SN4 ¶21–22, Annexes 1–2; O 3 r 4 ROC p55–56; O 6 r 7(1) ROC p71; Newspaper Seng [2023] SGHC(A) 5 at [3]; Form31; drp-w-1-9, drp-w-1-17; drp-w-0-4.*
@@ -2803,7 +2802,7 @@ Prepare the draft Statement of Claim.
 client; no page limit, but it must "properly and concisely" set out the claims and reliefs
 (PYP23 p6 ¶2–3, p8).
 
-| Element | Fact | Source |
+| Element | Fact | Authority or Template |
 |---|---|---|
 | Parties | LCPL, Singapore company, UEN, address, business; Ho, citizen, address, head mechanic 1 July 2020 to 31 August 2023 | email ¶4.1–4.2; Annex A |
 | Contract | Employment contract dated 1 July 2020; cl 13.1, 13.2, 13.3 | Annex B |
@@ -2815,7 +2814,7 @@ client; no page limit, but it must "properly and concisely" set out the claims a
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | "A succinct and precise account of the facts justifying the claim, in numbered paragraphs" | Form 9 ¶1 | ¶1–10 |
 | Must plead "(a) material facts" | Form 9 ¶2(a) | ¶1–10 |
@@ -2949,7 +2948,7 @@ Marker's notes:
 - **Traps avoided:** XRPL is not sued (¶4.7). The certification is by Ms Young, because the CEO
   is away (¶6). No court heading: the OC on eLitigation carries it, and the SOC is attached to
   it.
-- **The certification** follows Form 9; "We, [firm], certify" is the form SILE uses (WE [11]).
+- **The certification** follows Form 9; "We, [firm], certify" is the form SILE uses.
 
 *Cite: PYP23 p6–13; Form9 ¶1–5; O 5 r 2(3) ROC p67; O 6 r 5 ROC p70; CLA p23 (s 12(1)); I-Admin [2020] SGCA 32 at [61]; WE [11]; drp-w-1-1, drp-w-1-18 to drp-w-1-21.*
 
@@ -2957,7 +2956,7 @@ Marker's notes:
 
 *Sub-point 1.IV.1: statement of claim (loan).*
 
-**Facts (WE [2]–[11], Annex 1(1)–(2)):** as Q1-1 and Q1-8. Mr Tang Lee Ming, a Singapore
+**Facts:** as Q1-1 and Q1-8. Mr Tang Lee Ming, a Singapore
 citizen and businessman of 74B Hibiscus Lane, Singapore 323074, lent Mr Chan Long Chueng, a
 Singapore citizen who runs a car repair business as "Chan Mechanics" and lives at Block 20
 Kallang Bahru Lane #10-234, Singapore 436020, S$90,000 under WhysApp messages of 1 April 2025,
@@ -2973,10 +2972,10 @@ Draft the Statement of Claim, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | A succinct and precise account of the facts justifying the claim; material facts; not evidence, points of law or argument | Form 9 ¶1–3 | ¶1–7 |
-| Loan / debt: the agreement (date, how made, amount, repayment date); the advance (date, how paid); the due date passed; non-payment; any acknowledgement; the demand | drp-w-1-21 (WE [10]–[11]) | ¶3, ¶4, ¶5, ¶5, ¶6, ¶7 |
+| Loan / debt: the agreement (date, how made, amount, repayment date); the advance (date, how paid); the due date passed; non-payment; any acknowledgement; the demand | drp-w-1-21 | ¶3, ¶4, ¶5, ¶5, ¶6, ¶7 |
 | Plead the agreement and the terms relied on, and "rely on [it] for its full terms and effect" | drp-w-1-18 [3] | ¶3 |
 | Liquidated sum: "the sum of S$[ ]" for a debt or a fixed sum due | drp-w-1-20; Form 9 ¶4 | prayer (1) |
 | Interest: state whether contractual, the rate and the period; otherwise CLA s 12, from when the cause of action arose to judgment | Form 9 ¶5; CLA s 12(1) | prayer (2) |
@@ -3042,11 +3041,12 @@ Marker's notes:
 
 - **One paragraph per element of a loan claim** (drp-w-1-21): agreement (¶3), advance (¶4),
   due date and non-payment (¶5), acknowledgement (¶6), demand (¶7).
-- **Changes from WE** (WE [10]–[11]):
-  - the transfer date and the demand date are filled in (WE leaves "[ ]");
+- **Changes from the worked example:**
+  - the transfer date and the demand date are filled in (the worked example leaves "[ ]");
   - the interest period is pleaded (Form 9 ¶5: whether contractual, the rate, the period);
-    WE pleads only "interest … under the Civil Law Act 1909";
-  - the claimant's name is spelt correctly in the certification (WE has "Tan");
+    the worked example pleads only "interest … under the Civil Law Act 1909";
+  - the claimant's name is spelt correctly in the certification (the worked example has
+    "Tan");
   - "Honourable" is dropped from the further-relief prayer (style only).
 - **¶6: a material fact or evidence?** The fact of the acknowledgement is pleaded; the messages
   themselves are evidence for the affidavit (Q1-8). Don't quote them here.
@@ -3059,7 +3059,7 @@ Marker's notes:
 
 *Sub-point 1.IV.4: statement of claim for the price of goods sold and delivered.*
 
-**Facts (SN3 ¶12–15, Annexes A1–A2; particulars added for this drill):**
+**Facts (particulars added for this drill):**
 
 - As Q1-4: Preenters Suppliers Pte Ltd (PSPL) makes and sells printing supplies and inks.
   Publishers Plattfom Pte Ltd (PPPL), 123 Slow Street #01-02 Dilatory Centre, Singapore 999123,
@@ -3080,11 +3080,11 @@ Draft the Statement of Claim, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | A succinct and precise account of the facts justifying the claim; material facts; not evidence, points of law or argument | Form 9 ¶1–3 | ¶1–8 |
 | Debt or price under a contract: the contract and the clause creating the obligation; the event that triggers it; non-payment by the due date | drp-w-1-21 (debt and price rows) | ¶3–7 |
-| Name the order as the contract; the invoice terms came afterwards and cannot retrospectively impose terms | Cyril-WAN ("Letter of demand"); drp-w-1-4 | ¶3–4 |
+| Name the order as the contract; the invoice terms came afterwards and cannot retrospectively impose terms | drp-w-1-4 | ¶3–4 |
 | Liquidated sum: "the sum of S$[ ]" | drp-w-1-20; Form 9 ¶4 | prayer (1) |
 | Interest: state whether contractual, the rate and the period; otherwise CLA s 12, from when the cause of action arose | Form 9 ¶5; CLA s 12(1) | prayer (2) |
 | Do not claim the costs of the letter of demand or interest the contract doesn't give | drp-w-1-20 (common mistakes); LSS-PD 1.8.1(b) | prayer |
@@ -3153,7 +3153,7 @@ Marker's notes:
 
 - **The order is the contract** (¶3). The payment term is pleaded from the order form (¶4), so
   it binds; the invoice's own terms (deemed acceptance; "the right to seek interest") came
-  afterwards and are not relied on (Cyril-WAN).
+  afterwards and are not relied on.
 - **Interest under CLA s 12, not the invoice.** The invoice gives no rate, and its terms were
   not part of the contract. The period starts the day after the price fell due (¶6).
 - **No costs of the letter of demand** in the prayer (drp-w-1-20; LSS-PD 1.8.1(b)), and nothing
@@ -3186,7 +3186,7 @@ Draft the Statement of Claim, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | Deposit under a contract: the contract and the clause creating the obligation (a deposit refundable within 14 days of joint inspection); the triggering event (inspection and handover); non-payment by the due date | drp-w-1-21 (SQ p52–53, p119–120) | ¶3–9 |
 | A succinct and precise account; material facts only | Form 9 ¶1–3 | ¶1–10 |
@@ -3320,7 +3320,7 @@ Draft the Statement of Claim, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | Fraudulent misrepresentation: (a) a representation of fact; (b) made with the intention that it be acted on by the claimant; (c) the claimant acted on it; (d) the claimant suffered damage by doing so; (e) the representation was made with knowledge that it was false, or without any genuine belief that it was true | *Panatron* [2001] SGCA 49 at [14]; drp-w-1-21 | (a) ¶3–4; (b) ¶5; (c) ¶7–8; (d) ¶10; (e) ¶9 |
 | Plead the representation: who, to whom, when, where or how, and its words | drp-w-1-21; Form 9 ¶2(b) | ¶4 |
@@ -3442,7 +3442,7 @@ Marker's notes:
 
 *Sub-point 1.IV.4: statement of claim in negligence.*
 
-**Facts (SN3 ¶16–22; particulars added for this drill):**
+**Facts (particulars added for this drill):**
 
 - You act for Kalming Presence Pte Ltd (KP; UEN 123000123X; 3 Zen Street #06-08 Peace Towers,
   Singapore 987776), which makes scented candles and sells them mainly through its online
@@ -3471,7 +3471,7 @@ Draft the Statement of Claim in negligence, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | Duty of care: plead the facts showing proximity, stage 1 of the two-stage test (with policy considerations at stage 2) | *Spandeck* [2007] SGCA 37 at [115]; drp-w-1-21 | ¶3–6 |
 | Breach: "Particulars of Negligence" (a), (b), (c) | drp-w-1-21 (negligence row) | ¶8 |
@@ -3572,15 +3572,15 @@ Marker's notes:
 - **No "liquidated damages of S$1.25 million".** A liquidated sum is a debt or a fixed sum due
   (drp-w-1-20); lost sales are unliquidated, and KP has no figures. Claiming S$1.25 million with
   nothing behind it is not reasonably arguable (PCR r 9(2)(h)(ii)). Claim damages to be
-  assessed, as KP's alternative already did (SN3 ¶22).
-- **No "recklessness".** SN3 ¶22 says KP's SOC pleaded "negligence (or recklessness)".
+  assessed, as KP's alternative already did.
+- **No "recklessness".** The exercise says KP's SOC pleaded "negligence (or recklessness)".
   Recklessness is a condition of mind needing particulars (Form 9 ¶2(c)), and the instructions
   give none.
 - **Leave out evidence:** revenue for FY2021–2023, the S$150,000 loss for 2023, the comments
   themselves, the letter of demand's figure. They prove quantum; the AEICs carry them.
 - **Don't plead AM's defence for it.** Clauses 6.1, 6.2, 8.3 and 8.4 are for AM to plead
   (Form 13 General Point 1); the Defence (and Q1-7's affidavit) is where they appear.
-- **Which court:** the General Division, as SN3 has it (HC/OC 2222/2024).
+- **Which court:** the General Division, as the exercise has it (HC/OC 2222/2024).
 
 *Cite: SN3 ¶16–22; Form9 ¶1–6; Spandeck [2007] SGCA 37 at [115]; PCR r 9(2)(h) (SN3 ¶7); CLA p23 (s 12(1)); drp-w-1-18, drp-w-1-20, drp-w-1-21.*
 
@@ -3588,7 +3588,7 @@ Marker's notes:
 
 *Sub-point 1.IV.5: Defence (Form 13, current format).*
 
-**Facts (SN4 ¶21–22, Annexes 1–2):**
+**Facts:**
 
 - You are a second-year associate at Lawst All Hope LLP, acting for XYZ Contractors Pte Ltd
   (XYZ; UEN 555000777D), the Defendant in HC/OC 3333/2024 brought by ABC Interior Design Pte
@@ -3652,7 +3652,7 @@ Draft the Defence (current Form 13), in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | The defence is filed within 21 days after service of the statement of claim, and must be in Form 13 | O 6 r 7(1), (3) ROC p71 | heading; date |
 | Answer every SOC paragraph, reproducing each in a box as "SOC (n)" and answering it as "DEF (n)"; paragraphs may be grouped | Form 13 (current) Defence ¶1; drp-w-1-22 | DEF (1)–(10) |
@@ -3878,7 +3878,7 @@ Draft M's Defence and Counterclaim, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | "If the defendant intends to counterclaim against the claimant, the defendant must file and serve the counterclaim with the defence"; it must be in Form 13 | O 6 r 8(1)–(2) ROC p72 | one document, "DEFENCE AND COUNTERCLAIM" |
 | Defence: reproduce each SOC paragraph as "SOC (n)" and answer as "DEF (n)"; admit, not admit or deny; a positive case for every denial | Form 13 Defence ¶1, ¶7; drp-w-1-22 | DEF (1)–(6) |
@@ -4061,7 +4061,7 @@ Draft P's Reply and Defence to Counterclaim, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | "Parties must seek the approval of the Court at the case conference to file any further pleadings beyond the defence or defence to counterclaim"; none may be filed unless the Court orders | O 6 r 10(1)–(2) ROC p72–73 | Reply opening |
 | The Court must not order further pleadings "if they merely deny or repeat assertions in earlier pleadings without adding anything material" | O 9 r 15(2) ROC p92 | REP (3)–(4) add new facts |
@@ -4223,7 +4223,7 @@ Marker's notes:
 
 *Sub-points 1.V.1 and 1.V.3: written submissions for summary judgment.*
 
-**Facts (WE [3] ¶15–19; Annex 1(1)–(2); hearing date added for this drill):**
+**Facts (Annex 1(1)–(2); hearing date added for this drill):**
 
 - Same loan as Q1-1 and Q1-8. Mr Tang's summary judgment application, DC/SUM 4533/2025 in
   DC/OC 2211/2025, was filed on 9 December 2025 with his affidavit (Q1-8's answer: "Cl Aff",
@@ -4241,7 +4241,7 @@ Draft the Claimant's written submissions, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | The claimant may apply after the defence is filed and served "on the ground that the defendant has no defence to (a) a claim" | O 9 r 17(1)(a) ROC p92 | ¶6 |
 | The O 14 (ROC 2014) principles continue to apply under O 9 r 17 | *Horizon Capital* [2023] SGHC 164 at [58]–[59] | ¶7 |
@@ -4249,7 +4249,7 @@ Draft the Claimant's written submissions, in full.
 | Stage 2: the tactical burden shifts; the defendant must show "a fair or reasonable probability that he has a real or bona fide defence"; a bare assertion will not do | *Ritzland* at [44]–[45]; *M2B* [2015] 1 SLR 325 at [19]; *Progress ABMS* [2024] SGHC 20 at [7]–[8] | ¶8, ¶13–17 |
 | The Court has a duty to reject assertions "which are equivocal, lacking in precision, inconsistent with undisputed contemporary documents or other statements by the same deponent, or inherently improbable in themselves" | *Bank Negara Malaysia v Mohd Ismail* [1992] 1 MLJ 400, approved in *M2B* at [19] | ¶9, ¶14 |
 | Interest on a debt in the court's discretion, from when the cause of action arose to judgment | CLA s 12(1) | ¶18 |
-| Structure: introduction with the orders sought; background with pinpoint references; issues as the limbs; the law; headings stated as conclusions, one limb each; conclusion; authorities footnoted to the bundle | drp-w-1-24; WE [3] ¶15–19 | layout |
+| Structure: introduction with the orders sought; background with pinpoint references; issues as the limbs; the law; headings stated as conclusions, one limb each; conclusion; authorities footnoted to the bundle | drp-w-1-24 | layout |
 | Don't fabricate any fact or evidence; don't cite the law out of context or overstate it | PCR r 9(2)(b), (f); drp-w-1-25 | ¶3–5, ¶6–9 |
 
 ```text
@@ -4387,18 +4387,18 @@ Marker's notes:
 - **Headings state conclusions**, one limb each, in the order of the test (drp-w-1-24).
 - **Pinpoint every fact** to the affidavit paragraph and exhibit. Nothing is argued that no
   affidavit proves (PCR r 9(2)(b)).
-- **Opening** (SN4 ¶18): this is the "plain and clear" style, what was proved and what is
+- **Opening**: this is the "plain and clear" style, what was proved and what is
   sought. A "start strong" opening leads with the wrong done instead (Q1-25). Either is
-  acceptable; avoid flowery language (SN4 ¶19).
+  acceptable; avoid flowery language.
 - **Deal with the other side's best point** (drp-w-1-25): ¶11 meets "maybe by end August?" and
   ¶12 the misspelt name, before the Defendant raises them.
 - **Don't overstate the law** (PCR r 9(2)(f)): the test is a fair or reasonable probability of
   a real or bona fide defence, not "any defence at all".
-- **Corrections to WE:**
-  - *Progress ABMS* is [2024] SGHC 20 (WE prints "204");
-  - the summons is SUM 4533/2025 throughout (WE mixes "SUM 2211", "2024" and "OC 2211/2023");
+- **Corrections to the worked example:**
+  - *Progress ABMS* is [2024] SGHC 20 (the worked example prints "204");
+  - the summons is SUM 4533/2025 throughout (the worked example mixes "SUM 2211", "2024" and "OC 2211/2023");
   - the affidavit is cited by paragraph and exhibit, with the maker's initials (TLM).
-- **The cover page** is set out here; SILE lets you assume it (WE [3] ¶18) if time is short.
+- **The cover page** is set out here; SILE lets you assume it if time is short.
 
 *Cite: WE [3] ¶15–19, [17]–[22]; O 9 r 17 ROC p92–94; Horizon Capital [2023] SGHC 164 at [58]–[59]; Ritzland [2014] SGHC 62 at [43]–[45]; M2B [2015] 1 SLR 325 at [19]; Progress ABMS [2024] SGHC 20 at [7]–[8]; CLA p23 (s 12(1)); SN4 ¶13–19; drp-w-1-24, drp-w-1-25, drp-w-1-26.*
 
@@ -4406,7 +4406,7 @@ Marker's notes:
 
 *Sub-point 1.V.4: written submissions for a stay for arbitration.*
 
-**Facts (SN4 ¶23–25, Annex 3; dates added for this drill):**
+**Facts (dates added for this drill):**
 
 - As Q1-11. You are a third-year associate at Sure Win LLC, acting for GHI Holdings Pte Ltd
   (GHI), the Defendant in HC/OC 678/2024 brought by DEF Investments Sdn Bhd (DEF), a Malaysian
@@ -4427,8 +4427,8 @@ Marker's notes:
     deal-breaker;
   - (iv) it thought arbitration was optional and that it could still go to the Singapore
     courts.
-- SN4 ¶24: consider O 6 r 7(4)–(6), whether the AA or the IAA applies, and the cases on a stay.
-  No page limit; be succinct and clear (SN4 ¶25).
+- The task: consider O 6 r 7(4)–(6), whether the AA or the IAA applies, and the cases on a stay.
+  No page limit; be succinct and clear.
 - The hearing is on 8 October 2024; the submissions are dated 1 October 2024 (added for this
   drill).
 
@@ -4438,7 +4438,7 @@ Draft GHI's written submissions, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | The IAA applies if "at least one of the parties to an arbitration agreement, at the time of the conclusion of the agreement, has its place of business in any State other than Singapore" | IAA s 5(2)(a) | ¶7, ¶10 |
 | Apply after the notice of intention to contest and "before delivering any pleading (other than a pleading asserting that the court does not have jurisdiction in the proceedings) or taking any other step in the proceedings" | IAA s 6(1) | ¶18–19 |
@@ -4446,7 +4446,7 @@ Draft GHI's written submissions, in full.
 | A stay should be granted if the applicant shows a prima facie case that "(a) there is a valid arbitration agreement between the parties; (b) the dispute (or any part of it) falls within the scope of the arbitration agreement; and (c) the arbitration agreement is not null and void, inoperative or incapable of being performed"; refused only where it is clear on the evidence that one is not met | *Tomolugen* [2015] SGCA 57 at [63]–[64] | ¶9; (a) ¶11; (b) ¶12–14; (c) ¶15–17 |
 | A "step" is using court procedures to defeat or defend the claim on its merits, or going beyond a mere acknowledgment of service by "evincing an unequivocal intention to participate in the court proceedings in preference to arbitration" | *Carona* [2008] SGCA 34 at [55] | ¶18–19 |
 | A defence challenging jurisdiction need not plead the merits, and "is not treated as a submission to jurisdiction" | O 6 r 7(4), (6) ROC p71–72 | ¶19 |
-| Answer the other side's points under the limb they go to; expose their fallacies by argument, courteously | drp-w-1-27 (item 6); SN5 ¶2, ¶23–24; drp-w-1-3 | ¶13–17 |
+| Answer the other side's points under the limb they go to; expose their fallacies by argument, courteously | drp-w-1-27 (item 6); drp-w-1-3 | ¶13–17 |
 | No overstatement of the law; no fact no affidavit proves | PCR r 9(2)(b), (f); drp-w-1-25 | ¶8–9; pinpoints |
 
 ```text
@@ -4587,21 +4587,21 @@ Marker's notes:
   mandatory stay (s 6(2)) and the *Tomolugen* limbs, then take each of DEF's 4 points under the
   limb it goes to: (i) → limb (a); (iv) → limb (b), a scope and construction point; (ii) and
   (iii) → limb (c).
-- **"Start strong" opening** (SN4 ¶18): the wrong done (DEF wants out of its bargain) and the
+- **"Start strong" opening**: the wrong done (DEF wants out of its bargain) and the
   consequence (a stay must follow). The "plain" alternative states the application and the
   order sought (Q1-24).
-- **Expose the fallacies without naming them or attacking DEF** (SN5 ¶2; drp-w-1-3): DEF's
-  confidence in the courts is a red herring (SN5 ¶23–24); "it was forced on us" is answered by
+- **Expose the fallacies without naming them or attacking DEF** (drp-w-1-3): DEF's
+  confidence in the courts is a red herring; "it was forced on us" is answered by
   asking which s 6(2) ground it proves. Courteous throughout (PCR r 7(2)).
 - **Don't overstate the law** (PCR r 9(2)(f)). "The Singapore courts will always stay
   proceedings whenever there is any arbitration clause" is wrong: a stay is refused where the
   agreement is null and void, inoperative or incapable of being performed, or the dispute is
   outside it. ¶8–9 state the rule exactly.
 - **The step point** (¶18–19) answers any suggestion that the Defence was a step; O 6 r 7(6) is
-  the rule SN4 ¶24 points to.
+  the rule the task points to.
 - **No case** is cited for ¶16: none is needed, and inventing one would break r 9(2)(b), (f).
 - **Every fact is pinpointed** to How Aff or Dun Aff (drp-w-1-24). Dun Aff's paragraph numbers
-  are not in SN4, so its points are cited by their numbering in the paper.
+  are not in the exercise, so its points are cited by their numbering in the paper.
 
 *Cite: SN4 ¶18–19, ¶23–25, Annex 3; IAA ss 5(2)(a), 6(1)–(2) and Tomolugen [2015] SGCA 57 at [27], [63]–[64] (via drp-w-1-27); Carona [2008] SGCA 34 at [55]; O 6 r 7(4)–(6) ROC p71–72; SN5 ¶2, ¶23–24; PCR r 7(2), r 9(2)(b), (f); drp-w-1-3, drp-w-1-24, drp-w-1-25, drp-w-1-27.*
 
@@ -4609,7 +4609,7 @@ Marker's notes:
 
 *Sub-point 1.V.5: written submissions to set aside a default judgment.*
 
-**Facts (SN3 ¶16–33, Annex B1; dates of the submissions added for this drill):**
+**Facts (dates of the submissions added for this drill):**
 
 - As Q1-7: you act (TKK) for Aggressif Marketing Pte Ltd (AM), the Defendant in HC/OC
   2222/2024. Mr Ragey Mun's affidavit of 8 July 2024 ("Mun Aff"; Q1-7's answer, exhibits AM-1
@@ -4628,7 +4628,7 @@ Draft AM's written submissions, in full.
 
 *Plan: limbs.*
 
-| Limb or requirement, in full | Source | Met at |
+| Limb or requirement, in full | Authority or Template | Met at |
 |---|---|---|
 | The Court may, "if it is in the interests of justice, revoke any judgment or order obtained or set aside anything which was done — (a) without notice to, or in the absence of, the party affected"; a default judgment obtained without notice falls within it | O 3 r 2(8)(a); *Zhang Jinhua* [2024] SGHC 180 at [28] | ¶6 |
 | "Where there is no express provision in these Rules … on any matter, the Court may do whatever the Court considers necessary on the facts of the case before it to ensure that justice is done or to prevent an abuse of the process of the Court" | O 3 r 2(2) ROC p53–54 | ¶6 (in the alternative) |
@@ -5070,7 +5070,7 @@ affidavit. **Marking points:**
   jurat at Singapore.
 - [ ] Affidavit: purpose and the orders sought; filed as directed at the case conference
   (O 9 r 7(2)(a)).
-- [ ] Affidavit: merits withheld in SN4 Annex 3 ¶6's words.
+- [ ] Affidavit: merits withheld, in the words of drp-w-1-9 ("Jurisdiction challenge").
 - [ ] Affidavit: one heading per ground, facts in time order, each document exhibited (LO-1 to
   LO-9).
 - [ ] Affidavit: Ms Pike's account and the NSW law advice stated as information and belief,
@@ -5107,7 +5107,7 @@ Every Sub-point in `coverage.md` and the questions that test it, by their tag li
 
 **Result:** 29 of 29 Sub-points have at least one full-draft question. 1.I.1 (the limb-to-fact
 map) is the Plan of every answer; 1.I.2 (writing principles) and 1.I.3 (fallacies) are applied
-in the marker's notes throughout, and tested directly where tagged below. The 17 SN5 fallacies
+in the marker's notes throughout, and tested directly where tagged below. The 17 fallacies
 stay in the drp-w-1-3 table in the Reference Pack.
 
 | Key | Sub-point | Questions |

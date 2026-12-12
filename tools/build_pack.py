@@ -31,6 +31,10 @@ from pathlib import Path
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parent.parent
+# Printed on every cover and running header (pack, Topic packs, Model Q&A, practice, key concepts).
+# A later batch that updates the packs changes this line (README "Updating the packs").
+EDITION = "Final edition, 12 Dec 2026, from the 2026 Part B (Session 2) course materials"
+HEADER = "final"  # appended to the running header: "<paper name> · final"
 CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 CONTENT_FILES = ("prewrites.md", "templates.md", "cheatsheets.md")
 
@@ -339,6 +343,7 @@ pre{font-size:8.5pt;white-space:pre-wrap} li.d1{margin-left:14px} li.d2{margin-l
 .box p{margin:0 0 3px} .box ul,.box ol{list-style:none;padding-left:0;margin:0 0 3px}
 .box li.d0{margin-left:0} .box li.d1{margin-left:16px} .box li.d2{margin-left:32px} .box li.d3{margin-left:48px}
 .nc,.nc *{color:#1546c8} .legend{font-size:9pt}
+.edition{font:bold 10pt Helvetica,Arial,sans-serif;color:#7a1f1f;margin:0 0 6px}
 """
 
 
@@ -347,8 +352,9 @@ def build_html(paper, parts, rows, blocks, index, built, pages):
     pg = lambda key: str(pages.get(key, "000"))
     link = lambda key, text: f"<a href='#{key}'>{text}</a>"
     out = [f"<!doctype html><html><head><meta charset='utf-8'><title>{name} Reference Pack</title>"
-           f"<style>{CSS.replace('PAPER_NAME', name)}</style></head><body>",
+           f"<style>{CSS.replace('PAPER_NAME', f'{name} · {HEADER}')}</style></head><body>",
            f"<h1>{html.escape(name)} Reference Pack</h1>",
+           f"<p class='edition'>{html.escape(EDITION)}</p>",
            f"<p><b>{paper}</b> · {html.escape(' · '.join(f'{i} {s}' for i, s in enumerate(subjects)))} · "
            f"exam {exam}, 2:30–4:30pm</p>",
            f"<p class='stamp'>Built {built} from study/{FOLDER}/ ({', '.join(['coverage.md'] + [p['file'] for p in parts])}). "
@@ -543,8 +549,9 @@ def questions_html(paper, subjects, rendered, built, pages, facts, rows, written
     pg = lambda key: str(pages.get(key, "000"))
     total = sum(len(t["qs"]) for s in subjects for t in s["topics"])
     out = [f"<!doctype html><html><head><meta charset='utf-8'><title>{name} Model Questions</title>"
-           f"<style>{CSS.replace('PAPER_NAME', name + ' model questions')}{QCSS}</style></head><body>",
+           f"<style>{CSS.replace('PAPER_NAME', f'{name} model questions · {HEADER}')}{QCSS}</style></head><body>",
            f"<h1>{html.escape(name)} Model Questions</h1>",
+           f"<p class='edition'>{html.escape(EDITION)}</p>",
            f"<p class='stamp'>Built {built} from study/{FOLDER}/model-questions.md: {total} questions by "
            f"{'paper (contents by Topic)' if written else 'Subject and Topic'}, each answer directly below its question. If you fixed anything since then, "
            "rebuild and copy this file again.</p>",

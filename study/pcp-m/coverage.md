@@ -20,7 +20,7 @@ The Course Materials win on any point of law; conflicts are recorded in each blo
 checking) were checked against Singapore Statutes Online (current version at 10 Nov 2026), and rates
 and practice against IRAS, CPF Board, MOM, SLA, SAL and MAS; Source notes marked "SSO, current at
 10 Nov 2026" say which. Where course materials or seniors' notes were out of date, the block follows the
-current law and records a `Conflict:` in its Source note. **18 Nov 2026:** the gaps in `audits/pcp-m-audit.md` were filled (syllabus cases now carry their holdings; new Sub-point 4.IV.7 for the PD 2014 protocols), and the last `TODO` (EAP on retrenching a re-employed employee, block 3-11) was resolved. No points remain flagged: the last one, CPF
+current law and records a `Conflict:` in its Source note. **18 Nov 2026:** the gaps in `archive/2026-S2/audits/pcp-m-audit.md` were filled (syllabus cases now carry their holdings; new Sub-point 4.IV.7 for the PD 2014 protocols), and the last `TODO` (EAP on retrenching a re-employed employee, block 3-11) was resolved. No points remain flagged: the last one, CPF
 Board's sale-proceeds order (block 1-41), was checked against Memorandum IA/991901M as published on cpf.gov.sg.
 
 | Subject | Topics | Rows | Covered by an ID | none | TODO |
@@ -72,6 +72,7 @@ Paths are under `Bar Exam/` (`…` repeats the folder of the row above). Cite fo
 |---|---|
 | RE-LP | `Modules/Private Client Practice/5. Real Estate Practice (Conveyancing)/Real_Estate_Practice_Learning_Plan_(B26S2).pdf` (Schedule 1 Key Competencies; Schedule 2 reference materials) |
 | RE-CS1 | `…/5. Real Estate Practice (Conveyancing)/Real_Estate_Practice_(Conveyancing)_Contact_Session_1.pdf` (11 Sep 2026) |
+| RE-CRIT | `…/5. Real Estate Practice (Conveyancing)/Exam_Critical_List_of_Reference_Materials_2026.pdf` (1 page): the five key reference materials for the exam — (1) Law Society Conditions of Sale 2020 (`1-18`); (2) Conveyancing and Law of Property (Conveyancing) Rules 2011 (`1-47`); (3) Part D of the Safeguarding Conveyancing Money Guidebook for Lawyers (MinLaw, last updated 3 Jan 2012) (`1-46`); (4) s 3 Residential Property Act 1976 (`1-30`, `1-31`); (5) the applicable SSD and ABSD rates (`1-26`, `1-23`). Same list as RE-LP Schedule 2 |
 | RE1 | `…/Video Lecture & Slides/1.Introduction_to_Real_Estate_(Conveyancing).pdf` |
 | RE2 | `…/Video Lecture & Slides/2.Searches.pdf` |
 | RE3 | `…/Video Lecture & Slides/3.Preparing_and_Concluding_Contracts.pdf` |

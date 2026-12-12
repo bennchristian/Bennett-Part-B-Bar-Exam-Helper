@@ -14,7 +14,7 @@ Source aliases are defined in `outline.md` → "Source key".
 
 **Status (18 Nov 2026):** every Topic has a Q&A cheatsheet (the Mermaid charts were
 replaced on 4 Nov at Bennett's request), and there are no `TODO` or `none` rows. All 259
-Sub-points are covered. On 19 Nov, after the syllabus audit (`audits/clk-m-audit.md`), 32 rows
+Sub-points are covered. On 19 Nov, after the syllabus audit (`archive/2026-S2/audits/clk-m-audit.md`), 32 rows
 were added: 24 in Subject 0 (PDPA Parts 2 and 10, ss 48K/48M, the Eleventh Schedule, CYSA ss 21-23
 and the First Schedule, the POHA and POFMA subsidiary legislation and POFMA sections, the
 Online Safety (Relief and Accountability) Act 2025, and the optional PDPC/CSA readings and

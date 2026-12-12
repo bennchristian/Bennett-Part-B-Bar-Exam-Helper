@@ -421,8 +421,9 @@ def render(paper, qs, facts, built, pages, written):
     n_past = sum(len(i) for _, i in groups)
     n_drill = sum(len(s["qs"]) for s in drills)
     head = [f"<!doctype html><html><head><meta charset='utf-8'><title>{name} Practice Pack</title>"
-            f"<style>{bp.CSS.replace('PAPER_NAME', name + ' practice pack')}{PCSS}</style></head><body>",
+            f"<style>{bp.CSS.replace('PAPER_NAME', f'{name} practice pack · {bp.HEADER}')}{PCSS}</style></head><body>",
             f"<h1>{html.escape(name)} Practice Pack</h1>",
+            f"<p class='edition'>{html.escape(bp.EDITION)}</p>",
             f"<p><b>{paper}</b> · exam {bp.PAPERS[paper][1]}, 2:30–4:30pm · {n_past} past-paper questions, "
             f"{n_drill} drill questions</p>",
             f"<p class='stamp'>Built {built} from {files}. The questions and answers are the Model Q&A's, "

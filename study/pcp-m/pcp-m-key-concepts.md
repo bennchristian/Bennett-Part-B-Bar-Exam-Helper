@@ -1,6 +1,6 @@
 # PCP-M: the harder concepts, explained simply
 
-8 Dec 2026. Drawn from the pcp-m Reference Pack. Block numbers (e.g. 0-22) point to `pcpm-reference-pack-v16.pdf`, so Ctrl-F them there. "Side chat" boxes are follow-up questions answered on the day.
+8 Dec 2026. Drawn from the pcp-m Reference Pack. Block numbers (e.g. 0-22) point to `pcpm-reference-pack-final.pdf`, so Ctrl-F them there. "Side chat" boxes are follow-up questions answered on the day.
 
 **Contents**
 

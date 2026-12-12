@@ -9,7 +9,11 @@ study/*/reference-pack-[0-9].pdf
 study/*/.reference-pack-[0-9].pdf.part
 study/*/model-questions.pdf
 study/*/.model-questions.pdf.part
-# Local snapshot of study/ (includes the git-ignored authorities PDFs); never push.
+# Intermediate builder outputs: tools/build_final.py renames them to *-final.pdf.
+study/*/*-practice.pdf
+study/*/*-key-concepts.pdf
+study/*/.*.part
+# Local snapshots of study/ (would include the git-ignored authorities PDFs); never push.
 study.zip
-# Bennett's own eth-w authorities copies (like study/<id>/authorities/); not tracked.
+# The owner's own eth-w authorities copies (like study/<id>/authorities/); not tracked.
 study/eth-w/Materials for Ethics/

@@ -53,6 +53,7 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 
 ## 0.I Taking instructions and preliminary advice
 
+- **What does this criminal procedure term mean? (glossary: CCDC, CFP, CFD, PSB, TIC, DAA, DNAA, SOF, Newton, TIPO, voir dire, MTO, DRO, CSO, RT, CT/PD, GD, ROP…)** → [0-45](#pcp-w-0-45)
 - **Client is being investigated but not yet charged — what do I advise?**
   - Take full instructions; explain the s 22 long statement and that admissions in it can found a charge and a conviction → [0-1](#pcp-w-0-1)
   - Client wants to lie to the police, delete CCTV, hide evidence, or use a "fake" story: offences under ss 182, 201, 204A PC; I must not concoct evidence (PCR r 9(2)(g)–(h)) → [0-1](#pcp-w-0-1)
@@ -68,6 +69,117 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
   - Confession: may continue to act but must not run anything inconsistent with it (r 14(4)) → [0-4](#pcp-w-0-4)
   - My belief in guilt is irrelevant; I must not let it affect the defence (r 14(3)(b)); take instructions carefully, record them → [0-4](#pcp-w-0-4)
   - No promises ("I'll get the charge reduced"); attendance notes; interview witnesses separately, client absent → [0-4](#pcp-w-0-4)
+
+### pcp-w-0-45 — Criminal litigation terms in English (glossary)
+*Keywords: glossary, terms, what does it mean, long statement, cautioned statement, charge, notice of alibi, Goldring, AGC, bail, bailable offence, non-bailable offence, bailor, surety, personal bond, representations, letter of representation, CCMS, without prejudice, stern warning, conditional warning, DAA, DNAA, discharge amounting to an acquittal, discharge not amounting to an acquittal, composition, compounding, plea offer, proceeded charge, TIC, taken into consideration, PG, plea of guilt, qualified plea, retraction, SOF, Statement of Facts, Newton hearing, antecedents, criminal record, victim impact statement, address on sentence, plea in mitigation, CCDC, CFP, CFD, PSB, unused material, Kadar, material witness, Nabill, Browne v Dunn, no case to answer, Haw Tua Taw, calling on the defence, ancillary hearing, voir dire, TIPO, impeachment, adverse inference, beyond reasonable doubt, one-transaction rule, totality principle, community sentence, MTO, DRO, CSO, SDO, RT, CT, PD, probation, discharge, deferment, backdating, default imprisonment, disposal inquiry, Magistrate's Appeal, NOA, Notice of Appeal, Petition of Appeal, GD, ROP, manifestly excessive, manifestly inadequate, stay of execution, criminal motion, Ladd v Marshall, criminal review, criminal reference, criminal revision*
+
+**What each term means, and where the pack deals with it.**
+
+**Investigation and charge**
+
+| Term | In English | See |
+|---|---|---|
+| Long statement (s 22 CPC) | A statement the police record during investigations; admissions in it may be used to charge and later to convict | [0-1](#pcp-w-0-1), [0-2](#pcp-w-0-2) |
+| Cautioned statement (s 23 CPC) | The statement recorded when the charge is presented to the accused; admissions in it may be used to convict, and a defence held back from it may draw an adverse inference (s 261) | [0-2](#pcp-w-0-2) |
+| Charge (s 123 CPC) | The formal written accusation the accused answers: it states the offence and the provision of law said to be broken | [0-2](#pcp-w-0-2) |
+| Notice of alibi (s 278 CPC) | Advance notice the accused must give before he can run an alibi (that he was elsewhere) at trial | [0-2](#pcp-w-0-2) |
+| *Goldring* access | The accused's common-law right to documents he owned or controlled before they were lawfully seized; asked for by writing to the AGC | [0-3](#pcp-w-0-3) |
+| AGC | The Attorney-General's Chambers, the prosecuting authority to which representations are made | [0-8](#pcp-w-0-8) |
+
+**Bail**
+
+| Term | In English | See |
+|---|---|---|
+| Bail | Release of the accused from remand while the case is pending, usually on a surety placing money in court, to make sure he attends court | [0-5](#pcp-w-0-5) |
+| Bailable offence | An offence shown as bailable in the fifth column of the CPC's First Schedule (or made bailable by another law); the accused "must be released" on bail (s 92) | [0-5](#pcp-w-0-5) |
+| Non-bailable offence | Every other offence; bail is at the police's or court's discretion (s 93) and is barred for offences punishable with death or life imprisonment (s 95) | [0-6](#pcp-w-0-6) |
+| Bailor (surety) | The person who stands bail for the accused, puts up the money and must make sure he attends court and keeps the bail conditions | [0-7](#pcp-w-0-7) |
+| Personal bond | Release on the accused's own bond, with no surety (s 92(2)(a); for some non-bailable offences, s 93(1A)) | [0-5](#pcp-w-0-5), [0-6](#pcp-w-0-6) |
+
+**Pre-trial negotiations**
+
+| Term | In English | See |
+|---|---|---|
+| Representations | Without-prejudice submissions asking the Prosecution to change its position (withdraw, reduce, compound or TIC charges, or lower its sentencing position) | [0-8](#pcp-w-0-8) |
+| Letter of representation | Defence counsel's letter to the AGC (or police) setting out the grounds, with documents, and confirming the accused was warned of s 182 PC (false information) | [0-8](#pcp-w-0-8) |
+| CCMS | The Criminal Case Management System: meetings, video or phone discussions with prosecutors to seek a position and share evidence informally | [0-8](#pcp-w-0-8) |
+| Stern warning | The charge is withdrawn with a warning and a discharge amounting to an acquittal; the matter ends | [0-9](#pcp-w-0-9) |
+| Conditional warning | The charge is withdrawn on condition that the accused commits no offence for 12 or 24 months; a discharge not amounting to an acquittal, so the charge can be revived | [0-9](#pcp-w-0-9) |
+| DAA (discharge amounting to an acquittal) | The case ends as if the accused were acquitted, and no further proceedings may be taken on it | [0-9](#pcp-w-0-9), [0-10](#pcp-w-0-10), [0-27](#pcp-w-0-27) |
+| DNAA (discharge not amounting to an acquittal) | The case ends for now, but the charge can be brought again | [0-9](#pcp-w-0-9), [0-21](#pcp-w-0-21) |
+| Composition (compounding) | Settling a Fourth Schedule offence with the person entitled to compound (usually the victim), typically by paying compensation, with the Public Prosecutor's consent once investigations have started; the court then orders a DAA (s 241) | [0-10](#pcp-w-0-10) |
+| Plea offer | The Prosecution's position if the accused pleads guilty: fewer charges proceeded with, or charges reduced or amended | [0-11](#pcp-w-0-11) |
+| Proceeded charge | A charge on which the accused is convicted and sentenced | [0-11](#pcp-w-0-11) |
+| TIC (taken into consideration) | An outstanding charge the accused admits and consents to have considered in sentencing for the proceeded charges, without a separate conviction (s 148) | [0-16](#pcp-w-0-16) |
+
+**Pleading guilty and sentence**
+
+| Term | In English | See |
+|---|---|---|
+| PG (plea of guilt) | The accused admits the offence after the charge is read and explained, and may be convicted on that plea (s 227) | [0-12](#pcp-w-0-12) |
+| Qualified plea | A plea of guilt whose mitigation denies an element of the offence (e.g. no intention); the court must reject it (s 228(4)) | [0-13](#pcp-w-0-13) |
+| Retraction | Taking back a plea of guilt, allowed only on valid and sufficient grounds | [0-13](#pcp-w-0-13) |
+| SOF (Statement of Facts) | The Prosecution's written account of the facts, which the accused admits when pleading guilty; it must contain every element of the charge and the facts material to sentence | [0-14](#pcp-w-0-14) |
+| Newton hearing | A hearing of evidence, after mitigation, to decide a disputed fact that materially affects sentence (s 228(5)) | [0-15](#pcp-w-0-15) |
+| Antecedents (criminal record) | The accused's previous convictions and certain orders, which the Prosecution may put before the court on sentence | [0-17](#pcp-w-0-17) |
+| Victim impact statement | A statement of the harm (physical, psychological or psychiatric) a person suffered as a direct result of the offence, tendered by the Prosecution on sentence (s 228(7)) | [0-17](#pcp-w-0-17) |
+| Address on sentence | The Prosecution's submission on the sentence it seeks (s 228(1)–(2)) | [0-18](#pcp-w-0-18) |
+| Plea in mitigation | Defence counsel's submission for a lower sentence, setting out the accused's personal circumstances and mitigating factors | [0-18](#pcp-w-0-18), [0-44](#pcp-w-0-44) |
+
+**Disclosure (the CCDC)**
+
+| Term | In English | See |
+|---|---|---|
+| CCDC | The Criminal Case Disclosure Conference: the pre-trial regime (CPC ss 157–171) in which each side discloses a summary of its case, its witnesses and its exhibits | [0-19](#pcp-w-0-19), [0-20](#pcp-w-0-20) |
+| CFP (Case for the Prosecution) | The Prosecution's disclosure: charges, summary of facts, witnesses, exhibits and the accused's statements it will use (s 162) | [0-20](#pcp-w-0-20) |
+| CFD (Case for the Defence) | The defence's disclosure: summary of the defence, witnesses, exhibits and any objection to the CFP (s 165); usable to cross-examine the accused (s 258A) | [0-20](#pcp-w-0-20), [0-21](#pcp-w-0-21) |
+| PSB (Prosecution's Supplementary Bundle) | The accused's other statements, the documentary exhibits and his criminal record, served after the CFD (s 166) | [0-20](#pcp-w-0-20) |
+| Unused material (*Kadar*) | Material the Prosecution will not use that tends to undermine its case or strengthen the defence; it must be disclosed (now ss 221A–221B CPC) | [0-22](#pcp-w-0-22) |
+| Material witness (*Nabill*) | A witness the Prosecution will not call who may confirm or contradict the defence; his statement must be disclosed, favourable or not | [0-23](#pcp-w-0-23) |
+
+**Trial**
+
+| Term | In English | See |
+|---|---|---|
+| *Browne v Dunn* rule | A party who will contradict a witness must put the contradiction to him in cross-examination | [0-25](#pcp-w-0-25) |
+| Adverse inference | A conclusion against a party who withholds evidence it could produce (s 116 illus (g) EA), or departs from its CCDC case (s 169) | [0-26](#pcp-w-0-26) |
+| No case to answer | The defence's submission, at the close of the Prosecution's case, that there is no evidence on some element; if upheld, a DAA (s 230(1)(f), (k); *Haw Tua Taw*) | [0-27](#pcp-w-0-27) |
+| Calling on the defence | If there is a case to answer, the court calls on the accused to give his defence (s 230(1)(j), (m)); he may then plead guilty or give his defence (s 230(1)(n)) | [0-27](#pcp-w-0-27), [0-29](#pcp-w-0-29) |
+| Ancillary hearing (voir dire) | A trial within the trial to decide whether the accused's statement is admissible (s 279) | [0-32](#pcp-w-0-32) |
+| TIPO | Threat, inducement or promise, or oppression: what makes an accused's statement inadmissible (s 258) | [0-32](#pcp-w-0-32) |
+| Impeachment | Showing, through a previous inconsistent statement, that a witness's credit is damaged (ss 147, 157(c) EA) | [0-31](#pcp-w-0-31) |
+| Beyond reasonable doubt | The Prosecution's standard of proof; a doubt must be supported by reasons tied to the evidence, not fanciful | [0-33](#pcp-w-0-33) |
+
+**Sentencing orders**
+
+| Term | In English | See |
+|---|---|---|
+| One-transaction rule | Sentences for offences in one transaction (same legally protected interest, close in time, place and purpose) generally run concurrently (*Shouffee*) | [0-36](#pcp-w-0-36) |
+| Totality principle | A "last look" so the aggregate sentence is proportionate and not crushing | [0-36](#pcp-w-0-36) |
+| Community sentence | A sentence made up of one or more community orders (MTO, DRO, community work order, CSO, SDO) made at the same proceeding (s 336) | [0-35](#pcp-w-0-35) |
+| MTO, DRO, CSO, SDO | Mandatory treatment order (psychiatric treatment), day reporting order (reporting to a day reporting centre), community service order (unpaid community work), short detention order (up to 14 days in prison) | [0-35](#pcp-w-0-35) |
+| RT (reformative training) | Detention and training in a reformative training centre for a young offender, then supervision | [0-35](#pcp-w-0-35) |
+| CT, PD | Corrective training (5–14 years) and preventive detention (7–20 years) for repeat offenders; replaced for offences from 31 Jul 2026 by sentences for public protection | [0-35](#pcp-w-0-35) |
+| Probation; discharge | Supervision by a probation officer instead of a sentence (s 5 POA); release with no punishment, absolutely or on condition of no reoffending for up to 12 months (s 8 POA) | [0-35](#pcp-w-0-35) |
+| Deferment; backdating | Starting the sentence later for good reason; starting it earlier, e.g. from the date of remand (s 318) | [0-37](#pcp-w-0-37) |
+| Default imprisonment | Imprisonment served if a fine is not paid (s 319) | [0-37](#pcp-w-0-37) |
+| Disposal inquiry | The court's inquiry into who should receive seized property when there are competing claims (s 364) | [0-37](#pcp-w-0-37) |
+
+**Appeals and other applications**
+
+| Term | In English | See |
+|---|---|---|
+| Magistrate's Appeal | An appeal from a State Court (District or Magistrate's Court) to the General Division of the High Court | [0-38](#pcp-w-0-38) |
+| NOA (Notice of Appeal) | Form 66, filed within 14 days of sentence to start an appeal (s 377(2)) | [0-39](#pcp-w-0-39) |
+| GD; ROP | Grounds of decision (the trial court's reasons); record of proceedings (charges, SOF, notes of evidence, exhibits) | [0-39](#pcp-w-0-39) |
+| Petition of Appeal | Form 67, filed within 14 days of receiving the GD and ROP, setting out every ground; otherwise the appeal lapses (s 378) | [0-39](#pcp-w-0-39) |
+| Stay of execution | An order that the sentence not be carried out until the appeal is decided (s 383) | [0-40](#pcp-w-0-40) |
+| Manifestly excessive / inadequate | The threshold for an appellate court to change a sentence (s 394) | [0-41](#pcp-w-0-41) |
+| Criminal motion | An application to the appellate court for ancillary relief, e.g. extension of time to appeal (s 380) or leave to adduce fresh evidence (s 392) | [0-38](#pcp-w-0-38), [0-42](#pcp-w-0-42), [0-43](#pcp-w-0-43) |
+| *Ladd v Marshall* conditions | Fresh evidence on appeal must have been unobtainable with reasonable diligence, and be relevant and reliable | [0-43](#pcp-w-0-43) |
+| (non-core) Criminal review, reference, revision | Applications after a decision: review for a miscarriage of justice (ss 394F–394K); reference of a question of law (ss 395–399); revision of a State Court decision's correctness or legality (ss 400–404) | [0-38](#pcp-w-0-38) |
+
+*Source note: built from the blocks it links to (CL1–CL7 as cited there); CPC-26 ss 22, 23, 123, 157–171, 221A–221B, 228, 241, 304–348, 364, 377–394K, 395–404; SSO-POA ss 5, 8; CL7 s3, s14 (GD, ROP); CL2 s4, s9 (CCMS; letter of representation). Amalgamation of charges is named in CL2 but not explained in the course materials, so it is left out.*
 
 ### pcp-w-0-1 — Advising a client before charge: statements, false information, destroying evidence
 *Keywords: before charge, police investigation, police interview, long statement, s 22 CPC, s 182 PC, false information to public servant, s 200 PC, s 201 PC, conceal evidence, s 204A PC, obstruct justice, destroy evidence, delete CCTV, fake story, concoct evidence, PCR r 9(2)(g), PCR r 9(2)(h), bailor*
@@ -106,12 +218,13 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 **R** Once charged, the case enters the court system and the accused must eventually plead guilty or claim trial. The two investigation statements are the long statement under s 22 CPC and the cautioned statement under s 23 CPC, recorded when the charge is presented; admissions in either may be used to convict. A legal practitioner must advise an accused person whether to plead guilty or claim trial (r 14(5)(a)(i) PCR). The burden of proving a general exception in the Penal Code lies on the accused (s 107 Evidence Act 1893 ("EA")), as does proof of facts especially within his knowledge (s 108 EA), and an alibi may only be relied on if notice is given under s 278 CPC.
 
 > **Rule in full**
+> - The charge (s 123 CPC) is the formal written accusation the accused answers in court: it must state the offence, by its name if the law gives it one, or otherwise enough of its definition to give notice of the matter charged (s 123(1)–(3)); (4) name the provision of law said to be breached; (5) its being made is a statement that every legal condition of the offence is fulfilled; (6) state the fact, date and place of any previous conviction the Prosecution will prove to affect punishment. So check each element and the section against the client's instructions.
 > - After charge: follow the same instruction-taking as before charge; then
 >   - examine the charges and take detailed instructions on the client's involvement;
 >   - explain the s 22 "long" statement (during investigations) and the s 23 "cautioned" statement (the accused's written response when the charge is presented) — see the table below;
 >   - admissions in either may found the charge and the conviction.
 > - s 23(1) notice (the caution), read to the accused with the charge: "Do you want to say anything about the charge that was just read to you? If you keep quiet now about any fact or matter in your defence and you reveal this fact or matter in your defence only at your trial, the judge may be less likely to believe you…"
-> - Audiovisual recording (Third Schedule, CPC-26 pp 49–52, 572): the only Third Schedule offence is rape under s 375(1)(a) PC. A s 22 statement from a person the officer reasonably suspects of it (s 22(5)), and a s 23 cautioned statement from an accused charged with or told he may be prosecuted for it (s 23(3B)), must be recorded as an audiovisual recording, unless (a) operational exigency makes it not feasible, (b) the equipment does not work and cannot be repaired or replaced within a reasonable time, or (c) the person asks for it to be written and the officer reasonably believes that will help the investigation. A mere failure to comply does not make an otherwise admissible statement inadmissible, and no inference is drawn from it (ss 22(6), 23(3C)).
+> - Audiovisual recording (ss 22(5)–(6), 23(3B)–(3C) and Third Schedule CPC): the only Third Schedule offence is rape under s 375(1)(a) PC. A s 22 statement from a person the officer reasonably suspects of it (s 22(5)), and a s 23 cautioned statement from an accused charged with or told he may be prosecuted for it (s 23(3B)), must be recorded as an audiovisual recording, unless (a) operational exigency makes it not feasible, (b) the equipment does not work and cannot be repaired or replaced within a reasonable time, or (c) the person asks for it to be written and the officer reasonably believes that will help the investigation. A mere failure to comply does not make an otherwise admissible statement inadmissible, and no inference is drawn from it (ss 22(6), 23(3C)).
 > - PCR r 14(5)(a): the practitioner must advise the accused (i) whether to plead guilty or claim trial, and (ii) whether to give evidence or remain silent.
 > - Defences: watch for alibi and the general exceptions; s 107 EA (burden of general exceptions on the accused); s 108 EA (facts especially within his knowledge); s 278 CPC (notice of alibi).
 > - s 278 CPC (alibi):
@@ -139,7 +252,7 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 
 **A** First, break the charge into its elements and set [Client]'s instructions against each: [he admits touching but says it was accidental — this goes to the mental element]. Second, check what [Client] said in his s 22 long statement(s) and his s 23 cautioned statement; if they contain [an apology or admission], an inconsistent defence at trial will be tested against them (see 0-31 for impeachment and 0-32 for challenging admissibility), and if [his defence] was not mentioned in the cautioned statement, warn him that the court may draw an adverse inference under s 261 (0-26). Third, identify defences: [alibi — notice must be given under s 278 CPC; a general exception — he bears the burden under s 107 EA]. Fourth, assess the strength of the evidence and the realistic sentence on each course, and whether representations (0-8) or a plea offer (0-11) are worth seeking first. Fifth, advise frankly on plea, record the advice in writing, and follow [Client]'s decision. **C** Therefore I would advise [Client] that [on the evidence a plea of guilty after representations / claiming trial on the defence of X] is the better course, while making clear that the choice is [his].
 
-*Source note: CL1 s8 (after charge; ss 22, 23 CPC); CPC-26 ss 22(1)–(5), 23(1)–(3B), 261(1); CL4 s10–11 (statements in the CFP and PSB); CL1 s14 (r 14(5)(a)(i)); CL5 s41 (r 14(5)(a)(ii)); Cyril-Exam §2.1.2, §2.2 (ss 107, 108 EA; s 278 CPC; representations; mitigation details); CPC-Text s 278(1), (2), (5), (9), (10); CPC-26 pp 49–52 (ss 22(5)–(6), 23(3B)–(3C)), p 572 (Third Schedule). Conflict: Nic-Crim 2.1.1.2 cites the unrepresented-accused rule as s 278(6); the CPC text has it at s 278(9); Cyril-Exam §2.2.*
+*Source note: CL1 s8 (after charge; ss 22, 23 CPC); CPC-26 ss 22(1)–(5), 23(1)–(3B), 123(1)–(6), 261(1); CL4 s10–11 (statements in the CFP and PSB); CL1 s14 (r 14(5)(a)(i)); CL5 s41 (r 14(5)(a)(ii)); Cyril-Exam §2.1.2, §2.2 (ss 107, 108 EA; s 278 CPC; representations; mitigation details); CPC-Text s 278(1), (2), (5), (9), (10); CPC-26 pp 49–52 (ss 22(5)–(6), 23(3B)–(3C)), p 572 (Third Schedule). Conflict: Nic-Crim 2.1.1.2 cites the unrepresented-accused rule as s 278(6); the CPC text has it at s 278(9); Cyril-Exam §2.2.*
 
 ### pcp-w-0-3 — Getting seized evidence and the accused's own statements (Goldring; CCDC)
 *Keywords: Goldring, access to seized documents, seized phone, in-car camera, WhatsApp, company documents, CCTV, copy of statement, own statement, long statement copy, not given a copy, obtain statement, Case for the Prosecution, Prosecution's Supplementary Bundle, CCDC opt in, Magistrate's Court*
@@ -328,7 +441,8 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 **R** Pre-trial negotiations are without prejudice communications with the Prosecution seeking a change in its position, including withdrawal or reduction of charges, composition, amalgamation or taking charges into consideration (*Glenn Knight* at [24]–[25]). Representations and CCMS discussions with the AGC are without prejudice without the need for express agreement (*Glenn Knight* at [72]); representations to the police are privileged where conditions are met (*Ng Chye Huay v PP* [2005] SGHC 193). AGC requires every representation to state that the accused's attention has been drawn to s 182 PC (*Glenn Knight* at [49]).
 
 > **Rule in full**
-> - Modes: written representations to AGC; CCMS discussions with prosecutors (meetings, calls; oral representations; informal exchange of evidence); written representations to the police (usually after investigations start but before a charging decision).
+> - Modes: written representations to AGC; Criminal Case Management System ("CCMS") discussions with prosecutors (meetings, video or phone calls; oral representations to seek a position; informal sharing of evidence so counsel can advise the client and move towards resolving the case without trial); written representations to the police (usually after investigations start but before a charging decision).
+> - Letter of representation: written by defence counsel to the AGC (or the police) for the accused; it asks the Prosecution to change its position (withdraw, reduce, amalgamate, compound or TIC charges, or lower its sentencing position), sets out the grounds with supporting documents, and confirms that the accused's attention has been drawn to s 182 PC.
 > - Privilege (*Glenn Knight*):
 >   - [72]: privilege over representations in plea negotiations maintains public confidence; no express agreement is needed; limited to representations made in plea negotiations;
 >   - policy: consensual case disposal serves the Prosecution (costs, time, resources), the courts (sentencing policy) and the accused (withdrawal or lesser charges);
@@ -341,7 +455,7 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 
 **A** First, identify the aim: [withdrawal because the evidence on dishonesty is weak / reduction from s 380 to s 379 to avoid mandatory imprisonment / composition with the victim]. Second, gather the material: [Client]'s account, [medical report on depression, testimonials, proof of restitution]. Third, draft the representations marked "without prejudice", setting out the grounds and confirming that [Client] has been told of s 182 PC. Fourth, explain to [Client] that the representations cannot be used against him at trial (*Glenn Knight*), but that the Prosecution's decision is discretionary and no outcome can be promised (0-4). **C** Therefore I would write to the [AGC] seeking [outcome], marked without prejudice, and follow up at the CCMS.
 
-*Source note: CL2 s3–11 (Glenn Knight [24]–[25], [49], [72]; Ng Chye Huay; CCMS; purposes); Cyril-Exam §2.2 (documentary evidence); PYP25 Q2.1 ("Can I settle this privately or avoid prosecution?"); also CL2 s11.*
+*Source note: CL2 s3–11 (Glenn Knight [24]–[25], [49], [72]; Ng Chye Huay; CCMS; purposes); CL2 s4, s9 (CCMS discussions; what the letter of representation contains and the s 182 PC confirmation); Cyril-Exam §2.2 (documentary evidence); PYP25 Q2.1 ("Can I settle this privately or avoid prosecution?"); also CL2 s11.*
 
 ### pcp-w-0-9 — Withdrawal of charges and warnings (stern and conditional)
 *Keywords: withdrawal of charge, warning, stern warning, conditional warning, 12-month warning, 24-month warning, discharge amounting to acquittal, DAA, discharge not amounting to acquittal, DNAA, Wham Kwok Han Jolovan, Han Li Ying Kirsten, Teo Seng Tiong, GCO v PP, warning not aggravating*
@@ -377,9 +491,9 @@ assets 1-28 to 1-37 (ANJ 1-33, disclosure 1-37); PPO 1-38 to 1-41.
 >   - compounded offences can be "a relevant factor which may affect the sentence" and are "presumptive proof of admission of guilt unless shown otherwise";
 >   - the Prosecution must highlight them; the offender may show he compounded for other reasons; the court may hold a hearing to decide what weight to give.
 
-**P** The Fourth Schedule lists each compoundable offence and who may compound it. Among Penal Code offences it includes voluntarily causing hurt (s 323), outrage of modesty (s 354(1), by the person assaulted), mischief (s 426, by the person who suffers loss), criminal trespass (s 447, by the person in possession of the property) and criminal intimidation (s 506, by the person intimidated, except threats to cause death or grievous hurt etc.); theft (ss 379, 380) is not listed (CPC-26 pp 576–580). So in PYP25 Q2.1 (macaw thefts at a bird park) the trespass charges could be compounded with the park, but not the thefts.
+**P** The Fourth Schedule lists each compoundable offence and who may compound it. Among Penal Code offences it includes voluntarily causing hurt (s 323), outrage of modesty (s 354(1), by the person assaulted), mischief (s 426, by the person who suffers loss), criminal trespass (s 447, by the person in possession of the property) and criminal intimidation (s 506, by the person intimidated, except threats to cause death or grievous hurt etc.); theft (ss 379, 380) is not listed. So in PYP25 Q2.1 (macaw thefts at a bird park) the trespass charges could be compounded with the park, but not the thefts.
 
-Fourth Schedule in full (CPC-26 pp 572–582; deleted items 9, 19, 35, 37, 43, 50, 51 left out). Under s 241(1), the person in the last column may compound, with the PP's consent once investigations have begun.
+Fourth Schedule in full (current CPC; deleted items 9, 19, 35, 37, 43, 50, 51 left out). Under s 241(1), the person in the last column may compound, with the PP's consent once investigations have begun.
 
 | Item | Section | Offence (short) | By whom / when compoundable |
 |---|---|---|---|
@@ -492,7 +606,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - (b) if represented, record the advocate's confirmation that the accused (i) understands the nature and consequences of the plea, and (ii) intends to admit the offence without qualification.
 > - *Balasubramanian* [25]: nature = what exactly he is charged with (in practice, each element); consequences = the punishment prescribed.
 > - s 375: no appeal against conviction on a plea of guilty.
-> - Fitness to plead (text from CPC-Text): where the court has reason to suspect that the accused, by unsoundness of mind or any physical or mental condition, is incapable of making his defence, it must first investigate (s 247(1)), may receive a medical certificate or oral medical evidence (s 247(3)), and if not satisfied he is capable must postpone and remand him for observation in a psychiatric institution for up to one month (s 247(4)); on the designated medical practitioner's certificate the court must, unless satisfied to the contrary, find him capable or incapable accordingly (s 248(1)–(2)); if capable, it proceeds (s 248(2B)); if incapable, the proceedings are stayed once the court makes an order under s 249(2) or reports the case to the Minister (s 248(2A)), and pending that he may be remanded or released on conditions (s 248(5)).
+> - Fitness to plead: where the court has reason to suspect that the accused, by unsoundness of mind or any physical or mental condition, is incapable of making his defence, it must first investigate (s 247(1)), may receive a medical certificate or oral medical evidence (s 247(3)), and if not satisfied he is capable must postpone and remand him for observation in a psychiatric institution for up to one month (s 247(4)); on the designated medical practitioner's certificate the court must, unless satisfied to the contrary, find him capable or incapable accordingly (s 248(1)–(2)); if capable, it proceeds (s 248(2B)); if incapable, the proceedings are stayed once the court makes an order under s 249(2) or reports the case to the Minister (s 248(2A)), and pending that he may be remanded or released on conditions (s 248(5)).
 
 **P** The SOF exists partly so the court can be sure the accused understands his plea, by setting out the facts and ensuring every element is made out (*Biplob Hossain Younus Akan v PP* [2011] 3 SLR 2 at [6]; *Mok Swee Kok v PP* [1994] 3 SLR(R) 134 at [14]) — see 0-14.
 
@@ -593,6 +707,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 
 > **Rule in full**
 > - s 228(2): the address on sentence may include (a) criminal records; (b) any victim impact statement; (c) any relevant factors which may affect sentence.
+> - s 228(7): a "victim impact statement" is any statement about harm suffered by any person as a direct result of the offence, including physical bodily harm and psychological or psychiatric harm; the Prosecution tenders it in its address on sentence.
 > - s 2 "criminal record": record of (a) any conviction in any court (or subordinate military court); (b) an order under s 34(2) Misuse of Drugs Act; (c) a supervision order under s 16 Intoxicating Substances Act; (d) an order under s 30(1) Criminal Law (Temporary Provisions) Act; (e) prescribed orders.
 > - Past conduct (*Teo Seng Tiong* [79]–[108]):
 >   - TIC charges: yes (s 148(1));
@@ -607,7 +722,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 
 **A** First, list [Client]'s past conduct: [a 2000 theft conviction] is a criminal record and will be tendered under s 228(2)(a); [a 2019 compounded offence] presumptively counts, but he may show he compounded for other reasons; [a 2021 stern warning] is irrelevant and should not be referred to. Second, in mitigation, I need not raise the record, but I must not describe him as a "first offender" or of clean record (r 14(8)); I may argue the conviction is old and dissimilar, so of limited weight. **C** Therefore the court may weigh [the conviction and the compounded offence], not the warning, and my mitigation must be consistent with his record.
 
-*Source note: CL3 s22–28 (s 228(2); s 2 "criminal record"; Teo Seng Tiong [79]–[108] table; Bong Sim Swan Suzanna [92]; r 14(8); r 15(4)); CL6 s14 (Chew Soo Chun [30]); PYP23-CRI Q2 (2000 antecedent).*
+*Source note: CL3 s22–28 (s 228(2); s 2 "criminal record"; CPC-26 s 228(7) (victim impact statement); Teo Seng Tiong [79]–[108] table; Bong Sim Swan Suzanna [92]; r 14(8); r 15(4)); CL6 s14 (Chew Soo Chun [30]); PYP23-CRI Q2 (2000 antecedent).*
 
 ### pcp-w-0-18 — Address on sentence and the plea in mitigation (s 228(1)–(3) CPC; PCR r 14(2), (7))
 *Keywords: plea in mitigation, mitigation plea, address on sentence, s 228(1) CPC, s 228(3) CPC, right of reply, PCR r 14(2), every favourable factor, PCR r 14(7), scandalous allegations, remorse, plead guilty early, first offender, testimonials, character, youth, mental condition, rehabilitation, avoid caning, avoid imprisonment, Chew Soo Chun, Lim Ghim Peow, Praveen*
@@ -655,10 +770,11 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 **R** The CCDC applies to offences specified in the Second Schedule to the CPC that are to be tried in a District Court (s 159 CPC); District Courts try offences with a maximum imprisonment term not exceeding 10 years or fine-only offences (s 8 CPC). It applies to every case tried in the High Court (s 212 CPC). A case that does not qualify can still proceed under the CCDC if both Prosecution and Defence consent (s 159(3)).
 
 > **Rule in full**
+> - What the CCDC is: the Criminal Case Disclosure Conference, the pre-trial disclosure regime in CPC ss 157–171 (Part 9, pre-trial procedures in the State Courts), under which the Prosecution and the Defence each have to disclose (1) a summary of its case, (2) the list of witnesses it will call to support it and (3) the exhibits it will rely on. It runs in stages, the 1st, 2nd and 3rd CCDCs, each with a filing deadline (documents and timelines in 0-20).
 > - s 159: CCDC applies to (a) offences specified in the Second Schedule, (b) to be tried in a District Court.
 > - s 8: District Courts may try offences whose maximum imprisonment does not exceed 10 years, or fine-only offences.
 > - s 212: CCDC applies to cases tried in the High Court.
-> - Second Schedule (CPC-26 pp 571–572), the Acts whose offences go through the CCDC in a District Court: Arms and Explosives Act 1913; Arms Offences Act 1973; Banishment Act 1959 (as in force before s 61 of the Immigration (Amendment) Act 2023, added wef 30 May 2025); Banking Act 1970; Casino Control Act 2006; Computer Misuse Act 1993; Corrosive and Explosive Substances and Offensive Weapons Act 1958; CDSA 1992; Criminal Law (Temporary Provisions) Act 1955; Guns, Explosives and Weapons Control Act 2021 (wef 1 Jul 2025); Hijacking of Aircraft Act 1978; Immigration Act 1959 (except ss 6, 15); Infrastructure Protection Act 2017; Internal Security Act 1960; Maintenance of Racial Harmony Act 2025 (wef 15 Sep 2026); Maintenance of Religious Harmony Act 1990; Misuse of Drugs Act 1973; Moneylenders Act 2008; Oaths and Declarations Act 2000; Official Secrets Act 1935; Passports Act 2007; **Penal Code 1871 (item 16)**; Prevention of Corruption Act 1960; Prevention of Human Trafficking Act 2014; Prisons Act 1933; Protected Areas and Protected Places Act; Public Entertainments Act 1958; Public Order and Safety (Special Powers) Act 2018; Remote Gambling Act 2014; Securities and Futures Act 2001; Sedition Act 1948; Vandalism Act 1966.
+> - Second Schedule CPC, the Acts whose offences go through the CCDC in a District Court: Arms and Explosives Act 1913; Arms Offences Act 1973; Banishment Act 1959 (as in force before s 61 of the Immigration (Amendment) Act 2023, added wef 30 May 2025); Banking Act 1970; Casino Control Act 2006; Computer Misuse Act 1993; Corrosive and Explosive Substances and Offensive Weapons Act 1958; CDSA 1992; Criminal Law (Temporary Provisions) Act 1955; Guns, Explosives and Weapons Control Act 2021 (wef 1 Jul 2025); Hijacking of Aircraft Act 1978; Immigration Act 1959 (except ss 6, 15); Infrastructure Protection Act 2017; Internal Security Act 1960; Maintenance of Racial Harmony Act 2025 (wef 15 Sep 2026); Maintenance of Religious Harmony Act 1990; Misuse of Drugs Act 1973; Moneylenders Act 2008; Oaths and Declarations Act 2000; Official Secrets Act 1935; Passports Act 2007; **Penal Code 1871 (item 16)**; Prevention of Corruption Act 1960; Prevention of Human Trafficking Act 2014; Prisons Act 1933; Protected Areas and Protected Places Act; Public Entertainments Act 1958; Public Order and Safety (Special Powers) Act 2018; Remote Gambling Act 2014; Securities and Futures Act 2001; Sedition Act 1948; Vandalism Act 1966.
 > - Because the Penal Code is item 16, most Penal Code offences tried in a District Court go through the CCDC; Magistrate's Court cases do not, unless both sides opt in (s 159(3)).
 > - s 159(3): a case outside s 159 may be dealt with under the CCDC if both Prosecution and Defence consent (opt in).
 > - No opting out: the old s 159(2), which let the defence tell the court on or before the first CCDC that the accused did not want the procedure, was deleted with effect from 14 Feb 2025 (Act 5 of 2024). Where s 159(1) applies, the CCDC now applies. Older materials still describe opting out; the current CPC does not allow it.
@@ -668,7 +784,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 
 **A** First, locate the case: [s 354(1) PC in the Magistrate's Court] — the CCDC does not apply automatically. Second, weigh opting in: [Client] cannot recall what he said in his long statement and has no copy; under the CCDC the Prosecution must disclose it in the CFP or the PSB (s 162(1)(e); s 166(1)(a)), along with its witnesses and exhibits, so the defence can prepare properly. The cost is that [Client] must file a CFD setting out his defence, which can be used to cross-examine him if his evidence departs from it (s 258A), so his instructions must be firm. Third, write to the Prosecution proposing to opt in under s 159(3); if it refuses, rely on Kadar disclosure (0-22). **C** Therefore I would advise [Client] to opt in to the CCDC under s 159(3), subject to the Prosecution's consent.
 
-*Source note: CL4 s7–9 (ss 159, 8, 212, 159(3)), s10–15, s18; CPC-26 pp 571–572 (Second Schedule); SSO-CPC s 159(1)–(3) (s 159(2) deleted wef 14 Feb 2025); Cyril-Exam §3.1 and CS1 notes; PYP25 Q1.2 ("Cite the relevant CPC provisions"; Magistrate's Court; can't recall long statement); Cyril-Exam CS1 (examiners: CCDC the "cornerstone", "probably going to be part of [the] exam"); also CL4 s7, s10–15.*
+*Source note: CL4 s6 (what the CCDC is: summary of case, witnesses, exhibits; 1st–3rd CCDCs), s7–9 (ss 159, 8, 212, 159(3)), s10–15, s18; CPC-26 ss 157–171 (Part 9); CPC-26 pp 571–572 (Second Schedule); SSO-CPC s 159(1)–(3) (s 159(2) deleted wef 14 Feb 2025); Cyril-Exam §3.1 and CS1 notes; PYP25 Q1.2 ("Cite the relevant CPC provisions"; Magistrate's Court; can't recall long statement); Cyril-Exam CS1 (examiners: CCDC the "cornerstone", "probably going to be part of [the] exam"); also CL4 s7, s10–15.*
 
 ### pcp-w-0-20 — CCDC documents and timelines: CFP, CFD, PSB and defence bundle (ss 161–167 CPC)
 *Keywords: Case for the Prosecution, CFP, s 162 CPC, Case for the Defence, CFD, s 165 CPC, Prosecution's Supplementary Bundle, PSB, s 166 CPC, Defence Bundle of Exhibits, defence supplementary bundle, timelines, 2 weeks, s 161, s 163, s 167, accused's statements, audiovisual recording, view not copy, transcript, list of witnesses, list of exhibits, criminal records*
@@ -686,11 +802,20 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - 3rd CCDC: any time after the CFD is filed and PSB served (s 163(2)); trial dates fixed (s 167).
 > - Accused need not personally attend the CCDC; documents may be served on counsel.
 
+**The CCDC documents at a glance**
+
+| Document | Who serves it, and when | What it is for | If it is missing or departed from |
+|---|---|---|---|
+| Case for the Prosecution (CFP) | Prosecution, within 2 weeks of the 1st CCDC (s 161(2)) | Tells the defence the charges proceeded with, the facts, witnesses and exhibits, and the accused's statements the Prosecution will use (s 162(1)) | Inference (s 169(1)); discharge not amounting to an acquittal if not served in time or incomplete (s 169(2)) |
+| Case for the Defence (CFD) | Defence, within 2 weeks of the 2nd CCDC (s 163(1)) | Tells the Prosecution the defence, its witnesses and exhibits, and any objection to the CFP with its basis (s 165(1)) | Inference (s 169(1)); cross-examination on why none was filed (s 163(3)); the CFD itself can be used to cross-examine and impeach (s 258A) |
+| Prosecution's Supplementary Bundle (PSB) | Prosecution, within 2 weeks of the CFD (s 166(1)) | Every other statement of the accused, the documentary exhibits and his criminal record (s 166(1)) | Inference (s 169(1)(ba)); discharge not amounting to an acquittal if not served in time (s 169(2)(c)); not due at all if no CFD is served (s 166(3)) |
+| Defence bundle of exhibits | Defence, within 2 weeks of the CFD (s 166(4)) | The documentary exhibits listed in the CFD | Inference (s 169(1)(bb)) |
+
 **P** Unused statements favourable to the defence can be adduced by the defence at trial once received in the PSB; a statement withheld from both may be sought under Kadar.
 
 **A** First, explain to [Client] the sequence: at the first CCDC the Prosecution is given two weeks to serve the CFP; if it relies on [his long statement containing an admission], that statement will be in it; if not, it comes later in the PSB. Second, his CFD is due two weeks after the second CCDC; it must state his defence ([accident / alibi]) and the facts supporting it, and any objection to the CFP (e.g. [that his statement was involuntary — 0-32]). Because it can be used to cross-examine him (s 258A), he must approve it in writing. Third, the PSB follows within two weeks of the CFD with any other statements he gave; review them for anything favourable. **C** Therefore [Client] will receive [his statements] in the [CFP / PSB] and must file a full and accurate CFD within two weeks of the second CCDC.
 
-*Source note: CL4 s10–18 (ss 161–167; contents; timelines table; audiovisual statements); SSO-CPC s 166(1)–(3) (s 166(2A) added wef 26 May 2025); Cyril-Exam §3.2–3.8; PYP23-CRI Q1.2, PYP25 Q1.2, Q1.4; CL4 s15; CL4 s21; also Cyril-Exam §3.7, citing s 167.*
+*Source note: CL4 s10–18 (ss 161–167; contents; timelines table; audiovisual statements); the "documents at a glance" table is built from those slides and SSO-CPC ss 161(2), 162, 163(1), (3), 165(1), 166(1), (4), 169(1)–(2), 258A; SSO-CPC s 166(1)–(3) (s 166(2A) added wef 26 May 2025); Cyril-Exam §3.2–3.8; PYP23-CRI Q1.2, PYP25 Q1.2, Q1.4; CL4 s15; CL4 s21; also Cyril-Exam §3.7, citing s 167.*
 
 ### pcp-w-0-21 — Non-compliance and inconsistency in the CCDC: inferences, DNAA and use of the CFD (ss 169, 258A CPC)
 *Keywords: s 169 CPC, adverse inference, failure to serve, inconsistent with CFD, case put at trial inconsistent, discharge not amounting to acquittal, DNAA, s 258A CPC, CFD admissible, cross-examine on CFD, impeach credit, take the Prosecution by surprise, omit allegations from CFD, ambush, new defence at trial*
@@ -730,13 +855,24 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Examples: CCTV footage; witness statements, including a prosecution witness's statement inconsistent with his testimony (*Nabill* [54]); the accused's own statements if not already in the CFP and PSB.
 > - Timing (*Kadar I* [113]): where the CCDC applies, within 2 weeks from the start of the CCDC (i.e. with the CFP); otherwise, at the latest before trial; continuing until the case is disposed of, including appeals. Late disclosure may lead to an adjournment ([121]).
 > - Rationale ([200]): the Prosecution's duty to the court and public that only the guilty are convicted.
-> - Codified 2025: s 221A (esp. paras (c) and (d)) and s 221D CPC.
+> - Codified 2025 (Part 10A CPC, in force 14 Feb 2025), set out from the current CPC:
+>   - s 221A(1) "unused material" is material that is
+>     - (a) in the Prosecution's possession, other than the accused's own recorded written or audiovisual statements (those are served under ss 162 and 166, 0-20);
+>     - (b) not in the CFP list of exhibits where the CCDC applies, or not to be adduced at trial where it does not;
+>     - (c) (i) likely to be admissible and prima facie credible and relevant to guilt or innocence, or (ii) likely to be inadmissible but giving a real (not fanciful) chance of a line of inquiry leading to material within (i); and
+>     - (d) tends to (i) undermine the Prosecution's case, or (ii) support the accused's defence as stated in his statements to the law enforcement agency, his CFD or his testimony in court;
+>   - s 221A(3): a defence that cannot reasonably be found in his statements, CFD or testimony is disregarded;
+>   - illustrations to s 221A(1): an anonymous letter merely asserting innocence, whose writer cannot be traced, is not unused material; nor is a photograph of the scene taken long after it was renovated; nor a third person's confession where it is incontrovertible that he was not at the scene;
+>   - s 221B(1)(a): the Prosecution must serve unused material relating to the charges proceeded with — (3)(a) with the CFP where the CCDC applies; (4)(a) before the trial starts where it does not;
+>   - s 221C: no duty to serve a list of all the material in the Prosecution's possession that it will not use;
+>   - s 221D(1): a continuing duty: unused material the Prosecution later becomes aware of must be served as soon as reasonably practicable, until conviction or acquittal or, if there is an appeal, until it is finally disposed of;
+>   - ss 221B(5), 221D(3): privilege, secrecy and non-disclosure rules are unaffected.
 
 **P** In *Kadar I* the Court of Appeal held that the Prosecution's duty arises because it owes "to the court and to the wider public" a duty to ensure only the guilty are convicted and all relevant material is before the court (at [200]).
 
 **A** First, identify the material: [CCTV the Prosecution holds but will not use, which Client says shows he did not touch Ms Bebe] / [Kelly's statement describing a ponytailed, tattooed man, unlike Alex]. Second, apply the test: it [tends to undermine the identification / strengthen the defence], is likely admissible as [real evidence / a witness's statement] and is prima facie credible and relevant to guilt, so it falls within *Kadar I* [113](a). Third, timing: [CCDC applies — it should come with the CFP; CCDC does not apply — before trial]; the duty continues. Fourth, write to the Prosecution requesting disclosure under *Kadar* and ss 221A and 221D CPC; if it refuses, raise it with the court and warn that non-disclosure may lead to an adjournment, adverse inference or a conviction being set aside (0-24). [If the material is neutral or adverse, Kadar does not require disclosure.] **C** Therefore the Prosecution must disclose [the footage] to [Client], and I would request it in writing now.
 
-*Source note: CL4 s5, s19–28 (Kadar I [113], [117], [121], [200]; Kadar II [14]; Nabill [54]; ss 221A, 221D); PYP21-CRI Q1.1, PYP22-CRI Q1.1, PYP25 Q1.3.*
+*Source note: CL4 s5, s19–28 (Kadar I [113], [117], [121], [200]; Kadar II [14]; Nabill [54]; ss 221A, 221D); CPC-26 ss 221A(1), (3), illustrations, 221B(1)(a), (3)(a), (4)(a), (5), 221C, 221D(1), (3) (Part 10A, Act 5 of 2024 wef 14 Feb 2025; the slides name the sections without setting them out); PYP21-CRI Q1.1, PYP22-CRI Q1.1, PYP25 Q1.3.*
 
 ### pcp-w-0-23 — Disclosure of material witnesses' statements (Nabill; Roshdi; ss 221A(2), 221B CPC)
 *Keywords: Nabill, Muhammad Nabill bin Mohd Fuad, Roshdi bin Abdullah Altway, material witness, additional disclosure obligations, statement of witness not called, alibi witness, father cannot confirm alibi, confirm or contradict defence, favourable neutral or adverse, redaction, no duty to record statements, s 221A(2), s 221B, when in doubt disclose*
@@ -752,13 +888,20 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - Trigger (*Roshdi* [155]): (a) the accused raises a defence; (b) the Prosecution has a statement of a witness who may materially confirm or contradict it. Process for identifying material witnesses at [156]–[161].
 > - No duty to record statements from a new material witness (*Roshdi* [67], [166]), but the Prosecution risks failing its evidential burden ([167]); consequences of breach depend on the facts ([168]–[169]).
 > - Timing (*Nabill* [50]–[53]): with the CFP if the CCDC applies, otherwise before trial and before the accused testifies; continuing duty.
-> - Codified 2025: s 221A(2), s 221B(b) read with s 221B(2), s 221D CPC. Upshot: "when in doubt, disclose" (*Nabill* [48]).
+> - Codified 2025 (Part 10A CPC, in force 14 Feb 2025), set out from the current CPC:
+>   - s 221A(2): "material witness" means any witness, other than a Prosecution witness, who may confirm or contradict in material respects the accused's defence as set out in (a) his statements to the law enforcement agency, (b) his CFD or (c) his testimony in court; s 221A(3): a defence that cannot reasonably be found in those is disregarded;
+>   - s 221B(1)(b): the Prosecution must serve any statement of a material witness relating to the charges proceeded with; s 221B(1)(c)–(d): also any written statement of the accused (or transcript of an audiovisual one) on those charges that it neither adduced before he finished testifying (or elected not to) nor served in the CFP or PSB;
+>   - s 221B(2): it need not serve the statement of a Prosecution witness who may confirm or contradict the defence unless that statement is unused material (0-22);
+>   - timing as enacted: where the CCDC applies, a material witness's statement is served with the PSB if a CFD was served (s 221B(3)(b)(i)), or after the accused has testified or elected not to if none was (s 221B(3)(b)(ii)); where the CCDC does not apply, after the accused has testified or elected not to (s 221B(4)(b)); the accused's own unserved statements likewise come after he testifies or elects not to (s 221B(3)(c), (4)(b));
+>   - s 221D(1): continuing duty to serve a material witness's statement found later, as soon as reasonably practicable, until the case (including any appeal) is disposed of; s 221D(2): no duty to have a statement recorded from a material witness identified later (as in *Roshdi* [166]).
+> - Which timing to use: s 221B(1) operates "without affecting" any rule of law on the time of service so far as not inconsistent with the CPC. Answer with *Nabill*'s timing (above), which is the taught position, and note that s 221B(3)(b) and (4)(b) as enacted fix later times for material witnesses' statements.
+> - Upshot: "when in doubt, disclose" (*Nabill* [48]).
 
 **P** In *Nabill* the Court of Appeal held it would be "an intolerable outcome" if the court were deprived of potentially exculpatory evidence because the Prosecution misjudged its significance in good faith (at [44]).
 
 **A** First, identify the defence raised: [alibi — at home since 6pm]. Second, identify witnesses whose statements bear on it: [Michael, who says he sleeps soundly and cannot confirm the alibi]. Though his statement may be neutral or even unhelpful, he is a material witness because his evidence can be expected to confirm or contradict the alibi; so *Nabill* requires disclosure regardless of whether it helps. Third, contrast [Kelly, a bystander whose description differs from Alex]: her statement is favourable unused material and falls under *Kadar* (0-22) — and, if her evidence bears on identity as part of the defence, under *Nabill* too. Fourth, timing: with the CFP or before trial; request in writing. Fifth, use the disclosure to decide whether to call [Michael]. **C** Therefore the Prosecution must disclose [Michael]'s statement under *Nabill*, and I would request it before trial.
 
-*Source note: CL4 s29–37 (Nabill [4], [41], [44]–[45], [48], [50]–[53]; Roshdi [67], [155]–[161], [166]–[169]; ss 221A(2), 221B, 221D); CL5 s10; PYP21-CRI Q1.1, PYP22-CRI Q1.1.*
+*Source note: CL4 s29–37 (Nabill [4], [41], [44]–[45], [48], [50]–[53]; Roshdi [67], [155]–[161], [166]–[169]; ss 221A(2), 221B, 221D); CPC-26 ss 221A(2)–(3), 221B(1)–(4), 221D(1)–(2) (Act 5 of 2024 wef 14 Feb 2025); CL5 s10; PYP21-CRI Q1.1, PYP22-CRI Q1.1. Conflict: CL4 s34–35 teaches Nabill's timing (with the CFP, or before trial and before the accused testifies) and says ss 221A(2), 221B, 221D codify the obligations; s 221B(3)(b) and (4)(b) as enacted serve material witnesses' statements with the PSB (if a CFD was served) or after the accused testifies or elects not to; the pack keeps the course's Nabill timing and sets out the statute.*
 
 ### pcp-w-0-24 — Consequences of a disclosure breach (Lim Hong Liang)
 *Keywords: Kadar breach, non-disclosure, consequences, Lim Hong Liang, poison pill, material irregularity, failure of justice, conviction unsafe, acquittal, retrial, s 390(1)(b)(i), adjournment, adverse inference against Prosecution, prejudice, late disclosure*
@@ -1062,18 +1205,23 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 *Source note: CL6 s4–10 (Sargeant; Law Aik Meng [24]–[29]; Praveen; Lim Ghim Peow; examples); CPC-Text ss 337(1)–(2), 339(1)–(4); PC-Text s 379; CL6 s9; also CL6 s10.*
 
 ### pcp-w-0-35 — Sentencing options and calibrating an individual sentence; probation
-*Keywords: sentencing options, fine, imprisonment, caning, probation, discharge, reformative training, community sentence, DRO, CSO, MTO, mandatory treatment order, SDO, short detention order, corrective training, preventive detention, aggravating factors, mitigating factors, neutral factors, Chew Soo Chun, benchmark, starting point, sentencing framework, Sentencing Advisory Panel, guilty plea reduction, probation eligibility, maximum sentence*
+*Keywords: sentencing options, fine, imprisonment, caning, probation, discharge, reformative training, community sentence, DRO, CSO, MTO, mandatory treatment order, SDO, short detention order, corrective training, preventive detention, aggravating factors, mitigating factors, neutral factors, Chew Soo Chun, benchmark, starting point, sentencing framework, Sentencing Advisory Panel, guilty plea reduction, probation eligibility, maximum sentence, absolute discharge, conditional discharge, s 8 POA, day reporting order, community service order, short detention order, 14 days, community order, s 336, community work order, reformative training centre, 54 months, corrective training 5 to 14 years, preventive detention 7 to 20 years, sentence for public protection, s 304A, enhanced public protection, s 304B, Commissioner of Prisons report, guideline judgments, sentencing bands, Low Song Chye, Takaaki Masui, SAP*
 
 **I** The issue is what sentence [Client] is likely to receive for [offence] and what options are open. **C** The court will start from [the precedents / the benchmark of X] and adjust for [aggravating factors A and mitigating factors B]; [a community sentence / probation / a fine] is [available / not available] because [reason].
 **R** Sentencing options include fines, imprisonment, caning, probation and discharges, reformative training, community sentences (DRO, CSO, MTO, SDO), corrective training, preventive detention and death. An individual sentence is calibrated from precedents or benchmarks by aggravating factors (e.g. premeditation, group offending, intoxication, antecedents), mitigating factors (e.g. genuine remorse, youth) and neutral factors (e.g. lack of antecedents) (*Chew Soo Chun v PP* [2016] 2 SLR 78 at [30]).
 
 > **Rule in full**
-> - Options: fines; imprisonment; caning; probation and discharges; reformative training; community sentences (DRO, CSO, MTO, SDO); corrective training / preventive detention; death penalty.
+> - Options: fines; imprisonment; caning; probation and discharges; reformative training; community sentences (DRO, CSO, MTO, SDO); corrective training / preventive detention; death penalty. What each is: see the table below.
 > - Calibrating: aggravating, mitigating, neutral factors; used to distinguish precedents or adjust benchmarks.
 >   - Illustration 1: same theft without premeditation → below the precedent's 10 weeks.
 >   - Illustration 2: offensive weapon benchmark 6 months; violent antecedents → above.
 >   - Illustration 3: statutory rape starting point 12 years; plea with genuine remorse → below.
-> - (non-core) Frameworks and SAP guidelines: exist (e.g. SAP Guidelines on Reduction in Sentences for Guilty Pleas) but "will not be tested".
+> - (non-core) Sentencing guidelines and frameworks ("will not be tested"):
+>   - since the 1990s the Court of Appeal and High Court have issued guideline judgments for clarity, coherence and consistency, starting with benchmark sentences; in the past ten years more complex frameworks with sentencing bands or matrices have arisen (e.g. *PP v Low Song Chye* [2019] 5 SLR 526, for voluntarily causing hurt under s 323 PC, since superseded by the 2020 Penal Code amendments);
+>   - the risk is over-complexity: in *Takaaki Masui v PP* [2021] 4 SLR 160 the Court of Appeal declined to endorse a High Court's three-dimensional framework for corruption under ss 6(a)–(b) PCA, warning that excessively complex frameworks cause confusion and that benchmarks never aim at mathematically precise sentences.
+> - (non-core) The Sentencing Advisory Panel (SAP) ("will not be tested"): a panel of members of the Judiciary, the Ministries of Law and Home Affairs, the police, the Attorney-General's Chambers and the Bar, which issues non-binding guidelines:
+>   - Guidelines on Reduction in Sentences for Guilty Pleas: transparent, but they risk time pressure and unrepresented accused persons not understanding them;
+>   - Guidelines for Specific Offences: transparent, though not developed the way case law is.
 > - Maximum sentence: near-maximum only for the gravest cases, considering seriousness, culpability and legislative intent (*Angliss Singapore*); may be imposed even on a plea.
 > - Community sentences (s 337(1) CPC) are barred for, among others: offences with a sentence fixed by law, or a specified or mandatory minimum sentence of imprisonment, fine or caning; fine-only offences; offences punishable with over 3 years' imprisonment; and offenders previously sentenced to over 3 months' imprisonment or to CT/PD. An MTO is still possible in some of these cases (s 337(2)); MTO requirements in s 339(3).
 > - Probation (s 5(1) Probation of Offenders Act 1951): where a person is convicted of an offence whose sentence is not fixed by law, the court may, if expedient having regard to the circumstances including the nature of the offence and the offender's character, make a probation order instead of sentencing him — supervision for not less than 6 months nor more than 3 years. There is no general age limit.
@@ -1082,11 +1230,31 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 >   - So in PYP21-CRI Q1.4 (robbery by night with a mandatory minimum; 25 at offence, 26 at conviction) probation was not available.
 > - Court's sentencing limits (s 303 CPC): District Court — imprisonment up to 10 years, fine up to $30,000, caning up to 12 strokes; Magistrate's Court — imprisonment up to 3 years, fine up to $10,000, caning up to 6 strokes; General Division — any sentence authorised by law.
 
+**Sentencing options: what each is**
+
+| Option | What it is and who can get it | Main condition or limit |
+|---|---|---|
+| Fine | A sum paid to the State; time, instalments or default imprisonment may be ordered (s 319) | Where no maximum is stated, unlimited but not excessive (s 319(1)(a)) |
+| Imprisonment | Detention in prison for a term, running from the date passed unless the court directs otherwise (s 318) | State Courts' limits in s 303 (box above) |
+| Caning | Strokes of the cane, where the offence provides for it | Not for women or men over 50 when it would be inflicted; up to 12 months' imprisonment may be imposed instead (s 325(1)–(2)); aggregate cap of 24 strokes for an adult at one sitting (s 328; 0-36) |
+| Probation (s 5 POA) | Instead of sentencing, the offender is placed under a probation officer's supervision for 6 months to 3 years, with any added requirements | Not for sentences fixed by law; with a minimum sentence, only for an 18–20-year-old first such offender (box above) |
+| Absolute or conditional discharge (s 8 POA) | No punishment: discharged absolutely, or on condition that no offence is committed within a period of up to 12 months, failing which he can be sentenced for the original offence (s 8(3)) | Only where punishment is "inexpedient" and probation is not appropriate; same 18–20 proviso for minimum sentences (s 8(1)) |
+| Reformative training (RT) (s 305) | Detention and training in a reformative training centre, then supervision, to reform a young offender and prevent crime; in lieu of any other sentence | Offender aged 18 to under 21 on conviction (and some 14–17-year-olds); Commissioner of Prisons' report first (s 305(3)); the sentence, with supervision, must not exceed 54 months (s 305(7)) |
+| Community sentence (s 336) | One or more community orders made at the same proceeding: MTO, DRO, community work order, CSO, SDO | Barred by s 337(1) (box above) |
+| Mandatory treatment order (MTO) (s 339) | Psychiatric treatment for up to 36 months, which may include residence in a psychiatric institution (s 339(1), (1A)) | Appointed psychiatrist's report that the condition is treatable, the offender suitable and the condition contributed to the offence (s 339(2)–(3)) |
+| Day reporting order (DRO) (s 341) | Offender (16 or over) reports to a day reporting officer at a day reporting centre for 3 to 12 months, for counselling and rehabilitation, with any conditions (s 341(1), (4)–(5)) | Day reporting officer's report first (s 341(2)) |
+| Community service order (CSO) (s 346) | Offender (16 or over) makes amends to the community by unpaid community service, supervised by a community service officer, for a set number of hours | Suitable in mind and body, and arrangements possible (s 346(2)); officer's report first (s 346(3)) |
+| Short detention order (SDO) (s 348) | Offender (16 or over) is detained in prison for up to 14 days | Treated as imprisonment for when it begins (s 348(2)) |
+| Corrective training (CT) (s 304(1)) | 5 to 14 years in lieu of imprisonment, for an offender aged 18 or over with repeat convictions for offences punishable with 2 years or more, to reform him and prevent crime | Only for offences committed before 31 Jul 2026 (s 304, as amended); Commissioner of Prisons' report first (s 304(3)) |
+| Preventive detention (PD) (s 304(2)) | 7 to 20 years in lieu of imprisonment, for an offender aged 30 or over with a heavier record, to protect the public | Same cut-off and report as CT |
+| Sentence for public protection (s 304A); for enhanced public protection (s 304B) | Replace CT and PD for offences committed from 31 Jul 2026 by offenders aged 21 or over: 5 to 20 years' detention to protect the public (s 304A); the enhanced sentence is for Seventh Schedule offences where the offender poses a substantial threat of serious physical or sexual harm, or has two such previous convictions (s 304B) | Commissioner of Prisons' report first (s 304A(3)) |
+| Death penalty | Where the law prescribes it | Not for an offender under 18 (s 314) or a pregnant woman (s 315) |
+
 **P** Know the client's sentencing options before advising on plea, since some offences exclude community-based sentences.
 
 **A** First, identify the prescribed punishment for [offence] and any mandatory minimum or caning (which rules out community sentences, s 337(1)(b), and probation unless the offender is 18–20 and a first such offender, POA s 5(1) proviso). Second, find the precedent or benchmark and place [Client]'s case: [no premeditation, low value, restitution — lower]; [antecedent of similar theft — higher]. Third, consider whether a non-custodial option is available and suited ([MTO for an offender whose psychiatric condition contributed — not barred by s 337(1), with a favourable appointed psychiatrist's report under s 339(3)]; [no community sentence where the offence carries a mandatory minimum, as for robbery by night in PYP21-CRI Q1]). **C** Therefore the likely sentence is [range], and I would submit for [option].
 
-*Source note: CL6 s12–17 (options; Chew Soo Chun [30]; illustrations; frameworks and SAP not tested); CPC-Text ss 303(1)–(3), 337, 339 (unchanged on SSO-CPC); SSO-POA s 5(1)–(5) (current as at 10 Nov 2026; proviso para (a) amended wef 30 Dec 2025); Cyril-Exam §7.7.3 and CS2 notes (secondary); PYP21-CRI Q1.4, PYP23-CRI Q1.3; Cyril-Exam CS2; also CL6 s14, CL6 s15–17, Cyril-Exam §7.7.3, secondary.*
+*Source note: CL6 s12–17 (options; Chew Soo Chun [30]; illustrations; frameworks: Low Song Chye, Takaaki Masui; SAP membership and guidelines; frameworks and SAP marked not tested); the "what each is" table is from CPC-26 ss 304(1)–(3), 304A(1)–(3), 304B(1)–(2), 305(1), (3), (7), 314, 315, 319, 325(1)–(2), 328, 336, 339(1)–(3), 341(1)–(5), 346(1)–(5), 348(1)–(2) (ss 304–304B as amended wef 31 Jul 2026; s 305 wef 30 Dec 2025) and SSO-POA ss 5, 8(1)–(3) (the slides list the options without defining them); CPC-Text ss 303(1)–(3), 337, 339 (unchanged on SSO-CPC); SSO-POA s 5(1)–(5) (current as at 10 Nov 2026; proviso para (a) amended wef 30 Dec 2025); Cyril-Exam §7.7.3 and CS2 notes (secondary); PYP21-CRI Q1.4, PYP23-CRI Q1.3; Cyril-Exam CS2; also CL6 s14, CL6 s15–17, Cyril-Exam §7.7.3, secondary.*
 
 ### pcp-w-0-36 — Aggregate sentences: s 307(1) CPC, the one-transaction rule and totality (Shouffee)
 *Keywords: consecutive sentences, concurrent sentences, aggregate sentence, global sentence, s 307(1) CPC, at least two consecutive, three distinct offences, one-transaction rule, Mohamed Shouffee bin Adam, same legally protected interest, proximity time place, continuity, totality principle, crushing sentence, last look, fines aggregate, Raveen Balakrishnan, all four consecutive, 16 weeks, caning, aggregate caning, 24 strokes, limit on number of strokes, s 328 CPC, imprisonment in lieu of caning*
@@ -1161,7 +1329,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 - **New evidence after trial** → s 392; *Ladd v Marshall* → [0-43](#pcp-w-0-43)
 
 ### pcp-w-0-38 — Right of appeal: what, by whom, and to which court (ss 374, 375, 377 CPC)
-*Keywords: appeal, right of appeal, s 374 CPC, judgment, sentence, order, final order, Ang Cheng Hai, compensation order, driving disqualification, interlocutory ruling, Knight Glenn Jeyasingam, s 375 CPC, plead guilty no appeal against conviction, s 377(1), party only, victim no right of appeal, Huang Meizhe, PP appeal, Lim Choon Teck, Magistrate's Appeal, General Division, Court of Appeal, s 386*
+*Keywords: appeal, right of appeal, s 374 CPC, judgment, sentence, order, final order, Ang Cheng Hai, compensation order, driving disqualification, interlocutory ruling, Knight Glenn Jeyasingam, s 375 CPC, plead guilty no appeal against conviction, s 377(1), party only, victim no right of appeal, Huang Meizhe, PP appeal, Lim Choon Teck, Magistrate's Appeal, General Division, Court of Appeal, s 386, criminal motion, criminal review, criminal reference, criminal revision, miscarriage of justice, question of law of public interest*
 
 **Scenario 1 — [Client] pleaded guilty and wants to challenge his sentence.** **I** The issue is whether [Client], who pleaded guilty to [charge] and was sentenced to [16 weeks' aggregate imprisonment], can appeal, and to which court. **C** [Client] cannot appeal against his conviction, because he pleaded guilty (s 375 CPC), but he may appeal against his sentence (s 374(4)) to the General Division of the High Court, by way of a Magistrate's Appeal.
 
@@ -1177,7 +1345,13 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - s 374(4) convicted person: conviction (only if he did not plead guilty, s 375); sentence (usually manifestly excessive); other order.
 > - s 377(1): only a party may appeal; victims and their families have no right (*Huang Meizhe v A-G* [2011] 2 SLR 1149).
 > - Appellate courts (one-tier system): General Division (s 19 SCJA) hears appeals from Magistrates' and District Courts, Family Courts exercising criminal jurisdiction, and Youth Courts; Court of Appeal (s 60D SCJA) hears appeals from the General Division's original criminal jurisdiction. Magistrate's Appeals are usually heard by one judge; CJ may direct 3 or more (odd number) for an important point of law (s 386(1)); Court of Appeal 3, or 5 or more (s 386(2)).
-> - (non-core) Criminal review, reference and revision: not in syllabus.
+> - The proceedings after a criminal decision (CPC):
+>   - appeal (ss 373–394): against a judgment, sentence or order of a court, or certain decisions of the High Court (this block and 0-39 to 0-41);
+>   - criminal motion (ss 405–409): an application to "move" the General Division or Court of Appeal to take a particular step, usually heard with an appeal as a vehicle for ancillary relief, e.g. an extension of time to appeal (0-42) or leave to adduce fresh evidence (0-43).
+> - (non-core) The three other applications (not in syllabus):
+>   - criminal review (ss 394F–394K): brought where there is sufficient material on which the appellate court may conclude there was a miscarriage of justice in its earlier decision;
+>   - criminal reference (ss 395–399): a party (or the trial court on its own motion) refers a question of law, or a question of law of public interest;
+>   - criminal revision (ss 400–404): an application to examine the correctness, legality or propriety of a judgment, sentence or order of a State Court, and the regularity of the proceedings before it.
 
 **P** In *Knight Glenn* the High Court held there is no appeal against an interlocutory ruling; such rulings are challenged in an appeal against the final outcome.
 
@@ -1185,7 +1359,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 
 **A — Scenario 2 (claimed trial).** First, [the ruling admitting his confession] was made mid-trial and does not finally dispose of his rights, so it cannot be appealed now (*Knight Glenn*). Second, the trial continues. If [Client] is convicted, he may appeal against his conviction (s 374(4)), because he claimed trial, and argue in that appeal that the confession should have been excluded (0-32). Third, the appeal lies from the [District / Magistrate's] Court to the General Division of the High Court as a Magistrate's Appeal (s 19 SCJA), with the Notice of Appeal filed within 14 days of sentence (0-39). **C** Therefore [Client] must wait for the verdict and, if convicted, raise the ruling in an appeal against conviction to the General Division.
 
-*Source note: CL7 s3–9 (overview; s 374; Ang Cheng Hai; Knight Glenn; s 374(3)–(4); Lim Choon Teck; s 375; s 377(1); Huang Meizhe; SCJA ss 19, 60D; s 386); PYP21-CRI Q1.3 (appealing the admission ruling), Q1.6; PYP25 Q2.5; CL7 s4; also CL7 s2.*
+*Source note: CL7 s3 (overview table of appeal, criminal motion, review, reference and revision, with CPC sections and syllabus status), s3–9 (overview; s 374; Ang Cheng Hai; Knight Glenn; s 374(3)–(4); Lim Choon Teck; s 375; s 377(1); Huang Meizhe; SCJA ss 19, 60D; s 386); PYP21-CRI Q1.3 (appealing the admission ruling), Q1.6; PYP25 Q2.5; CL7 s4; also CL7 s2.*
 
 ### pcp-w-0-39 — Appeal procedure and timelines: Notice and Petition of Appeal; summary rejection (ss 377, 378, 384 CPC)
 *Keywords: notice of appeal, 14 days, s 377(2) CPC, Form 66, appeal against conviction time runs from sentence, s 381 prisoner, record of proceedings, grounds of decision, petition of appeal, s 378(1), Form 67, appeal lapses, s 378(3), grounds limited, s 378(6), summary rejection, s 384, procedural timelines*
@@ -1297,34 +1471,141 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 
 ## 1.I Therapeutic justice, mediation and the family lawyer
 
+- **What does this family law term mean? (glossary: TJ Model, JTC, TJCC, CAPS, FDR, CPP, OAD, IJ, FJ, AMs, MSS, care and control, DSSA, Child Representative, ANJ, PPO, DEO, iFAMS…)** → [1-43](#pcp-w-1-43)
 - **How should the family lawyer approach the case? (TJ)**
   - Forward-looking, problem-solving, collaborative, judge-led; counsel are not mouthpieces (*VDZ v VEA*; *VDX v VDY*; *BOI v BOJ*) → [1-1](#pcp-w-1-1)
+  - TJ Model (Registrar's Circular No. 2 of 2024) binds parties and solicitors (FJC PD 2024 para 90A); the six TJ Objectives; JTC, TJCC, Standard or Teams Track; what solicitors must do; costs for conduct → [1-1](#pcp-w-1-1)
 - **Client asks about mediation: advantages, process, how to prepare**
   - My duties: tell the client of all dispute resolution options, advise amicable resolution, child's welfare (PCR r 15A) → [1-2](#pcp-w-1-2)
   - Court must consider reconciliation (s 139F); must order mediation/counselling where children under 21 (s 139I); may advise otherwise (s 139J) → [1-2](#pcp-w-1-2)
   - FJC process: FDR conference, counselling, mediation, co-mediation; documents to bring; confidential → [1-2](#pcp-w-1-2)
 - **Before filing: offer of amicable resolution; case conferences** (non-core) → [1-3](#pcp-w-1-3)
 
+### pcp-w-1-43 — Family law terms in English (glossary)
+*Keywords: glossary, terms, what does it mean, TJ, therapeutic justice, TJ Model, JTC, TJCC, Standard Track, Teams Track, CFS, Court Family Specialist, CAPS, FDR, mediation, counselling, CPP, Mandatory Co-Parenting Programme, offer of amicable resolution, judge-led approach, domicile, habitual residence, OAD, originating application for divorce, simplified track, contested, uncontested, Interim Judgment, IJ, Final Judgment, FJ, ancillary matters, AMs, judicial separation, GIA, MSS, maintenance summons, void, voidable, three-year bar, irretrievable breakdown, six facts, child of the marriage, welfare principle, custody, care and control, shared care and control, access, supervised access, DSSA, CER, AER, Child Representative, parenting coordinator, judicial interview, relocation, ICAA, Hague Convention, maintenance, nominal maintenance, lump sum, matrimonial asset, pool, global assessment, classification methodology, ANJ, direct contributions, indirect contributions, adverse inference, consent order, Chapter 4A, Matrimonial Property Plan, PPO, family violence, expedited order, DEO, stay away order, no contact order, counselling order, removal order, care order, supervision order, protector, iFAMS, FPC, PSC, PAVE*
+
+**What each term means, and where the pack deals with it.**
+
+**Therapeutic justice and dispute resolution**
+
+| Term | In English | See |
+|---|---|---|
+| TJ (therapeutic justice) | Helping families accept the past and move towards their best possible future, through a judge-led process in which parties, solicitors and other professionals work together on timely and enduring solutions | [1-1](#pcp-w-1-1) |
+| TJ Model | The FJC's Therapeutic Justice Model (Registrar's Circular No. 2 of 2024), which parties and solicitors in FJC proceedings must follow (FJC Practice Directions 2024 Part 7I) | [1-1](#pcp-w-1-1) |
+| JTC (Joint Triage Checklist) | A questionnaire the parties answer together, within 2 weeks of a Registrar's Notice, giving the court a first view of the case | [1-1](#pcp-w-1-1) |
+| TJCC (TJ Cooperative Conference) | The first substantive court event under the TJ Model, before a mediation judge (with a Court Family Specialist if there are children under 14), which sets the tone, narrows the issues and fixes the next step | [1-1](#pcp-w-1-1) |
+| Standard Track; Teams Track | Case management by Assistant Registrars until the case is ready for mediation or hearing; or by one team (mediation judge, hearing judge and Court Family Specialist) from start to finish | [1-1](#pcp-w-1-1) |
+| CAPS; CFS | The FJC's Counselling and Psychological Services; its court family specialists (court counsellors), who give forensic and therapeutic help and write custody and access evaluation reports | [1-1](#pcp-w-1-1), [1-21](#pcp-w-1-21) |
+| FDR conference | Family Dispute Resolution conference at the FJC: a judge mediator, the solicitors, the clients and a court counsellor, which sets the issues for counselling and mediation | [1-2](#pcp-w-1-2) |
+| Mandatory Co-Parenting Programme (CPP) | A parenting programme a parent of a child under 21 must complete before filing for divorce (s 94A WC) | [1-4](#pcp-w-1-4) |
+| Offer of amicable resolution | An offer to settle that a party must make before starting an action, unless there are reasonable grounds not to (FJ(G)R P 4 r 1) | [1-3](#pcp-w-1-3) |
+| Judge-led approach | The judge identifies the issues, makes sure the relevant evidence is before the court and controls timelines, through case conferences (FJ(G)R Part 8) | [1-3](#pcp-w-1-3) |
+
+**Starting and ending a divorce**
+
+| Term | In English | See |
+|---|---|---|
+| Domicile; habitual residence | The two bases of divorce jurisdiction: either party domiciled in Singapore when proceedings start, or habitually resident here for the 3 years before (s 93 WC) | [1-5](#pcp-w-1-5) |
+| OAD (originating application for divorce) | The application that starts a divorce, in Form 2A, stating the fact relied on and the ancillary reliefs claimed (it replaced the "writ") | [1-6](#pcp-w-1-6) |
+| Contested / uncontested; simplified track | Whether the respondent objects to the divorce or ancillary matters; the simplified track is for cases where everything is agreed | [1-6](#pcp-w-1-6) |
+| IJ (Interim Judgment) | The first-instance judgment of divorce; the date for identifying matrimonial assets | [1-6](#pcp-w-1-6), [1-31](#pcp-w-1-31) |
+| FJ (Final Judgment) | Makes the IJ final, not before 3 months after it and after the ancillary matters are heard (s 99 WC) | [1-6](#pcp-w-1-6) |
+| AMs (ancillary matters) | The second stage of a divorce: custody, care and control, access, maintenance, division of assets and costs | [1-6](#pcp-w-1-6) |
+| Three-year bar | No divorce may be filed within 3 years of marriage, save for exceptional hardship or depravity (s 94 WC) | [1-10](#pcp-w-1-10) |
+| Irretrievable breakdown; the six facts | The sole ground for divorce, proved by adultery, unreasonable behaviour, 2 years' desertion, 3 years' separation with consent, 4 years' separation, or mutual agreement (ss 95, 95A WC) | [1-11](#pcp-w-1-11) to [1-16](#pcp-w-1-16) |
+| Void / voidable marriage | A void marriage was never valid, judgment or not (s 105); a voidable one is valid until annulled on a s 106 ground | [1-8](#pcp-w-1-8), [1-9](#pcp-w-1-9) |
+| Judicial separation | A judgment short of divorce, on the same facts, after which the applicant need no longer live with the respondent; the court may make ancillary orders, and it does not bar a later divorce (ss 101–102 WC) | [1-7](#pcp-w-1-7) |
+| GIA | The Guardianship of Infants Act 1934, used for custody, care and control and access where there is no divorce | [1-7](#pcp-w-1-7) |
+| MSS (maintenance summons) | A stand-alone application for maintenance during the marriage (s 69 WC), made without divorce proceedings | [1-7](#pcp-w-1-7), [1-25](#pcp-w-1-25) |
+
+**Children**
+
+| Term | In English | See |
+|---|---|---|
+| Child of the marriage | A child of both spouses, an adopted child, or any other child who was part of their family when they stopped living together (s 92 WC) | [1-17](#pcp-w-1-17) |
+| Welfare principle | The child's welfare is the paramount consideration (s 125 WC) | [1-17](#pcp-w-1-17) |
+| Custody (joint or sole) | Authority to make the major, long-term decisions on the child's upbringing and education (s 126 WC) | [1-18](#pcp-w-1-18) |
+| Care and control (sole, shared or split) | Day-to-day authority; the child lives with that parent | [1-19](#pcp-w-1-19) |
+| Access | Time with the child for the parent without care and control: e.g. reasonable, liberal, scheduled, overnight, holiday, overseas, video calls or supervised; no access only in extreme circumstances | [1-20](#pcp-w-1-20) |
+| Supervised access; DSSA | Access with a third party present at the handover or throughout; run at a DSSA (a supervised exchange and visitation provider; the course does not spell out the acronym) | [1-20](#pcp-w-1-20), [1-21](#pcp-w-1-21) |
+| Custody / Access Evaluation Report | A CAPS report advising the court on custody or access (s 130 WC) | [1-21](#pcp-w-1-21) |
+| Child Representative | A practising lawyer trained in child welfare, appointed by the court to represent the child's interests and file a child report (FJ(G)R P 12) | [1-21](#pcp-w-1-21) |
+| Parenting coordinator | A court-appointed professional who runs a programme to resolve parents' disagreements over custody, care and control, access or welfare (FJ(G)R P 13) | [1-21](#pcp-w-1-21) |
+| Judicial interview | The judge speaks to the child to hear his views: a "voice", not a "choice" | [1-21](#pcp-w-1-21) |
+| Relocation | Moving the child to live abroad; needs both parents' written consent or the court's leave (s 126(3) WC; *BNS v BNT*) | [1-22](#pcp-w-1-22) |
+| (non-core) ICAA; Hague Convention | The International Child Abduction Act 2010, which implements the convention for the prompt return of children wrongfully removed or retained | [1-23](#pcp-w-1-23) |
+
+**Maintenance and matrimonial assets**
+
+| Term | In English | See |
+|---|---|---|
+| Maintenance | Money one person must pay to support a spouse, former spouse or child: monthly or lump sum (ss 68–70, 113–114, 127 WC) | [1-24](#pcp-w-1-24) to [1-26](#pcp-w-1-26) |
+| Nominal maintenance | A token order made to preserve a future claim, since variation needs a subsisting order; not made as a matter of course (*ATE v ATD*) | [1-27](#pcp-w-1-27) |
+| Matrimonial asset | An asset acquired during the marriage, or a pre-marriage asset used by the family or substantially improved during the marriage; gifts and inheritances are excluded unless they are the matrimonial home or were improved (s 112(10) WC) | [1-29](#pcp-w-1-29), [1-30](#pcp-w-1-30) |
+| Pool | All the matrimonial assets, less debts and liabilities, to be divided | [1-28](#pcp-w-1-28), [1-31](#pcp-w-1-31) |
+| Global assessment / classification | Divide the whole pool at once, or divide it class by class (*NK v NL*) | [1-32](#pcp-w-1-32) |
+| *ANJ* structured approach | Ratio of direct contributions, ratio of indirect contributions, average them, then adjust (*ANJ v ANK*) | [1-33](#pcp-w-1-33) |
+| Direct / indirect contributions | Money paid towards acquiring or improving the assets; financial and non-financial (homemaking, caregiving) contributions to the family's welfare | [1-33](#pcp-w-1-33) |
+| Adverse inference | Where a spouse hides assets, the court may infer more assets than disclosed and adjust the division | [1-37](#pcp-w-1-37) |
+| Consent order | The court's order recording the parties' agreement on ancillary matters | [1-35](#pcp-w-1-35), [1-6](#pcp-w-1-6) |
+| Matrimonial Property Plan | Must be filed where an HDB flat is involved (the course does not say what it contains) | [1-28](#pcp-w-1-28) |
+| (non-core) Chapter 4A WC | Financial relief in Singapore, with the court's permission, after a recognised foreign divorce | [1-28](#pcp-w-1-28) |
+
+**Family violence**
+
+| Term | In English | See |
+|---|---|---|
+| Family violence | Physical, sexual, or emotional or psychological abuse by a family member, once or as a course of conduct (s 58B WC) | [1-38](#pcp-w-1-38), [1-39](#pcp-w-1-39) |
+| PPO (personal protection order) | An order restraining the respondent from committing family violence, made if violence was or is likely to be committed and the order is necessary (s 60A WC) | [1-39](#pcp-w-1-39) |
+| Expedited order | A temporary protection order made while the application is pending, lasting 28 days unless extended (s 61 WC) | [1-40](#pcp-w-1-40) |
+| DEO (domestic exclusion order) | Excludes the respondent from the home, whoever owns it (s 60B(2)(a)) | [1-40](#pcp-w-1-40) |
+| Stay away; no contact order | Orders keeping the respondent away from places, or from contacting the protected person (s 60B) | [1-40](#pcp-w-1-40) |
+| Counselling order | Orders the parties or children to attend counselling or other programmes, for up to 36 months (s 60E) | [1-40](#pcp-w-1-40) |
+| Removal, care and supervision orders | On a protector's application, as a last resort: removing the protected person from home, committing them to a fit person's care (e.g. a crisis shelter) and placing them under a protector's supervision (s 60D) | [1-40](#pcp-w-1-40) |
+| Protector | An officer appointed by the Director-General of Social Welfare who assesses risk and may apply for protection orders | [1-40](#pcp-w-1-40) |
+| iFAMS; FPC; PSC; PAVE | The online filing system for a PPO complaint (Integrated Family Application Management System), and the places to complete it: the Family Protection Centre at the FJC, a Protection Specialist Centre, or PAVE's centre | [1-41](#pcp-w-1-41) |
+
+*Source note: built from the blocks it links to (FL1–FL9, FL-SYL and the authorities cited there); TJ-PD24 paras 90A–90F; WC-26 ss 58B, 92, 93, 94, 94A, 95A, 99, 101, 102, 105, 106, 112(10), 125, 126; FJGR-24 P 4 r 1, P 12, P 13; FL6 s39, s43 ("standalone MSS"); TJ-PD24 para 90F(1) ("maintenance summons applications under Part 8"). Not explained anywhere in the course materials, so left at what the slides say: DSSA (expansion), the Matrimonial Property Plan (contents), Parenting PACT.*
+
 ### pcp-w-1-1 — Therapeutic justice and the family lawyer's role
-*Keywords: therapeutic justice, TJ, TJ Model, lens of care, forward-looking, problem-solving, non-adversarial, judge-led, VDZ v VEA, VDX v VDY, BOI v BOJ, not mouthpieces, parental responsibility, s 46 WC, co-parenting, costs orders*
+*Keywords: therapeutic justice, TJ, TJ Model, Registrar's Circular No. 2 of 2024, FJC Practice Directions Part 7I, paras 90A–90H, TJ Objectives, Joint Triage Checklist, JTC, TJ Cooperative Conference, TJCC, Standard Track, Teams Track, Court Family Specialist, CFS, role of lawyers, role of parties, commend solicitors, costs for conduct, TJ hardware, CAPS, FAM@FSC, POTS, Parenting PACT, supervised exchange, supervised visitation, lens of care, forward-looking, problem-solving, non-adversarial, judge-led, VDZ v VEA, VDX v VDY, BOI v BOJ, not mouthpieces, parental responsibility, s 46 WC, co-parenting, costs orders*
 
 **I** The issue is how [Client]'s [divorce / children's] dispute should be approached in light of the Family Justice Courts' therapeutic justice approach. **C** [Client] should be advised that the court will take a non-adversarial, forward-looking, problem-solving approach focused on the family's and children's future, and that I will conduct the case collaboratively rather than to "win" against [Spouse].
-**R** Therapeutic justice is a non-adversarial, problem-solving system that allows healing and the recasting of a positive future; it is "not merely an ideal" but "a necessity" (*VDZ v VEA* [2020] 2 SLR 858 at [75], [77]). Family practitioners must be aware of how they influence parenting disputes, including through the language of correspondence, and work as a team to problem-solve (*VDX v VDY* [2021] SGHCF 2 at [40]). Counsel are not mere mouthpieces of their clients and must counsel, and if necessary admonish, them (*BOI v BOJ* [2018] SGCA 61 at [139]).
+**R** Therapeutic justice is a non-adversarial, problem-solving system that allows healing and the recasting of a positive future; it is "not merely an ideal" but "a necessity" (*VDZ v VEA* [2020] 2 SLR 858 at [75], [77]). Family practitioners must be aware of how they influence parenting disputes, including through the language of correspondence, and work as a team to problem-solve (*VDX v VDY* [2021] SGHCF 2 at [40]). Counsel are not mere mouthpieces of their clients and must counsel, and if necessary admonish, them (*BOI v BOJ* [2018] SGCA 61 at [139]). Parties to FJC proceedings and their solicitors must conduct themselves consistently with the FJC Therapeutic Justice Model (FJC Practice Directions 2024 para 90A(1)), and the court may take conduct inconsistent with its aims into account on costs (para 90H(2)).
 
 > **Rule in full**
-> - TJ Model (FJC, 21 Oct 2024; FJC PD 2024 Part 7I): "helping families accept the past and move towards their best possible future … a judge-led process where parties and their lawyers, along with other professionals, work together to find timely and enduring solutions … within the framework of the law" — forward-looking; non-adversarial, judge-led; collaborative; problem-solving; multi-disciplinary; procedural fairness.
+> - What the TJ Model is: the Family Justice Courts Therapeutic Justice Model, issued by the FJC under Registrar's Circular No. 2 of 2024 (21 Oct 2024) and given force by Part 7I of the FJC Practice Directions 2024 (paras 90A–90H; the same text is Part IIIA, paras 7A ff, of the FJC Practice Directions 2015). Its features: forward-looking; non-adversarial, judge-led; collaborative; problem-solving; multi-disciplinary; procedural fairness.
+> - Who it binds (FJC PD 2024 para 90A(1)): parties to proceedings in the FJC and their solicitors must conduct themselves consistently with the TJ Model. It applies to all matrimonial applications; Part 7I's procedure applies to those under Part 10 WC on the "Partial Simplified / Non-Simplified Track" (parties disagree on the divorce or ancillary matters), not the "Full Simplified Track" (everything resolved before filing) (para 90C(2)).
+> - Definition (para 90B(1)): TJ at the FJC is "about helping families accept the past and move towards their best possible future"; a judge-led process where parties and their solicitors, with other professionals, work together to find timely and enduring solutions within the framework of the law.
+> - The TJ Objectives (para 90B(2)):
+>   - (a) resolve family disputes amicably as far as possible, and out of court where feasible;
+>   - (b) if the court must intervene, everyone should try to reduce acrimony and de-escalate conflict;
+>   - (c) focus on resolving underlying issues in the long-term interests of the family and children, not just short-term legal goals;
+>   - (d) where children are involved, prioritise their welfare;
+>   - (e) parties are to be accorded, and to accord others, respect, attention, empathy and support, and should feel they have had a voice and been heard;
+>   - (f) outcomes should be timely and enduring, so parties can move forward and are equipped (e.g. with better co-parenting skills) to resolve future disagreements without further litigation.
+> - What it requires (paras 90D–90H):
+>   - triage: within 6 weeks of filing, a Registrar's Notice directs the parties or their solicitors to submit a Joint Triage Checklist (JTC, a joint questionnaire giving the court a preliminary view of the case) within 2 weeks (para 90D(2));
+>   - a TJ Cooperative Conference (TJCC) may then be directed: presided over by a mediation judge, with a Court Family Specialist if there are children under 14; the first substantive court event, which parties attend in person with their solicitors; it sets the tone, distils issues, discusses proposals, considers referrals and fixes the next event (para 90D(3)–(4));
+>   - the court allocates the case to the Standard Track (case-managed by Assistant Registrars until ready for mediation or hearing; para 90E) or the Teams Track (one multi-disciplinary team of TJCC/mediation judge, hearing judge and Court Family Specialist from start to finish, including linked GIA, PPO and maintenance cases; flexible mediation, early child reports, bifurcation of urgent child issues, and personal attendance; para 90F);
+>   - parties must cooperate and be guided by the "role of parties" in TJ Model paras 9(a), 12 and 13 (para 90G(1)): e.g. submit the JTC, take part meaningfully in the TJCC, mediation and counselling, avoid inflammatory conduct and language, protect children from acrimony, obey orders and attend when directed;
+>   - solicitors must explain the aims of TJ and those paragraphs to the client, and be guided by the "role of lawyers" in TJ Model paras 9(b) and 14 (para 90G(2)): focus the client on long-term family interests, prepare him for the JTC and TJCC, collaborate to generate solutions and make reasonable proposals, file applications only if necessary and concise, relevant affidavits without unnecessary exhibits, and explain the court's decision; the judge may commend solicitors who de-escalate, collaborate and make sensible proposals (para 90G(3));
+>   - the court exercises its judge-led powers with regard to the aims of TJ (para 90H(1)) and, on costs for a party's conduct, considers the FJ(G)R, all the circumstances including conduct before and after filing, and whether the party acted in line with TJ (para 90H(2)); illustrations: numerous duplicative interlocutory applications, no reasonable attempt to settle, polarising and disproportionate litigation, voluminous irrelevant affidavits and exhibits, and using the process for personal attacks (para 90H(4); TJ Model paras 17–19).
 > - *VDZ v VEA* [75]: non-adversarial, problem-solving; the journey should allow healing, restoring and recasting a positive future; [77]: TJ is a necessity; damaged relationships cannot be repaired by material recompense; healing must take place.
 > - *VDX v VDY* [40]: counsel must be aware of how they influence the parenting dispute (language, mindset); working as a team delivers TJ.
 > - *BOI v BOJ* [139]: counsel are not mere mouthpieces; must counsel and even admonish emotional clients and observe their duty to the court; guard against taking on the client's persona.
-> - TJ "hardware": Mandatory Co-Parenting Programme (s 94A); offer of amicable resolution (FJ(G)R P 4 r 1); simplified uncontested track; Part 10A WC; judge-led approach (P 8); CAPS; review of access orders; family support programmes.
+> - TJ "hardware" (the structures that support TJ):
+>   - pre-divorce: Mandatory Co-Parenting Programme (s 94A; 1-4); offer of amicable resolution (FJ(G)R P 4 r 1; 1-3); simplified uncontested hearing track; FAM@FSCs (multi-disciplinary therapeutic interventions and support at Family Service Centres);
+>   - during divorce: amicable settlement of disputes (Part 10A WC; 1-2); judge-led approach (FJ(G)R P 8; 1-3); Counselling and Psychological Services (CAPS), whose court family specialists give forensic and therapeutic intervention; the TJ Model (FJC PD 2024 Part 7I); the Panel of Therapeutic Specialists (POTS) for multi-disciplinary support;
+>   - post-divorce: review of access orders (FJ(G)R P 8 r 6); family support programmes such as Parenting PACT and the Supervised Exchange and Supervised Visitation Programme (a third party is present at the handover or throughout access; 1-20).
 > - s 46 WC: parental responsibility to safeguard the children's welfare (*VET v VEU* [2020] 4 SLR 1120 at [15]–[16]).
-> - TJ Model para 19: costs orders against conduct inconsistent with TJ.
+> - TJ Model para 19 (examples of conduct the court may consider on costs): failing to take part in mediation; numerous applications and affidavits contested "aggressively"; voluminous paperwork; personal attacks; alienating behaviour and excessive gatekeeping; insisting the court decide every point regardless of merit.
 
 **P** TJ is not an examinable doctrine but an approach and mindset; use it to frame advice, not as a stand-alone rule.
 
 **A** First, frame the advice: [Client] wants to [use the divorce to punish Spouse's adultery / cut the father out of the children's lives]. Explain that the court looks forward, not back; that the children's welfare is paramount; and that hostile tactics may be counter-productive and attract costs (TJ Model para 19). Second, explain how I will act: measured correspondence, cooperation with opposing counsel on parenting issues (*VDX v VDY*), and candid advice to [Client] where his position is unreasonable (*BOI v BOJ*). **C** Therefore [Client] should approach the dispute in a way that supports a workable co-parenting future, which is also how the court will assess it.
 
-*Source note: FL-SYL [1] (VDZ v VEA [75]–[79]; VDX v VDY [40]); FL1 s3–6; FL2 s4–32 (TJ Model; VDZ [75], [77]; hardware; VET v VEU; VDX [40]; BOI v BOJ [139]; para 19); Cyril-Exam §9; also FL2 s15, FL2 s32.*
+*Source note: FL-SYL [1] (VDZ v VEA [75]–[79]; VDX v VDY [40]); FL1 s3–6; FL2 s4–32 (TJ Model; VDZ [75], [77]; hardware; VET v VEU; VDX [40]; BOI v BOJ [139]; para 19); FL2 s15 (hardware list: FAM@FSC, CAPS, POTS, Parenting PACT, supervised exchange and visitation); FL4 (supervised access: third party present); TJ-PD24 paras 90A–90H; TJ-PD15 paras 7A–7C; TJ-Model paras 9, 12–19 and cover (21 Oct 2024); TJ-Info (JTC; track definitions); Cyril-Exam §9; also FL2 s15, FL2 s32.*
 
 ### pcp-w-1-2 — Mediation and counselling: PCR r 15A, Part 10A WC (ss 139F, 139I, 139J) and FJC mediation
 *Keywords: mediation, counselling, family support programme, PCR r 15A, dispute resolution options, amicable resolution, Part 10A WC, s 139F reconciliation, s 139I mandatory mediation and counselling, children below 21, s 139J, s 139B confidentiality, FDR conference, Family Dispute Resolution, judge mediator, co-mediation, advantages of mediation, prepare for mediation, documents, consent order, $2 million, private mediation*
@@ -1438,7 +1719,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 *Source note: FL-SYL [8]; FL3 s8–11 (s 93; s 3(5); Peter Rogers May [2006] [13] and [2009]; Lee Mei-Chih); Cyril-Exam §2.2, §3.1 (s 93(2) nullity); FL-LP competency 4; eLit (BDA v BDB [17]–[33]; AZS v AZR [11]–[23]; TDX v TDY [12]–[62]; TUC v TUD [53]–[56]); SQ guide p126; PYP23-FAM Q3.1, PYP25 Q3.1, PYP21-FAM Q1; FL3 s11; also FL-LP competency 4: cross-border family disputes; also FL3 s8 note.*
 
 ### pcp-w-1-6 — Divorce procedure under the Family Justice (General) Rules 2024
-*Keywords: divorce procedure, FJ(G)R 2024, originating application for divorce, OAD, Form 2A, Form 2, is procedure examinable, Practice Directions, writ for divorce, Applicant, Respondent, contested divorce, uncontested divorce, simplified track, brief particulars, Form 4, notice to contest, 14 days, cross-application, AEIC, interim judgment, ancillary matters, First Ancillary Affidavit, Form 15, 28 days, disclosure, Form 84, Form 17, consent, originating application Form 53*
+*Keywords: divorce procedure, FJ(G)R 2024, originating application for divorce, OAD, Form 2A, Form 2, is procedure examinable, Practice Directions, writ for divorce, Applicant, Respondent, contested divorce, uncontested divorce, simplified track, brief particulars, Form 4, notice to contest, 14 days, cross-application, AEIC, interim judgment, ancillary matters, First Ancillary Affidavit, Form 15, 28 days, disclosure, Form 84, Form 17, consent, originating application Form 53, Interim Judgment, IJ, Final Judgment, FJ, s 99 WC, 3 months, make final, show cause, Form 67, Form 7, Draft Ancillary Reliefs Order, Form 8, CPF Checklist, consent order, Second Ancillary Affidavit, binding summaries*
 
 **I** The issue is how [Client]'s divorce will proceed under the Family Justice (General) Rules 2024. **C** [Client] will file a matrimonial (originating) application for divorce in Form 2A; if [Spouse] contests, the divorce goes to trial on the contested track; once Interim Judgment is granted, the ancillary matters proceed by ancillary affidavits, disclosure and a hearing (or by consent on the uncontested track).
 **R** The FJ(G)R 2024 apply to proceedings commenced on or after 15 October 2024, with "Applicant/Respondent" and "originating application for divorce" replacing "Plaintiff/Defendant" and "writ". Divorce is a two-stage process: dissolution of the marriage, then ancillary matters (custody, care and control, access, maintenance, division of assets, costs).
@@ -1448,15 +1729,37 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - (non-core) Uncontested track: Form 2A, AEIC verifying it, Respondent's consent (to the application, ancillary claims and manner of service), CPP certificates, draft ancillary reliefs order (and CPF checklist) if ancillary matters agreed, request for hearing.
 > - (non-core) Ancillary matters: First Ancillary Affidavit in Form 15 within 28 days after Interim Judgment (P 2 r 16); disclosure under Part 9 (summons in Form 84, objection or compliance affidavit); Second Ancillary Affidavit (P 2 r 16(3)); binding summaries in Form 17 (P 2 r 18); hearing and orders.
 > - (non-core) Other originating applications: Form 53 with supporting affidavit; reasonable steps to serve personally within 14 days (28 if abroad); Respondent's affidavit or jurisdiction challenge within 14 days of service (28 if abroad); may counterclaim.
+> - Interim Judgment and Final Judgment (s 99 WC; FJ(G)R P 2 rr 9–10):
+>   - every judgment of divorce is in the first instance an Interim Judgment ("IJ"), which must not be made final before 3 months from its grant unless the court fixes a shorter period (s 99(1)); the IJ date is also the date for identifying the pool of matrimonial assets (1-31);
+>   - the party who obtained the IJ applies for Final Judgment ("FJ") once (a) 3 months (or the shorter period) have passed, (b) the time to appeal the IJ has lapsed, (c) no appeal is pending, (d) all ancillary claims have been heard at first instance, (e) within the later of 3 months after the last ancillary hearing or one year after the IJ, and (f) no objection has been filed (P 2 r 10(1)(a), (2)); the court may issue FJ earlier or later on any party's application (P 2 r 10(4));
+>   - if that party does not apply, the other party may apply 3 months after the earliest date the first could have, and the court may make the judgment final, rescind the IJ, require further inquiry or otherwise deal with the case (s 99(3); P 2 r 10(1)(b));
+>   - before FJ, any person (including the Attorney-General) may show cause why the IJ should not be made final because material facts were not before the court, by summons in Form 67 with a supporting affidavit (s 99(2); P 2 r 9).
 > - A divorce may start contested but be directed to mediation and counselling to reach an uncontested divorce and consent orders.
 > - Form: the originating application for divorce (OAD) is Form 2A; P 2 r 2 still refers to Form 2, but the FJC Practice Directions form is 2A.
 > - Scope: read and understand the core items in the syllabus, and know that the Rules and Practice Directions governing family practice exist (FJ(G)R 2024; FJC PD 2024); the step-by-step detail above is not in the syllabus.
+
+**The divorce documents at a glance**
+
+| Document | What it is, and who files it | When |
+|---|---|---|
+| Interim Judgment (IJ) | The court's first-instance judgment of divorce; fixes the date for identifying matrimonial assets | On the dissolution hearing or trial |
+| Final Judgment (FJ) | Makes the IJ final; applied for by the party who obtained the IJ (or, failing that, the other party) | Not before 3 months after the IJ, after the ancillary matters are heard (s 99; P 2 r 10) |
+| (non-core) Originating application for divorce (OAD), Form 2A | The applicant's claim: the fact relied on under s 95A, brief particulars, and the ancillary reliefs claimed | To start the divorce (P 2 r 2) |
+| (non-core) Notice to contest, Form 4 | The respondent's notice objecting to the divorce or ancillary reliefs, making claims, cross-applying or challenging jurisdiction | Within 14 days (P 2 r 4) |
+| (non-core) Affidavit for Uncontested Dissolution Hearing, Form 7 | The filing party's affidavit verifying the contents of the OAD (or cross-application) | With the request for hearing on the uncontested track (FJC PD 2024 para 17(1)(a)–(b)) |
+| (non-core) Draft Ancillary Reliefs Order, Form 8 (with the CPF Checklist if applicable) | The parties' agreed ancillary orders, submitted for the court to make an order in those terms | With the request for hearing if ancillary matters are agreed, or at least 7 working days before the uncontested hearing (FJC PD 2024 paras 17(1)(d), (3), 21(1)) |
+| (non-core) Consent order | The court's order recording the parties' agreement on ancillary matters (1-35) | At the uncontested hearing or after mediation |
+| (non-core) First Ancillary Affidavit, Form 15 | Each party's evidence and claims for ancillary relief | Within 28 days after IJ (P 2 r 16) |
+| (non-core) Summons for disclosure, Form 84 | Asks the other party to disclose documents; he states whether he agrees or objects, with reasons (1-37) | After the First Ancillary Affidavits (Part 9) |
+| (non-core) Second Ancillary Affidavit | Responds to the other side's First Ancillary Affidavit or updates on circumstances | 28 days after exchange of the First Ancillary Affidavits, unless disclosure is sought (P 2 r 16(3)) |
+| (non-core) Binding summaries, Form 17 | Each party's summary of its positions, consistent with its written submissions | Usually after written submissions (P 2 r 18) |
+| (non-core) Summons objecting to IJ being made final, Form 67 | Any person's objection, with an affidavit of grounds and facts | Before FJ (P 2 r 9) |
 
 **P** Family procedure is examinable only so far as the syllabus's core items go; candidates should know that the Family Justice (General) Rules 2024 and the FJC Practice Directions 2024 exist, which is why the track-by-track detail is labelled non-core.
 
 **A** First, choose the track: [Spouse will consent to divorce on mutual agreement and ancillary matters are agreed — uncontested, simplified]; [Spouse denies adultery — he may file Form 4 within 14 days to contest; consider a fact he will accept (1-11 to 1-16)]. Second, plan the ancillary stage after Interim Judgment: prepare [Client]'s Form 15 affidavit with documents within 28 days, and seek disclosure of [Spouse]'s assets if needed (1-37). **C** Therefore [Client] should file in Form 2A on [fact], aiming for an uncontested track, and prepare the ancillary affidavit for filing after Interim Judgment.
 
-*Source note: FL9 s2–4, s7–11; FL-CS1 s4, s15 (terminology changes; two-stage process); FL-QA p3 (scope of procedure), p7 (Form 2A); FL-SYL [99]. Form and rule numbers read from the FL9 slide images; FL9 s8–11 (flow; Form and rule numbers read from the slide images, checked visually on 10 Nov 2026); also FL9 s9, FL9 s10, FL9 s11, FL-QA p7; also FL-SYL [99]: FJ(G)R 2024.*
+*Source note: FL9 s2–4, s7–11; FL-CS1 s4, s15 (terminology changes; two-stage process); FL-QA p3 (scope of procedure), p7 (Form 2A); FL-SYL [99]. Form and rule numbers read from the FL9 slide images; FL9 s8–11 (flow; Form and rule numbers read from the slide images, checked visually on 10 Nov 2026); also FL9 s9, FL9 s10, FL9 s11, FL-QA p7; also FL-SYL [99]: FJ(G)R 2024. WC-26 s 99(1)–(3) and FJGR-24 P 2 rr 9, 10 (IJ and FJ; the slides do not explain them); FL6 s37–38 (IJ date; consent orders); FL9 s9–11 (draft ancillary reliefs order and CPF checklist named on the uncontested track); PD24 paras 17(1), (3), 21(1) (Forms 7 and 8).*
 
 ### pcp-w-1-7 — Relief without divorce: Guardianship of Infants Act, maintenance, property disputes, judicial separation
 *Keywords: no divorce, unmarried parents, Guardianship of Infants Act, GIA s 3, GIA s 5, GIA s 5A, enforcement of access, within 3 years of marriage, children arrangements without divorce, maintenance during marriage, s 69 WC, MSS, s 59 WC property dispute, judicial separation, s 101 WC, deed of separation, PPO without divorce*
@@ -1465,9 +1768,9 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 **R** Applications for custody, care and control and access may be made under ss 3 and 5 of the Guardianship of Infants Act where there are no divorce proceedings (e.g. unmarried parents, or married parents within the three-year bar), with the child's welfare paramount (s 3 GIA). Maintenance during the marriage (ss 68–70 WC), protection orders (Part 7) and property disputes (s 59 WC) are available independently of divorce. Judicial separation is available on the same facts as divorce (s 101 WC) and empowers the court to make ancillary orders.
 
 > **Rule in full**
-> - GIA ss 3, 5: unmarried parents; married parents with no divorce proceedings; married parents barred by s 94 (3-year bar); non-parents. s 3: welfare of the infant is the first and paramount consideration; neither parent has a superior right. Know ss 3 and 5 GIA; enforcement of access orders under s 5A GIA is not in FL-SYL.
+> - GIA ss 3, 5: unmarried parents; married parents with no divorce proceedings; married parents barred by s 94 (3-year bar); non-parents. s 3: welfare of the infant is the first and paramount consideration; neither parent has a superior right. Know ss 3 and 5 GIA; enforcement of access orders under s 5A GIA is not in the syllabus.
 > - Without divorce: (1) wife's or incapacitated husband's maintenance (s 69, standalone); (2) protection orders against family violence (Part 7); (3) child maintenance (ss 68–70; same principles); (4) custody etc. under the GIA; (5) property disputes during marriage (s 59; general property law applies).
-> - Judicial separation: s 101 WC; different from a deed of separation; reason to apply — the court may make ancillary orders. Where adultery is known within the first 3 years, judicial separation may be sought, and a judgment of judicial separation relied on later in divorce proceedings. s 101(1): either party may apply for judicial separation on the s 95A facts, ss 95 and 95A applying with modifications; s 101(2): after judgment the applicant need no longer cohabit; s 102: judicial separation is no bar to a later divorce application (WC-Text).
+> - Judicial separation: s 101 WC; different from a deed of separation; reason to apply — the court may make ancillary orders. Where adultery is known within the first 3 years, judicial separation may be sought, and a judgment of judicial separation relied on later in divorce proceedings. s 101(1): either party may apply for judicial separation on the s 95A facts, ss 95 and 95A applying with modifications; s 101(2): after judgment the applicant need no longer cohabit; s 102: judicial separation is no bar to a later divorce application.
 
 **P** A wife who files under s 69 while divorce proceedings are imminent should note that once the marriage ends she must claim under s 113 instead — see 1-25.
 
@@ -1720,7 +2023,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - s 3 GIA: welfare of the infant is the first and paramount consideration; neither parent has a superior right.
 > - Welfare is "the golden thread" (*BNS v BNT* [2015] SGCA 23).
 > - *Tan Siew Kee* [12]: welfare in its widest sense — general well-being and all aspects of upbringing (religious, moral, physical), happiness, comfort and security; a loving parent and a stable home; not measured in money (also *Lim Chin Huat Francis v Lim Kok Chye Ivan* [1999] 2 SLR(R) 392 at [86]).
-> - "Child of the marriage" (s 92): includes children of void marriages, adopted children, and any other child, whether or not a child of either spouse, who was a member of the family of the husband and wife when they ceased to live together or immediately before proceedings, whichever first occurred; parties to a void marriage are deemed husband and wife (s 92, WC-Text).
+> - "Child of the marriage" (s 92): includes children of void marriages, adopted children, and any other child, whether or not a child of either spouse, who was a member of the family of the husband and wife when they ceased to live together or immediately before proceedings, whichever first occurred; parties to a void marriage are deemed husband and wife (s 92).
 
 **P** The parties' wishes are considered but are subordinate to welfare: PCR r 15A requires counsel to advise that the court decides on the child's welfare and best interests, not the wishes of parent or child.
 
@@ -1811,20 +2114,21 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 *Source note: FL-SYL [30]–[34] ([31]–[34] non-core); FL4 s9–13 (types; APE v APF; conditions cases; BG v BF); Cyril-Exam §4.4 (summarises the non-core cases); Nic-Fam §4.3.3 and the peer muggers in Nic's `3. Peer Muggers` (Shang, Cel, Timo: Tay Ah Hoe, TIX v TIY, BKJ v BKK — secondary); eLit (BHL v BHM [11]–[17]; APE v APF [13]–[37], quoting BKJ v BKK [23]; Tay Ah Hoe [5]–[7]); PYP23-FAM Q5.2, PYP21-FAM; Cyril-Exam §4.4.1; also FL4 s10, FL4 s12, Nic-Fam §4.3.3.1.1; also Timo — secondary.*
 
 ### pcp-w-1-21 — Evidence in children's cases: welfare reports, the child's views, judicial interviews
-*Keywords: evidence in children's cases, s 130 WC, welfare officer, child welfare reports, custody evaluation report, access evaluation report, CAPS, Child Representative, parenting coordinator, WKM v WKN, judicial interview, ZO v ZP, AZB v AZC, child's wishes, expert evidence, psychological assessment, child psychologist, mental health professional, JAC v JAD, Rule 35 FJR, P 10 r 4 FJ(G)R, leave of court, parental alienation*
+*Keywords: evidence in children's cases, s 130 WC, welfare officer, child welfare reports, custody evaluation report, access evaluation report, CAPS, Child Representative, parenting coordinator, WKM v WKN, judicial interview, ZO v ZP, AZB v AZC, child's wishes, expert evidence, psychological assessment, child psychologist, mental health professional, JAC v JAD, Rule 35 FJR, P 10 r 4 FJ(G)R, leave of court, parental alienation, Child Protection Social Report, CPS, supervised visitation report, child specialist, child report, 4 weeks, parenting coordination programme, P 12 r 2, P 13 r 1*
 
 **I** The issue is how the court will find out what is best for [the child], including [his wishes and the allegation of manipulation]. **C** The court must have regard to the advice of a person trained in child welfare (s 130 WC) and may call for a custody or access evaluation report and interview [the child] if mature enough (*ZO v ZP* [2011] SGCA 25); a party may not have [the child] psychologically assessed without the court's permission.
 **R** In proceedings concerning a child the court must have regard to the advice of a welfare officer or person trained in child welfare, though it is not bound by it (s 130 WC; *WKM v WKN* [2024] SGCA 1 at [67]). Evidence includes the parties', third parties', the child's, expert evidence and welfare reports. The court may ascertain the child's wishes through a judicial interview: children should have a "voice", not necessarily a "choice"; the discretion to interview is exercised for the child's welfare, judges are not compelled to interview, and they must be aware of the limitations and give appropriate weight to the views expressed (*ZO v ZP*; *AZB v AZC* [2016] SGHCF 1 at [11]–[12], [20]–[21], [24]).
 
 > **Rule in full**
 > - Evidence: (1) parties; (2) third parties; (3) the child; (4) expert evidence (r 35 FJR 2014); (5) child welfare reports (s 130 WC; *WKM v WKN* [67]); (6) judicial interview.
-> - (non-core) Types of welfare report:
->   - (non-core) Custody Evaluation, Access Evaluation and Specific Issue Reports by FJC's CAPS;
->   - (non-core) Child Protection Social Reports;
->   - (non-core) Supervised Visitation or Exchange Reports by Family Service Centres;
->   - (non-core) Child Representative reports;
->   - (non-core) Parenting Coordinator reports;
->   - (non-core) court expert reports;
+> - (non-core) Types of welfare report, and who writes each:
+>   - (non-core) Custody Evaluation, Access Evaluation and Specific Issue Reports: by the court family specialists of the FJC's Counselling and Psychological Services (CAPS) (1-1);
+>   - (non-core) Child Protection Social Reports: by Child Protection Services (CPS);
+>   - (non-core) Supervised Visitation or Supervised Exchange Reports: by the Family Service Centres that run supervised access, where a third party is present at the handover or throughout access (1-20);
+>   - (non-core) Child Representative reports: a Child Representative is an advocate and solicitor with a practising certificate and child-welfare training acceptable to the court, appointed where the court considers it necessary for the child in custody or care and control proceedings under the WC, custody proceedings under the GIA, or an ICAA s 8 application (FJ(G)R P 12 r 2(1)–(3)), and chosen by the Registrar from a panel (FJC PD 2024 para 98(1)); he must inform and advise the child of significant developments and help the parties resolve issues in a way that advances the child's welfare, and may propose a child specialist (P 12 r 10); his child report is a written submission filed within 4 weeks of appointment, to which parties may respond (P 12 r 11(1), (3));
+>   - (non-core) child specialist reports: by a psychiatrist, psychologist or counsellor the court appoints on the Child Representative's proposal, filed within 4 weeks (P 12 rr 1, 10(2), 11(2));
+>   - (non-core) Parenting Coordinator reports: a parenting coordinator is appointed by the court from its panel (FJC PD 2024 para 99(1)) to run a parenting coordination programme, a family support programme to address or resolve disagreements between spouses or former spouses about custody, care and control, access or a child's welfare (FJ(G)R P 13 r 1); it may be ordered in GIA s 5 proceedings or matrimonial proceedings under ss 124, 128 or 129 WC, if needed for the child's welfare, the parties will benefit and the fees are within their means (P 13 rr 2, 3(1)–(2));
+>   - (non-core) court expert reports: by an expert appointed on an application under P 10 r 4 (below);
 > - (non-core) *ZO v ZP*: court's approach to judicial interviews; child must be mature enough to convey independent views.
 > - *AZB v AZC* [2016] SGHCF 1:
 >   - Art 12 UN Convention on the Rights of the Child: children should have a "voice", not necessarily a "choice" ([11]–[12]);
@@ -1843,7 +2147,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 
 **A** First, propose a Custody Evaluation Report by CAPS to assess [both homes, Joseph's resistance and whether it reflects Husband's influence]. Second, if [Joseph, 7] is mature enough and wishes to speak, suggest a judicial interview rather than having the parties report his views, explaining to [Client] that the court listens to the child's voice but he is not choosing (*AZB v AZC* [11]–[12], [26]); [if he is young or under pressure from a parent] rely on the reports and a Child Representative instead ([24]–[25]). Third, advise [Client] not to arrange a private psychologist's assessment of the child without the court's leave; if [Husband] asks for one, oppose it as not in the child's best interests (*JAC v JAD*, non-core), especially where [a CAPS report is already being prepared / the child has been interviewed / the child is already anxious about the dispute], and point to the s 130 report as the proper route. **C** Therefore [Client] should ask the court to call for a welfare report [and consider a judicial interview].
 
-*Source note: FL-SYL [35]–[40] ([36]–[39] non-core); PD24 paras 10–11, 46A–46H, 80–85, 90B–90F, 95, 98–99, 105; eLit (AZB v AZC [11]–[40]; XZE v XZF [2026] SGFC 45 [8]); FL4 s21 (s 130; WKM v WKN [67]; report types; r 35 FJR 2014); Cyril-Exam §4.5 (r 35 leave — secondary); FL-SYL [19], [22]; also FL-SYL [36], FL-SYL [39], FL-SYL [40], FL-SYL [38], FL-SYL [37].*
+*Source note: FL-SYL [35]–[40] ([36]–[39] non-core); PD24 paras 10–11, 46A–46H, 80–85, 90B–90F, 95, 98–99, 105; FJGR-24 P 12 rr 1, 2(1)–(3), 10, 11; P 13 rr 1–3 (who each report-writer is; the slides name them only); FL2 s15 (CAPS); FL4 (supervised access); eLit (AZB v AZC [11]–[40]; XZE v XZF [2026] SGFC 45 [8]); FL4 s21 (s 130; WKM v WKN [67]; report types; r 35 FJR 2014); Cyril-Exam §4.5 (r 35 leave — secondary); FL-SYL [19], [22]; also FL-SYL [36], FL-SYL [39], FL-SYL [40], FL-SYL [38], FL-SYL [37].*
 
 ### pcp-w-1-22 — Taking a child out of Singapore and relocation (s 126(3)–(5), s 131 WC; BNS v BNT)
 *Keywords: relocation, relocate overseas, move back home with the children, take child out of Singapore, s 126(3) WC, written consent of both parents, leave of court, holiday less than one month, s 126(4), s 126(5) offence, s 131 injunction, BNS v BNT, welfare overrides any other consideration, no presumption, primary caregiver's reasonable wishes, transfer insecurity to the child, left-behind parent, stronger the bond the larger the void, poorly conceived plan, Canada, UYK v UYJ, UKY v UYJ, trailing spouse, no presumption for or against relocation, attachment, developmental needs, AZB v AYZ, AYD v AYE, TAA v TAB, sole custody still needs consent, Spain, AZB v AYZ, AYD v AYE, US, reasonable and in good faith, return to Hong Kong, fact-centric*
@@ -2055,7 +2359,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
   - Client doesn't know the spouse's finances; spouse won't share details of investments → disclosure orders; adverse inference → [1-37](#pcp-w-1-37)
 
 ### pcp-w-1-28 — The power to divide matrimonial assets: "just and equitable" (s 112(1) WC)
-*Keywords: division of matrimonial assets, s 112(1) WC, just and equitable, equal cooperative partnership, NK v NL, Lim Choon Lai v Chew Kim Heng, no presumption of equality, Lock Yeng Fun v Chua Hock Chye, broad brush, Chapter 4A, foreign divorce, overseas divorce, divorced abroad, financial relief after foreign divorce, s 121B, s 121C, s 121D permission, substantial ground, s 121F appropriate forum, s 121G, UFN v UFM, ancillary power, foreign property, property overseas, property abroad, mirror order, comity, lex situs, Lock Yeng Fun before ANJ*
+*Keywords: division of matrimonial assets, s 112(1) WC, just and equitable, equal cooperative partnership, NK v NL, Lim Choon Lai v Chew Kim Heng, no presumption of equality, Lock Yeng Fun v Chua Hock Chye, broad brush, Chapter 4A, foreign divorce, overseas divorce, divorced abroad, financial relief after foreign divorce, s 121B, s 121C, s 121D permission, substantial ground, s 121F appropriate forum, s 121G, UFN v UFM, ancillary power, foreign property, property overseas, property abroad, mirror order, comity, lex situs, Lock Yeng Fun before ANJ, practical steps, net pool, Matrimonial Property Plan, MPP, HDB flat, CPF Board*
 
 **Scenario 1 — divorce in Singapore.** **I** The issue is on what basis the court will divide [the parties'] matrimonial assets. **C** On granting the divorce, the court may divide the matrimonial assets in such proportions as it thinks just and equitable (s 112(1) WC), treating marriage as an equal cooperative partnership of efforts in which financial and homemaking contributions are both recognised (*NK v NL* [2007] 3 SLR(R) 743).
 
@@ -2071,9 +2375,10 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 > - *NK v NL*: equal cooperative partnership; contributions of both spouses equally recognised; translated into economic assets under s 112(2).
 > - Broad brush approach (*NK v NL*; *Yeo Chong Lin v Tay Ang Choo Nancy* [2011] 2 SLR 1157; *ANJ v ANK* [2015] 4 SLR 1043; *UYQ v UYP* [2020] 1 SLR 551).
 > - Power is ancillary: assets divided after the marriage is dissolved; all matrimonial assets are subject to division.
+> - Practical steps: study the client's list of assets and identify the matrimonial assets (s 112(10); *USB v USA*; 1-29), note any third-party rights (1-36), value them and take the net pool (total value less debts and liabilities). If an HDB flat is involved, a Matrimonial Property Plan must be filed and information obtained from HDB and the CPF Board.
 > - Property abroad: the Family Justice Courts and the High Court can make ancillary orders on property situated outside Singapore, whether or not the order would be recognised where the property is; the faculty sees no comity concern, since mirror orders can be obtained in that country so that the Singapore order can be enforced there.
 > - *Lock Yeng Fun* in context: decided well before *ANJ v ANK* [2015] SGCA 34 (structured approach for a dual-income marriage, 1-33) and *TNL v TNK* [2017] 1 SLR 609 (long single-income marriage; inclined towards equal division, 1-34); read it with them. The Lim Hui Min article is history of how the principles evolved; SILE will not issue it.
-> - (non-core) Chapter 4A WC — financial relief after foreign matrimonial proceedings (WC-Text):
+> - (non-core) Chapter 4A WC — financial relief after foreign matrimonial proceedings:
 >   - (non-core) s 121B: the marriage was dissolved or annulled, or the parties legally separated, by proceedings in a foreign country, and that is entitled to recognition in Singapore → either party may apply for financial relief;
 >   - (non-core) s 121C jurisdiction: one party (a) domiciled in Singapore, or (b) habitually resident in Singapore for a continuous year, on the date of the permission application or the date the foreign divorce took effect;
 >   - (non-core) s 121D: permission of the court is needed first; it is not granted unless "there is substantial ground" for the application; it may be granted even though a foreign court has ordered payment or transfer; conditions may be attached;
@@ -2095,7 +2400,7 @@ Not listed, so not compoundable: theft (ss 379, 380), cheating (s 420), criminal
 
 (non-core) **A — Scenario 2 (divorce granted abroad).** First, recognition and jurisdiction — [the Japanese divorce is recognised; Client has lived here for ten years] (ss 121B–121C). Second, apply for permission, showing substantial ground — [the foreign court made no order on the Singapore condominium and CPF] (s 121D). Third, appropriate forum under s 121F — [both lived here; the assets are here; no relief was obtained or available abroad; applied promptly]. Fourth, the court then divides as under s 112 (s 121G). **C** Therefore [Client] may obtain division of [the Singapore assets] with the court's permission.
 
-*Source note: FL-SYL [55], [85] ([85] non-core); FL-QA p1–2 (Lock Yeng Fun, ANJ, TNL; Lim Hui Min article), p4–5 (property abroad; mirror orders); WC-Text ss 121A–121G; eLit (UFN v UFM [1]–[65]); Cyril-Exam §6; FL6 s3–8, s17, s39–40 (s 112(1); NK v NL; Lim Choon Lai; Lock Yeng Fun; broad brush cases; Chapter 4A; UFN v UFM; USB v USA; UZM v UZN); PYP21-FAM, PYP22-FAM, PYP23-FAM Q6, PYP25 Q5; FL6 s17; also FL6 s4, FL-QA p4–5, FL6 s39–40; also FL-SYL [85].*
+*Source note: FL-SYL [55], [85] ([85] non-core); FL-QA p1–2 (Lock Yeng Fun, ANJ, TNL; Lim Hui Min article), p4–5 (property abroad; mirror orders); WC-Text ss 121A–121G; eLit (UFN v UFM [1]–[65]); Cyril-Exam §6; FL6 s3–8, s17, s39–40 (s 112(1); NK v NL; Lim Choon Lai; Lock Yeng Fun; broad brush cases; Chapter 4A; UFN v UFM; USB v USA; UZM v UZN); PYP21-FAM, PYP22-FAM, PYP23-FAM Q6, PYP25 Q5; FL6 s17; also FL6 s4, FL-QA p4–5, FL6 s39–40 (practical steps; Matrimonial Property Plan where an HDB flat is involved — the slides do not say what the plan contains); also FL-SYL [85].*
 
 ### pcp-w-1-29 — Identifying matrimonial assets (s 112(10) WC; USB v USA)
 *Keywords: matrimonial assets, s 112(10) WC, acquired during marriage, pre-marital asset, ordinarily used by the family, matrimonial home, substantially improved, USB v USA, four categories, transformed pre-marital asset, portion paid during marriage, CPF, HDB flat, condominium bought before marriage, renovation, rented out, sole name, Koh Kim Lan Angela, substantial improvement, direct causal link, indirect contributions too remote, Chen Siew Hwee, family business, shares in husband's company, BJS v BJT, tenanted property, Ryan Neil John, minimal increase in value, Ong Boon Huat, asset excluded although acquired during marriage, disowned purchase, substantially improved not mere improvement, discounting, discount, TND v TNC, TNC v TND, Bayshore property, CPF used for HDB flat*
@@ -2408,7 +2713,7 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 *Source note: FL-SYL [89], [91]–[92]; FL4 s2, s4 (s 125 welfare paramount), s9–13 (supervised access: "serious welfare concerns such as violence", APE v APF); FL3 s18–19 (behaviour fact); FL7 s7–11 (s 60A; s 58B(1), (5)–(6); s 58B(2)(c); TCV v TCU; necessity factors); Cyril-Exam §7 Steps 2.1–2.2 (abuse definitions; necessity gloss; TQY v TQX, LP v LQ, McCartney — secondary); PYP23-FAM Q4.2, PYP25 Q4, PYP21-FAM, PYP22-FAM; FL7 s7–10; also FL7 s10; also Cyril, from s 58B(2).*
 
 ### pcp-w-1-40 — Other orders: expedited order, exclusion, stay away, no contact, counselling, MTO, monitoring, removal (ss 60B–61A WC)
-*Keywords: expedited order, EO, s 61 WC, 28 days, danger pending application, domestic exclusion order, DEO, s 60B(2)(a), exclusive occupation, s 61A, stay away order, no contact order, s 60B, counselling order, s 60E, 36 months, mandatory treatment order, s 60F, psychiatric condition, electronic monitoring order, s 60C, removal order, s 60D, care order, supervision order, protector*
+*Keywords: expedited order, EO, s 61 WC, 28 days, danger pending application, domestic exclusion order, DEO, s 60B(2)(a), exclusive occupation, s 61A, stay away order, no contact order, s 60B, counselling order, s 60E, 36 months, mandatory treatment order, s 60F, psychiatric condition, electronic monitoring order, s 60C, removal order, s 60D, care order, fit person, crisis shelter, supervision order, protector*
 
 **I** The issue is what further or urgent orders [Client] can seek to protect herself [and the children]. **C** [Client] can seek an expedited order pending the hearing because there is a danger of further violence (s 61 WC), together with a domestic exclusion order excluding [Husband] from the home (ss 60B, 61A), a stay away or no contact order, and a counselling order (s 60E).
 **R** An expedited order is a protection order made while the application is pending, where there is a danger of family violence in the meantime; it takes effect on service and expires after 28 days unless extended (s 61(2)). The court may also make a domestic exclusion order granting exclusive occupation of the home regardless of title (s 60B(2)(a)), stay away and no contact orders (s 60B), and counselling orders (s 60E); and, in prescribed cases, mandatory treatment orders (s 60F), electronic monitoring orders (s 60C) and removal orders (s 60D).
@@ -2421,17 +2726,20 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 > - Counselling order (s 60E): for X, Y or both, or their children; other programmes (parenting, caregiver training, family therapy); up to 36 months; survives revocation or expiry of the PPO.
 > - Mandatory treatment order (s 60F): up to 36 months; reasonable grounds that X has a psychiatric condition likely contributing to the conduct; preliminary and formal assessment reports; made only if the report certifies the condition, contribution, susceptibility to treatment and suitability.
 > - Electronic monitoring order (s 60C): only on a protector's application; necessary for Y's safety; high-risk, exceptional cases.
-> - Removal order (s 60D): only on a protector's application; last resort; must be accompanied by a care order and supervision order; may prohibit Y returning home or contacting X.
+> - Removal order (s 60D): only on a protector's application; last resort when all other interventions fail; requires a protector to remove Y (the family member to be protected; X is the person against whom orders are made) from Y's home where necessary for Y's protection or personal safety. It must be accompanied by:
+>   - a care order, committing Y to the care of a fit person (e.g. a crisis shelter); and
+>   - a supervision order, placing Y under the supervision of a protector or another person the court appoints;
+>   - and it may be accompanied by orders prohibiting Y from returning home or from visiting or communicating with X.
 > - Protector: appointed by the Director-General of Social Welfare; assesses risk, enters premises, obtains information, makes emergency orders where danger is imminent, applies for protection orders.
 
 **P** An expedited order requires only a danger of family violence while the main application is pending, so it suits cases where the victim still lives with the respondent.
 
 **A** First, urgency: [Husband assaulted Client on 29 June and lives in the flat] → apply for an expedited order with the PPO application, and a DEO to exclude him from the flat regardless of his ownership. Second, ongoing protection: stay away (from her workplace) and no contact orders. Third, therapeutic: a counselling order for both and [the children]; [if his violence is linked to a psychiatric condition, ask the court to consider an MTO assessment]. **C** Therefore [Client] should seek [an expedited order, DEO and counselling order] at filing.
 
-*Source note: FL-SYL [93]–[95]; FL7 s11–18, s28 (ss 60A, 61(2), 60B(2)(a)–(c), (3), 61A, 60E, 60F, 60C, 60D; protector); FL7 s12; also FL7 s28.*
+*Source note: FL-SYL [93]–[95]; FL7 s11–18, s28 (ss 60A, 61(2), 60B(2)(a)–(c), (3), 61A, 60E, 60F, 60C, 60D; protector); FL7 s18 (removal, care and supervision orders); FL7 s12; also FL7 s28.*
 
 ### pcp-w-1-41 — Breach, variation and procedure for protection orders (s 63C WC; FJ(G)R)
-*Keywords: breach of PPO, family violence offence, s 63C WC, fine $10,000, 12 months, 18 months aggravated, arrestable offence, s 63D, beyond reasonable doubt, counselling order breach $2,000, vary, suspend, revoke, s 60A(4), s 60A(5), change of circumstances, procedure, quasi-criminal, s 179A(4), iFAMS, Family Protection Centre, Court Family Specialist, duty judge, summons, mention, trial in camera, Teng Cheng Sin, child evidence*
+*Keywords: breach of PPO, family violence offence, s 63C WC, fine $10,000, 12 months, 18 months aggravated, arrestable offence, s 63D, beyond reasonable doubt, counselling order breach $2,000, vary, suspend, revoke, s 60A(4), s 60A(5), change of circumstances, procedure, quasi-criminal, s 179A(4), iFAMS, Family Protection Centre, Court Family Specialist, duty judge, summons, mention, trial in camera, Teng Cheng Sin, child evidence, Integrated Family Application Management System, FPC, Protection Specialist Centre, PSC, PAVE ISIFPSC*
 
 **Scenario 1 — [Respondent] breaches the order.** **I** The issue is what happens if [Respondent] breaches the protection order. **C** Knowingly breaching it is a family violence offence punishable by a fine of up to $10,000 or imprisonment of up to 12 months (18 if aggravated), or both (s 63C WC); it is arrestable (s 63D) and must be proved beyond reasonable doubt.
 
@@ -2449,7 +2757,7 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 > - Variation, suspension, revocation: s 60A(4), s 60B(7), s 60C(7), s 60D(10), s 60E(6), s 60F(24), s 61(7), s 61A(8); MTO only on the psychiatrist's application with report (s 60F(27)); s 60A(5): consider change of circumstances and any counsellor's or psychiatrist's report; necessity.
 > - Procedure:
 >   - quasi-criminal; application in the same manner as a summons under the CPC (s 179A(4) WC; FJ(G)R; FJC PD);
->   - written complaint in the prescribed form online (iFAMS), then at the Family Protection Centre, a Protection Specialist Centre or PAVE, or in person;
+>   - written complaint in the prescribed form, either online through the Integrated Family Application Management System (iFAMS), and then completed at the Family Protection Centre (FPC) at the FJC, any Protection Specialist Centre (PSC), or the PAVE Integrated Services for Individual and Family Protection Specialist Centre (ISIFPSC); or in person at the FPC, a PSC or PAVE ISIFPSC;
 >   - form: particulars of parties; particulars of family violence (latest and past incidents);
 >   - meeting with a Court Family Specialist; duty judge confirms the truth of the contents; may dismiss, issue a summons, or make an expedited order;
 >   - service (FJ(G)R P 3 r 9(2)); both attend mentions — if the complainant is absent, struck off; if the respondent is absent, heard in absence or warrant of arrest; withdrawal; admission;
@@ -2464,4 +2772,4 @@ In *YKM v YKN* [2026] SGFC 138 the court assessed the wife's direct contribution
 
 **A — Scenario 3 (variation).** First, identify the change: [the parties have reconciled and completed counselling]. Second, apply to vary or revoke under s 60A(4), relying on the change of circumstances and the counsellor's report (s 60A(5)). **C** Therefore [Client] may apply to [vary / revoke] the order.
 
-*Source note: FL7 s19–28 (breach provisions; s 63C(1); s 63D; ss 60E(8), (10), 60F(30); variation provisions; s 60A(5); procedure; Teng Cheng Sin; QU v QV; Lee Kwang Peng); FL7 s27; also FL7 s23–27.*
+*Source note: FL7 s19–28 (breach provisions; s23 filing channels: iFAMS, FPC, PSC, PAVE ISIFPSC; s 63C(1); s 63D; ss 60E(8), (10), 60F(30); variation provisions; s 60A(5); procedure; Teng Cheng Sin; QU v QV; Lee Kwang Peng); FL7 s27; also FL7 s23–27.*

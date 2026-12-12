@@ -20,13 +20,11 @@ directly. BMAD's build, story and sprint skills are for software and are not use
 | Read a course PDF | `anthropic-skills:pdf` (or `pdftotext -layout` for plain text) | `scrape`, `browse` |
 | Read a DOCX (dumps, practice questions) | `anthropic-skills:docx` | `document-generate` |
 | Read a progress spreadsheet | `anthropic-skills:xlsx` | — |
-| Read or update tracker progress | `ArtifactData` tool on the tracker URL (see `SCHEMA.md`) | republishing the artifact |
-| Change the tracker page itself | `artifact-design` + `artifact-capabilities`, then `Artifact` publish to the same URL | `design-html`, `design-shotgun`, `canva` |
 | Diagram a procedure (e.g. civil timeline) | `artifact-diagramming` | `diagram`, `infographic-and-data-viz`, `figma:*` |
-| Check a paper's Markdown pack (Phase 1) | `python3 tools/build_pack.py <paper-id> --check` — no PDF | — |
-| Build a paper's Reference Pack PDF (Phase 2 only, on Bennett's go-ahead) | `python3 tools/build_pack.py <paper-id>` (ARCHITECTURE AD-6) | `make-pdf`, `anthropic-skills:pdf`, `anthropic-skills:docx`, `document-generate` |
-| Write study outlines; set and mark drills (Phase 2) | none — do it directly per `RULES.md` | `educational-content-and-how-to`, `carousel-writer` |
-| Recurring daily check-in | `schedule` (only if Bennett asks) | `loop` |
+| Check a pack's Markdown | `python3 tools/build_pack.py <pack> --check` and `python3 tools/check_model_qna.py <pack>` | — |
+| Build every PDF of a pack (pack, Topic packs, Model Q&A, Practice, Key Concepts) | `python3 tools/build_final.py <pack>` (ARCHITECTURE AD-6) | `make-pdf`, `anthropic-skills:pdf`, `anthropic-skills:docx`, `document-generate`, running `build_pack.py` alone and renaming by hand |
+| Write study outlines, glossaries, Key Concepts; set and mark drills | none — do it directly per `RULES.md` | `educational-content-and-how-to`, `carousel-writer` |
+| Recurring daily check-in | `schedule` (only if the owner asks) | `loop` |
 | Scaffold planning docs | `scaffold-project` | `init` |
 
 ## Delegating to a subagent
@@ -35,6 +33,9 @@ Suggest a subagent, do not auto-delegate. It earns its cost when the work is
 broad fan-out search across many files — e.g. pulling every past-paper question on one
 topic from 2021–2023 PYPs — or independent tasks that can run in parallel. For a single
 known file, reading directly is faster than briefing an agent.
+
+In 2026 Bennett's progress tracker was a claude.ai artifact read and written with
+`ArtifactData`; it is history now (`archive/2026-S2/study-plan.md`).
 
 ## Not in scope here
 

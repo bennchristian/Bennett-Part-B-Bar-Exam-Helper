@@ -32,7 +32,7 @@ Self-study only: never use this file with a live quiz, the Mock Exam or another 
 | 4 PIPD | 10 (SQ) | 27 | 37 |
 | **Total** | **69** (57 MCQs, 12 written parts) | **229** | **298** |
 
-Own questions Q0-78 to Q0-83, Q2-39, Q2-40, Q3-31, Q4-26 and Q4-27 were added on 18 Nov 2026 for the syllabus cases and the PD 2014 protocols filled in after the audit (`audits/pcp-m-audit.md`).
+Own questions Q0-78 to Q0-83, Q2-39, Q2-40, Q3-31, Q4-26 and Q4-27 were added on 18 Nov 2026 for the syllabus cases and the PD 2014 protocols filled in after the audit (`archive/2026-S2/audits/pcp-m-audit.md`).
 
 Part 2 has 15 Drills.
 
@@ -2226,8 +2226,8 @@ B. A mortgage and the CPF Board's statutory charge cannot co-exist over the same
 C. The purchaser may finance the purchase using both a bank loan and CPF monies, subject to the applicable legal requirements and the creation of the relevant security interests.
 D. CPF monies may only be used after the bank loan has been fully repaid.
 
-**Answer: C.** Using CPF creates a statutory charge for CPF Board (s 21B CPF Act), which co-exists with the bank's mortgage, the priorities being set by the Letter of Confirmation of Priority Arrangements and Memorandum IA/991901M. A, B and D are wrong for that reason. Official key: C.
-*Cite: CPF Act s 21B; RE5 s16–20; SQ p79 Q7, key p128; `pcp-m-1-41`, `pcp-m-1-40`*
+**Answer: C.** Using CPF creates a statutory charge for CPF Board (s 21(1) CPF Act; s 21B for HDB flats), which co-exists with the bank's mortgage, the priorities being set by the Letter of Confirmation of Priority Arrangements and Memorandum IA/991901M. A, B and D are wrong for that reason. Official key: C.
+*Cite: CPF Act ss 21(1), (9), 21B; RE5 s16–20; SQ p79 Q7, key p128; `pcp-m-1-41`, `pcp-m-1-40`*
 
 **Q1-31** · `1.VII.5` · own question · `pcp-m-1-41`
 

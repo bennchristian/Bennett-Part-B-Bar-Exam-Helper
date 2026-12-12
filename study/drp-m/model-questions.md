@@ -6,7 +6,7 @@ Paper `drp-m`, DRP Paper 2 (MCQ), Wed 2 Dec 2026, 2:30–4:30pm. Subjects: 0 Arb
 
 **How to read a question.** The tag line gives the question ID · the Sub-point Keys (`coverage.md`) · the source · the end-point block(s) in `cheatsheets.md` that hold the rule. The answer follows the options: why it is right, why each other option is wrong, then the cite. Cites use the source key in `outline.md`. Cover the answer, answer it, then check; log every miss in `weak-spots.md` under its Key.
 
-**Question IDs.** `Q2023-<n>` = 2023 DRP Paper 2, question n. `QSQ-A<n>` / `QSQ-M<n>` = 2026 Sample Questions, Arbitration / Mediation question n. `Q2021A-…` / `Q2021M-…` = 2021 ARB / MED papers (written). `Qdrill-<n>` = drill n.
+**Question IDs.** `Q2023-<n>` = 2023 DRP Paper 2, question n. `QSQ-A<n>` / `QSQ-M<n>` = 2026 Sample Questions, Arbitration / Mediation question n. `Q2021A-…` / `Q2021M-…` = 2021 ARB / MED papers (written). `Q2026-<n>` = a 2026 DRP Paper 2 question recorded after the exam (12 Dec 2026), from Bennett's recollection. `Qdrill-<n>` = drill n.
 
 **Sources.** Question text is transcribed from the papers in `Bar Exam/Seniors Notes/Nic_s Part B Package/3. PYP/` and from `Bar Exam/Sample Questions/20260806_Part_B_Course_Session_2_Sample_Questions.pdf` ("SampleQs"). Words in [square brackets] are not in the paper. The papers held (see `PYP index.md` there) are:
 
@@ -24,8 +24,8 @@ Self-study only: never use this file with a live quiz, the Mock Exam or another 
 | Subject | Past-paper questions | Drills | Total |
 |---|---|---|---|
 | 0 Arbitration | 36 (2023) + 10 (SampleQs) + 5 (2021 parts) = 51 | 120 | 171 |
-| 1 Mediation Advocacy | 24 (2023) + 10 (SampleQs) + 20 (2021 parts) = 54 | 50 | 104 |
-| **Total** | **105** | **170** | **275** |
+| 1 Mediation Advocacy | 24 (2023) + 10 (SampleQs) + 20 (2021 parts) + 1 (2026) = 55 | 50 | 105 |
+| **Total** | **106** | **170** | **276** |
 
 ## 0 · Arbitration
 
@@ -2690,7 +2690,7 @@ D. It preserves a party's right to rely on an award as far as the law or treatie
 
 ### 1.I Nature of mediation
 
-Sub-points 1.I.1–1.I.6. Tested: 1.I.1–1.I.5. Drill 108 covers 1.I.6.
+Sub-points 1.I.1–1.I.6. Tested: 1.I.1–1.I.6 (1.I.6 by the 2026 paper, Q2026-1). Drill 108 also covers 1.I.6.
 
 ### 1.I.1 — Mediation compared with negotiation, arbitration and litigation
 
@@ -2792,6 +2792,19 @@ D. All of the above
 *Cite: MED-1 p12; PYP21-MED Q1.4*
 
 ### 1.I.6 — The advocate's evolving role, before and during a dispute
+
+**Q2026-1** · `1.I.6` `1.VIII.9` · 2026 DRP Paper 2 (2 Dec 2026), stem as recalled by Bennett; the answer options are not held · `drp-m-1-63` `drp-m-1-6`
+
+If a party is unsure whether their case should go to mediation, who should he ask?
+
+I. The Courts
+II. The Mediator
+III. Their Counsel
+
+[The options were combinations of I–III; their exact wording is not held.]
+
+**Answer: III only.** Advising whether mediation suits the dispute is counsel's job: the advocate helps the client assess whether mediation is a viable option and proposes it where appropriate, and has a professional duty to advise the client to consider ADR with enough information to choose (SCPD 53(2) and Appendix D; PCR r 17(2)(e); in family cases FJCPD 81(2) and PCR r 15A(2)(a)). I: the court refers suitable cases to Court ADR (StCPD 34(5)) or orders ADR (ROC O 5 r 3(1)), but it is not the party's adviser. II: the materials never make the mediator the party's adviser on whether to mediate; the mediator is neutral, and a facilitative mediator does not advise. SampleQs Med Q1 (key C) treats helping the client assess suitability as part of the advocate's role. No official key.
+*Cite: SCPD 53(2), App D; PCR rr 15A(2)(a), 17(2)(e); FJCPD 81(2); StCPD 34(5); ROC O 5 r 3(1)*
 
 **Qdrill-108** · `1.I.6` · drill-108 · `drp-m-1-6`
 
@@ -4052,6 +4065,8 @@ Brigitte Chan acts for Mary Khan, who sues Allen Wong for misappropriating money
 *Cite: PCR rr 8(1)–(3), 8A(2)–(3) (see `drp-m-1-59`)*
 
 ### 1.VIII.9 — Duties to the client; advising on ADR (PCR rr 5(2), 17(2))
+
+See Q2026-1 under 1.I.6 (a party unsure whether to mediate asks counsel, not the court or the mediator).
 
 **Q2023-56** · `1.VIII.9` `1.VIII.4` `1.VIII.6` · PYP 2023 Q56 · `drp-m-1-60` `drp-m-1-55` `drp-m-1-57`
 

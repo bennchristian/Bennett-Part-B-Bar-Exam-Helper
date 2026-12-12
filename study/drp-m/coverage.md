@@ -18,7 +18,7 @@ any point of law, and statutes and rules are checked against their current text 
 - *Key* is `<subject>.<Topic>.<n>`.
 - *Tested* lists the past-paper questions that test the Sub-point, by their IDs in `model-questions.md`
   (`Q2023-<n>` = 2023 DRP Paper 2; `QSQ-A<n>` / `QSQ-M<n>` = 2026 Sample Questions; `Q2021A-…` / `Q2021M-…`
-  = 2021 ARB / MED papers). `—` = never tested; each such Sub-point has a Drill there instead.
+  = 2021 ARB / MED papers; `Q2026-<n>` = a 2026 DRP Paper 2 question recorded after the exam). `—` = never tested; each such Sub-point has a Drill there instead.
   Filled 11 Nov 2026 on Bennett's instruction to write the Model Q&A now.
 - *Covered by* is the end-point block in `cheatsheets.md`.
 
@@ -30,8 +30,12 @@ There are no `TODO` or `none` rows.
 **PYP coverage (11 Nov 2026):** past papers (2023 DRP Paper 2, the 2026 Sample Questions, and the 2021
 ARB and MED written papers) test 63 of 168 Arbitration Sub-points and 43 of 62 Mediation Advocacy
 Sub-points. The 124 never tested are the `—` rows; every one has a Drill in `model-questions.md`.
+With the 2026 paper's question on who advises whether to mediate (Q2026-1, added 12 Dec 2026), 44 of 62
+Mediation Sub-points are tested and 123 rows remain `—`.
 
-**Audit fill (18 Nov 2026):** the 18 Nov audit (`audits/drp-m-audit.md`) items were checked against ARB-SN, the CS handouts, the MED decks and the primary texts and filled in the existing end-point blocks (no new Sub-points were needed): Arbitration core 0-5, 0-6, 0-10, 0-11, 0-28, 0-43 (worked CS1 Q2 answer), 0-49, 0-51, 0-52, 0-122, 0-131, 0-144, 0-151, 0-159, 0-164, 0-165; Arbitration non-core 0-1, 0-3, 0-5, 0-19 to 0-23 (soft law article by article), 0-62 (ICC), 0-114, 0-141, 0-146; Mediation 1-1, 1-11, 1-21, 1-23 (SCPD Appendix D), 1-58, 1-60, 1-62. Drills 140–170 in `model-questions.md` give an MCQ to every Sub-point that previously had only a 2021 written question.
+**Audit fill (18 Nov 2026):** the 18 Nov audit (`archive/2026-S2/audits/drp-m-audit.md`) items were checked against ARB-SN, the CS handouts, the MED decks and the primary texts and filled in the existing end-point blocks (no new Sub-points were needed): Arbitration core 0-5, 0-6, 0-10, 0-11, 0-28, 0-43 (worked CS1 Q2 answer), 0-49, 0-51, 0-52, 0-122, 0-131, 0-144, 0-151, 0-159, 0-164, 0-165; Arbitration non-core 0-1, 0-3, 0-5, 0-19 to 0-23 (soft law article by article), 0-62 (ICC), 0-114, 0-141, 0-146; Mediation 1-1, 1-11, 1-21, 1-23 (SCPD Appendix D), 1-58, 1-60, 1-62. Drills 140–170 in `model-questions.md` give an MCQ to every Sub-point that previously had only a 2021 written question.
+
+**Final sweep (12 Dec 2026), after the exam:** (1) every past-paper and Sample Question was checked against the end point it points to; where the block did not state the answer directly, the rule and an `Exam pattern:` line were added (0-3, 0-5, 0-8, 0-16, 0-61, 0-95, 0-142; 1-1, 1-4, 1-25), and new block 1-63 answers the 2026 paper's "who should a party unsure about mediation ask?" (counsel). (2) Named-items sweep: 0-24 (what the SIAC Court, President and Registrar each do), 0-115 (what an emergency arbitrator is), 1-11 (the Court ADR modalities) expanded; new block 0-170 maps the documents of an arbitration (Notice, Response, Statements of Claim and Defence, Procedural Order No 1, Request to Produce). (3) Glossaries: 0-169 (Arbitration) and 1-64 (Mediation), under rows 0.I.1 and 1.I.1. (4) `drp-m-key-concepts.md` written.
 
 | Subject | Topics | Rows | Covered by an ID | none | TODO |
 |---|---|---|---|---|---|
@@ -44,7 +48,7 @@ Sub-points. The 124 never tested are the `—` rows; every one has a Drill in `m
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.I.1 | The laws that apply in an arbitration | Q2023-3 | drp-m-0-1 |
+| 0.I.1 | The laws that apply in an arbitration | Q2023-3 | drp-m-0-1, drp-m-0-169 |
 | 0.I.2 | When the IAA applies: "international" arbitration or opt-in | QSQ-A1 | drp-m-0-2 |
 | 0.I.3 | Model Law has the force of law, except Chapter VIII; 2006 amendments not enacted | Q2023-1 | drp-m-0-3 |
 | 0.I.4 | "Commercial" is read widely | — | drp-m-0-4 |
@@ -215,7 +219,7 @@ Sub-points. The 124 never tested are the `—` rows; every one has a Drill in `m
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.XIV.1 | Notice of Arbitration: commencement and contents (SIAC r 6) | — | drp-m-0-107 |
+| 0.XIV.1 | Notice of Arbitration: commencement and contents (SIAC r 6); the documents of an arbitration (Statements of Claim and Defence, Procedural Order No 1) | — | drp-m-0-107, drp-m-0-170 |
 | 0.XIV.2 | Response to the Notice (SIAC r 7) | — | drp-m-0-108 |
 | 0.XIV.3 | Commencement under the Model Law; limitation (Art 21; s 8A IAA) | — | drp-m-0-109 |
 | 0.XIV.4 | Streamlined Procedure (SIAC r 13, Schedule 2) | — | drp-m-0-110 |
@@ -309,12 +313,12 @@ Sub-points. The 124 never tested are the `—` rows; every one has a Drill in `m
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 1.I.1 | Mediation compared with negotiation, arbitration and litigation | QSQ-M2, Q2023-39, Q2021M-1-9a | drp-m-1-1 |
+| 1.I.1 | Mediation compared with negotiation, arbitration and litigation | QSQ-M2, Q2023-39, Q2021M-1-9a | drp-m-1-1, drp-m-1-64 |
 | 1.I.2 | What mediation is; possible outcomes | Q2023-39, QSQ-M3 | drp-m-1-2 |
 | 1.I.3 | Benefits for the client and for counsel | Q2023-40 | drp-m-1-3 |
 | 1.I.4 | Disadvantages of mediation | Q2023-40, Q2021M-1-3 | drp-m-1-4 |
 | 1.I.5 | Facilitative v evaluative mediation | Q2021M-1-4 | drp-m-1-5 |
-| 1.I.6 | The advocate's evolving role, before and during a dispute | — | drp-m-1-6 |
+| 1.I.6 | The advocate's evolving role, before and during a dispute; who advises whether a case suits mediation | Q2026-1 | drp-m-1-6, drp-m-1-63 |
 
 ### 1.II Mediation institutions and schemes
 
@@ -403,6 +407,6 @@ Sub-points. The 124 never tested are the `—` rows; every one has a Drill in `m
 | 1.VIII.6 | Conflicts of interest (PCR r 22); acting after being the mediator | Q2023-56, Q2021M-1-6 | drp-m-1-57 |
 | 1.VIII.7 | Conduct in ADR: respect, courtesy, good faith, not misleading (PCR r 8A) | Q2021M-1-7 | drp-m-1-58 |
 | 1.VIII.8 | Honesty in negotiation: no underhanded tactics | Q2023-58, QSQ-M10, Q2021M-1-8 | drp-m-1-59 |
-| 1.VIII.9 | Duties to the client; advising on ADR (PCR rr 5(2), 17(2)) | Q2023-56, Q2023-57 | drp-m-1-60 |
+| 1.VIII.9 | Duties to the client; advising on ADR (PCR rr 5(2), 17(2)) | Q2023-56, Q2023-57, Q2026-1 | drp-m-1-60, drp-m-1-63 |
 | 1.VIII.10 | Family proceedings (PCR r 15A) | Q2021M-1-3, Q2023-60, Q2021M-1-6 | drp-m-1-61 |
 | 1.VIII.11 | Preparing the client for mediation | Q2023-38, Q2021M-1-9c, Q2021M-1-9d, Q2021M-1-9f, Q2021M-2-2 | drp-m-1-62 |

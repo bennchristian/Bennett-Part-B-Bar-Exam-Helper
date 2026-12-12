@@ -35,6 +35,7 @@ Paper `drp-m`: DRP Paper 2 (MCQ), Wed 2 Dec 2026, 2:30–4:30pm. Subjects follow
 
 ## 0.I Applicable laws and the IAA framework
 
+- **What does this arbitration term mean? (glossary: lex arbitri, separability, competence-competence, functus officio, infra petita, voie directe, Arb-Med-Arb…)** → [0-169](#drp-m-0-169)
 - **Which laws govern an arbitration?** Rules, lex arbitri (seat law), law of the contract, law of the arbitration agreement, law for non-contract claims, capacity law → [0-1](#drp-m-0-1)
 - **IAA or AA?**
   - IAA if "international" (s 5(2): a party's place of business outside Singapore; seat, place of performance or closest connection outside the parties' State; or agreed to relate to more than one country), or the parties agree in writing (s 5(1)) → [0-2](#drp-m-0-2)
@@ -51,6 +52,144 @@ Paper `drp-m`: DRP Paper 2 (MCQ), Wed 2 Dec 2026, 2:30–4:30pm. Subjects follow
 - **Law of the substance?** Parties' choice, no connection needed (Art 28(1)); no choice: conflict rules (Art 28(2)) v SIAC r 35.1 "appropriate" law (voie directe) → [0-10](#drp-m-0-10)
 - **Law of the arbitration agreement (silent clause)?** Presumed = law of the main contract, unless that would negate the clear intention to arbitrate (*Anupam Mittal*); no choice → closest connection, usually the seat (*BNA v BNB*) → [0-11](#drp-m-0-11)
 - **Capacity?** Law of nationality or incorporation; ground to set aside or refuse enforcement → [0-12](#drp-m-0-12)
+
+### drp-m-0-169 — Arbitration terms in English (glossary)
+*Keywords: glossary, arbitration terms, meaning, acronym, IAA, AA, Model Law, MAL, UNCITRAL Arbitration Rules, New York Convention, NYC, reciprocity reservation, international arbitration, domestic arbitration, commercial, soft law, institutional arbitration, ad hoc arbitration, arbitral institution, SIAC, ICC, HKIAC, LCIA, SIAC Court, President, Registrar, model clause, seat, place of arbitration, venue, lex arbitri, law of the substance, voie directe, law of the arbitration agreement, capacity, arbitration agreement, arbitration clause, submission agreement, writing requirement, incorporation by reference, non-signatory, joinder, intervention, consolidation, coordinated proceedings, arbitrability, pathological clause, hybrid clause, multi-tier clause, Arb-Med-Arb, AMA Protocol, separability, competence-competence, kompetenz-kompetenz, stay, null and void, inoperative, incapable of being performed, prima facie, Tomolugen, jurisdiction, admissibility, bifurcation, positive ruling, negative ruling, de novo, waiver, sole arbitrator, presiding arbitrator, appointing authority, default appointment, disclosure, challenge, actual bias, imputed bias, apparent bias, reasonable suspicion, Red List, Orange List, Green List, mandate, substitute arbitrator, immunity, Notice of Arbitration, Request for Arbitration, Response, Statement of Claim, Statement of Defence, Procedural Order No 1, party autonomy, equal treatment, default, document production, Request to Produce, subpoena, confidentiality, early dismissal, preliminary determination, security for costs, third-party funding, Streamlined Procedure, Expedited Procedure, emergency arbitrator, interim measures, anti-suit injunction, ASI, termination, award, final award, partial award, interim award, consent award, default award, additional award, order or direction, functus officio, res judicata, Henderson v Henderson, correction, interpretation, scrutiny, majority, setting aside, natural justice, deference, ultra petita, infra petita, remission, remit, public policy, foreign award, recognition, enforcement, permission to enforce, judgment in terms, resisting enforcement, residual discretion, transnational issue estoppel, more favourable right, award debtor, award creditor*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**The framework**
+
+| Term | In English | See |
+|---|---|---|
+| IAA (International Arbitration Act 1994) | The Act for international arbitrations, and for others if the parties opt in writing | [0-2](#drp-m-0-2) |
+| AA (Arbitration Act 2001) | The Act for domestic arbitrations seated in Singapore | [0-13](#drp-m-0-13) |
+| Model Law (MAL) | UNCITRAL's 1985 model arbitration law; it has the force of law in Singapore through IAA s 3(1), except Chapter VIII | [0-3](#drp-m-0-3) |
+| UNCITRAL Arbitration Rules | Procedural rules the parties adopt by contract, often for ad hoc cases; not the Model Law, which is legislation | [0-5](#drp-m-0-5) |
+| New York Convention (NYC) | The 1958 treaty under which Contracting States enforce each other's arbitral awards; in Singapore through IAA Part 3 | [0-9](#drp-m-0-9), [0-155](#drp-m-0-155) |
+| Reciprocity reservation | Singapore applies the NYC only to awards made in another Contracting State | [0-9](#drp-m-0-9) |
+| International arbitration | One with a foreign element under IAA s 5(2), e.g. a party's place of business outside Singapore | [0-2](#drp-m-0-2) |
+| Domestic arbitration | A Singapore-seated arbitration that is not international and has not opted into the IAA; the AA governs it | [0-13](#drp-m-0-13) |
+| Commercial | Read widely: any relationship of a commercial nature, contractual or not | [0-4](#drp-m-0-4) |
+| Soft law | Guidelines such as the IBA Rules, CIArb Protocol and Prague Rules; they bind only if adopted or applied | [0-18](#drp-m-0-18) |
+| Institutional / ad hoc arbitration | Institutional: an institution administers it under its rules. Ad hoc: no institution | [0-5](#drp-m-0-5) |
+| Arbitral institution (SIAC, ICC, HKIAC, LCIA) | A body that administers arbitrations: appointments, challenges, fees. It does not decide the dispute | [0-24](#drp-m-0-24) |
+| SIAC Court; President; Registrar | SIAC's decision-making body (challenges), its head (appointments) and its case manager (Notice, scrutiny, costs) | [0-24](#drp-m-0-24) |
+| Model clause | An institution's recommended arbitration clause; altering it causes many disputes | [0-43](#drp-m-0-43) |
+
+**Seat and the laws that apply**
+
+| Term | In English | See |
+|---|---|---|
+| Seat (place of arbitration) | The arbitration's legal home: it fixes the procedural law and the court that supervises the arbitration | [0-8](#drp-m-0-8) |
+| Venue | Where the hearings physically take place; it does not move the seat | [0-8](#drp-m-0-8) |
+| Lex arbitri | The law of the seat governing the arbitral procedure and court supervision | [0-1](#drp-m-0-1) |
+| Law of the substance | The law that decides the merits; the parties choose it (Art 28) | [0-10](#drp-m-0-10) |
+| Voie directe | Under SIAC r 35.1 the tribunal applies the law it thinks appropriate directly, without conflict rules | [0-10](#drp-m-0-10) |
+| Law of the arbitration agreement | The law that governs the clause itself; presumed to follow the main contract | [0-11](#drp-m-0-11) |
+| Capacity | A party's legal ability to agree; governed by its personal law | [0-12](#drp-m-0-12) |
+
+**The arbitration agreement**
+
+| Term | In English | See |
+|---|---|---|
+| Arbitration agreement (clause or submission agreement) | An agreement to refer disputes to arbitration, either a clause in the contract or a separate agreement | [0-25](#drp-m-0-25) |
+| Writing requirement | The agreement must be in writing, which includes any recorded form | [0-26](#drp-m-0-26) |
+| Incorporation by reference | A reference in the contract to a document containing an arbitration clause makes the clause part of the contract | [0-28](#drp-m-0-28) |
+| Non-signatory | Someone who did not sign but may still be bound (implied consent, agency, assignment, group of companies, estoppel) | [0-29](#drp-m-0-29), [0-30](#drp-m-0-30) |
+| Joinder; intervention | Joinder: an existing party adds a third party. Intervention: a third party asks to join | [0-31](#drp-m-0-31) |
+| Consolidation; coordinated proceedings | Consolidation merges arbitrations into one; coordinated proceedings keep them separate before the same tribunal | [0-32](#drp-m-0-32) |
+| Arbitrability | Whether the subject matter may be arbitrated at all; not if it is contrary to public policy (IAA s 11) | [0-33](#drp-m-0-33) |
+| Pathological clause | A defective clause; the label describes it, it does not invalidate it | [0-39](#drp-m-0-39) |
+| Hybrid clause | One institution administers another institution's rules | [0-42](#drp-m-0-42) |
+| Multi-tier clause | A clause requiring negotiation or mediation before arbitration | [0-92](#drp-m-0-92) |
+| Arb-Med-Arb (AMA Protocol) | Start a SIAC arbitration, pause it for SIMC mediation, then record any settlement as a consent award | [0-90](#drp-m-0-90) |
+| Separability | The arbitration clause is a separate agreement and survives a challenge to the main contract | [0-53](#drp-m-0-53) |
+| Competence-competence | The tribunal may rule on its own jurisdiction, subject to court review | [0-52](#drp-m-0-52) |
+
+**Stay and jurisdiction**
+
+| Term | In English | See |
+|---|---|---|
+| Stay | The court halts its own proceedings so the dispute goes to arbitration: mandatory under the IAA, discretionary under the AA | [0-47](#drp-m-0-47), [0-14](#drp-m-0-14) |
+| Null and void, inoperative or incapable of being performed | The only grounds on which an IAA court refuses a stay | [0-47](#drp-m-0-47) |
+| Prima facie (*Tomolugen*) test | On a stay the court only asks whether there is a prima facie case for the tribunal's jurisdiction | [0-48](#drp-m-0-48) |
+| Jurisdiction v admissibility | Jurisdiction: the tribunal's power to hear the case. Admissibility: whether it is appropriate to hear it now | [0-55](#drp-m-0-55) |
+| Bifurcation | Deciding jurisdiction (or another issue) first, separately from the merits | [0-58](#drp-m-0-58) |
+| Positive / negative ruling | The tribunal upholds / declines its jurisdiction; either can go to court under IAA s 10(3) | [0-59](#drp-m-0-59) |
+| De novo review | The court decides jurisdiction afresh, with no deference to the tribunal | [0-61](#drp-m-0-61) |
+| Waiver (Art 4) | Losing an objection by carrying on without raising it in time | [0-57](#drp-m-0-57) |
+
+**The tribunal**
+
+| Term | In English | See |
+|---|---|---|
+| Sole arbitrator; presiding arbitrator | One arbitrator; or, in a three-member tribunal, the chair | [0-70](#drp-m-0-70), [0-72](#drp-m-0-72) |
+| Appointing authority | The person who appoints when the parties fail to; in Singapore the SIAC President (IAA s 8(2)) | [0-73](#drp-m-0-73) |
+| Default appointment | Appointment made for a party that fails to appoint in time | [0-72](#drp-m-0-72) |
+| Disclosure | An arbitrator's duty to reveal circumstances that may raise justifiable doubts | [0-75](#drp-m-0-75) |
+| Challenge | A party's application to remove an arbitrator for doubts about impartiality or independence, or lack of agreed qualifications | [0-77](#drp-m-0-77), [0-85](#drp-m-0-85), [0-86](#drp-m-0-86) |
+| Actual, imputed, apparent bias | Real bias; automatic disqualification for an interest in the case; a reasonable suspicion of bias | [0-79](#drp-m-0-79), [0-78](#drp-m-0-78) |
+| IBA Red, Orange and Green Lists | Conflict situations that disqualify (Red), must be disclosed (Orange) or need no disclosure (Green) | [0-81](#drp-m-0-81) to [0-84](#drp-m-0-84) |
+| Mandate; substitute arbitrator | An arbitrator's authority to act; it ends on failure or inability to act, and a substitute is appointed | [0-87](#drp-m-0-87) |
+| Immunity | Arbitrators are not liable for negligence or for mistakes of law, fact or procedure; appointing authorities and institutions are protected too | [0-76](#drp-m-0-76) |
+
+**The proceedings**
+
+| Term | In English | See |
+|---|---|---|
+| Notice of Arbitration (SIAC); Request for Arbitration (ICC) | The claimant's document that starts the arbitration | [0-107](#drp-m-0-107), [0-170](#drp-m-0-170) |
+| Response | The respondent's brief answer to the Notice, within 14 days | [0-108](#drp-m-0-108) |
+| Statement of Claim; Statement of Defence | Each side's full written case: facts, issues and relief (Art 23) | [0-170](#drp-m-0-170) |
+| Procedural Order No 1 | The tribunal's first order fixing the timetable, evidence and hearing | [0-5](#drp-m-0-5), [0-170](#drp-m-0-170) |
+| Party autonomy | The parties' freedom to choose institution, rules, arbitrators and procedure, within the mandatory rules | [0-95](#drp-m-0-95) |
+| Equal treatment | Each party is treated equally and given a full opportunity to present its case (Art 18) | [0-96](#drp-m-0-96) |
+| Default | A party fails to file or appear; the tribunal terminates or carries on (Art 25) | [0-97](#drp-m-0-97) |
+| Document production; Request to Produce | Ordering a party to hand over documents; the IBA form of request | [0-98](#drp-m-0-98), [0-19](#drp-m-0-19) |
+| Subpoena (IAA s 13) | A court order making a witness attend or produce documents | [0-99](#drp-m-0-99) |
+| Confidentiality | The arbitration and related court hearings are private | [0-100](#drp-m-0-100) |
+| Early dismissal | Throwing out a claim or defence that is manifestly without merit or outside jurisdiction (SIAC r 47) | [0-103](#drp-m-0-103) |
+| Preliminary determination | Deciding one issue early to save time and cost (SIAC r 46) | [0-104](#drp-m-0-104) |
+| Security for costs | An order that a claimant secure the respondent's costs | [0-105](#drp-m-0-105) |
+| Third-party funding | An outsider pays for a party's case for a return; it must be disclosed | [0-106](#drp-m-0-106) |
+| Streamlined / Expedited Procedure | SIAC's faster tracks for small (up to S$1m) and mid-size (up to S$10m) claims | [0-110](#drp-m-0-110), [0-111](#drp-m-0-111) |
+| Emergency arbitrator | A temporary arbitrator who decides urgent interim relief before the tribunal is constituted | [0-115](#drp-m-0-115) |
+| Interim measures | Temporary orders to protect assets or keep the status quo until the award | [0-112](#drp-m-0-112), [0-117](#drp-m-0-117) |
+| Anti-suit injunction (ASI) | An order that a party not start or continue foreign court proceedings in breach of the arbitration agreement | [0-122](#drp-m-0-122) |
+| Termination | The end of the proceedings, by final award or order | [0-102](#drp-m-0-102) |
+
+**The award**
+
+| Term | In English | See |
+|---|---|---|
+| Award | The tribunal's decision on the substance; only an award can be set aside or enforced as one | [0-129](#drp-m-0-129) |
+| Final, partial, interim, consent, default, additional award | Ends the case; decides some claims; decides discrete issues; records a settlement; made despite non-participation; covers omitted claims | [0-130](#drp-m-0-130), [0-91](#drp-m-0-91) |
+| Order or direction | A provisional procedural decision that can be varied; not an award | [0-129](#drp-m-0-129), [0-112](#drp-m-0-112) |
+| Majority decision | The award is made by a majority; under SIAC, the presiding arbitrator alone if there is none | [0-133](#drp-m-0-133) |
+| Scrutiny | SIAC's Registrar reviews the draft award as to form before it issues | [0-134](#drp-m-0-134) |
+| Functus officio | Once it makes the award, the tribunal's job on those issues is done; it cannot reopen them | [0-131](#drp-m-0-131) |
+| Res judicata; extended (*Henderson v Henderson*) | A decided issue cannot be relitigated; nor can points that should have been raised earlier | [0-131](#drp-m-0-131) |
+| Correction; interpretation; additional award | Fixing slips; explaining a point; deciding an omitted claim (Art 33) | [0-135](#drp-m-0-135) to [0-137](#drp-m-0-137) |
+
+**Challenging and enforcing the award**
+
+| Term | In English | See |
+|---|---|---|
+| Setting aside | The seat court cancels the award, on the exhaustive Art 34(2) and IAA s 24 grounds only | [0-138](#drp-m-0-138) |
+| Natural justice | No one judges their own cause, and each party must be heard | [0-142](#drp-m-0-142) |
+| Deference | The court respects the tribunal's case-management decisions (but not its view on jurisdiction) | [0-142](#drp-m-0-142), [0-61](#drp-m-0-61) |
+| Ultra petita / infra petita | The tribunal decided more than was asked / failed to deal with a point | [0-144](#drp-m-0-144) |
+| Remission | The court sends the award back to the tribunal to fix the defect instead of setting it aside | [0-151](#drp-m-0-151) |
+| Public policy | The forum's most basic notions of morality and justice; a narrow ground | [0-165](#drp-m-0-165) |
+| Award debtor / award creditor | The party ordered to pay / the party entitled under the award | [0-153](#drp-m-0-153) |
+| Foreign award; recognition; enforcement | An award made outside Singapore; treating it as binding; making it effective like a judgment | [0-156](#drp-m-0-156) |
+| Permission to enforce; judgment in terms | The court's permission, then judgment entered in the terms of the award | [0-154](#drp-m-0-154), [0-158](#drp-m-0-158) |
+| Resisting enforcement | The debtor proves a ground under IAA s 31(2) / NYC Art V(1), or the court raises s 31(4) itself | [0-159](#drp-m-0-159), [0-160](#drp-m-0-160) |
+| Residual discretion | The court may still enforce even where a ground is proved | [0-161](#drp-m-0-161) |
+| Transnational issue estoppel | A seat court's decision binds the parties in later enforcement proceedings | [0-164](#drp-m-0-164) |
+| More favourable right (NYC Art VII(1)) | A party may rely on any more favourable domestic law or treaty to enforce | [0-168](#drp-m-0-168) |
+
+*Source note: compiled from the blocks linked in the See column; each term is defined and sourced there.*
 
 ### drp-m-0-1 — The laws that apply in an arbitration
 *Keywords: applicable laws, arbitration rules, lex arbitri, law of the seat, law of the substance, law of the arbitration agreement, non-contractual claims, capacity*
@@ -88,6 +227,8 @@ The seat supplies the procedural law. A Singapore seat means the IAA (internatio
 **End point:** **The 1985 Model Law has the force of law in Singapore, except Chapter VIII (Arts 35–36, recognition and enforcement)** (IAA s 3(1)).
 
 - **Why Chapter VIII is out:** so that foreign awards are enforced under one regime, the NYC, which rests on reciprocity (*PT First Media v Astro* [2013] SGCA 57 at [86]).
+- **Which Act incorporates it:** only the IAA. Section 3(1) gives the Model Law the force of law, and the IAA's First Schedule sets out its text. The AA, which governs domestic arbitration (0-13), contains no such provision: it states its own rules, many modelled on the Model Law, but does not give the Model Law the force of law. The Supreme Court of Judicature Act deals with the courts, not the Model Law.
+- **Exam pattern (PYP23 Q1):** "the Model Law is incorporated into Singapore law by way of …" → the International Arbitration Act alone; not "the IAA and the AA", not the SCJA.
 - **2006 amendments:** not enacted (Art 7 options, Arts 17–17J interim measures).
 - **Interpretation:** Model Law travaux may be used (s 4).
 - **History of the exclusion:** the IAA was first drafted by a sub-committee of the Singapore Academy of Law's Law Reform Committee, which recommended excluding Arts 35–36 to avoid conflict with the reciprocity-based NYC (IAA Hansard col 627; *First Media* at [86]).
@@ -95,7 +236,7 @@ The seat supplies the procedural law. A Singapore seat means the IAA (internatio
 - **Foreign case law:** other Model Law jurisdictions include Germany, Hong Kong, New Zealand, Australia and Canada. Their case law (collected in the UNCITRAL 2012 Digest of Case Law on the Model Law) and the travaux may be used to interpret it.
 - **Background (non-core):** UNCITRAL is the UN body that harmonises international trade law; States may enact the Model Law wholesale or in part, and the IAA enacts it with additions and modifications.
 
-*Source note: IAA ss 3(1), 4; ARB-SN p3–5 paras 5–7 (fns 1–3); [2013] SGCA 57 at [86]; ARB-Plan reading list (UNCITRAL 2012 Digest); PYP23 p54 Q1*
+*Source note: IAA ss 3(1), 4, First Schedule; AA (no provision giving the Model Law force of law); ARB-SN p3–5 paras 5–7 (fns 1–3); [2013] SGCA 57 at [86]; ARB-Plan reading list (UNCITRAL 2012 Digest); PYP23 p54 Q1*
 
 ### drp-m-0-4 — "Commercial" is read widely
 *Keywords: commercial, Model Law Art 1(1), footnote, contractual or not, supply of goods, construction, joint venture*
@@ -117,6 +258,8 @@ The seat supplies the procedural law. A Singapore seat means the IAA (internatio
 | UNCITRAL Arbitration Rules | Procedural rules | Adopted by the parties by contract (often ad hoc) |
 
 Many jurisdictional problems come from altering an institution's model clause.
+
+- **Party autonomy:** whether to arbitrate under an institution or ad hoc, and under which rules (or rules of their own), is for the parties to choose (PYP23 Q9; 0-95).
 
 - **Ad hoc not recognised everywhere:** e.g. the PRC Arbitration Law (Arts 16, 18) does not recognise ad hoc arbitration, a reason to name an institution in a China-related clause.
 
@@ -144,7 +287,7 @@ Many jurisdictional problems come from altering an institution's model clause.
 
 - **No rules chosen:** parties may also write their own procedural rules. If they agree no rules at all, the law of the seat governs the procedure (for a Singapore seat, Model Law Arts 21–27 and the IAA), subject to the tribunal's Art 19(2) discretion (0-95).
 
-*Source note: ARB-SN p5–6 paras 9–12 and fn 4, p8 para 21; UNCITRAL-AR Arts 3, 6–7; MAL Arts 19, 21–27; ARB-CS1 p3 Q3. The ICC Rules 2021 are not in `authorities/` and are not Course Material: Art 4(3) is stated from the published ICC text, and the PO1 contents are typical practice, not a rule.*
+*Source note: ARB-SN p5–6 paras 9–12 and fn 4, p8 para 21; PYP23 p2 Q9; UNCITRAL-AR Arts 3, 6–7; MAL Arts 19, 21–27; ARB-CS1 p3 Q3. The ICC Rules 2021 are not in `authorities/` and are not Course Material: Art 4(3) is stated from the published ICC text, and the PO1 contents are typical practice, not a rule.*
 
 ### drp-m-0-6 — Institutional rules v the lex arbitri: which prevails (IAA ss 15, 15A)
 *Keywords: rules v lex arbitri, IAA s 15(2), s 15A, inconsistent, non-derogable, mandatory provision, unless otherwise agreed, Insigma, John Holland overruled, Dermajaya overruled, SIAC r 1.6*
@@ -189,6 +332,15 @@ Many jurisdictional problems come from altering an institution's model clause.
 - The seat is a juridical concept; the venue of hearings is logistical. Holding hearings elsewhere, or online, does not move the seat (*PT Garuda Indonesia v Birgen Air* [2002] SGCA 12). The tribunal may meet anywhere it thinks convenient.
 - The institution does not fix the seat: SIAC can administer an arbitration seated in Jakarta or Kuala Lumpur.
 - Failing agreement, rules may set the seat. Under SIAC25 r 36.1 the tribunal determines it.
+- **What applies to a foreign-seated arbitration (Art 1(2)):** the Model Law applies only where the place of arbitration is in Singapore, *except* Arts 8, 9, 35 and 36. So for an arbitration seated abroad, only certain parts of the IAA and the Model Law apply:
+
+| Applies whatever the seat | Applies only to a Singapore seat |
+|---|---|
+| Stay of Singapore court proceedings (Art 8; IAA s 6; 0-46) | Setting aside (Art 34; IAA s 24): only the seat court can set aside (0-152) |
+| Court interim measures (Art 9; IAA s 12A(1)(b), "irrespective of whether the place of arbitration is in the territory of Singapore"; 0-118) | The rest of the Model Law: composition and challenges, the conduct of the proceedings, the tribunal's jurisdiction ruling and the court's review of it (Art 16(3); IAA s 10(3)); and the powers of a tribunal seated in Singapore under IAA s 12 |
+| Enforcing a foreign award (IAA Part 3, the NYC; 0-155). Arts 35–36 are excluded in Singapore anyway (0-3) | Enforcing a Singapore-seated award under s 19 (0-154) |
+
+- **Exam pattern (PYP23 Q2):** "for an arbitration not seated in Singapore, which apply?" → certain parts of the IAA and the Model Law; not the whole IAA, not the whole Model Law, not "none".
 
 > **Choosing a seat (ARB-SN para 25)**
 > - The seat should be a New York Convention State (reciprocity reservations).
@@ -196,7 +348,7 @@ Many jurisdictional problems come from altering an institution's model clause.
 > - The quality of the judiciary.
 > - Neutrality and political stability.
 
-*Source note: MAL Art 20; ARB-SN p6 para 13, p8 paras 23–25; [2002] SGCA 12 (eLitigation text unnumbered; ARB-SN cites [24]); SIAC25 r 36.1; PYP23 p5 Q12, p58 Q5*
+*Source note: MAL Arts 1(2), 20; IAA ss 6, 12A(1)(b), 24, Part 3; ARB-SN p6 para 13, p8 paras 23–25, p49 para 166 (s 12 tribunal seated in Singapore), p70 paras 223–224 (Art 1(2)); [2002] SGCA 12 (eLitigation text unnumbered; ARB-SN cites [24]); SIAC25 r 36.1; PYP23 p5 Q12, p58 Q5*
 
 ### drp-m-0-9 — New York Convention and Singapore's reciprocity reservation
 *Keywords: New York Convention, NYC, reciprocity reservation, Contracting State, Art I(3), foreign award, Singapore reservation, 170 States*
@@ -331,6 +483,7 @@ Many jurisdictional problems come from altering an institution's model clause.
 |---|---|
 | Consent | The agreement of all other parties, or the court's permission (AA s 49(1), (3); test in the box) |
 | Exclusion | The parties may exclude the right; an agreement to dispense with reasons counts as an exclusion (s 49(2)) |
+| SIAC Rules adopted | By SIAC25 r 51.6 the parties waive recourse to any court so far as validly possible. That is an agreement excluding the court's s 49 jurisdiction (s 49(2)), so a domestic SIAC arbitration carries no s 49 appeal |
 | Time limit | Within 28 days of the award (s 50(2)–(3)) |
 | Exhaust first | Any arbitral review and the s 43 correction route (s 50(2)–(3)) |
 
@@ -343,7 +496,9 @@ Many jurisdictional problems come from altering an institution's model clause.
 > - (d) despite the agreement to arbitrate, it is just and proper for the Court to decide the question.
 > - s 49(8): the Court may confirm, vary, remit or set aside the award.
 
-*Source note: AA ss 49–50; SampleQs p57 Q6 (key p122: D, none of the statements accurate), p59 Q10 (key p122: B, exclusion effective); CYR-EXAM "Contact Session details"*
+- **Exam pattern (SampleQs Arb Q10, key B; PYP21-ARB Q2(b)):** a clause saying "there shall be no right of appeal on any question of law" is an effective exclusion agreement. Section 49 is not mandatory; s 49(2) draws no line between agreements made before and after the dispute; and the s 49(5) "general public importance" condition applies only where an appeal is available, so it gives the court no power to override an exclusion.
+
+*Source note: AA ss 49–50; SIAC25 r 51.6; PYP21-ARB Q2(b); SampleQs p57 Q6 (key p122: D, none of the statements accurate), p59 Q10 (key p122: B, exclusion effective); CYR-EXAM "Contact Session details"*
 
 ### drp-m-0-17 — Other AA defaults: sole arbitrator, appointment, setting aside under s 48
 *Keywords: AA s 12, single arbitrator, AA s 13, appointing authority, AA s 48, setting aside domestic award, fraud, natural justice, 3 months, s 4 writing*
@@ -363,7 +518,7 @@ Many jurisdictional problems come from altering an institution's model clause.
 - **Counsel misconduct?** IBA Party Representation Guidelines: admonish, adverse inferences, costs, other measures (Guideline 26) → [0-21](#drp-m-0-21)
 - **Party-appointed experts?** CIArb Protocol: opinion impartial and objective; duty to assist the tribunal; disclose instructions and relationships → [0-22](#drp-m-0-22)
 - **Civil-law style, efficient procedure?** Prague Rules: proactive tribunal, avoid document production, iura novit curia, tribunal may help settle → [0-23](#drp-m-0-23)
-- **Which institutions? Who is SIAC's appointing authority?** SIAC, ICC, HKIAC, LCIA; President of the SIAC Court (IAA s 8(2)) → [0-24](#drp-m-0-24)
+- **Which institutions? Who is SIAC's appointing authority? What do the SIAC Court, President and Registrar do?** SIAC, ICC, HKIAC, LCIA; SIAC Court decides challenges (r 28); President appoints (r 19.2; IAA s 8(2)); Registrar receives the Notice, scrutinises the award, assesses costs → [0-24](#drp-m-0-24)
 
 ### drp-m-0-18 — Soft law binds only if adopted or applied
 *Keywords: soft law, not binding, IBA Rules, IBA Guidelines, CIArb Protocol, Prague Rules, adopted by parties, procedural order, guidance*
@@ -498,13 +653,19 @@ These remedies are in Guideline 26. The Guidelines do not displace mandatory law
 *Source note: PRAGUE Arts 1–12 (PDF pp3–12); ARB-Plan p4 (reading list)*
 
 ### drp-m-0-24 — Arbitral institutions and the SIAC Court
-*Keywords: SIAC, ICC, HKIAC, LCIA, arbitral institution, SIAC Court, President of the SIAC Court, Registrar, appointing authority, IAA s 8(2), model clause*
+*Keywords: SIAC, Singapore International Arbitration Centre, ICC, International Chamber of Commerce, HKIAC, LCIA, arbitral institution, administer, SIAC Court, Court of Arbitration of SIAC, President of the SIAC Court, Registrar, appointing authority, IAA s 8(2), model clause, who decides challenges, who appoints*
 
-**End point:** Common institutions in the region are SIAC, ICC, HKIAC and LCIA. Each publishes model clauses and rules and can administer arbitrations seated anywhere. Within SIAC:
-- the SIAC Court, its President and the Registrar make the institutional decisions (appointments, challenges, procedure applications);
-- the President of the SIAC Court is the statutory appointing authority under Model Law Art 11(3)–(4) (IAA s 8(2)), so can appoint even for a non-SIAC clause.
+**End point:** An arbitral institution administers arbitrations: it receives the case, appoints or confirms the arbitrators, decides challenges and handles fees, under its own rules. It does not decide the dispute; the tribunal does. Common institutions in the region are SIAC (Singapore International Arbitration Centre), ICC (International Chamber of Commerce), HKIAC (Hong Kong) and LCIA (London). Each publishes model clauses and rules and can administer arbitrations seated anywhere.
 
-*Source note: ARB-SN p5 paras 10–11, p37 para 122; IAA s 8(2); SIAC25 r 2.1 ("President", "Registrar", "SIAC Court")*
+**Who does what inside SIAC (SIAC Rules 2025):**
+
+| Body | What it is | What it does |
+|---|---|---|
+| **SIAC Court** (IAA s 8(2): the "Court of Arbitration of the Singapore International Arbitration Centre") | SIAC's own decision-making body. It is not a court of law and does not decide the merits | Decides challenges to arbitrators, with reasons, finally under the Rules (r 28); decides prima facie whether an arbitration proceeds where the Registrar refers a jurisdiction objection to it before the tribunal is constituted (r 8.1–8.3) |
+| **President of the SIAC Court** | The SIAC Court's head | Appoints every arbitrator: each nomination is subject to the President's appointment (r 19.2), and the President makes default appointments (rr 21–22) and appoints any emergency arbitrator within 24 hours (Sch 1 para 7; 0-115). Decides whether the Streamlined or Expedited Procedure applies (rr 13–14). Is also the statutory appointing authority under Model Law Art 11(3)–(4) (IAA s 8(2); 0-73), so can appoint even under a non-SIAC clause |
+| **Registrar** | Runs SIAC's case management | Receives the Notice of Arbitration (the date received is the date of commencement, r 6.2) and checks it (r 6.5–6.6); decides whether three arbitrators are warranted where none are agreed (r 19.1); may refer a jurisdiction objection to the SIAC Court (r 8.1); may suspend the arbitration during a challenge (r 27.4); scrutinises the draft award as to form (r 53; 0-134); assesses costs awarded, unless the award says otherwise (IAA s 21(1)) |
+
+*Source note: ARB-SN p5 paras 10–11, p37 para 122; IAA ss 8(2), 21(1); SIAC25 r 2.1 ("President", "Registrar", "SIAC Court"), rr 6.2, 6.5–6.6, 8.1–8.3, 13–14, 19.1–19.2, 21–22, 27.4, 28, 53, Sch 1 para 7*
 
 ## 0.IV The arbitration agreement: form and parties
 
@@ -972,11 +1133,13 @@ It matters because admissibility rulings are not open to court review as jurisdi
 *Source note: MAL Art 16(3); ARB-SN p33 para 116; [2006] SGCA 41 at [66]; PYP23 p17 Q24. Conflict: ARB-SN paras 116 and 197 state broadly that "a decision on jurisdiction alone is not an award"; PT Asuransi at [66] concerned a negative ruling, so the block states it for negative rulings.*
 
 ### drp-m-0-61 — Standard of court review: de novo; further evidence
-*Keywords: de novo review, original jurisdiction, not appellate, Insigma (HC), First Media, AQZ v ARA, further evidence, Laos v Sanum, Ladd v Marshall modified, COT v COU, curial review*
+*Keywords: de novo review, no deference, eminent arbitrators, foreign elements, original jurisdiction, not appellate, Insigma (HC), First Media, AQZ v ARA, further evidence, Laos v Sanum, Ladd v Marshall modified, COT v COU, curial review*
 
 **End point:** Whenever the seat court reviews jurisdiction (under s 10(3) or on setting aside), it decides afresh and is not bound by the tribunal's view. Its jurisdiction is original, not appellate (*Insigma v Alstom* [2008] SGHC 134 at [21]; *PT First Media* [2013] SGCA 57). It may consider the material before it unfettered (*AQZ v ARA* [2015] SGHC 49 at [57]). On new evidence:
 - the court has a discretion over what evidence it receives, and how; a party has no right to a full rehearing (*COT v COU* [2023] SGHC 69 at [57]);
 - *Laos v Sanum* [2015] SGHC 15 at [43]–[44] applied a modified, slightly less strict version of the *Ladd v Marshall* test.
+
+- **Exam pattern (PYP23 Q21):** the court gives *no* deference to the tribunal's decision on its jurisdiction: not when the arbitrators are eminent, not when there are foreign elements, not in any case. Contrast procedural and case-management decisions, where it does defer (0-142).
 
 *Source note: ARB-SN p34 paras 118–119; [2008] SGHC 134 at [21]; [2015] SGHC 49 at [57]; [2023] SGHC 69 at [57]; [2015] SGHC 15 at [43]–[44]; PYP23 p14 Q21. Conflict: ARB-SN para 119 says Laos v Sanum applied a "stricter approach mirroring" Ladd v Marshall; at [43]–[44] the court said Ladd v Marshall did not strictly apply and used a modified version.*
 
@@ -1424,8 +1587,10 @@ SIAC informs SIMC within 4 working days. Use the AMA model clause. SIAC25 r 6.4(
 - **Evidence:** the tribunal decides admissibility, relevance, materiality and weight (Art 19(2)).
 - **Evidence Act:** domestic evidence statutes, such as Singapore's Evidence Act, do not bind the tribunal unless the parties agree.
 - **Oaths and inquisitorial processes:** the tribunal may use them unless the parties agree otherwise in writing (IAA s 12(2)–(3)).
+- **What party autonomy covers:** the parties are free to choose institutional or ad hoc arbitration and the rules (0-5), the number of arbitrators (Art 10(1); 0-70) and the procedure (Art 19(1)). The limit is the mandatory provisions, such as equal treatment and a full opportunity to present one's case (Art 18).
+- **Exam pattern (PYP23 Q9):** "party autonomy means the parties are free to determine the number of arbitrators / choose institutional or ad hoc / determine the procedure" → all three are accurate.
 
-*Source note: MAL Art 19; IAA s 12(2)–(3); ARB-SN p48 paras 160–161; PYP23 p7 Q14 (Evidence Act does not apply unless agreed)*
+*Source note: MAL Arts 10(1), 18, 19; IAA s 12(2)–(3); ARB-SN p5 para 9, p8 para 21, p48 paras 160–161; PYP23 p2 Q9; PYP23 p7 Q14 (Evidence Act does not apply unless agreed)*
 
 ### drp-m-0-96 — Equal treatment; hearings and notice (Arts 18, 24)
 *Keywords: equality of parties, full opportunity to present case, Art 18, oral hearing, Art 24(1), sufficient advance notice, Art 24(2), communicate documents to other party, Art 24(3), natural justice*
@@ -1447,7 +1612,7 @@ SIAC informs SIMC within 4 working days. Use the AMA model clause. SIAC25 r 6.4(
 *Source note: MAL Art 25; ARB-SN p48–49 paras 163–165, p64 para 202*
 
 ### drp-m-0-98 — Document production (s 12(1)(b) IAA)
-*Keywords: discovery of documents, document production, IAA s 12(1)(b), discovery of facts, tribunal power, Redfern schedule, IBA Rules Art 3*
+*Keywords: discovery of documents, document production, IAA s 12(1)(b), discovery of facts, tribunal power, Request to Produce, IBA Rules Art 3*
 
 **End point:** A Singapore-seated tribunal may order a party to give discovery of documents and discovery of facts (IAA s 12(1)(b)). How production works is usually set by the procedural order and, often, the IBA Rules on Evidence: Request to Produce, objections, adverse inferences (0-19). The Prague Rules discourage it (0-23).
 
@@ -1554,6 +1719,7 @@ The tribunal decides whether to proceed, sets the procedure, and decides within 
 
 - **What goes in a SIAC Notice of Arbitration? When does the arbitration start?** Starts when the Registrar receives the Notice; contents (a)–(i): demand, parties, delivery, agreement, contract, dispute and relief with estimate, rules of law / seat / language / number / constitution, third-party funding, filing fee (r 6) → [0-107](#drp-m-0-107)
 - **Respondent's Response: deadline and contents?** 14 days from commencement or receipt (later); jurisdiction objections; counterclaims (r 7) → [0-108](#drp-m-0-108)
+- **Which documents does an arbitration run on? Who files what, when?** Notice/Request → Response → Statement of Claim → Statement of Defence (Art 23) → Procedural Order No 1 → Request to Produce → award; default (Art 25) → [0-170](#drp-m-0-170)
 - **Ad hoc / Model Law: when does the arbitration start? Limitation?** On the respondent's receipt of the request (Art 21); Limitation Act applies (s 8A IAA) → [0-109](#drp-m-0-109)
 - **Small claim (≤ S$1m)?** Streamlined Procedure by default: sole arbitrator, award in 3 months, no early dismissal (r 13; Sch 2) → [0-110](#drp-m-0-110)
 - **Mid-size claim (S$1m–10m) or agreed?** Expedited Procedure: by agreement, or on application decided by the President; sole arbitrator unless the President decides otherwise; documents-only possible; award in 6 months (r 14; Sch 3) → [0-111](#drp-m-0-111)
@@ -1591,6 +1757,26 @@ The tribunal decides whether to proceed, sets the procedure, and decides within 
 > - (g) a statement on third-party funding.
 
 *Source note: SIAC25 r 7*
+
+### drp-m-0-170 — The documents of an arbitration: who files each, when, and what it does
+*Keywords: arbitration documents, steps in an arbitration, Notice of Arbitration, Request for Arbitration, Response to the Notice, Statement of Claim, Statement of Defence, Defence and Counterclaim, statements of claim and defence, Art 23, amend claim, Procedural Order No 1, PO1, case management conference, Request to Produce, memorials, pleadings in arbitration, default, Art 25*
+
+**End point:** **An arbitration runs on a short series of documents.** The claimant starts it with a Notice (SIAC) or Request (ICC); the respondent answers with a Response. Each side then sets out its full case in a Statement of Claim and a Statement of Defence. The tribunal fixes the procedure in Procedural Order No 1, and the case ends in an award.
+
+| Document | Who | When | What it is and does |
+|---|---|---|---|
+| **Notice of Arbitration** (SIAC); **Request for Arbitration** (ICC); notice of arbitration (UNCITRAL Rules) | Claimant, to the institution and the respondent | First step | Starts the arbitration: a SIAC arbitration commences on the date the Registrar receives the Notice (SIAC25 r 6.2). It demands arbitration and outlines the dispute, the relief and the claim amount (r 6.3; 0-107; ICC and UNCITRAL equivalents in 0-5). Under the Model Law, without agreed rules, the arbitration starts when the respondent receives the request (Art 21; 0-109) |
+| **Response to the Notice** | Respondent | Within 14 days of commencement or of receiving the Notice, whichever is later (SIAC25 r 7.1) | A brief answer: confirms or denies the claims, raises any jurisdictional objection, states any counterclaim or set-off, and comments on the seat, language and tribunal (r 7.1; 0-108). Not filing one does not stop the arbitration (r 7.4) |
+| **Statement of Claim** | Claimant | Within the period the parties agree or the tribunal sets (MAL Art 23(1)); in SIAC it may go with the Notice (r 6.4(b)) | The claimant's full case: the facts supporting the claim, the points at issue and the relief sought, usually with the documents relied on (Art 23(1)). If the claimant fails to file it without sufficient cause, the tribunal terminates the proceedings (Art 25(a); 0-97) |
+| **Statement of Defence** (and any Counterclaim) | Respondent | As for the Statement of Claim (Art 23(1)); in SIAC it may go with the Response (r 7.2) | The respondent's answer to those particulars. It is the latest point to plead that the tribunal lacks jurisdiction (Art 16(2); SIAC25 r 31.2; 0-56). If the respondent fails to file it, the tribunal continues without treating that as an admission (Art 25(b)) |
+| **Amendments** | Either party | During the proceedings | Allowed unless otherwise agreed or the tribunal thinks the delay makes it inappropriate (Art 23(2)) |
+| **Procedural Order No 1** | Tribunal, after consulting the parties | After the first case management conference | The tribunal's first procedural direction: it fixes the timetable, written submissions, document production, evidence and the hearing (0-5). Absent agreement on a point of procedure, the parties must arbitrate in line with the tribunal's procedural determinations (*DMZ v DNA* [2025] SGCA 52 at [46]; 0-148) |
+| **Request to Produce** | A party, to the other side through the tribunal | On the timetable in PO1 | Asks for a narrow and specific category of documents relevant and material to the outcome, where the IBA Rules on Evidence apply (IBA-EV Art 3.3; 0-19, 0-98) |
+| **Award** | Tribunal | At the end, or in parts | The decision on the substance: final, partial, interim, consent, default or additional (0-129, 0-130) |
+
+- **Fair process throughout:** every statement, document or information one party gives the tribunal must be communicated to the other (Art 24(3); 0-96).
+
+*Source note: SIAC25 rr 6.2–6.4, 7.1–7.4, 31.2; MAL Arts 16(2), 21, 23, 24(3), 25; IBA-EV Art 3.3; [2025] SGCA 52 at [46]; ARB-SN p47–48 paras 162–164, p71–72 para 227; ARB-Plan p2 (drafting the Notice and the Response); ARB-CS1 p3 (key elements of a Notice or Request under the SIAC and ICC Rules; an actual Procedural Order No 1 to review). The SIAC Rules' own timetable for the Statements of Claim and Defence is not in the provisions relied on, so the Model Law default is given.*
 
 ### drp-m-0-109 — Commencement under the Model Law; limitation (Art 21; s 8A IAA)
 *Keywords: commencement of arbitral proceedings, Art 21, receipt of request by respondent, Limitation Act applies, IAA s 8A, time excluded after award set aside, s 8A(2)*
@@ -1700,7 +1886,7 @@ The tribunal decides whether to proceed, sets the procedure, and decides within 
 ### drp-m-0-115 — Emergency arbitrator (SIAC Schedule 1)
 *Keywords: emergency arbitrator, EA, SIAC Schedule 1, r 12.1, before constitution, 24 hours appointment, 14 days order or award, binding, 90 days, ceases to be binding, protective preliminary order, seat Singapore default, IAA s 2(1) arbitral tribunal includes emergency arbitrator*
 
-**End point:** Before the tribunal is constituted, a party may apply for an Emergency Arbitrator (SIAC25 r 12.1, Sch 1). Under the IAA an "arbitral tribunal" includes an emergency arbitrator appointed under the agreed rules (s 2(1)). So the EA's orders are enforceable under s 12(6), and a foreign EA award as a foreign award (0-121).
+**End point:** **An emergency arbitrator (EA) is a temporary arbitrator, appointed by the SIAC President, only to decide an urgent application for interim relief before the real tribunal exists.** It fills the gap between filing and constitution, when assets or the status quo may need protecting at once (ARB-SN para 177). Before the tribunal is constituted, a party may apply for an EA (SIAC25 r 12.1, Sch 1). Under the IAA an "arbitral tribunal" includes an emergency arbitrator appointed under the agreed rules (s 2(1)). So the EA's orders are enforceable under s 12(6), and a foreign EA award as a foreign award (0-121).
 
 > **SIAC25 Schedule 1**
 > - Application before, with or after the Notice, but before constitution (para 2); the Notice must follow within 7 days if the application came first (para 6).
@@ -2077,6 +2263,13 @@ In practice natural justice challenges plead both s 24(b) and Art 34(2)(a)(ii) (
 
 **High threshold:** courts do not scrutinise awards microscopically. Awards are read generously, and only meaningful breaches that caused actual prejudice are remedied (*Soh Beng Tee v Fairmount Development* [2007] SGCA 28 at [65(f)]).
 
+**Deference to case management:** the tribunal is master of its own procedure. On a natural justice challenge the court gives due deference to its procedural and case-management decisions and does not review them afresh:
+- inadequate reasons are an error of law, not a breach of natural justice (*CVV v CWB* [2023] SGCA(I) 9; 0-147);
+- an early-dismissal award survived the challenge, showing the "significant deference" given to case management (*DBO v DBP* [2024] SGCA(I) 4 at [48]; 0-103);
+- absent agreement on a point of procedure, the parties must arbitrate in line with the tribunal's procedural determinations, and the court has no basis to second-guess them (*DMZ v DNA* [2025] SGCA 52 at [46]; 0-148).
+Contrast jurisdiction, which the court decides de novo with no deference (0-61).
+- **Exam pattern (PYP23 Q30):** on a natural justice challenge "the courts will grant due deference to the tribunal's case management decisions". Not de novo review (that is jurisdiction), and deference does not depend on the arbitrators being eminent.
+
 **Disregarded evidence — two steps** (*DFI v DFJ* [2024] SGHC(I) 4 at [73]):
 - there was relevant and material evidence the tribunal disregarded;
 - in context, it would arguably have led to a different outcome.
@@ -2087,7 +2280,7 @@ In practice natural justice challenges plead both s 24(b) and Art 34(2)(a)(ii) (
 > - (c) how the breach was connected to the making of the award;
 > - (d) how it prejudiced the applicant's rights.
 
-*Source note: ARB-SN p72–73 para 230, p85 paras 272–275; [2001] SGHC 48; [2022] SGCA 1 at [59]–[60]; [2007] SGCA 28 at [65(f)]; [2024] SGHC(I) 4 at [73]; SampleQs p58 Q7 (key: C); PYP23 p23 Q30. Conflict: ARB-SN cites Soh Beng Tee at [64]; the "not microscopically / read generously" statement is at [65(f)].*
+*Source note: ARB-SN p72–73 paras 230–232 (deference: CVV, DBO), p71–72 para 227 (DMZ at [46]), p85 paras 272–275; [2001] SGHC 48; [2022] SGCA 1 at [59]–[60]; [2007] SGCA 28 at [65(f)]; [2024] SGHC(I) 4 at [73]; SampleQs p58 Q7 (key: C); PYP23 p23 Q30. Conflict: ARB-SN cites Soh Beng Tee at [64]; the "not microscopically / read generously" statement is at [65(f)].*
 
 ### drp-m-0-143 — Raise the breach at the time, do not reserve it (China Machine)
 *Keywords: China Machine v Jaguar Energy, fair intimation, seek suspension, reserve position, cannot wait to see outcome, DNO v DNP, waiver, natural justice, DFM v DFL, Reliance Infrastructure, public policy disavowed*
@@ -2421,12 +2614,97 @@ It may raise these itself. It applies its own State's public policy, not public 
 
 ## 1.I Nature of mediation
 
+- **What does this mediation term mean? (glossary: BATNA, facilitative, mediation communication, designated provider, ADR Sealed Document, Singapore Convention…)** → [1-64](#drp-m-1-64)
 - **How does mediation differ from negotiation, arbitration and litigation?** Parties decide, interest-based, consensual, confidential, cheaper and quicker, solution- and future-focused, binding settlement agreement v rights-based adjudication → [1-1](#drp-m-1-1)
 - **What is mediation? Possible outcomes?** Consensual, neutral mediator, parties decide, confidential, without prejudice, voluntary; full / partial / no settlement, or narrowed issues → [1-2](#drp-m-1-2)
 - **Benefits?** Client: speed, control, more solutions, cost, confidentiality, relationship, choice of mediator. Counsel: client satisfaction, testing the case → [1-3](#drp-m-1-3)
-- **Disadvantages?** No certainty of settlement, no precedent, no formal discovery → [1-4](#drp-m-1-4)
+- **Disadvantages? When unsuitable?** No certainty of settlement, no precedent, no formal discovery; test cases; family violence (FJCPD 82(7)) → [1-4](#drp-m-1-4)
 - **Facilitative or evaluative mediator?** Facilitative: process expert, interests, less intervention. Evaluative: subject expert, legal rights, likely court outcome, more intervention → [1-5](#drp-m-1-5)
 - **What does the advocate do before and during a dispute?** Advise on the O 5 duty and ADR clauses; assess and propose mediation; prepare the client and opening statement; assist the mediator; draft the settlement → [1-6](#drp-m-1-6)
+- **Party unsure whether the case suits mediation: who should he ask — the courts, the mediator or his counsel?** Counsel: the advocate assesses whether mediation is viable and advises on ADR; the court refers or orders but does not advise; the materials never make the neutral mediator the adviser (2026 paper) → [1-63](#drp-m-1-63)
+
+### drp-m-1-64 — Mediation terms in English (glossary)
+*Keywords: glossary, mediation terms, meaning, acronym, mediation, mediator, mediation advocate, consensual, voluntary, without prejudice, interest-based, rights-based, facilitative mediation, evaluative mediation, full settlement, partial settlement, narrowing of issues, ADR, alternative dispute resolution, neutral evaluation, expert determination, conciliation, Court ADR modalities, presumption of ADR, SMC, SIMC, SIMI, SIDRA, CMC, CDRC, industry schemes, designated mediation service provider, certified mediator, Arb-Med-Arb, AMA Protocol, Mediation Act, MA, mediation agreement, multi-tier clause, stay, mediation communication, third party, order of court, Order 5, amicable resolution, offer of amicable resolution, ADR Offer, Form B4, Form B5, ADR Sealed Document, sealed reasons, PCQ, Appendix D, adverse costs, Halsey factors, mediated settlement agreement, subject to contract, Singapore Convention on Mediation, SCMA, international settlement agreement, seven elements, position, interest, options, criteria, legitimacy, alternatives, BATNA, WATNA, MLATNA, reality-testing, communication, relationship, commitment, PCR, competence, authority to settle, conflict of interest, good faith, family proceedings, r 15A, suitability, who advises*
+
+**End point:** **What each term means, and where the pack deals with it.**
+
+**Mediation and ADR**
+
+| Term | In English | See |
+|---|---|---|
+| Mediation | A consensual, voluntary and confidential process in which a neutral mediator helps the parties reach their own settlement; no one imposes a decision | [1-2](#drp-m-1-2), [1-28](#drp-m-1-28) |
+| Mediator | The neutral, independent third person who runs the process; not a judge | [1-2](#drp-m-1-2) |
+| Mediation advocate | The lawyer who advises and represents a party in mediation | [1-52](#drp-m-1-52), [1-6](#drp-m-1-6) |
+| Who advises on suitability | A party unsure whether to mediate asks its own counsel, not the court or the mediator | [1-63](#drp-m-1-63) |
+| Interest-based v rights-based | Mediation looks at the parties' needs and the future; arbitration and litigation decide legal rights and past events | [1-1](#drp-m-1-1) |
+| Facilitative / evaluative mediation | The mediator runs the process and does not advise / the mediator gives a view on the likely legal outcome | [1-5](#drp-m-1-5) |
+| Full / partial settlement; narrowing of issues | The possible outcomes besides no settlement | [1-2](#drp-m-1-2) |
+| Without prejudice | Statements made in settlement talks cannot be used in evidence against the maker | [1-36](#drp-m-1-36) |
+| ADR (alternative dispute resolution) | Ways to resolve a dispute other than by trial: mediation, neutral evaluation, expert determination, conciliation | [1-23](#drp-m-1-23) |
+| Neutral evaluation; expert determination; conciliation | A neutral's view where specialist expertise is needed; an expert's decision where the dispute turns on conflicting experts; a conciliator for a broken relationship | [1-23](#drp-m-1-23) |
+| Court ADR modalities | The State Courts' own mediation, conciliation and neutral evaluation | [1-11](#drp-m-1-11) |
+| Presumption of ADR | In the State Courts every civil claim is presumed suitable for ADR | [1-24](#drp-m-1-24) |
+
+**Institutions and schemes**
+
+| Term | In English | See |
+|---|---|---|
+| SMC (Singapore Mediation Centre) | Not-for-profit (1997): trains and accredits mediators, runs civil and family mediation | [1-7](#drp-m-1-7) |
+| SIMC (Singapore International Mediation Centre) | Not-for-profit (2014): international commercial mediation; runs Arb-Med-Arb with SIAC | [1-8](#drp-m-1-8) |
+| SIMI; SIDRA | SIMI sets mediator standards and credentials; SIDRA does research and training | [1-9](#drp-m-1-9) |
+| CMC (Community Mediation Centre) | Mediates neighbour, community and family disputes not involving a seizable offence | [1-10](#drp-m-1-10) |
+| CDRC (Court Dispute Resolution Cluster) | The State Courts unit that runs Court ADR | [1-11](#drp-m-1-11) |
+| Industry schemes | Sector schemes run by SMC (estate agents, retail leases, healthcare, private education, IP) | [1-12](#drp-m-1-12) |
+| Designated mediation service provider; certified mediator | SIMC, SMC and others designated under MA s 7; a SIMI-certified mediator. Needed to record a pre-action settlement as a court order | [1-14](#drp-m-1-14) |
+| Arb-Med-Arb (AMA Protocol) | Start a SIAC arbitration, pause it for SIMC mediation, then record any settlement as a consent award | [0-90](#drp-m-0-90) |
+
+**The law**
+
+| Term | In English | See |
+|---|---|---|
+| Mediation Act 2017 (MA) | The statute on mediation agreements, stays, confidentiality and recording settlements | [1-15](#drp-m-1-15), [1-30](#drp-m-1-30) |
+| Mediation agreement | An agreement to refer a present or future dispute to mediation, as a clause or a separate agreement | [1-29](#drp-m-1-29) |
+| Multi-tier clause | A clause requiring negotiation or mediation before litigation or arbitration | [1-16](#drp-m-1-16) |
+| Stay (MA s 8) | The court may halt proceedings brought in breach of a mediation agreement | [1-31](#drp-m-1-31) |
+| Mediation communication | Anything said, done, prepared or provided for the mediation; confidential unless an exception applies | [1-32](#drp-m-1-32) to [1-35](#drp-m-1-35) |
+| Order 5 duty | The duty to consider amicable resolution before and during proceedings (ROC 2021 O 5 r 1) | [1-19](#drp-m-1-19) |
+| Offer of amicable resolution | A written offer to settle by ADR, open at least 14 days (O 5 r 2) | [1-20](#drp-m-1-20) |
+| ADR Offer (Form B4); Response (Form B5) | The Supreme Court forms to propose ADR and to answer | [1-23](#drp-m-1-23) |
+| Sealed reasons; ADR Sealed Document | A refusing party's reasons, sealed and read only when costs are decided | [1-21](#drp-m-1-21), [1-23](#drp-m-1-23) |
+| PCQ (Pre-Case Conference Questionnaire) | The form where advocates state whether, when and how amicable resolution was tried | [1-23](#drp-m-1-23) |
+| SCPD Appendix D | The Supreme Court guidelines on advising clients about ADR | [1-23](#drp-m-1-23) |
+| Adverse costs order | A costs penalty for unreasonably refusing ADR, even against a winner | [1-22](#drp-m-1-22) |
+| *Halsey* factors | The English tests for whether refusing ADR was unreasonable | [1-26](#drp-m-1-26) |
+| Mediated settlement agreement | The written deal the parties reach; a contract | [1-39](#drp-m-1-39) |
+| Subject to contract | Wording that stops a binding agreement arising until a formal contract is signed | [1-39](#drp-m-1-39) |
+| Recording as an order of court (MA s 12) | Turning a pre-action settlement into a court order, enforceable like a judgment | [1-37](#drp-m-1-37), [1-38](#drp-m-1-38) |
+| Singapore Convention on Mediation; SCMA | The 2019 treaty, given effect by the 2020 Act, for enforcing international commercial mediated settlements | [1-43](#drp-m-1-43), [1-44](#drp-m-1-44) |
+
+**Negotiation: the seven elements**
+
+| Term | In English | See |
+|---|---|---|
+| Position / interest | What a party demands / why it wants it: its needs and concerns | [1-45](#drp-m-1-45) |
+| Options | Possible solutions that satisfy the parties' interests | [1-46](#drp-m-1-46) |
+| Criteria (legitimacy) | Objective standards for judging whether an option is fair | [1-47](#drp-m-1-47) |
+| Alternatives: BATNA, WATNA, MLATNA | What a party can do without a deal: the best, worst and most likely alternative to a negotiated agreement | [1-48](#drp-m-1-48) |
+| Reality-testing | Checking whether a party's view of its alternatives (e.g. "sure to win in court") is realistic | [1-48](#drp-m-1-48) |
+| Communication | Listening to understand, and speaking so the other side feels heard | [1-49](#drp-m-1-49) |
+| Relationship | Separating the people from the problem; dealing with perception and emotion | [1-50](#drp-m-1-50) |
+| Commitment | Committing only once interests, options, criteria and alternatives have been worked through; in writing, realistic and clear | [1-51](#drp-m-1-51) |
+
+**The advocate's ethics**
+
+| Term | In English | See |
+|---|---|---|
+| PCR | Legal Profession (Professional Conduct) Rules 2015: the lawyer's conduct rules | [1-58](#drp-m-1-58) |
+| Competence (PCR r 5) | Advising objectively and realistically so the client decides on an informed basis | [1-54](#drp-m-1-54) |
+| Authority to settle | Whether to settle is the client's decision; stay within the authority given | [1-56](#drp-m-1-56) |
+| Conflict of interest (PCR r 22) | A clash between the lawyer's interests and the client's; a former mediator cannot then act for a party | [1-57](#drp-m-1-57) |
+| Good faith; not misleading (PCR r 8A) | Be courteous and honest with the mediator and the other side | [1-58](#drp-m-1-58), [1-59](#drp-m-1-59) |
+| Family proceedings (PCR r 15A) | Tell the client all dispute resolution options and advise amicable resolution; the child's welfare comes first | [1-61](#drp-m-1-61) |
+
+*Source note: compiled from the blocks linked in the See column; each term is defined and sourced there.*
 
 ### drp-m-1-1 — Mediation compared with negotiation, arbitration and litigation
 *Keywords: mediation v negotiation, mediation v arbitration, mediation v litigation, decision-maker, interest-based, rights-based, consensual, adversarial, confidential, public forum, binding settlement agreement, binding award, binding judgment, costs, duration, future relationship, past events*
@@ -2443,8 +2721,9 @@ It may raise these itself. It applies its own State's public policy, not public 
 | Outcome | Mediation: binding settlement agreement | Arbitration: binding award; litigation: binding judgment |
 
 - **Exam trap:** the course's comparison lists a binding settlement agreement only under mediation, not under negotiation. Treat a limb saying negotiation ends in a binding settlement agreement as wrong, although in law a negotiated agreement can still be a binding contract (1-39).
+- **Exam pattern (PYP23 Q39):** "mediation should be considered alongside other forms of dispute resolution" is accurate: parties must consider amicable resolution before and during proceedings (ROC O 5 r 1; 1-19), and advocates must advise clients to consider ADR among the routes available (SCPD 53(2), (4); 1-23). Wrong limbs: mediation is not *adjudication* (the parties decide); it does not focus on rights and past events; and adverse costs (O 21 r 4(c); 1-22) are one reason to consider it, not the only one.
 
-*Source note: MED-1 p4 (comparison table); SampleQs p60 Q2 (key p122: D, mediation focuses on solutions and possible future relationship); PYP21-MED Q1.9(a)*
+*Source note: MED-1 p4 (comparison table); MED-3 p13, p38; PYP23 p32 Q39; SampleQs p60 Q2 (key p122: D, mediation focuses on solutions and possible future relationship); PYP21-MED Q1.9(a)*
 
 ### drp-m-1-2 — What mediation is; possible outcomes
 *Keywords: what is mediation, consensual, party-initiated, neutral independent mediator, parties decide outcome, confidential, without prejudice, voluntary, outcomes, full settlement, partial settlement, no settlement, narrowing of issues*
@@ -2476,7 +2755,9 @@ For counsel, it may bring greater client satisfaction and a chance to test the s
 - no legal precedent, because the process is confidential, so good solutions do not guide future disputes;
 - no formal discovery to compel disclosure of pertinent information.
 
-*Source note: MED-1 p11*
+- **When mediation may be unsuitable:** a test case or precedent-setting case (SCPD Appendix D; 1-23). In family cases the court may excuse attendance at mediation where family violence has been committed (FJCPD 82(7); 1-25).
+
+*Source note: MED-1 p11; SCPD Appendix D para 3; FJCPD 82(7); PYP21-MED Q1.3*
 
 ### drp-m-1-5 — Facilitative v evaluative mediation
 *Keywords: facilitative mediation, interest-based, problem-solving, evaluative mediation, advisory, managerial, legal rights, anticipated range of court outcomes, mediator expertise, process expertise, subject-matter expertise, intervention, party control*
@@ -2509,6 +2790,22 @@ For counsel, it may bring greater client satisfaction and a chance to test the s
   - draft any settlement agreement with the other side.
 
 *Source note: MED-1 p8; MED-Plan p1 (CS1 live lecture on the advocate's roles and duties, pre-mediation and during mediation); PYP23 p30 Q37*
+
+### drp-m-1-63 — Unsure whether the case suits mediation: who advises? Counsel, not the court or the mediator
+*Keywords: who to ask, who advises, whether to mediate, is the case suitable for mediation, suitability, viable option, unsure, counsel, lawyer, advocate, own lawyer, the courts, the mediator, assess if mediation is viable, propose mediation, informed decision, professional duty to advise on ADR, SCPD 53(2), Appendix D, PCR r 17(2)(e), PCR r 15A(2)(a), FJCPD 81(2), StCPD 34(5), Court ADR referral, ROC O 5 r 3, neutral mediator, facilitative, SIMI impartial information*
+
+**End point:** **A party unsure whether its case should go to mediation asks its own counsel.** Advising the client whether mediation suits the dispute is the advocate's job, and the 2026 materials say so in several places. They never make the court or the mediator the party's adviser on that question. So where the options are "the Courts", "the Mediator" and "their Counsel", the answer on the materials is **counsel only**.
+
+| Who | What the 2026 materials say | Advises on suitability? |
+|---|---|---|
+| **Counsel** | When a dispute arises, the advocate advises and assists the client to assess whether mediation is a viable option and proposes it for the client's consideration where appropriate (1-6). It is the advocate's professional duty to advise clients to consider ADR and to give them enough information about the ways ADR could resolve the dispute (SCPD 53(2); PCR r 17(2)(e)). SCPD Appendix D tells the advocate how to choose the route: what the client wants, and which route is quickest, cheapest and most likely to achieve it (1-23). Competence means enabling the client to make objective, well-considered and informed decisions (PCR r 5; 1-54). In family cases it is the solicitor's professional duty to advise about mediation at the earliest possible stage (FJCPD 81(2)), and to tell the client of all reasonably available options so the client can decide on an informed basis (PCR r 15A(2)(a); 1-61). | **Yes: clearly** |
+| **The court** | The court decides whether a case goes to ADR; it does not advise a party. It may refer suitable State Courts matters to a Court ADR modality at a case conference (StCPD 34(5)), may order the parties to attempt amicable resolution (ROC O 5 r 3(1); 1-21), and may take an unreasonable opt-out into account in costs (StCPD 34(8); 1-24). | **No:** it refers and orders |
+| **The mediator** | Nothing in the materials says a party asks the mediator whether to mediate. The mediator is a neutral, independent third party (1-2). A facilitative mediator runs the process and does not advise; an evaluative mediator advises on the merits, but only within the mediation (1-5). SIMI provides impartial information about mediation in general (1-9), and a mediator can explain how the process works. Neither is advice on whether this client's case should be mediated. | **Not in the materials** |
+
+- **Why counsel:** only the party's own lawyer knows the client's case, interests, BATNA and costs well enough to advise. The court is not the party's adviser, and the mediator must stay neutral between both sides.
+- **Exam pattern (2026 DRP Paper 2, 2 Dec 2026):** "If a party is unsure whether their case should go to mediation, who should he ask? I. The Courts II. The Mediator III. Their Counsel." Choose the option with III (counsel) alone. SampleQs Med Q1 (key C) supports this: helping the client assess whether the case is suitable for mediation, and advising the client to consider it whenever appropriate, are both part of the advocate's role (1-53).
+
+*Source note: MED-1 p8 (evolving roles), p12 (facilitative v evaluative); MED-2 p6 (SIMI); MED-3 p38–39 (SCPD 53(2), Appendix D, StCPD 34, FJCPD 81(2)); MED-5 p7 (PCR r 15A), p9–10 (competence); ROC O 5 r 3(1); SampleQs p60 Q1, key p122. The 2026 paper's question is recorded from Bennett's recollection; its answer options are not held. The materials do not discuss asking the mediator or the court for advice on suitability: the table records that silence and does not fill it.*
 
 ## 1.II Mediation institutions and schemes
 
@@ -2556,10 +2853,10 @@ Its Mediation Procedure Rules cover any civil case of any amount, with no geogra
 *Source note: MED-2 p8; MED-3 p11; CPC 2010 s 16(1)(c) (SSO, current version as at 9 Nov 2026); PYP23 p35 Q42*
 
 ### drp-m-1-11 — Court-based mediation
-*Keywords: court mediation, State Courts, Court Dispute Resolution Cluster, CDRC, Court ADR modalities, Family Justice Courts, Supreme Court, court-directed mediation, Mediation Act does not apply*
+*Keywords: court mediation, State Courts, Court Dispute Resolution Cluster, CDRC, Court ADR modalities, mediation, conciliation, neutral evaluation, StCPD 38(6), Family Justice Courts, Supreme Court, court-directed mediation, Mediation Act does not apply*
 
 **End point:** The courts run their own mediation:
-- the State Courts, through the Court Dispute Resolution Cluster (CDRC), which oversees Court ADR modalities (the detailed Court ADR provisions are in StCPD 38 and 42–44, StCPD 34(7));
+- the State Courts, through the Court Dispute Resolution Cluster (CDRC), which oversees the Court ADR modalities: **mediation, conciliation and neutral evaluation**, conducted by the court (StCPD 38(6); detailed provisions in StCPD 34(7), 38 and 42–44). What is said in a Court ADR hearing is marked confidential or without prejudice, except the settlement terms, consent judgments and consent orders (StCPD 38(7));
 - the Family Justice Courts;
 - the Supreme Court;
 - the Syariah Court (listed under "Singapore Courts" in the MED-1 slide 6 landscape graphic, though not in the slide 7 text list).
@@ -2572,7 +2869,7 @@ Court-conducted or court-directed mediation is generally outside the Mediation A
 > - Other Industry Dispute Resolution Organisations: CASE, Community Mediation Centre (CMC), FIDReC.
 > - Note: MED-2 treats the CMC as its own institution and the Law Society Mediation Scheme as a scheme; if a question asks how slide 6 "classes" a body, use the grouping above.
 
-*Source note: MED-1 p6 (graphic; read from the rendered slide), p7; StCPD paras 34(5)–(7), 35(6) (CDRC oversees Court ADR modalities; 34(7): Court ADR matters are provided for in PDs 38, 42 to 44; MED-3 p45); MA s 6(2)(b)*
+*Source note: MED-1 p6 (graphic; read from the rendered slide), p7; StCPD paras 34(5)–(7), 35(6) (CDRC oversees Court ADR modalities; 34(7): Court ADR matters are provided for in PDs 38, 42 to 44; MED-3 p45), 38(6)–(7); MA s 6(2)(b)*
 
 ### drp-m-1-12 — Industry schemes administered by SMC
 *Keywords: industry mediation schemes, Council for Estate Agencies Mediation Sub-Scheme, Lease Agreements for Retail Premises Act ADR Scheme, Code of Conduct for Leasing of Retail Premises, Healthcare Mediation Scheme, MOH Holdings, SMC-Singapore Medical Council Mediation Scheme, Complaints Committee, SSG Private Education Institution Mediation-Arbitration Scheme, Committee for Private Education, CPE, SkillsFuture Singapore, IPOS Revised Enhanced Mediation Promotion Scheme, $8,000, $12,000, foreign IP rights, Singapore Infrastructure Dispute-Management Protocol, Dispute Board*
@@ -2673,8 +2970,9 @@ Private organisations also provide mediation services.
 - **Party refuses to mediate: what can the court do?** Order ADR; order sealed reasons, opened only at costs; suggest solutions (O 5 r 3) → [1-21](#drp-m-1-21)
 - **Costs consequences?** Court considers efforts at amicable resolution (O 21 r 2(2)(a)); may reduce a winner's costs for breaching O 5 (O 21 r 4(c)) → [1-22](#drp-m-1-22)
 - **Supreme Court PDs?** PD 53: duty to advise ADR, App D, PCQ, warn of adverse costs; PD 54: ADR Offer (Form B4) and Response (B5), sealed document in 7 days → [1-23](#drp-m-1-23)
+- **Who advises a party whether its case suits mediation?** Its own counsel (SCPD 53(2), App D); the court refers or orders ADR (StCPD 34(5); O 5 r 3) but does not advise → [1-63](#drp-m-1-63)
 - **State Courts?** "Presumption of ADR" for all civil claims; opting out for unsatisfactory reasons → costs (PD 34(5), (8)) → [1-24](#drp-m-1-24)
-- **Family cases?** Solicitors' duty to advise on mediation at the earliest possible stage (FJC PD 81(2)); PCR r 15A → [1-25](#drp-m-1-25)
+- **Family cases?** Solicitors' duty to advise on mediation at the earliest possible stage (FJC PD 81(2)); PCR r 15A; family violence: the court may excuse attendance (FJCPD 82(7)) → [1-25](#drp-m-1-25)
 - **When is refusing ADR unreasonable?** *Halsey* factors; *Churchill* (court can order ADR); *PGF II* (silence unreasonable); timing (*Nigel Witham*) → [1-26](#drp-m-1-26)
 - **Are mediation costs recoverable? Small claims?** Yes (*Legis Point*); advise settling paltry claims at minimum cost (*Lock Han Chng*) → [1-27](#drp-m-1-27)
 
@@ -2772,7 +3070,10 @@ Private organisations also provide mediation services.
 
 **End point:** It is the professional duty of solicitors to advise their clients about mediation. Mediation shall be considered at the earliest possible stage to help resolve the dispute amicably (FJCPD 81(2)). The Court may direct mediation or counselling under the Women's Charter ss 139H–139J or the Family Justice Act s 26(9) (81(1)). PCR r 15A adds lawyers' duties in family proceedings (1-61).
 
-*Source note: FJCPD para 81(1)–(2) (last updated 28 Sep 2026); MED-3 p39. Conflict: CYR-MED and NIC-MED cite "FJC PD 11(1A)" (the 2015 FJC PDs); for proceedings under the 2024 Rules the provision is FJCPD 2024 para 81(2), as MED-3 says.*
+- **Family violence (FJCPD 82(7)):** under Women's Charter s 139I(3) the court may dispense with the parties' attendance at mandatory mediation or counselling where attending is not in their interest, for example where family violence has been committed or Child Protection Services is involved.
+- **Exam pattern (PYP21-MED Q1.3):** is mediation suitable where a wife seeking a personal protection order fears a violent husband? FJCPD 82(7) is the only 2026 authority on point: the court may excuse attendance where family violence has been committed. The 2026 slides do not discuss violence or power imbalance as a reason mediation is unsuitable.
+
+*Source note: FJCPD paras 81(1)–(2), 82(7) (last updated 28 Sep 2026); PYP21-MED Q1.3; MED-3 p39. Conflict: CYR-MED and NIC-MED cite "FJC PD 11(1A)" (the 2015 FJC PDs); for proceedings under the 2024 Rules the provision is FJCPD 2024 para 81(2), as MED-3 says.*
 
 ### drp-m-1-26 — Unreasonable refusal of ADR: Halsey and later cases
 *Keywords: unreasonable refusal of ADR, Halsey v Milton Keynes, Halsey checklist, nature of dispute, merits, other settlement methods, costs disproportionate, delay prejudicial, reasonable prospect of success, Churchill v Merthyr Tydfil, court may order ADR, PGF II v OMFS, silence unreasonable, Nigel Witham v Smith, timing of mediation, happy medium*
@@ -3163,6 +3464,7 @@ Commitments should preferably be in writing and realistic. Use clear, specific l
 - **Conduct towards the mediator?** Respectful, courteous, good faith; not knowingly mislead, or let the client mislead, the mediator (PCR r 8A) → [1-58](#drp-m-1-58)
 - **Negotiation tactics?** Any strategy, but no underhanded tactics and no false information; keep it constructive; unrepresented party: no legal advice (r 8(2)) → [1-59](#drp-m-1-59)
 - **Duties to the client?** Competence, best interests, all legal means (r 5(2)(j)), knowledge and skills (r 5(2)(d)), explain offers (r 17(2)(c)), evaluate ADR (r 17(2)(e)), confidentiality, costs → [1-60](#drp-m-1-60)
+- **Client unsure whether to mediate: whom should he ask?** Counsel, not the court or the mediator (2026 paper) → [1-63](#drp-m-1-63)
 - **Family proceedings?** Inform of all DR options from when proceedings are contemplated; advise amicable resolution; be constructive; child's welfare paramount (PCR r 15A) → [1-61](#drp-m-1-61)
 - **Preparing the client?** Explain the process; assess the case and BATNA/WATNA; identify interests and options; settlement range and authority; opening statement → [1-62](#drp-m-1-62)
 

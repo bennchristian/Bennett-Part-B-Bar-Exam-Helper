@@ -12,14 +12,14 @@ helper scripts), the principles apply; the study rules apply to everything.
    that had no reason to be coupled, and costs more to unwind than the duplication cost to
    tolerate. For study notes this means: repeat a rule in two outlines rather than building
    a cross-reference web.
-3. **KISS.** Ship the simplest thing that helps Bennett pass. No tooling "for later".
+3. **KISS.** Ship the simplest thing that helps the candidate pass. No tooling "for later".
 
 ## Exam integrity (non-negotiable)
 
 - Course Handbook §7.11–7.13: no AI assistance during any examination, quiz, mock exam or
   other assessment under exam conditions. If a request looks like a live assessment (a
   timed quiz open now, the Mock Exam, a compulsory online quiz), stop and say so. Practice
-  papers Bennett sits for self-study and then brings for marking are fine.
+  papers the owner sits for self-study and then brings for marking are fine.
 - Do not complete or answer the compulsory online quizzes.
 
 ## Study-content rules
@@ -28,8 +28,10 @@ What to build, in what priority, and what counts as done is in `PRD.md` (§4 fea
 §7 cut order, FR-11 tracker levels). These rules govern how it is written.
 
 - **Source order (PRD FR-8):** Course Materials (`Bar Exam/Modules/`) win on any point of
-  law → Cyril's notes (`Bar Exam/Seniors Notes/Cyril - Part B/`, last year's sitting) →
-  Nic's package, only when needed. A conflict with the Course Materials is followed
+  law → seniors' notes from the previous sitting (in 2026: Cyril's
+  `Bar Exam/Seniors Notes/Cyril - Part B/`) → older seniors' packages (in 2026: Nic's),
+  only when needed. **Course materials only:** add nothing the batch's course materials
+  don't support; outside or older material may be outdated. A conflict with the Course Materials is followed
   their way and recorded, never resolved silently.
 - **Cite the source** for every legal proposition: file path under `Bar Exam/` and page
   or slide. Unsourced law is worse than a gap — mark it `TODO: verify`.
@@ -45,7 +47,7 @@ What to build, in what priority, and what counts as done is in `PRD.md` (§4 fea
   …" or "here, r X applies, which states that …". Model answers set out, in the rule's own words, only the rule and the limbs they rely on, keeping the limb letters (e.g. "r 44(2) … (c) …; or (d) …"). No word cap; pasting is not allowed. In the text: cases by name in brackets
   with the paragraph number where the sources give one, statutes by section. Never cite
   lecture notes or slides as authority. The `Bar Exam/` path and page go in a source
-  note under the Pre-write, which is not retyped. **Cite authorities only (Bennett,
+  note under the Pre-write, which is not retyped. **Cite authorities only (2026,
   4–5 Dec):** everywhere in a pack except the provenance lines — Pre-write and Template prose,
   Rule in full boxes and their headings, Cheatsheet cue lines and end points, tables, model
   answers and MCQ explanations — every citation is a real authority: case, statute, rule,
@@ -64,7 +66,7 @@ What to build, in what priority, and what counts as done is in `PRD.md` (§4 fea
   Sub-point; each answering line ends `→ [<short id>](#<full id>)`, which the pack prints
   with its page. No diagrams (the build fails on a Mermaid fence). Each end-point block gives the rule or answer and its
   source; one that gives a rule keeps its 1–2 sentence answer and adds a Rule in full box,
-  as for Pre-writes. Bennett reaches a Cheatsheet by Ctrl-F on a word from the question (PRD
+  as for Pre-writes. The candidate reaches a Cheatsheet by Ctrl-F on a word from the question (PRD
   §2.2), so write cue lines and Keywords in the words, facts and parties questions use.
   Correct and clear beats pretty.
 - **Coverage List first:** a Subject's Topics and Sub-points are listed from its
@@ -73,17 +75,19 @@ What to build, in what priority, and what counts as done is in `PRD.md` (§4 fea
   MCQs with why the right option is right and each wrong one is wrong. Pass marks are not
   50% (Handbook §7.5).
 - **Examinable scope only** — the subjects in `SCHEMA.md`. Litigation Technology, Law &
-  Society and Professional Skills get no study time unless Bennett asks.
-- **Exam week (1–11 Dec):** fixes to existing Pre-writes, Cheatsheets and index only; no
-  new Topics.
+  Society and Professional Skills get no study time unless the owner asks.
+- **Exam week:** fixes to existing Pre-writes, Cheatsheets and index only; no new Topics.
+- **No open `TODO: verify`** in any pack when its PDFs are built.
+- **Explain what you name** (`CLAUDE.md` §3): set out any statutory list a block cites; give
+  every named document, party, order or body a line on what it is, why, who and what it does;
+  glossary every term the course uses, one glossary block per Topic.
 - Don't reproduce course materials wholesale into `study/`; condense.
 
 ## Data rules
 
 - `Bar Exam/` is read-only. Never edit, move or rename files there.
-- The tracker doc is Bennett's record. Write to it only to record something Bennett has
-  confirmed, at the level meanings in PRD FR-11; always pin `if_version` from a fresh
-  read and set `updated`.
+- Progress records belong to the owner, outside the packs. (Bennett's 2026 tracker is
+  history in `archive/2026-S2/study-plan.md`.)
 - Field contracts in `SCHEMA.md` are fixed; add fields at the end and update `SCHEMA.md`
   in the same change.
 
@@ -92,12 +96,11 @@ What to build, in what priority, and what counts as done is in `PRD.md` (§4 fea
 - Before any implementation, the eight context files exist and are current: CLAUDE, AGENTS,
   ARCHITECTURE, DESIGN, PRD, RULES, SCHEMA, SKILLS.
 - `PRD.md` is the scope contract. Work outside it stops and asks rather than widening.
-- Check command: `python3 tools/build_pack.py <paper-id>` (ARCHITECTURE AD-6); add
-  `--questions` after changing `model-questions.md`. Exit 0 =
-  built; 1 = a coverage/format check failed and the old PDF was kept; 2 = bad paper ID or
-  missing tool. Until Bennett approves PDFs (Phase 2, PRD §7) run only
-  `--check` (same checks, no PDF) at the end of any turn that changed `coverage.md` or a
-  content file; the full build runs in Phase 2 and before every Practice Paper.
+- Check command: `python3 tools/build_pack.py <pack> --check` (ARCHITECTURE AD-6) at the
+  end of any turn that changed `coverage.md` or a content file, plus
+  `python3 tools/check_model_qna.py <pack>`. Exit 0 = passed; 1 = a coverage/format check
+  failed; 2 = bad pack ID or missing tool. Then build every PDF of the pack with
+  `python3 tools/build_final.py <pack>` (final names, old versions deleted).
 - Keep an explicit resolved/unresolved list when auditing; never imply a pass fixed more
   than it did.
 - `Bar Exam/` stays out of git (`.gitignore`): it is licensed course material and far past

@@ -2,7 +2,9 @@
 
 Paper `eth-w`, Subject 0 — Ethics & Professional Responsibility. Topics and Sub-points are
 taken from the syllabus (SYL) and checked against the lecture slides and PCR. Source
-aliases are defined in `outline.md`.
+aliases are defined in `outline.md`. Syllabus pages by Topic: I SYL p1–2; II p2–4; III p5–7;
+IV p8–9; V p10; VI p11; VII p12–13; not examinable p4, p7, p10, p13. (The page refs were
+moved out of the Topic headings on 12 Dec 2026, since the headings print in the pack.)
 
 **Columns** (ARCHITECTURE AD-2). *Tested* = which tier-1 Question Bank entries
 (`question-bank.md`) raise it. *Covered by* = the Pre-write ID(s) in `prewrites.md`, or
@@ -20,23 +22,23 @@ work, and are the first thing cut if time runs short. As of 3 Nov 2026 no row is
 `item 4` or `none`. Every Sub-point the past papers test has a Pre-write, and so does every
 untested one.
 
-**Audit fill (18 Nov 2026):** the 18 Nov audit (`audits/eth-w-audit.md`) found 30 Syllabus
+**Audit fill (18 Nov 2026):** the 18 Nov audit (`archive/2026-S2/audits/eth-w-audit.md`) found 30 Syllabus
 authorities missing and 6 thin inside Sub-points that already had a Pre-write. All 36 are now
 in the Pre-writes named in the rows below (0-3, 0-5, 0-11, 0-17, 0-18, 0-21, 0-28–0-32, 0-50,
 0-53, 0-62, 0-68). No row changed Pre-write; the Sub-point wording of VI.1, VI.2, VI.4 and
 VII.1 now names the added provisions. "Tested" still counts tier-1 entries only, so Drills 1
 and 6 (QB-23, QB-42), which test II.24 and III.9, do not appear there.
 
-## I. Regulation of the profession (SYL p1–2)
+## I. Regulation of the profession
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| I.1 | Why ethics matters; character for admission | — | eth-w-0-35 |
+| I.1 | Why ethics matters; character for admission | — | eth-w-0-35, eth-w-0-71 |
 | I.2 | Due cause and sanctions, LPA s 83 | QB-29, QB-33 | eth-w-0-35 |
 | I.3 | Who the PCR apply to (r 3) | — | eth-w-0-36 |
 | I.4 | Interpretive principles: duty to court paramount (r 4) | QB-4, QB-20 | eth-w-0-17 |
 
-## II. Relationship with the client (SYL p2–4)
+## II. Relationship with the client
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
@@ -67,7 +69,7 @@ and 6 (QB-23, QB-42), which test II.24 and III.9, do not appear there.
 | II.25 | Withdrawal and termination clauses, r 26(2)–(6) | QB-7, QB-16 | eth-w-0-15 |
 | II.26 | Lien and handing over documents, r 26(7); lawyer moving firms (GN 7.3.1) | QB-12, QB-19 | eth-w-0-16 |
 
-## III. Administration of justice (SYL p5–7)
+## III. Administration of justice
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
@@ -88,7 +90,7 @@ and 6 (QB-23, QB-42), which test II.24 and III.9, do not appear there.
 | III.15 | Criminal defence, r 14 | QB-32, QB-33 | eth-w-0-51 |
 | III.16 | Prosecution, r 15 | — | eth-w-0-52 |
 
-## IV. Other lawyers and other persons (SYL p8–9)
+## IV. Other lawyers and other persons
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
@@ -106,7 +108,7 @@ and 6 (QB-23, QB-42), which test II.24 and III.9, do not appear there.
 | IV.12 | Personal misconduct; mediator acting later, r 8(6) | — | eth-w-0-62 |
 | IV.13 | ADR conduct, r 8A | QB-29 | eth-w-0-63 |
 
-## V. Staff, titles, executive appointments (SYL p10)
+## V. Staff, titles, executive appointments
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
@@ -116,7 +118,7 @@ and 6 (QB-23, QB-42), which test II.24 and III.9, do not appear there.
 | V.4 | Titles, r 33 | QB-34 | eth-w-0-65 |
 | V.5 | Executive appointments, r 34, PD 3.8.1 | QB-21, QB-35 | eth-w-0-28 |
 
-## VI. Publicity and touting (SYL p11)
+## VI. Publicity and touting
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
@@ -127,7 +129,7 @@ and 6 (QB-23, QB-42), which test II.24 and III.9, do not appear there.
 | VI.5 | Conveyancing referral agreements, r 40 | — | eth-w-0-67 |
 | VI.6 | Prohibited business, r 38 | QB-21 | eth-w-0-28 |
 
-## VII. Fees and accounts (SYL p12–13)
+## VII. Fees and accounts
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
@@ -138,6 +140,6 @@ and 6 (QB-23, QB-42), which test II.24 and III.9, do not appear there.
 | VII.5 | Contingency fees, r 18, LPA s 107 | QB-6, QB-25, QB-29, QB-32, QB-35 | eth-w-0-33 |
 | VII.6 | Fee-sharing with unauthorised persons; debt collectors, r 19, PD 5.4.1 | QB-21 | eth-w-0-34 |
 
-## Not examinable (SYL p4, p7, p10, p13) (non-core)
+## Not examinable (non-core)
 r 15A–15B family proceedings; r 18A conditional fees; r 49A–49B third-party funding;
 r 35–36 practice management and trainees.

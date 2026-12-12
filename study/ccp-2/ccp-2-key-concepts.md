@@ -1,6 +1,6 @@
 # CCP-2: the harder concepts, explained simply
 
-8 Dec 2026. Drawn from the ccp-2 Reference Pack. Block numbers (e.g. 0-5) point to `ccp2-reference-pack-v22.pdf`, so Ctrl-F them there. Concepts were picked by how often the 2026 Sample Questions, the 2023 paper and the Drills turn on them. "Side chat" boxes are follow-up questions answered on the day.
+8 Dec 2026. Drawn from the ccp-2 Reference Pack. Block numbers (e.g. 0-5) point to `ccp2-reference-pack-final.pdf`, so Ctrl-F them there. Concepts were picked by how often the 2026 Sample Questions, the 2023 paper and the Drills turn on them. "Side chat" boxes are follow-up questions answered on the day.
 
 **Contents**
 

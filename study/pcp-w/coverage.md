@@ -21,7 +21,7 @@ in `prewrites.md` or Template ID(s) in `templates.md`.
 **Status (10 Nov 2026):** 88 Sub-points (Criminal 45, Family 43); every one has a Pre-write or
 Template (86 blocks: 84 Pre-writes, 2 Templates). Non-core items (blue font in FL-SYL or FL-LP; "will not be tested" or "not in syllabus" on the CL slides) print in blue: a block, Sub-point, bullet, paragraph or question labelled non-core (relabelled 28 Nov 2026); anything unlabelled is core. On
 18 Nov 2026 the Pre-writes with non-core material (1-18, 1-20 to 1-23, 1-26, 1-28 to 1-30, 1-35, 1-36) were brought up to core depth, with case
-ratios and pinpoints from the judgments (alias eLit). On 18 Nov 2026 the gaps in `audits/pcp-w-audit.md` were filled and every open verification point resolved. On 3 Dec 2026 the faculty's written Q&A (FL-QA) was folded into 1-6, 1-7, 1-12, 1-13 and 1-28 to 1-34. Topics follow the Learning Plans' order.
+ratios and pinpoints from the judgments (alias eLit). On 18 Nov 2026 the gaps in `archive/2026-S2/audits/pcp-w-audit.md` were filled and every open verification point resolved. On 3 Dec 2026 the faculty's written Q&A (FL-QA) was folded into 1-6, 1-7, 1-12, 1-13 and 1-28 to 1-34. Topics follow the Learning Plans' order.
 
 ## Source key
 
@@ -52,6 +52,11 @@ Paths are under `Bar Exam/`.
 | FL7 | `…/Video Lecture & Slides/7.Family_Violence.pdf` (new Part 7 WC, in force 2 Jan 2025) |
 | FL8 | `…/Video Lecture & Slides/8.Family_Mediation,_Counselling_&_Family_Support_Programmes.pdf` |
 | FL9 | `…/Video Lecture & Slides/9.Introduction_to_Family_Procedure.pdf` (FJ(G)R 2024, in force 15 Oct 2024) |
+| TJ-PD24 | `…/Video Lecture & Slides/Additional Materials on Therapeutic Justice/FJC_PD_2024_Amendment_No._1_of_2024.pdf` — inserts Part 7I "Therapeutic Justice Model" (paras 90A–90H) into the FJC Practice Directions 2024; cited by paragraph |
+| TJ-PD15 | `…/Additional Materials on Therapeutic Justice/FJC_PD_2015_Amendment_No._4_of_2024.pdf` — inserts the same text as Part IIIA (paras 7A ff) into the FJC Practice Directions 2015 (para 7C(2): applications on the "Non-Simplified Track"); cited by paragraph |
+| TJ-Model | `…/Additional Materials on Therapeutic Justice/TJ_Model.pdf` — "Family Justice Courts Therapeutic Justice Model", Registrar's Circular No. 2 of 2024, 21 Oct 2024; cited by paragraph |
+| TJ-Abr | `…/Additional Materials on Therapeutic Justice/TJ_Model_(Abridged_Version).pdf` — the FJC's abridged version of the TJ Model (tracks, roles of parties and lawyers) |
+| TJ-Info | `…/Additional Materials on Therapeutic Justice/TJ_Model_Infographic.jpg` — one-page FJC summary of the TJ Model: definition, TJ Objectives, court process, triage (the JTC is "a simple questionnaire" parties answer together; the Partial Simplified / Non-Simplified Track is for cases where parties disagree on the divorce or ancillary matters), the two tracks, roles of parties and lawyers, do's and don'ts |
 | FL-QA | `…/2. Family Law Practice/B26S2_Family_Law_Practice_Written_Responses_to_Additional_Q&A.pdf` — the faculty's written answers to candidates' additional questions (7 pp; added 3 Dec 2026) |
 | SQ | `Sample Questions/20260806_Part_B_Course_Session_2_Sample_Questions.pdf` (Crim Q p64, guide p123–125; Fam Q p66, guide p126–127) |
 
@@ -95,6 +100,8 @@ section the pack cites from these texts was compared with the SSO current versio
 | PCR-Text | `Seniors Notes/Nic_s Part B Package/4. Nic Exam Go Pack/2a. PCP 1/Crim Liti /2. Crim Liti Statutes/Legal Profession (Professional Conduct) Rules 2015.pdf` — SSO informal consolidation, version in force from 4 May 2022 |
 | PC-Text | `…/2. Crim Liti Statutes/Penal Code 1871 (Select Provisions).pdf` — SSO, current as at 3 Dec 2023 |
 | WC-Text | `Seniors Notes/Cyril - Part B/Stuff/2. Private Client Practice (PCP)/2. Family Law Practice/Women’s Charter 1961.pdf` — SSO informal consolidation, version in force from 9 Mar 2025 (includes new Part 7 and s 95A) |
+| WC-26 | `study/pcp-w/authorities/pcp-w 1 Family Law Practice/Women’s Charter 1961 (SSO, in force from 17 Aug 2026).pdf` — SSO informal consolidation, version in force from 17 Aug 2026; cited by section |
+| FJGR-24 | `study/pcp-w/authorities/pcp-w 1 Family Law Practice/Family Justice (General) Rules 2024 (SSO, in force from 16 Jan 2025).pdf` — S 720/2024, SSO version in force from 16 Jan 2025; cited by Part and rule |
 
 ### Past papers (Nic's `3. PYP/`; scans unless noted)
 
@@ -119,7 +126,7 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 0.I.1 | Client seen before charge: taking instructions; advice on investigation statements (s 22 CPC); never lie to police (s 182 PC), destroy (s 204A PC) or conceal evidence (s 201 PC); PCR r 9(2)(g)–(h) — CL1 s4–7 · SQ | — | pcp-w-0-1 |
+| 0.I.1 | Client seen before charge: taking instructions; advice on investigation statements (s 22 CPC); never lie to police (s 182 PC), destroy (s 204A PC) or conceal evidence (s 201 PC); PCR r 9(2)(g)–(h) — CL1 s4–7 · SQ | — | pcp-w-0-1, pcp-w-0-45 |
 | 0.I.2 | Client seen after charge: long (s 22) and cautioned (s 23) statements; examining the charge; defences (alibi notice s 278 CPC; burden ss 107–108 EA); advising plead guilty or claim trial (PCR r 14(5)) — CL1 s8, s14 | — | pcp-w-0-2 |
 | 0.I.3 | Getting evidence seized from the client (*Goldring*) and a copy of the client's own statements — CL1 s9; CL4 s10–15 · PYP 2023 | — | pcp-w-0-3 |
 | 0.I.4 | Ethics with the client: r 5 duties; client confesses (r 14(4)); doubtful or changing instructions and personal opinion of guilt (r 14(3)(b)); no promises; attendance notes; separate witness interviews — CL1 s10–17 · PYP 2023, 2025 | — | pcp-w-0-4 |
@@ -206,7 +213,7 @@ WC-Text); where no library source supports a point, the pack leaves it out rathe
 
 | Key | Sub-point | Tested | Covered by |
 |---|---|---|---|
-| 1.I.1 | Therapeutic justice and the lawyer's role (*VDZ v VEA*; *VDX v VDY*; *BOI v BOJ*; TJ Model) — FL-SYL [1]; FL2 | — | pcp-w-1-1 |
+| 1.I.1 | Therapeutic justice and the lawyer's role (*VDZ v VEA*; *VDX v VDY*; *BOI v BOJ*; TJ Model) — FL-SYL [1]; FL2 | — | pcp-w-1-1, pcp-w-1-43 |
 | 1.I.2 | PCR r 15A duties; reconciliation (s 139F WC); mandatory mediation and counselling (s 139I) and other proceedings (s 139J); FJC mediation process, advantages, preparation — FL-SYL [96]–[97]; FL8 · PYP 2021, 2022 | — | pcp-w-1-2 |
 | 1.I.3 | Offer of amicable resolution (FJ(G)R P 4 r 1); judge-led approach and case conferences (P 8) (non-core) — FL9 s5–15 | — | pcp-w-1-3 |
 

@@ -8,7 +8,8 @@ Where the course has published an answer (only 2023 Q1, SQ p109–113), it is re
 prose and nothing in it is left out. Everywhere
 else the model answer is written by this paper session from the PCR, LPA, practice
 directions and the syllabus cases, in the I-CRUPAC shape the Pre-writes use. Own answers
-are a study aid, not an official answer; anything uncertain is marked `TODO: verify`.
+are a study aid, not an official answer; anything uncertain was checked against the sources
+before the final edition, and none is left open.
 Matt's and Cyril's practice-session notes (`Modules/…/Matt_s Notes/`, `Cyril - Part B/Stuff/
 3. Ethics…/Practice Sessions/`) are bullet-point class notes, not model answers, so they
 were used only as a cross-check.
@@ -618,30 +619,30 @@ Question: `drills.md`, Drill 1 (30 marks, 36 minutes). Pre-writes used: 0-43, 0-
 
 ### Marker's guide
 
-Marks are indicative. Credit any sound point properly sourced. The INTRO2 p25 checklist
+Marks are indicative. Credit any sound point properly sourced. The examiners' checklist
 applies: issue, rule, cases, competing considerations, application, conclusion on breach.
 
 **(a) Part A — 15 marks**
 
 | Issue | Rule / authority | Points for application | Marks |
 |---|---|---|---|
-| Significant gift to the lawyer's immediate family | r 25(1)(a)(iii)(A), r 25(2) (PCR p47); *Wan Hui Hong James* (L3 p21–22) | Mei is Priya's immediate family. $300k is a third of a modest estate, so "significant" relative to Mr Goh's means and other beneficiaries' expectations. Priya **must not act** on the gift and **must advise** independent advice. "You may want to … not necessary" discourages it and isn't advice. Drafting the will is acting "in relation to the gift". Apply the *Wan Hui Hong* steps: explain why, the client nominates a lawyer, written confirmation, decline the gift if no independent advice. **Breach.** | 6 |
-| Lawyer's own (family) interest vs client | r 22(2)–(3)(a) (PCR p41–42); *Lee Suet Fern* "patent divided loyalties" (L3 p25) | Immediate family's interest is adverse to Mr Goh's (and his estate's). Needed full disclosure, independent advice and written informed consent; none obtained. Continuing on the flat sale is fine only if that matter is unaffected. | 2 |
-| Elderly client — capacity and influence | r 5(2)(k), r 5(4) (PCR p10–11); *Low Ah Cheow*, *Chee Mu Lin Muriel* (L1 p9) | 81, recently bereaved, dependent on Mei's visits, so extra caution: capacity check, see him alone, attendance notes. Credit spotting undue-influence risk. | 2 |
-| Disclosing the will to Kelvin | r 6(2) (PCR p12); exceptions r 6(3) (PCR p12–13) | Contents of Mr Goh's will ("only a bit smaller") are confidential and acquired in the engagement; no exception applies; Mr Goh is alive and didn't authorise it. **Breach.** | 2 |
-| Unrepresented person with adverse interests | r 8(2)(a)–(b) (PCR p15); *Ganesan Krishnan* (L2 p13); *Ahmad Khalis* (L7 p24–25); r 8(1)(a), r 8(3)(b) | Kelvin's interest is adverse (he lost out to Mei). Priya must decline to advise him beyond "get independent advice" and must take steps so he doesn't think she protects him. "I'm looking after the whole family's interests" does the opposite. "Fair to everyone" is also misleading, given her daughter benefits. **Breach.** | 2 |
+| Significant gift to the lawyer's immediate family | r 25(1)(a)(iii)(A), r 25(2) PCR; *Wan Hui Hong James* | Mei is Priya's immediate family. $300k is a third of a modest estate, so "significant" relative to Mr Goh's means and other beneficiaries' expectations. Priya **must not act** on the gift and **must advise** independent advice. "You may want to … not necessary" discourages it and isn't advice. Drafting the will is acting "in relation to the gift". Apply the *Wan Hui Hong* steps: explain why, the client nominates a lawyer, written confirmation, decline the gift if no independent advice. **Breach.** | 6 |
+| Lawyer's own (family) interest vs client | r 22(2)–(3)(a) PCR; *Lee Suet Fern* "patent divided loyalties" | Immediate family's interest is adverse to Mr Goh's (and his estate's). Needed full disclosure, independent advice and written informed consent; none obtained. Continuing on the flat sale is fine only if that matter is unaffected. | 2 |
+| Elderly client — capacity and influence | r 5(2)(k), r 5(4) PCR; *Low Ah Cheow*, *Chee Mu Lin Muriel* | 81, recently bereaved, dependent on Mei's visits, so extra caution: capacity check, see him alone, attendance notes. Credit spotting undue-influence risk. | 2 |
+| Disclosing the will to Kelvin | r 6(2) PCR; exceptions r 6(3) PCR | Contents of Mr Goh's will ("only a bit smaller") are confidential and acquired in the engagement; no exception applies; Mr Goh is alive and didn't authorise it. **Breach.** | 2 |
+| Unrepresented person with adverse interests | r 8(2)(a)–(b) PCR; *Ganesan Krishnan*; *Ahmad Khalis*; r 8(1)(a), r 8(3)(b) | Kelvin's interest is adverse (he lost out to Mei). Priya must decline to advise him beyond "get independent advice" and must take steps so he doesn't think she protects him. "I'm looking after the whole family's interests" does the opposite. "Fair to everyone" is also misleading, given her daughter benefits. **Breach.** | 2 |
 | Conclusion and remedy | — | Breaches of r 25, r 22, r 6, r 8(2). Priya should stop, tell Mr Goh to see another firm about the will and gift, and correct Kelvin's impression without revealing the will. | 1 |
 
 **(b) Part B — 15 marks**
 
 | Issue | Rule / authority | Points for application | Marks |
 |---|---|---|---|
-| Bail | r 14(3)(a) (PCR p25); rationale L4 p37 | Absolute prohibition. It gives her a personal financial stake in the client's attendance, which conflicts with her duty to the client, and a remanded client can't give real consent. The long friendship with the family doesn't help; if anything it raises r 11(2)(a) independence concerns. **Must not.** | 3 |
-| May she keep acting after the confession? | r 14(4)(a)–(b) (PCR p26) | Yes, she may continue, but must not adduce evidence or make submissions inconsistent with the confession. She can still put the prosecution to proof and test its evidence: r 14(4)(b) limits only *inconsistent* evidence or submissions. Credit this reasoning: it follows from r 14(2), which requires her to pursue every reasonable defence in accordance with law, read with r 14(4)(b). | 3 |
-| Confidentiality of the confession | r 6(2)–(3) (PCR p12–13) | She can't disclose the confession to the court or anyone else, including when withdrawing; no r 6(3) exception applies. | 2 |
-| Advising on giving evidence | r 14(5) (PCR p26); r 10(2) (PCR p20) | Must advise him whether to testify and must abide by his decision; must tell him of his duty to be truthful to the court. | 2 |
-| If he insists on testifying falsely | r 10(3)–(4) (PCR p20–21); r 9(2)(a)–(b) (PCR p17–18); r 14(4)(b); *Public Trustee* at [35] (L4 p5) | She can't call evidence she knows is false or that contradicts the confession, so in practice she can't "continue without perpetuating the falsehood". She must cease to act (r 10(4)(a)). | 3 |
-| How to withdraw | r 26(5)(f), r 26(6) (PCR p49–50) | Withdrawal is justified to avoid breaching the PCR. Give reasonable notice, avoid foreseeable harm, let him instruct new counsel; apply to the court for discharge; say only that there are professional reasons, without revealing the confession. | 2 |
+| Bail | r 14(3)(a) PCR | Absolute prohibition. It gives her a personal financial stake in the client's attendance, which conflicts with her duty to the client, and a remanded client can't give real consent. The long friendship with the family doesn't help; if anything it raises r 11(2)(a) independence concerns. **Must not.** | 3 |
+| May she keep acting after the confession? | r 14(4)(a)–(b) PCR | Yes, she may continue, but must not adduce evidence or make submissions inconsistent with the confession. She can still put the prosecution to proof and test its evidence: r 14(4)(b) limits only *inconsistent* evidence or submissions. Credit this reasoning: it follows from r 14(2), which requires her to pursue every reasonable defence in accordance with law, read with r 14(4)(b). | 3 |
+| Confidentiality of the confession | r 6(2)–(3) PCR | She can't disclose the confession to the court or anyone else, including when withdrawing; no r 6(3) exception applies. | 2 |
+| Advising on giving evidence | r 14(5) PCR; r 10(2) PCR | Must advise him whether to testify and must abide by his decision; must tell him of his duty to be truthful to the court. | 2 |
+| If he insists on testifying falsely | r 10(3)–(4) PCR; r 9(2)(a)–(b) PCR; r 14(4)(b); *Public Trustee* at [35] | She can't call evidence she knows is false or that contradicts the confession, so in practice she can't "continue without perpetuating the falsehood". She must cease to act (r 10(4)(a)). | 3 |
+| How to withdraw | r 26(5)(f), r 26(6) PCR | Withdrawal is justified to avoid breaching the PCR. Give reasonable notice, avoid foreseeable harm, let him instruct new counsel; apply to the court for discharge; say only that there are professional reasons, without revealing the confession. | 2 |
 
 **I-CRUPAC structure (credit throughout):** each issue opens with the Issue and a one-line
 Conclusion, then the Rule, Proof/Precedent, Application to these facts, and a restated
@@ -649,7 +650,7 @@ Conclusion on breach. No bullets. Deduct for a bare rule list without applicatio
 
 **What a top answer adds:** it frames the tension between r 14(5) (abide by the client's
 choice) and the r 9/r 10 duty to the court, and resolves it with r 4(b): the duty to the
-client is subject only to the duty to the court (L1 p3).
+client is subject only to the duty to the court.
 
 ### Model answer
 

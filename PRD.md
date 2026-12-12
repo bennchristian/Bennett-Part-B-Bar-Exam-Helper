@@ -7,6 +7,12 @@ updated: 2026-11-08
 
 # PRD: Part B Bar Exam Helper
 
+> **Record of the 2026 build.** This was the scope contract while Bennett built the packs for
+> the 2026 Session 2 sitting (both phases done 18 Nov; final edition 12 Dec 2026). It still
+> describes what each pack contains and why. The tracker (§4.7, FR-11), the study blocks and
+> the dates are 2026 history (`archive/2026-S2/`). A later batch reads "Bennett" as the
+> candidate using the repo, and keeps §5's guardrails and §7's cut order.
+
 ## 0. Document Purpose
 
 This is the scope contract for Bennett's Part B study system: what the Claude sessions in
